@@ -1,0 +1,2 @@
+src cs_src/leaf/selectField0x1COrSelfPlus0xC_021E8620.cpp
+poke 021E8620 r3+0x24 u32 0,15,16,17
