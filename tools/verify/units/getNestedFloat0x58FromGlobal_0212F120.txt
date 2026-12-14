@@ -1,0 +1,5 @@
+src cs_src/trivial/getNestedFloat0x58FromGlobal_0212F120.cpp
+poke 0212F120 100B5F30 u32 0x100B6000
+poke 0212F120 100B5F34 u8 0x10
+poke 0212F120 100B6058 f32 1.5
+poke 0212F120 0B600068 f32 -2.25
