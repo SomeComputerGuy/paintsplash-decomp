@@ -1,0 +1,2 @@
+src cs_src/leaf/resolveField0x8_020B44E8.cpp
+field 020B44E8 r3+0x4 u32 0,10,11,12,0xFFFFFFFF
