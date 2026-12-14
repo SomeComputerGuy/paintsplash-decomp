@@ -1,0 +1,2 @@
+src cs_src/leaf/findFirstZeroWord_023C997C.cpp
+poke 023C997C r3+0x200 u32 0,1,2,3
