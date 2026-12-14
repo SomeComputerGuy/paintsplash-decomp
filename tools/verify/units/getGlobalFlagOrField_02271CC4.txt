@@ -1,0 +1,3 @@
+src cs_src/leaf/getGlobalFlagOrField_02271CC4.cpp
+poke 02271CC4 100B496F u8 0x00,0x01,0xFF
+poke 02271CC4 100B496E u8 0x01,0x00,0x00
