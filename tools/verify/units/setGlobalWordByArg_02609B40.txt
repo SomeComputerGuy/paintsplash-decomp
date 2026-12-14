@@ -1,0 +1,2 @@
+src cs_src/leaf/setGlobalWordByArg_02609B40.cpp
+arg 02609B40 r3 0,1,2
