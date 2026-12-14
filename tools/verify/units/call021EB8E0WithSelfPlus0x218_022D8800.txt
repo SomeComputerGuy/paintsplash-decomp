@@ -1,0 +1,2 @@
+src cs_src/leaf/call021EB8E0WithSelfPlus0x218_022D8800.cpp
+poke 022D8800 10032BAC f32 1.5,-2.25,3.75
