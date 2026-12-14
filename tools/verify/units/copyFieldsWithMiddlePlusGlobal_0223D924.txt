@@ -1,0 +1,2 @@
+src cs_src/leaf/copyFieldsWithMiddlePlusGlobal_0223D924.cpp
+poke 0223D924 10028BC0 f32 1.5,-2.25,3.75
