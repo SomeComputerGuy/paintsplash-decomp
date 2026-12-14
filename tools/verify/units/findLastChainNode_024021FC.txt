@@ -1,0 +1,4 @@
+src cs_src/leaf/findLastChainNode_024021FC.cpp
+poke 024021FC r3+0x8 u32 0,0x70003000
+poke 024021FC 70003008 u32 0,0x70004000
+poke 024021FC 70004008 u32 0
