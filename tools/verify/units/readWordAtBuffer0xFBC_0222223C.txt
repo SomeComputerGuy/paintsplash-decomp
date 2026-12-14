@@ -1,0 +1,2 @@
+src cs_src/leaf/readWordAtBuffer0xFBC_0222223C.cpp
+arg 0222223C r4 0,19999,20000,20001,39999,40000,40001,60000
