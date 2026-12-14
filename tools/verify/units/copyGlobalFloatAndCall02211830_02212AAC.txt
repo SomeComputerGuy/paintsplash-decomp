@@ -1,0 +1,2 @@
+src cs_src/trivial/copyGlobalFloatAndCall02211830_02212AAC.cpp
+poke 02212AAC 10024A24 f32 1.5,-2.25,3.75
