@@ -1,0 +1,2 @@
+src cs_src/leaf/getTableEntry0x1C8_026F0D6C.cpp
+arg 026F0D6C r4 14,15,16,17
