@@ -1,0 +1,2 @@
+src cs_src/leaf/initNestedFields02367590_02367590.cpp
+poke 02367590 10039D2C f32 1.5,-2.25,3.75
