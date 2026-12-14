@@ -1,0 +1,15 @@
+# Everything derived from the game stays on your machine.
+build/
+game/
+*.rpx
+*.rpl
+*.wux
+*.wud
+*.key
+*.bin
+*.tap
+tools/verify/recordings/
+
+__pycache__/
+*.pyc
+.DS_Store
