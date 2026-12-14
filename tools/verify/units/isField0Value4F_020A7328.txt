@@ -1,0 +1,2 @@
+src cs_src/trivial/isField0Value4F_020A7328.cpp
+poke 020A7328 r3+0 u32 0x4F,0,1
