@@ -1,0 +1,2 @@
+src cs_src/leaf/getEmbeddedOrLinked_020118FC.cpp
+field 020118FC r3+0x24 u32 0,15,16,17,32
