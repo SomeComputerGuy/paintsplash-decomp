@@ -1,0 +1,2 @@
+src cs_src/trivial/call0222167CWithGlobal100B5F58AndField0xC_026423BC.cpp
+poke 026423BC 100B5F58 u32 0x11223344
