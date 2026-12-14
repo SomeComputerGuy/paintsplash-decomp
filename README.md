@@ -1,5 +1,7 @@
 # Paint Splash Decompilation
 
+![Paint Splash Decomp](docs/banner.jpg)
+
 A decompilation of Paper Mario: Color Splash (Wii U) into C++, one function at a time, for
 [Paint Splash](https://github.com/SomeComputerGuy/paintsplash), the native Android port.
 
@@ -14,8 +16,17 @@ mutated versions of itself.
 | Functions | 2,512 | 24,643 | 10.2% |
 | Code size (instructions) | 10,324 | 1,911,514 | 0.5% |
 
-Updated 2026-12-14 23:26 UTC. Functions are done from the leaves (small functions that call nothing) upward
+Updated 2026-12-14 23:30 UTC. Functions are done from the leaves (small functions that call nothing) upward
 through the call graph, so progress by count runs ahead of progress by size.
+
+## Status
+
+- [x] Verification harness (differential test, branch coverage, mutation test) retargeted to Color Splash
+- [x] Functions decompiled one at a time, each checked automatically before it is merged
+- [ ] Shared game object types (one header per class) in place of per-function structs
+- [ ] Library code (NintendoWare sound, layout, fonts) reused from the Wind Waker HD decompilation
+- [ ] Reference build tool in Paint Splash, so anyone can check functions against their own game
+- [ ] Decompiled playthrough in Paint Splash
 
 ## Legal
 
