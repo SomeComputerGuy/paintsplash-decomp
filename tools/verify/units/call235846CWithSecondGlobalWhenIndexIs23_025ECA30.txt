@@ -1,0 +1,2 @@
+src cs_src/leaf/call235846CWithSecondGlobalWhenIndexIs23_025ECA30.cpp
+poke 025ECA30 r3+0xAC u32 23,24,0
