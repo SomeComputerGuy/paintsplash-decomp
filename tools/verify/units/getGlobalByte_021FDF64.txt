@@ -1,0 +1,2 @@
+src cs_src/leaf/getGlobalByte_021FDF64.cpp
+poke * 100B410C u8 0xA5
