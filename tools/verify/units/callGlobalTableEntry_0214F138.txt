@@ -1,0 +1,4 @@
+src cs_src/leaf/callGlobalTableEntry_0214F138.cpp
+poke 0214F138 100B5F28 u32 0x100B5000
+poke 0214F138 100B52EC u32 0x100B5100
+poke 0214F138 100B52F0 u8 0,1,3
