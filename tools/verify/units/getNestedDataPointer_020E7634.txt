@@ -1,0 +1,3 @@
+src cs_src/leaf/getNestedDataPointer_020E7634.cpp
+field 020E7634 r3+0x1F24 u32 0x40001000
+field 020E7634 40001000 u32 0,10,11,12,0xFFFFFFFF
