@@ -1,0 +1,3 @@
+src cs_src/misc/getSelectedFloat_0239E88C.cpp
+poke 0239E88C 100B51F8 f32 1.5,-2.25,3.75
+poke 0239E88C 100B51FC f32 1.5,-2.25,3.75
