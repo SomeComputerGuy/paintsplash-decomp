@@ -1,0 +1,2 @@
+src cs_src/leaf/getField0x1COrEmbeddedField0xC_022C8350.cpp
+poke 022C8350 r3+0x24 u32 0,15,16,17
