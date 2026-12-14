@@ -1,0 +1,2 @@
+src cs_src/leaf/getField0x2ECOrDefaultFloat_0214E440.cpp
+poke 0214E440 1001A734 f32 1.5,-2.25,3.75
