@@ -1,0 +1,2 @@
+src cs_src/leaf/getLinkedOrEmbedded_02650300.cpp
+poke 02650300 r3+0x24 u32 0,15,16,17
