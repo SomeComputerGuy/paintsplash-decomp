@@ -1,0 +1,8 @@
+#include "paintsplash.h"
+
+static u32 call0233A55CWith3And10038A7C02338E4C()
+{
+    PAINTSPLASH_FUNC(0x02338E4C, u32);
+    return gabi::call<u32>(0x0233A55C, 3u, 0x10038A7Cu);
+}
+VERIFY(0x02338E4C, call0233A55CWith3And10038A7C02338E4C);
