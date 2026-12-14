@@ -1,0 +1,4 @@
+src cs_src/globals/subtractGlobalFloatField0x10Mark6_02311CF0.cpp
+poke 02311CF0 100B5EEC u32 0x70000000
+poke 02311CF0 70000190 u32 0x70001000
+poke 02311CF0 70001010 f32 1.5,-2.25,3.75,0.0
