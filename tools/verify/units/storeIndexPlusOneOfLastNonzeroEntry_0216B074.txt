@@ -1,0 +1,4 @@
+src cs_src/leaf/storeIndexPlusOneOfLastNonzeroEntry_0216B074.cpp
+fill 0216B074 r3+0x18 0x400 0
+poke 0216B074 r3+0x414 u32 0,1
+poke 0216B074 r3+0x18 u32 0,1
