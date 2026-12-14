@@ -1,0 +1,2 @@
+src cs_src/leaf/forwardTo022459D8WithGlobal_0224B56C.cpp
+poke 0224B56C 100B5F1C u32 0x100B5000
