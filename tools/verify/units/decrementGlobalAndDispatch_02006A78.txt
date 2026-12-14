@@ -1,0 +1,3 @@
+src cs_src/leaf/decrementGlobalAndDispatch_02006A78.cpp
+poke 02006A78 100B3338 u32 0x020FB4FC
+poke 02006A78 100B3324 u32 7
