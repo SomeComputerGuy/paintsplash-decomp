@@ -101,10 +101,6 @@ class GenIndex:
 def load_names(build):
     """address -> (demangled name, file, evidence), address -> GameCube mangled symbol"""
     names, gc = {}, {}
-    # Color Splash has no GameCube predecessor: names.tsv (written by mknames.py from the recompiled
-    # function list) is optional display data, and cs_to_gc.tsv does not exist for this game, so `gc`
-    # stays empty and signatures come from live-in analysis alone. A dangling build/ symlink still fails
-    # loudly at GenIndex (build/gen/code_*.c), which is the input that must exist.
     p = os.path.join(build, "names.tsv")
     if os.path.exists(p):
         for line in open(p):
