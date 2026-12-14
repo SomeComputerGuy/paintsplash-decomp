@@ -1,0 +1,2 @@
+src cs_src/trivial/call023FEF7CWithGlobalObject_02257AF4.cpp
+poke 02257AF4 100B5EE8 u32 0x100B5000
