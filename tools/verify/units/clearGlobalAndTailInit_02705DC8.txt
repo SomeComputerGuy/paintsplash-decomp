@@ -1,0 +1,2 @@
+src cs_src/leaf/clearGlobalAndTailInit_02705DC8.cpp
+poke 02705DC8 100CE5B4 u32 0xDEADBEEF,0x12345678,0x00000001
