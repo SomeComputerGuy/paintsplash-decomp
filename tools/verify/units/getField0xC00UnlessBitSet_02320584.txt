@@ -1,0 +1,3 @@
+src cs_src/leaf/getField0xC00UnlessBitSet_02320584.cpp
+poke 02320584 r3+0x510 u32 10,9,11
+poke 02320584 r3+0xC5C u32 0,0x40
