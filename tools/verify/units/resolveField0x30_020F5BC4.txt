@@ -1,0 +1,2 @@
+src cs_src/leaf/resolveField0x30_020F5BC4.cpp
+field 020F5BC4 r3+0x2C u32 0,10,11,12,0xFFFFFFFF
