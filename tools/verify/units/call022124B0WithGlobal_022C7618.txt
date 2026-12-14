@@ -1,0 +1,2 @@
+src cs_src/leaf/call022124B0WithGlobal_022C7618.cpp
+poke 022C7618 100B5F54 u32 0x12345678
