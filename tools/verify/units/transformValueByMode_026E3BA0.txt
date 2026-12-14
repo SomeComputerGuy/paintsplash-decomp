@@ -1,0 +1,3 @@
+src cs_src/leaf/transformValueByMode_026E3BA0.cpp
+arg 026E3BA0 r3 0,1,2,3,5,7,14,100,0x7FFFFFFF,0x80000000,0xFFFFFFFF
+arg 026E3BA0 r4 0,1,2,3,0xFFFFFFFF
