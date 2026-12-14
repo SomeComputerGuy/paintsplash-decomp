@@ -1,0 +1,2 @@
+src cs_src/leaf/isRemainderAtLeast10_0225C8A0.cpp
+field 0225C8A0 r3+0x970 s32 -41,-20,-1,0,9,10,19,20,29,30,100,0x7FFFFFFF
