@@ -1,0 +1,2 @@
+src cs_src/leaf/getLinkedPointerOrSelfPlus0xC_02229610.cpp
+field 02229610 r3+0x24 u32 0,15,16,17,32
