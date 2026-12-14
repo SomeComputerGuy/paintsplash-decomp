@@ -1,0 +1,2 @@
+src cs_src/leaf/incrementField0x0ClampedTo5000_02210FCC.cpp
+field 02210FCC r3+0x0 u32 0xFFFFFFFF,0,4999,5000,5001
