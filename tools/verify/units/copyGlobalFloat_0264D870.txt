@@ -1,0 +1,2 @@
+src cs_src/leaf/copyGlobalFloat_0264D870.cpp
+poke 0264D870 10093E24 f32 1.5,-2.25,3.75
