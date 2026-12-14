@@ -1,0 +1,2 @@
+src cs_src/leaf/resetGlobal100B5BFCAndCall025C8D80_025C8F18.cpp
+poke 025C8F18 100B5BFC u32 0x11223344
