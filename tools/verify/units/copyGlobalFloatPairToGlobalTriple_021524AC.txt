@@ -1,0 +1,3 @@
+src cs_src/leaf/copyGlobalFloatPairToGlobalTriple_021524AC.cpp
+poke 021524AC 1001AD04 f32 1.5,-2.25,3.75
+poke 021524AC 1001AD08 f32 -7.5,8.25,-9.75
