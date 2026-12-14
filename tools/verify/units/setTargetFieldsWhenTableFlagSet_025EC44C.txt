@@ -1,0 +1,6 @@
+src cs_src/leaf/setTargetFieldsWhenTableFlagSet_025EC44C.cpp
+poke 025EC44C r3+0xAC u32 0,1,2,3
+poke 025EC44C 1008AB2E u8 0,1
+poke 025EC44C 1008AB5E u8 0,1
+poke 025EC44C 1008AB8E u8 0,1
+poke 025EC44C 1008ABBE u8 0,1
