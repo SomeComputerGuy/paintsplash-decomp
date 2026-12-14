@@ -1,0 +1,3 @@
+src cs_src/global/getGlobalField0x124_021F0FB0.cpp
+poke 021F0FB0 100B40F8 u32 0x100B5000
+poke 021F0FB0 100B5124 u32 3735928559
