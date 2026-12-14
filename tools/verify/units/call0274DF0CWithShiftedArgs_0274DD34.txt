@@ -1,0 +1,2 @@
+src cs_src/leaf/call0274DF0CWithShiftedArgs_0274DD34.cpp
+observearg 0274DF0C r3+0 4
