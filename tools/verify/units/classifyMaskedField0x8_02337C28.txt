@@ -1,0 +1,3 @@
+src cs_src/leaf/classifyMaskedField0x8_02337C28.cpp
+poke 02337C28 r3+0x8 u32 0,1,8,0x18
+poke 02337C28 r3+0x24 u32 0,8
