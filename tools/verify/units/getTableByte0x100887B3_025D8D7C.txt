@@ -1,0 +1,2 @@
+src cs_src/leaf/getTableByte0x100887B3_025D8D7C.cpp
+arg 025D8D7C r4 0,1,4,7,8
