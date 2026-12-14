@@ -1,0 +1,2 @@
+src cs_src/misc/call0210E2F8WithSelfAndGlobalQuotient_02112448.cpp
+poke 02112448 1001395C f32 1.5,-2.25,3.75
