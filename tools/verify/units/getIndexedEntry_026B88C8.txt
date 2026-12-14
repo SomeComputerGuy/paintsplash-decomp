@@ -1,0 +1,2 @@
+src cs_src/leaf/getIndexedEntry_026B88C8.cpp
+arg 026B88C8 r4 0,1,8,9,10,0xFFFFFFFF
