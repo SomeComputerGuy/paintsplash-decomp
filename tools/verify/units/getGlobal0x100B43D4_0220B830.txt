@@ -1,0 +1,1 @@
+src cs_src/globals/getGlobal0x100B43D4_0220B830.cpp
