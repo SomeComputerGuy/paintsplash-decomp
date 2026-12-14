@@ -1,0 +1,2 @@
+src cs_src/leaf/getInteriorOrField0x1C_02492A60.cpp
+field 02492A60 r3+0x24 u32 0,15,16,17
