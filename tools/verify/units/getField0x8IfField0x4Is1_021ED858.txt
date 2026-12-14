@@ -1,0 +1,2 @@
+src cs_src/leaf/getField0x8IfField0x4Is1_021ED858.cpp
+poke 021ED858 r3+0x4 u32 0,1,2
