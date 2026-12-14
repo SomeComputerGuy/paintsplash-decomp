@@ -1,0 +1,2 @@
+src cs_src/leaf/getSelfPlusOffsetIfType257_026D17BC.cpp
+poke 026D17BC r3+0x4 u16 0,256,257,258
