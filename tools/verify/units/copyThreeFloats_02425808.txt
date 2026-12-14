@@ -1,0 +1,4 @@
+src cs_src/trivial/copyThreeFloats_02425808.cpp
+field 02425808 r4+0x10 f32 1.5,-2.25,3.75
+field 02425808 r4+0x28 f32 -2.25,3.75,1.5
+field 02425808 r4+0x40 f32 3.75,1.5,-2.25
