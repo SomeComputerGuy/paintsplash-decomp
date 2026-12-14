@@ -1,0 +1,2 @@
+src cs_src/leaf/hasNonZeroFieldOrGlobal_02271EDC.cpp
+poke 02271EDC 100B496D u8 0,1
