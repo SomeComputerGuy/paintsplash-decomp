@@ -1,0 +1,3 @@
+src cs_src/leaf/incrementGlobalAndDispatch_02006A58.cpp
+poke 02006A58 100B3334 u32 0x020FB4FC
+poke 02006A58 100B3324 u32 7
