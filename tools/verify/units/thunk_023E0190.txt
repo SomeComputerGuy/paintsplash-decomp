@@ -1,0 +1,2 @@
+src cs_src/thunk/thunk_023E0190.cpp
+poke 023E0190 100B59F8 u32 0x0FBE80D0
