@@ -1,0 +1,2 @@
+src cs_src/leaf/getLinkedFloat0x20_0262F6E4.cpp
+poke 0262F6E4 100924DC f32 1.5,-2.25,3.75
