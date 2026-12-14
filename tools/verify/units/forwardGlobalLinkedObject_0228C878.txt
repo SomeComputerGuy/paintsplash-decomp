@@ -1,0 +1,3 @@
+src cs_src/leaf/forwardGlobalLinkedObject_0228C878.cpp
+poke 0228C878 100B5EFC u32 0x100B6000
+field 0228C878 100BE08C u32 0x100B7000,0
