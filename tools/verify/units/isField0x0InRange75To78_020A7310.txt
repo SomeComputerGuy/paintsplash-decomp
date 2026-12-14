@@ -1,0 +1,2 @@
+src cs_src/leaf/isField0x0InRange75To78_020A7310.cpp
+field 020A7310 r3+0x0 u32 74,75,76,77,78,79,0,0xFFFFFFFF
