@@ -1,0 +1,3 @@
+src cs_src/misc/initGlobalFloats_022697CC.cpp
+poke 022697CC 1002A808 f32 1.5,2.25,-0.75,0
+poke 022697CC 1002A654 f32 -3.5,0.25,7,1
