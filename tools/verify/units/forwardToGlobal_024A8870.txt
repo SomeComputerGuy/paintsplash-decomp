@@ -1,0 +1,2 @@
+src cs_src/misc/forwardToGlobal_024A8870.cpp
+poke 024A8870 100B5F44 u32 0x100B5000
