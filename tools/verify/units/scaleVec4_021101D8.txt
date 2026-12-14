@@ -1,0 +1,2 @@
+src cs_src/leaf/scaleVec4_021101D8.cpp
+poke 021101D8 1001395C f32 1.5,-2.25,3.75
