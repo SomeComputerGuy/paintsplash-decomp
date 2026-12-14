@@ -1,0 +1,2 @@
+src cs_src/leaf/getModeForId0x0_026D21CC.cpp
+poke 026D21CC r3+0x0 u16 0x220C,0x220D,0x9999
