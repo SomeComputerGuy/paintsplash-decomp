@@ -1,0 +1,2 @@
+src cs_src/leaf/getFileStatWord_0243C8C4.cpp
+mockfield C0004440 r6+16 u32 0,1,2,100,65535
