@@ -1,0 +1,2 @@
+src cs_src/leaf/findExportViaGlobalHandle_0267B814.cpp
+poke 0267B814 10166C5C u32 0x70000001
