@@ -1,0 +1,2 @@
+src cs_src/leaf/isField0x8DifferentFromGlobal_022F504C.cpp
+poke 022F504C 100B5EC8 u32 0x40000000
