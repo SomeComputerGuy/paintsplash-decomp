@@ -1,0 +1,2 @@
+src cs_src/leaf/floatField0x7COrGlobalFloat_02242B70.cpp
+poke 02242B70 10028C50 f32 1.5,-2.25,3.75
