@@ -1,0 +1,4 @@
+src cs_src/leaf/raiseField0xCToValuePlusGlobal_0224B6E8.cpp
+poke 0224B6E8 100295B4 f32 0,-0,1.5,-2.25
+poke 0224B6E8 r3+12 f32 0,-0,2.5,0.75
+arg! 0224B6E8 f1 -0,0,1,-0.75
