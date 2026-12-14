@@ -1,0 +1,2 @@
+src cs_src/globals/copyFloatAndRegisterSlot_02442858.cpp
+poke 02442858 100B5B1C u32 0x00000002
