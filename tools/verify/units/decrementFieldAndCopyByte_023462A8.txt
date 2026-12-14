@@ -1,0 +1,4 @@
+src cs_src/leaf/decrementFieldAndCopyByte_023462A8.cpp
+poke 023462A8 r3+0x4 u32 0,1,0xFFFFFFFF
+poke 023462A8 r3+0x0 u32 0x70000000
+poke 023462A8 70000000 u8 0xAB
