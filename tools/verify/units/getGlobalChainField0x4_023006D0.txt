@@ -1,0 +1,3 @@
+src cs_src/leaf/getGlobalChainField0x4_023006D0.cpp
+poke 023006D0 100B5EEC u32 0x100B6100
+poke 023006D0 100B6288 u32 0x100B6400
