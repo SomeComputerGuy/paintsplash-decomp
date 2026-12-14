@@ -1,0 +1,2 @@
+src cs_src/leaf/storeValueAndMaybeLinked_02660FD0.cpp
+poke 02660FD0 r3+0x8 u8 0,1
