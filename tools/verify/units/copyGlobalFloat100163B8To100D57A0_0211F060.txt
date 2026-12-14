@@ -1,0 +1,2 @@
+src cs_src/misc/copyGlobalFloat100163B8To100D57A0_0211F060.cpp
+poke 0211F060 100163B8 f32 1.5,-2.25,3.75
