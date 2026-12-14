@@ -1,0 +1,2 @@
+src cs_src/leaf/getIndexedBase_020FC258.cpp
+field 020FC258 r3+0 u32 0,11,12,100
