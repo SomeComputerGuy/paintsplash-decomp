@@ -1,0 +1,2 @@
+src cs_src/leaf/copyStringToField0x30F8_021AEF00.cpp
+arg 021AEF00 r4 0,0x41000000
