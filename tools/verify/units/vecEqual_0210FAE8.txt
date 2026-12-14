@@ -1,0 +1,7 @@
+src cs_src/fm1653/vecEqual_0210FAE8.cpp
+field 0210FAE8 r3+0x0 f32 0,1
+field 0210FAE8 r3+0x4 f32 0,1
+field 0210FAE8 r3+0x8 f32 0,1
+field 0210FAE8 r4+0x0 f32 0,1
+field 0210FAE8 r4+0x4 f32 0,1
+field 0210FAE8 r4+0x8 f32 0,1
