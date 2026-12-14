@@ -1,0 +1,2 @@
+src cs_src/trivial/setField0x38CFromGlobal10019C88_0214A718.cpp
+poke * 10019C88 f32 1.5,-2.25,3.75
