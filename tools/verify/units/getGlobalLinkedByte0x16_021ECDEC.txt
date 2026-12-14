@@ -1,0 +1,2 @@
+src cs_src/trivial/getGlobalLinkedByte0x16_021ECDEC.cpp
+field 021ECDEC 100B5F40 u32 0x11223344
