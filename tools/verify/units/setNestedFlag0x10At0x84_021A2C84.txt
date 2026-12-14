@@ -1,0 +1,2 @@
+src cs_src/leaf/setNestedFlag0x10At0x84_021A2C84.cpp
+poke 021A2C84 r3+0x4 u32 0,0x40001000
