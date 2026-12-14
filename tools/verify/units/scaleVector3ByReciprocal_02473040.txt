@@ -1,0 +1,2 @@
+src cs_src/leaf/scaleVector3ByReciprocal_02473040.cpp
+poke 02473040 1004C958 f32 1.0
