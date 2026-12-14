@@ -1,0 +1,8 @@
+src cs_src/leaf/pointWithinRadiusOfCenter_021E3138.cpp
+field 021E3138 r3+0x0 f32 0,1,-1
+field 021E3138 r3+0x4 f32 0,1,-1
+field 021E3138 r3+0x8 f32 0,1,-1
+arg 021E3138 f1 0,1,-1,2
+arg 021E3138 f2 0,1,-1,2
+arg 021E3138 f3 0,1,-1,2
+arg 021E3138 f4 0,1,2,3
