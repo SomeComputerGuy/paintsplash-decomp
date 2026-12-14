@@ -1,0 +1,2 @@
+src cs_src/leaf/getField0x1COrSelfPlus0xC_0241185C.cpp
+field 0241185C r3+0x24 u32 0,15,16,17
