@@ -1,0 +1,2 @@
+src cs_src/leaf/getGlobalTableEntry_02250264.cpp
+poke 02250264 100B4930 u32 0x100B5000
