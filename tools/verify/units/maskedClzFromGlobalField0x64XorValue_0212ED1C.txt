@@ -1,0 +1,2 @@
+src cs_src/leaf/maskedClzFromGlobalField0x64XorValue_0212ED1C.cpp
+poke 0212ED1C 100B5F48 u32 0x100B5000
