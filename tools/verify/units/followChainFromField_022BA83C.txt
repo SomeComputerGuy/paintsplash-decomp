@@ -1,0 +1,4 @@
+src cs_src/leaf/followChainFromField_022BA83C.cpp
+poke 022BA83C r3+0xAB014 u32 0x70000000,0
+poke 022BA83C 70000288 u32 0x70001000
+poke 022BA83C 70001288 u32 0
