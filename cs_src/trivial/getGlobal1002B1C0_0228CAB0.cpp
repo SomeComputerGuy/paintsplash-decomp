@@ -1,0 +1,11 @@
+#include "paintsplash.h"
+
+PAINTSPLASH_OPAQUE(Global1002B1C0);
+
+static Global1002B1C0* getGlobal1002B1C0_0228CAB0()
+{
+    PAINTSPLASH_FUNC(0x0228CAB0, Global1002B1C0*);
+    return gabi::at<Global1002B1C0>(0x1002B1C0);
+}
+
+VERIFY(0x0228CAB0, getGlobal1002B1C0_0228CAB0);
