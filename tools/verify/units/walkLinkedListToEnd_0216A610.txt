@@ -1,0 +1,4 @@
+src cs_src/misc/walkLinkedListToEnd_0216A610.cpp
+poke 0216A610 r3+0x2281C u32 0,0x70001000
+poke 0216A610 70001010 u32 0,0x70002000
+poke 0216A610 70002010 u32 0
