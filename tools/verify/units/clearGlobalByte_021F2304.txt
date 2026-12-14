@@ -1,0 +1,2 @@
+src cs_src/global/clearGlobalByte_021F2304.cpp
+fill 021F2304 100B410C 1 255
