@@ -1,0 +1,2 @@
+src cs_src/trivial/getInteriorOrField0x1C_0242D9E8.cpp
+field 0242D9E8 r3+0x24 u32 0,15,16,17
