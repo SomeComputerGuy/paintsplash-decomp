@@ -1,0 +1,2 @@
+src cs_src/misc/setAllFloatFields_0246A218.cpp
+poke 0246A218 1004C954 f32 1.5,2.25,-0.75
