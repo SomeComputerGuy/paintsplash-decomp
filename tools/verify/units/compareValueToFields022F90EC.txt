@@ -1,0 +1,5 @@
+src cs_src/leaf/compareValueToFields022F90EC.cpp
+field 022F90EC r3+0x28 u32 0,1
+field 022F90EC r3+0x20 u32 0,10,100,0xFFFFFFFF
+field 022F90EC r3+0x3C u32 0,10,100,0xFFFFFFFF
+arg 022F90EC r4 0,10,50,100,0xFFFFFFFF
