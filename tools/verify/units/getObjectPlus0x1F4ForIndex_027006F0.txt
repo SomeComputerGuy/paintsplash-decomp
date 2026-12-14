@@ -1,0 +1,2 @@
+src cs_src/trivial/getObjectPlus0x1F4ForIndex_027006F0.cpp
+arg 027006F0 r4 0,1,15,16,17,0xFFFFFFFF,0x7FFFFFFF
