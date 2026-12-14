@@ -1,0 +1,2 @@
+src cs_src/field/initVec0x190AndField0xA0_023677AC.cpp
+poke 023677AC 10039D2C f32 1.5,-2.25,3.75
