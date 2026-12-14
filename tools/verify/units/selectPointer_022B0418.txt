@@ -1,0 +1,2 @@
+src cs_src/leaf/selectPointer_022B0418.cpp
+field 022B0418 r3+0x24 u32 0,15,16,17,32
