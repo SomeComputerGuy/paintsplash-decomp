@@ -1,0 +1,2 @@
+src cs_src/trivial/selectTablePointer_02701F40.cpp
+arg 02701F40 r6 0,15,16,31,32,33,47,48,49
