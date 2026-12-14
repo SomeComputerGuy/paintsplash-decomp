@@ -1,0 +1,2 @@
+src cs_src/leaf/lengthUnlessBothInputsEqualLimit_0241380C.cpp
+poke 0241380C 10043A08 f32 1.5,-2.25,3.75
