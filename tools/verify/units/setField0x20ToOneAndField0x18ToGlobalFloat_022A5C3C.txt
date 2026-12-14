@@ -1,0 +1,2 @@
+src cs_src/leaf/setField0x20ToOneAndField0x18ToGlobalFloat_022A5C3C.cpp
+poke 022A5C3C 1002CE08 f32 1.5,-2.25,3.75
