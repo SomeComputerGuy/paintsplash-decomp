@@ -1,0 +1,5 @@
+src cs_src/leaf/updateFloatField0x388_026E992C.cpp
+poke 026E992C 100AA5D0 f32 1.5,-2.25
+poke 026E992C r3+0x388 f32 1.5,-2.25,3.75
+poke 026E992C r3+0x380 u16 0,0x8000
+arg 026E992C f1 1.5,-2.25,0.0
