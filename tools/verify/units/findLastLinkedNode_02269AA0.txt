@@ -1,0 +1,4 @@
+src cs_src/leaf/findLastLinkedNode_02269AA0.cpp
+poke 02269AA0 r3+8 u32 0,0x70001000
+poke 02269AA0 70001008 u32 0,0x70002000
+poke 02269AA0 70002008 u32 0
