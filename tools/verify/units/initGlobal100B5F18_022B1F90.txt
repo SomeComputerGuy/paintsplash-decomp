@@ -1,0 +1,2 @@
+src cs_src/trivial/initGlobal100B5F18_022B1F90.cpp
+poke 022B1F90 100B5F18 u32 0x100B5000
