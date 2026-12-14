@@ -1,0 +1,3 @@
+src cs_src/leaf/copyGlobalFloatPairToIndexedEntry_02152480.cpp
+poke 02152480 1001ACEC f32 1.5,-2.25,3.75
+poke 02152480 1001ACF0 f32 -7.5,8.25,-9.75
