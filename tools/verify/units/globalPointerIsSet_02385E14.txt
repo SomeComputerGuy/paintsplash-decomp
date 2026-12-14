@@ -1,0 +1,3 @@
+src cs_src/leaf/globalPointerIsSet_02385E14.cpp
+poke 02385E14 100B51AC u32 0,0xFF000000
+poke 02385E14 100B51B0 u8 0
