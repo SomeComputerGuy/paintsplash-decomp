@@ -1,0 +1,4 @@
+src cs_src/leaf/addToAccumClamped_026F2638.cpp
+arg 026F2638 r4 0,5,10
+field 026F2638 r3+0x1F4 u32 0,10
+field 026F2638 r3+0x1F8 u32 0,4,5,15
