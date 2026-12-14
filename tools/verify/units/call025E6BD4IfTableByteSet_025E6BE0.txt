@@ -1,0 +1,5 @@
+src cs_src/leaf/call025E6BD4IfTableByteSet_025E6BE0.cpp
+poke 025E6BE0 r3+0xAC u32 0,1,2
+poke 025E6BE0 1008AB2E u8 0,1
+poke 025E6BE0 1008AB5E u8 0,1
+poke 025E6BE0 1008AB8E u8 0,1
