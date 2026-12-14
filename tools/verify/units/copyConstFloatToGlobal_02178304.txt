@@ -1,0 +1,2 @@
+src cs_src/leaf/copyConstFloatToGlobal_02178304.cpp
+poke 02178304 1001CE08 f32 1.5,-2.25,3.75
