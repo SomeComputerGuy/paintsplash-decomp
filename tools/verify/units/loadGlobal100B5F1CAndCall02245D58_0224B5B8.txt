@@ -1,0 +1,2 @@
+src cs_src/trivial/loadGlobal100B5F1CAndCall02245D58_0224B5B8.cpp
+field 0224B5B8 100B5F1C u32 0x11223344
