@@ -1,0 +1,3 @@
+src cs_src/leaf/findU16InArray_021E8EB4.cpp
+field 021E8EB4 r3+0x50 u32 0,1,2,3,4,6,8,12,16
+arg 021E8EB4 r4 0,1,2,3,4,5,255,256,1000,0xFFFF
