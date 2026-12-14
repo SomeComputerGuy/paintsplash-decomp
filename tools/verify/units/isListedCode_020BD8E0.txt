@@ -1,0 +1,2 @@
+src cs_src/leaf/isListedCode_020BD8E0.cpp
+arg 020BD8E0 r4 0,13,14,19,20,45,46,47,48,49,58,59,72,73,74,75,84,85,87,88,0xFFFFFFFF
