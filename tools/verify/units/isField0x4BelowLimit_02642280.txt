@@ -1,0 +1,2 @@
+src cs_src/leaf/isField0x4BelowLimit_02642280.cpp
+poke 02642280 r4+0x4 u32 0,19999,20000,2147483648,4294967295
