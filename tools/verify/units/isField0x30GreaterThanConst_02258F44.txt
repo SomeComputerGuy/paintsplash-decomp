@@ -1,0 +1,2 @@
+src cs_src/leaf/isField0x30GreaterThanConst_02258F44.cpp
+poke 02258F44 1002A3A0 f32 1.5,-2.25,3.75
