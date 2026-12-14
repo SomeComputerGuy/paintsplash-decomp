@@ -1,0 +1,2 @@
+src cs_src/leaf/globalWordIsNonZero_0255C938.cpp
+poke 0255C938 10159700 u32 0,0x12345678
