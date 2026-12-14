@@ -1,0 +1,4 @@
+src cs_src/leaf/floatPairEqualsGlobal_0210F3F0.cpp
+field 0210F3F0 r3+0x0 f32 0,1.5
+field 0210F3F0 r3+0x4 f32 0,1.5
+field 0210F3F0 100154C4 f32 0,1.5
