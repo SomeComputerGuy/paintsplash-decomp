@@ -1,0 +1,4 @@
+src cs_src/leaf/followChainToNull_022BA7DC.cpp
+poke 022BA7DC r3+0xAB004 u32 0x100B5000,0
+poke 022BA7DC 100B5288 u32 0x100B6000
+poke 022BA7DC 100B6288 u32 0
