@@ -1,0 +1,2 @@
+src cs_src/leaf/callWriteValueByIndexRange_022C4C48.cpp
+poke 022C4C48 100B5F58 u32 0x100B6000
