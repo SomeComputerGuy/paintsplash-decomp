@@ -1,0 +1,4 @@
+src cs_src/leaf/lowerField0x8ToValueMinusGlobal_0224B710.cpp
+poke 0224B710 100295B4 f32 0,-0,1.5,-2.25
+poke 0224B710 r3+8 f32 -0,0,2.5,0.75
+arg! 0224B710 f1 0,-0,4,0.75
