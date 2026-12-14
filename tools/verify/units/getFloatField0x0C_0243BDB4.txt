@@ -1,0 +1,2 @@
+src cs_src/misc/getFloatField0x0C_0243BDB4.cpp
+poke 0243BDB4 100475D8 f32 1.5,2.25,-0.75
