@@ -1,0 +1,2 @@
+src cs_src/leaf/getTableEntryValue_022EC7A4.cpp
+arg 022EC7A4 r4 0,1,95,96,97,255,0xFFFFFFFF
