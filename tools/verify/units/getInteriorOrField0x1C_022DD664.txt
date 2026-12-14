@@ -1,0 +1,2 @@
+src cs_src/leaf/getInteriorOrField0x1C_022DD664.cpp
+poke 022DD664 r3+0x24 u32 0,15,16,17
