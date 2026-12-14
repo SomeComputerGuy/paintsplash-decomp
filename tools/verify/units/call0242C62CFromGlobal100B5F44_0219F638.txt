@@ -1,0 +1,2 @@
+src cs_src/trivial/call0242C62CFromGlobal100B5F44_0219F638.cpp
+field 0219F638 100B5F44 u32 0x11223344
