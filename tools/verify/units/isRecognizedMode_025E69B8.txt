@@ -1,0 +1,2 @@
+src cs_src/leaf/isRecognizedMode_025E69B8.cpp
+field 025E69B8 r3+0xAC u32 0,1,2,3,4,5,34,35,36,0xFFFFFFFF
