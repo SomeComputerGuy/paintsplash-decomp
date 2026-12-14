@@ -1,0 +1,2 @@
+src cs_src/leaf/setField0x2CToConst_02252718.cpp
+poke 02252718 10029F6C f32 1.5,-2.25,3.75
