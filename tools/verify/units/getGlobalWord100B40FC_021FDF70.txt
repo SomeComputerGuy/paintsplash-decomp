@@ -1,0 +1,2 @@
+src cs_src/leaf/getGlobalWord100B40FC_021FDF70.cpp
+poke * 100B40FC u32 0x11223344
