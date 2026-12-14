@@ -1,0 +1,4 @@
+src cs_src/leaf/increaseField0x1CByStep_02252A7C.cpp
+field 02252A7C r3+0x14 f32 -10 10
+field 02252A7C r3+0x1C f32 -10 10
+arg! 02252A7C f1 0.5 2
