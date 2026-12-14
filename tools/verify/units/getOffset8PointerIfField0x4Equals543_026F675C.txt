@@ -1,0 +1,2 @@
+src cs_src/leaf/getOffset8PointerIfField0x4Equals543_026F675C.cpp
+field 026F675C r3+0x4 u32 0,542,543,544,0xFFFFFFFF
