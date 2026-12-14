@@ -1,0 +1,2 @@
+src cs_src/field/initVec0x170_02366D18.cpp
+poke 02366D18 10039D2C f32 1.5,-2.25,3.75
