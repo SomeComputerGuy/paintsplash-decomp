@@ -1,0 +1,3 @@
+src cs_src/field/clampField0x44_0237422C.cpp
+poke 0237422C 1003B190 f32 1.5,-2.25,3.75
+poke 0237422C 1003B108 f32 1.5,-2.25,3.75
