@@ -1,0 +1,2 @@
+src cs_src/leaf/getField0x1COrEmbedded0xC_02609B90.cpp
+field 02609B90 r3+0x24 u32 0,15,16,17
