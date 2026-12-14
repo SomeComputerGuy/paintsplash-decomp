@@ -1,0 +1,2 @@
+src cs_src/trivial/isField0x0Value0x50_020FE310.cpp
+poke 020FE310 r3+0 u32 0x50,0,1
