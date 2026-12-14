@@ -1,0 +1,2 @@
+src cs_src/leaf/storeSixFloats_02104D4C.cpp
+arg 02104D4C r3 0,0x40000000
