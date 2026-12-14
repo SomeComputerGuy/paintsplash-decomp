@@ -1,0 +1,4 @@
+src cs_src/leaf/copyThreeFloatsToGlobal02666D74_02666D74.cpp
+poke 02666D74 1009533C f32 1.5,-2.25,3.75
+poke 02666D74 1009532C f32 -7.5,8.25,-9.75
+poke 02666D74 10095340 f32 10.5,-20.25,30.75
