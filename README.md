@@ -7,6 +7,16 @@ Every function here is checked against the original game before it is merged: it
 same results on 10,000 generated inputs (two seeds), reach every branch, and catch all of 1,000
 mutated versions of itself.
 
+## Progress
+
+| | Done | Total | |
+|---|---:|---:|---:|
+| Functions | 2,512 | 24,643 | 10.2% |
+| Code size (instructions) | 10,324 | 1,911,514 | 0.5% |
+
+Updated 2026-12-14 23:26 UTC. Functions are done from the leaves (small functions that call nothing) upward
+through the call graph, so progress by count runs ahead of progress by size.
+
 ## Legal
 
 This is an unofficial fan project. It is not affiliated with, endorsed or sponsored by Nintendo
