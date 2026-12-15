@@ -1,0 +1,7 @@
+src cs_src/leaf/dispatchObjectForKey_02163100.cpp
+field * r3+0x57CC u32 0,1
+field * r3+0x38 u32 0,1
+field * r3+0x40 u32 10
+field * r3+0x60 u32 0,1
+field * r3+0x68 u32 10
+arg 02163100 r4 5,10,15
