@@ -1,0 +1,2 @@
+src cs_src/leaf/copyTripleAndMark_0254603C.cpp
+poke 0254603C 100B5F40 u32 0x11223344
