@@ -1,0 +1,1 @@
+src cs_src/trivial/callIndirectThroughReturnedObject_021ADA1C.cpp
