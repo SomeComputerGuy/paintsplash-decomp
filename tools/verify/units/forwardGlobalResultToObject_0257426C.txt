@@ -1,0 +1,2 @@
+src cs_src/misc/forwardGlobalResultToObject_0257426C.cpp
+poke 0257426C 100B5F20 u32 0x100B5000
