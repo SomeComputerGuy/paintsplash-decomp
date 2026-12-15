@@ -1,0 +1,3 @@
+src cs_src/leaf/callWithGlobalFloats_02496C58.cpp
+poke 02496C58 100B5F40 u32 0x100B5000
+poke 02496C58 100B507C u32 0x100B5100
