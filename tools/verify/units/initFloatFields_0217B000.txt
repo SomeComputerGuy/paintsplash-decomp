@@ -1,0 +1,3 @@
+src cs_src/misc/initFloatFields_0217B000.cpp
+poke * 1001D1C0 f32 1.5
+poke * 1001D1C4 f32 2.5
