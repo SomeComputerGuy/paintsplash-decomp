@@ -1,0 +1,2 @@
+src cs_src/misc/clearBit_02705F98.cpp
+field 02705F98 0x1018CC44 u32 0,0xFFFFFFFF
