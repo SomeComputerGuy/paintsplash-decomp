@@ -1,0 +1,6 @@
+src cs_src/misc/updateLinkedState_02573198.cpp
+ret 0225B5D8 0x40005000
+field * 100B5F20 u32 0x40005000,0x01000000
+field * 100B5F24 u8 0
+fill * 40005000 0x20 0
+mockfield 02301564 r3+0x18 u32 2
