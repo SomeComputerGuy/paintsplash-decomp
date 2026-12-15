@@ -1,0 +1,5 @@
+src cs_src/misc/getDoubleAt020ABCC0_020ABCC0.cpp
+field * 0x1000C3D0 f64 1.0
+arg! * r4 0 8
+ret 020A7280 0,1
+ret 020A758C 8,0
