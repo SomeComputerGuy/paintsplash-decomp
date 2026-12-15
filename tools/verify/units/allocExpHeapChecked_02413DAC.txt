@@ -1,0 +1,4 @@
+src cs_src/thunk/allocExpHeapChecked_02413DAC.cpp
+arg 02413DAC r3 0,0x1000,0x1FFF,0x2000,0x2001,0x8000
+field 02413DAC 0x100B5EC0 u32 0,1
+field 02413DAC 0x100B5EC4 u32 0,0xFF000000
