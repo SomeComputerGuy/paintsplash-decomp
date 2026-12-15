@@ -1,0 +1,3 @@
+src cs_src/misc/checkState023E046C_023E046C.cpp
+poke 023E046C 100B59DF u8 0,1
+arg 023E046C r4 0,7
