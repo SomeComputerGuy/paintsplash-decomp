@@ -1,0 +1,3 @@
+src cs_src/audio/applyPitch_026DF3D0.cpp
+arg! 026DF3D0 r3 0x5F300000
+field 026DF3D0 5F300368 s32 -1,0,1,2
