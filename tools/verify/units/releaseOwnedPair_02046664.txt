@@ -1,0 +1,2 @@
+src cs_src/release/releaseOwnedPair_02046664.cpp
+field * 0x100B3338 u32 0x0,0x02550000
