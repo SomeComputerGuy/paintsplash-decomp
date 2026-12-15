@@ -1,0 +1,4 @@
+src cs_src/misc/getOrComputeFloat_024BB3DC.cpp
+observearg 0211CF98 r3+0 4
+field 024BB3DC 0x100B5F3C u32 0x100B5000
+field 024BB3DC 0x1005A0B4 f32 1.5
