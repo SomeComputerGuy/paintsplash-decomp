@@ -1,0 +1,4 @@
+src cs_src/misc/clampScaledValue_02328860.cpp
+arg 02328860 r4 0,1,2,-1
+argf64 02328860 f1 -0,1,-1,100
+fretf64 0226132C 0,-0,1
