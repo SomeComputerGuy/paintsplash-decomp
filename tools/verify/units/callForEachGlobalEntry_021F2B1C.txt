@@ -1,0 +1,7 @@
+src cs_src/leaf/callForEachGlobalEntry_021F2B1C.cpp
+field * 0x100B40F8 u32 0x100B6400
+field * 0x100B6454 u32 0x100B6500
+field * 0x100B6458 u32 0x100B6500,0x100B6504,0x100B6508
+stable 0x100B40F8 4
+stable 0x100B6454 8
+stable 0x100B6500 12
