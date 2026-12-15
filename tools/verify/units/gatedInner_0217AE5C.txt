@@ -1,0 +1,3 @@
+src cs_src/fm1093/gatedInner_0217AE5C.cpp
+poke * r3+0x1 u8 0,1
+poke * r3+0x19 u8 0,1
