@@ -1,0 +1,4 @@
+src cs_src/misc/destroyObject3_02635B58.cpp
+field * 100B5F7C u32 0,1,2,0x11223344
+field * 100B5F80 u32 0x55667788,0x99AABBCC
+observearg 025E5568 r4+0 16
