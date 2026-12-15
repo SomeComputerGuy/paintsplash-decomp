@@ -1,0 +1,2 @@
+src cs_src/misc/checkInner_02154D28.cpp
+field 02154D28 r3+0x4A9 u8 0,1
