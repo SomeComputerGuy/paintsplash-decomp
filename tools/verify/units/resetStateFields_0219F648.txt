@@ -1,0 +1,4 @@
+src cs_src/farm1022/resetStateFields_0219F648.cpp
+poke 0219F648 100B5F44 u32 0x01020304
+observearg 0242C654 r3+0 4
+observearg 0242C654 r3+0x58 4
