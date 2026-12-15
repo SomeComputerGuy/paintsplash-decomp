@@ -1,0 +1,3 @@
+src cs_src/snd/constructSoundVoiceHandle_026DE01C.cpp
+arg 026DE01C r3 0,0x100B6700
+ret 02413DAC 0,0x100B6800
