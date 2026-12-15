@@ -1,0 +1,5 @@
+src cs_src/misc/storeIfMagic_026F942C.cpp
+ret 026F93EC 0,1
+ret 026F9224 0,8
+field 026F942C r4+0 u32 0x494E464F
+field 026F942C r4+8 u32 0x494E464F
