@@ -1,0 +1,3 @@
+src cs_src/leaf/resolveAndCallGlobal5F4C_02488BB8.cpp
+poke * 100B5F4C u32 0x2B3C4D5E
+poke * 100B5F3C u32 0x11223344
