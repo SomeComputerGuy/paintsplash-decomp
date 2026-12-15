@@ -1,0 +1,3 @@
+src cs_src/nw/captureRemoteSpeakers_026DDDB0.cpp
+ret! C0004BD0 39,40,41
+observeptr 026DA29C r4 80
