@@ -1,0 +1,2 @@
+src cs_src/leaf/applyToObjectTriples023F5004_023F5004.cpp
+ret 023F1344 0x100B5000,0x100B6000
