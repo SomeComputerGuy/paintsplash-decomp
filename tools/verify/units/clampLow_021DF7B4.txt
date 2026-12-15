@@ -1,0 +1,4 @@
+src cs_src/fm1093/clampLow_021DF7B4.cpp
+poke * r3+0x0 f32 0.0,-0.0,1.0,2.0
+poke * r4+0x0 f32 0.0,-0.0,1.0,2.0
+poke * r5+0x0 f32 -0.0,0.0,1.0,1.5,2.0
