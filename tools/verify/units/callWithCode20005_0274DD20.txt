@@ -1,0 +1,3 @@
+src cs_src/farm1022/callWithCode20005_0274DD20.cpp
+observearg 0274DF0C r3+0 4
+observearg 0274DF0C r4+0 4
