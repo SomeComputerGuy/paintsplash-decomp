@@ -1,0 +1,2 @@
+src cs_src/leaf/releaseChild0237EBDC_0237EBDC.cpp
+poke * r3+0x4 u32 0,0x100B5000
