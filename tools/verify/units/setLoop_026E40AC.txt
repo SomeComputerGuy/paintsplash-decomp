@@ -1,0 +1,2 @@
+src cs_src/nw_snd/setLoop_026E40AC.cpp
+callee C0004BF8 r4=6
