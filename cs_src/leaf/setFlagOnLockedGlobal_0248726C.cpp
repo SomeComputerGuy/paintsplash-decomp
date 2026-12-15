@@ -1,0 +1,17 @@
+#include "paintsplash.h"
+
+struct FlaggedObject0248726C {
+    u8 _pad0x14[0x14];
+    be<u32> mFlag;
+};
+
+PAINTSPLASH_OFFSET(FlaggedObject0248726C, mFlag, 0x14);
+
+static void setFlagOnLockedGlobal_0248726C()
+{
+    PAINTSPLASH_FUNC(0x0248726C, void);
+    FlaggedObject0248726C* object = gabi::at<FlaggedObject0248726C>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    object->mFlag = 1;
+}
+
+VERIFY(0x0248726C, setFlagOnLockedGlobal_0248726C);
