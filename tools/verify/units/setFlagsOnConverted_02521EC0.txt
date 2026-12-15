@@ -1,0 +1,4 @@
+src cs_src/misc/setFlagsOnConverted_02521EC0.cpp
+poke 02521EC0 100B5F3C u32 0x100B6100
+callee 0226DBCC r3=16
+observearg 0226DBCC r3 16
