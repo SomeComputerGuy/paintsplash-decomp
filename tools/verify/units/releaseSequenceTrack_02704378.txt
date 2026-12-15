@@ -1,0 +1,5 @@
+src cs_src/snd/releaseSequenceTrack_02704378.cpp
+arg 02704378 r4 0,0x100B6B00
+field * r4+0x21C u32 0x40001000
+fill * 40001000 0x20 0
+field * 4000100C u32 0x02000020
