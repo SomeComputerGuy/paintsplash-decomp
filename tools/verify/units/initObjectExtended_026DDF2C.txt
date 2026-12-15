@@ -1,0 +1,2 @@
+src cs_src/misc/initObjectExtended_026DDF2C.cpp
+arg 026DDF2C r3 0,0xFFFFFFD4,0xFFFFFFD0,0x100B5000
