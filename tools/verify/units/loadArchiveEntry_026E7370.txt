@@ -1,0 +1,5 @@
+src cs_src/nw_snd/loadArchiveEntry_026E7370.cpp
+ret 026D2028 0,1
+ret 026E730C 0,1
+ret 026E7180 0,1
+mockfield 026D2028 r5+8 u8 0,1
