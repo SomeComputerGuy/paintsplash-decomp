@@ -1,0 +1,4 @@
+src cs_src/misc/getPairAt020ABBC8_020ABBC8.cpp
+arg! * r4 0 8
+ret 020A7280 0,1
+ret 020A758C 8,0
