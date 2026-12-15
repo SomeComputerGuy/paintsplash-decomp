@@ -13,10 +13,10 @@ mutated versions of itself.
 
 | | Done | Total | |
 |---|---:|---:|---:|
-| Functions | 7,569 | 24,643 | 30.7% |
-| Code size (instructions) | 142,821 | 1,911,514 | 7.5% |
+| Functions | 7,762 | 24,643 | 31.5% |
+| Code size (instructions) | 148,533 | 1,911,514 | 7.8% |
 
-Updated 2026-12-15 20:16 UTC. Functions are done from the leaves (small functions that call nothing) upward
+Updated 2026-12-15 21:18 UTC. Functions are done from the leaves (small functions that call nothing) upward
 through the call graph, so progress by count runs ahead of progress by size.
 
 ## Status
