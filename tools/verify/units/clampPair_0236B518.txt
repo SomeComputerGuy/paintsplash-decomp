@@ -1,0 +1,5 @@
+src cs_src/misc/clampPair_0236B518.cpp
+poke * 1003A538 f32 10.0
+poke * 1003A590 f32 0.0
+poke * 1003A5A4 f32 20.0
+argf64! * f1 -5,0,5,10,15,0x7FF8000000000000,0xFFF8000000000000
