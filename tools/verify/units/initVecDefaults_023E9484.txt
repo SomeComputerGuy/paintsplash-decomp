@@ -1,0 +1,4 @@
+src cs_src/fm221/initVecDefaults_023E9484.cpp
+arg 023E9484 r3 0,0x40000000,0xFFFFFFFC,0xFFFFFFF0
+alloc 02413DAC r3 0x43000000
+allocfail 02413DAC 0,1,2
