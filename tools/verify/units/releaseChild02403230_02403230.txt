@@ -1,0 +1,2 @@
+src cs_src/leaf/releaseChild02403230_02403230.cpp
+poke * r3+0x4 u32 0,0x100B5000
