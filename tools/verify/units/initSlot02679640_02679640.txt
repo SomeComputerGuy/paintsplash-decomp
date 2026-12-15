@@ -1,0 +1,2 @@
+src cs_src/leaf/initSlot02679640_02679640.cpp
+arg 02679640 r5 0,1,0xFFFFFFFF
