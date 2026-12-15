@@ -1,0 +1,2 @@
+src cs_src/trivial/applyFloatAdjustment_021369C4.cpp
+field * 100B5F40 u32 0x100B5000,0x100B5100,0x100B5200,0x100B5300
