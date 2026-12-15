@@ -1,0 +1,5 @@
+src cs_src/nw_snd/runAudioFrame_026E9560.cpp
+field 026E9560 r3+0x97D u8 0,1
+field 026E9560 r3+0x920 u32 0,1,0xFFFFFFF,0x10000000
+field 026E9560 100D2B9C u32 0,1
+callee 0274F630 r3=32
