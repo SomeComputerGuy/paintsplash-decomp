@@ -1,0 +1,4 @@
+src cs_src/misc/testConvertedFieldAndMarkGlobal_02520D38.cpp
+poke 02520D38 100B5F3C u32 0x100B6100
+callee 0226DBCC r3=16
+observearg 0226DBCC r3 16
