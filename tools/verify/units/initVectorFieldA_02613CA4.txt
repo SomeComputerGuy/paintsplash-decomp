@@ -1,0 +1,4 @@
+src cs_src/misc/initVectorFieldA_02613CA4.cpp
+poke * 1008F008 f32 2.5
+poke * 1008F9AC f32 3.5
+poke * 1008F000 f32 4.5
