@@ -1,0 +1,5 @@
+src cs_src/misc/registerArgumentWithGlobalAndSetFlag_025741F0.cpp
+poke 025741F0 100B5F20 u32 0x100B5000
+poke 025741F0 100B5F3C u32 0x100B5300
+callee 02300C84 r3=0
+retarg 0211CF98 r3
