@@ -1,0 +1,4 @@
+src cs_src/misc/restartObject_02152828.cpp
+observearg 02165CE0 r4+0 16
+observearg 02165CE0 r3+0 4
+field 02152828 0x100B5F50 u32 0x100B5000
