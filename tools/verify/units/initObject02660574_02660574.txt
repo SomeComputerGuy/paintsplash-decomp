@@ -1,0 +1,2 @@
+src cs_src/misc/initObject02660574_02660574.cpp
+poke * 100B5F74 u32 0x100B5600
