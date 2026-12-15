@@ -1,0 +1,7 @@
+src cs_src/leaf/scanForNonzeroByte_02168CF4.cpp
+arg! 02168CF4 r3 0x100B5000
+field 02168CF4 0x100D75F0 u8 0,1,2
+field 02168CF4 0x100B5018 u8 0,1
+field 02168CF4 0x100C6418 u8 0,1
+fill 02168CF4 r3+0x18 0x22600 0
+field 02168CF4 r3+0x11418 u8 0,1
