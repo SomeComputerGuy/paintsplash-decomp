@@ -1,0 +1,7 @@
+src cs_src/misc/registerWithManager0250C100_0250C100.cpp
+callee 0250B810 r4=56
+real 0250B810 0274DF3C 0224B440
+retarg 0211CF98 r3
+field * 0x100B5F3C u32 0x30000010,0x40000010
+stackfill
+footprint 0250C100 160
