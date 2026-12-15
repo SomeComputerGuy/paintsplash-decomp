@@ -1,0 +1,2 @@
+src cs_src/leaf/appendValueAtCount1B8_0212CD7C.cpp
+poke 0212CD7C r3+0x344 u32 0,98,99,100
