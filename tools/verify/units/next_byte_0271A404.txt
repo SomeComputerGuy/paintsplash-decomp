@@ -1,0 +1,5 @@
+src cs_src/stream/next_byte_0271A404.cpp
+field * r3+0x8 u32 -1,0,1
+field * r3+0xC u32 -1,0,1,2
+field * r3+0x18 u32 -1,0,1
+field * r3+0x1C u32 -1,0,1,2
