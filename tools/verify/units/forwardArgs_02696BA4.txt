@@ -1,0 +1,4 @@
+src cs_src/leaf/forwardArgs_02696BA4.cpp
+cr 02696BA4 6 0,1
+observearg 02696B8C r5+0 2
+observeptr 02696B8C r5+8 32
