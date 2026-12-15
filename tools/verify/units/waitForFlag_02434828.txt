@@ -1,0 +1,6 @@
+src cs_src/misc/waitForFlag_02434828.cpp
+poke * r3+0xB5 u8 1
+poke * r3+0xB6 u8 0,1
+poke * r3+0xB7 u8 0,1
+poke * r3+0xB9 u8 0,1
+poke * r3+0xB54 u8 0,1
