@@ -1,0 +1,5 @@
+src cs_src/math/vec4EqualsConstants_02110100.cpp
+field 02110100 r3+0 f32 0,2
+field 02110100 r3+4 f32 0,2
+field 02110100 r3+8 f32 0,2
+field 02110100 r3+12 f32 1,2
