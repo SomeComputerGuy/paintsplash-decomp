@@ -1,0 +1,3 @@
+src cs_src/leaf/getBit8OfField0x120_024C9EC4.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
