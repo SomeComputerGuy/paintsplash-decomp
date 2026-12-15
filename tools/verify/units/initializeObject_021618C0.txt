@@ -1,0 +1,2 @@
+src cs_src/fm2083/initializeObject_021618C0.cpp
+poke 021618C0 100B5F4C u32 0x20001000
