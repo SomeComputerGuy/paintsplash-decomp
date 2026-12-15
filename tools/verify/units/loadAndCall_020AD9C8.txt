@@ -1,0 +1,4 @@
+src cs_src/farm/loadAndCall_020AD9C8.cpp
+field * 0x100B3334 u32 0x02414A40
+field * 0x100B3338 u32 0xFF000000
+field * r3+0x18 u32 0,1,2
