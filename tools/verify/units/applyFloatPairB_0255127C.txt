@@ -1,0 +1,5 @@
+src cs_src/node/applyFloatPairB_0255127C.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F3D u32 0x99AABBCC
+poke * 100B5EEC u32 0x33445566
+poke * 100B5EED u32 0xBBCCDDEE
