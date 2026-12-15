@@ -1,0 +1,2 @@
+src cs_src/snd/recycleSoftwareVoice_026DC208.cpp
+field * r4+0x201 u8 0,1
