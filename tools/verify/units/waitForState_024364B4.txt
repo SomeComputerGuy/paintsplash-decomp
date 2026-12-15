@@ -1,0 +1,6 @@
+src cs_src/misc/waitForState_024364B4.cpp
+poke * r3+0xB6 u16 1
+poke * r3+0xB8 u8 0,1
+poke * r3+0xB9 u8 0,1
+poke * r3+0xBB u8 0,1
+poke * r3+0xC60 u8 0,1
