@@ -1,0 +1,5 @@
+src cs_src/trivial/createPairAndLinkMatch_026F4978.cpp
+alloc 02413DAC r3 40000000
+allocfail 02413DAC 0,1
+ret 026F48E4 0x71000000
+poke * 71000000 u32 0x494E464F
