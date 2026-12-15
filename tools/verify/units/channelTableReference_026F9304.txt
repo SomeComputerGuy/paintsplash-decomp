@@ -1,0 +1,2 @@
+src cs_src/sound/channelTableReference_026F9304.cpp
+field 026F9304 r3+0x10 u16 0x0101,0x0102,0
