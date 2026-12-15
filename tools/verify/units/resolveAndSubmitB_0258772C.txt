@@ -1,0 +1,7 @@
+src cs_src/misc/resolveAndSubmitB_0258772C.cpp
+poke * 100B5F7C u32 0x11223344
+poke * 100B5F3C u32 0x55667788
+mockfield 025E4910 r3+0 u32 0x11223344
+mockfield 025E4910 r3+4 u32 0x55667788
+mockfield 025E4910 r3+8 u32 0x99AABBCC
+mockfield 025E4910 r3+12 u32 0xDDEEFF11
