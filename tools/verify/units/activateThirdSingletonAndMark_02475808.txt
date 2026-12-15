@@ -1,0 +1,3 @@
+src cs_src/leaf/activateThirdSingletonAndMark_02475808.cpp
+poke 02475808 100B5F54 u32 0x100B5000
+poke 02475808 100B5F3C u32 0x100B5100
