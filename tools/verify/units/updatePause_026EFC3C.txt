@@ -1,0 +1,2 @@
+src cs_src/snd/updatePause_026EFC3C.cpp
+field 026EFC3C r3+0x49C u32 0 16
