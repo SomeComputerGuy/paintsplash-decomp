@@ -1,0 +1,2 @@
+src cs_src/snd/getFormatValue_0271220C.cpp
+poke 0271220C r3+0x58 u32 0x6D703461,0x73616D72,0x756C6177,0
