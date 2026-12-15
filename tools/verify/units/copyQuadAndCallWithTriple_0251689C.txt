@@ -1,0 +1,3 @@
+src cs_src/leaf/copyQuadAndCallWithTriple_0251689C.cpp
+poke * 100B5F3C u32 0x11223344
+observearg 0226DBCC r3+0x0 16
