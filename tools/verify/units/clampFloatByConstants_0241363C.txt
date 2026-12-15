@@ -1,0 +1,4 @@
+src cs_src/farm1022/clampFloatByConstants_0241363C.cpp
+poke 0241363C 10043A08 u32 0x3F800000
+poke 0241363C 10043B88 u32 0x40000000
+arg 0241363C f1 1.0
