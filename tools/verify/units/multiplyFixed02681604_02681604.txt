@@ -1,0 +1,2 @@
+src cs_src/math/multiplyFixed02681604_02681604.cpp
+ret 02681330 -1000000,-1,0,1,1000000
