@@ -1,0 +1,4 @@
+src cs_src/nw_snd/setHardwareVoiceStreamMix_026E5978.cpp
+arg 026E5978 r5 0,1,2,3
+field 026E5978 r4+0x14E u8 0,1
+field 026E5978 r4+0x14F u8 1
