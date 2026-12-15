@@ -1,0 +1,21 @@
+#include "paintsplash.h"
+
+struct FlaggedObject {
+    u8 _pad0x14[0x14];
+    be<u32> mField0x14;
+};
+
+PAINTSPLASH_OFFSET(FlaggedObject, mField0x14, 0x14);
+
+
+static FlaggedObject* callSecondThenFlagGlobalObject_0253965C()
+{
+    PAINTSPLASH_FUNC(0x0253965C, FlaggedObject*);
+    gabi::call<void>(0x022AB3AC);
+    void* global = gabi::at<void>(gabi::load<u32>(0x100B5F3C));
+    FlaggedObject* object = gabi::call<FlaggedObject*>(0x0211CF98, global);
+    object->mField0x14 = 1;
+    return object;
+}
+
+VERIFY(0x0253965C, callSecondThenFlagGlobalObject_0253965C);
