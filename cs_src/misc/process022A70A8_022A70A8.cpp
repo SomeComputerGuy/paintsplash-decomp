@@ -1,0 +1,20 @@
+#include "paintsplash.h"
+
+static void process022A70A8_022A70A8(u32 selfAddr, u32 arg)
+{
+    PAINTSPLASH_FUNC(0x022A70A8, void, selfAddr, arg);
+    u32 inner = gabi::load<u32>(selfAddr + 0xCu);
+    if (inner != 0) {
+        u32 fn1 = gabi::load<u32>(gabi::load<u32>(inner + 0xCu) + 0x4Cu);
+        if (gabi::call_ptr<u32>(fn1, inner, arg) != 0) {
+            u32 inner2 = gabi::load<u32>(selfAddr + 0xCu);
+            u32 fn2 = gabi::load<u32>(gabi::load<u32>(inner2 + 0xCu) + 0x54u);
+            if (gabi::call_ptr<u32>(fn2, inner2, arg, 1u) != 0) {
+                gabi::store<u32>(selfAddr + 0xCu, 0u);
+            }
+        }
+    }
+    gabi::call<void>(0x022A6FE8, selfAddr, arg);
+}
+
+VERIFY(0x022A70A8, process022A70A8_022A70A8);
