@@ -1,0 +1,2 @@
+src cs_src/f383/initObjectFields_02147EE0.cpp
+poke 02147EE0 10019C88 u32 1,2,3,4
