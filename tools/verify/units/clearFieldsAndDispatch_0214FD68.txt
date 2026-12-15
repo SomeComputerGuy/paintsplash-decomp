@@ -1,0 +1,7 @@
+src cs_src/leaf/clearFieldsAndDispatch_0214FD68.cpp
+poke 0214FD68 100B5F50 u32 0x100B6100
+observearg 02165CE0 r4+0 16
+observearg 025A3BA0 r3+0 8
+poke 0214FD68 1001AA20 u32 0x00000000
+stackfill periodic
+footprint 0214FD68 0x30
