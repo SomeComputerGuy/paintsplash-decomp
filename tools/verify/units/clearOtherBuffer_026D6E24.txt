@@ -1,0 +1,3 @@
+src cs_src/snd/clearOtherBuffer_026D6E24.cpp
+arg! 026D6E24 r3 0x5F020000
+field 026D6E24 5F020808 u32 0x5F020000,0x5F020404,0
