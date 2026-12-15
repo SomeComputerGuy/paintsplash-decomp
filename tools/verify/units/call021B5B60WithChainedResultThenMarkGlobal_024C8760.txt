@@ -1,0 +1,3 @@
+src cs_src/leaf/call021B5B60WithChainedResultThenMarkGlobal_024C8760.cpp
+poke 024C8760 100B5F3C u32 0x12345678
+poke 024C8760 100B5F40 u32 0x23456789
