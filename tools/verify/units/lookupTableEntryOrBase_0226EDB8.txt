@@ -1,0 +1,2 @@
+src cs_src/table/lookupTableEntryOrBase_0226EDB8.cpp
+arg 0226EDB8 r3 0,1,2,0xFFFFFFFF
