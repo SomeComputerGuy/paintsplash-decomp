@@ -1,0 +1,2 @@
+src cs_src/accessors/getLinkedOrSelfPlus4_0211E564.cpp
+poke 0211E564 r3+0x1C u32 0,15,16,17,1000
