@@ -1,0 +1,2 @@
+src cs_src/leaf/insertListNode_024E0278.cpp
+poke 024E0278 100B33C4 u32 0x11223344
