@@ -1,0 +1,2 @@
+src cs_src/farm/constructObject02359864.cpp
+arg 02359864 r3 0,0xFFFFD940,0xFFFFD930,0xFFFFD8D0,0xFFFFD890
