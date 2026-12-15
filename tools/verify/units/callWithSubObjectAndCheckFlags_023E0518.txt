@@ -1,0 +1,4 @@
+src cs_src/misc/callWithSubObjectAndCheckFlags_023E0518.cpp
+poke 023E0518 100B59C2 u8 0,1
+poke 023E0518 100B59C3 u8 0,1
+poke 023E0518 r3+0x48AC21 u8 0,1
