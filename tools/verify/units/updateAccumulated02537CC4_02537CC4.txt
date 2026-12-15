@@ -1,0 +1,2 @@
+src cs_src/misc/updateAccumulated02537CC4_02537CC4.cpp
+field 02537CC4 0x100B5F30 u32 0x100B5000
