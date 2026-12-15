@@ -1,0 +1,3 @@
+src cs_src/misc/allocateAndInitObject_025B932C.cpp
+poke * 10087978 f32 1.5
+callee 0274D65C r3=dyn1*r4
