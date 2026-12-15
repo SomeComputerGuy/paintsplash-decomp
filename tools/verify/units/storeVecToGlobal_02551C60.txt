@@ -1,0 +1,6 @@
+src cs_src/misc/storeVecToGlobal_02551C60.cpp
+poke * 100B5EEC u32 0x100B5F00
+poke * 100B5F08 u32 0x100B5F10
+poke * 100B5F6C u32 0x100B5F20
+poke * 100B5F20 u32 0x100B5F80
+final 02551C60 100B6084 C
