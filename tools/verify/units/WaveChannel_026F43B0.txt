@@ -1,0 +1,3 @@
+src cs_src/nw/snd/WaveChannel_026F43B0.cpp
+arg! 026F43B0 r4 0,1,2,3,4
+callee 026F4360 r4=0
