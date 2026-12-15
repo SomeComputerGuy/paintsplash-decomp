@@ -1,0 +1,6 @@
+src cs_src/misc/applyTransformAndNotify_0255CD48.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
+poke * 100B5F58 u32 0x10203040
+poke * 100B5F5C u32 0x50607080
+observearg 0255AF94 r3+0 16
