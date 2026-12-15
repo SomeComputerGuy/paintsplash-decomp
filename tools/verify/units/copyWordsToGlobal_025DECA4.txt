@@ -1,0 +1,2 @@
+src cs_src/farm1022/copyWordsToGlobal_025DECA4.cpp
+arg 025DECA4 r3 -1,0,1,63,64,65,66,100
