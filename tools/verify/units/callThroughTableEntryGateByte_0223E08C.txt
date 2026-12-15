@@ -1,0 +1,2 @@
+src cs_src/misc/callThroughTableEntryGateByte_0223E08C.cpp
+field 0223E08C 100B47F0 u8 0,1
