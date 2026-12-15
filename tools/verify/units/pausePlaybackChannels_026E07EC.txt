@@ -1,0 +1,2 @@
+src cs_src/nw/snd/pausePlaybackChannels_026E07EC.cpp
+field 026E07EC r3+0x368 s32 0,1,2,3
