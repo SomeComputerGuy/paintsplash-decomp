@@ -1,0 +1,4 @@
+src cs_src/misc/getWordAt020ABF4C_020ABF4C.cpp
+arg! * r4 0 8
+ret 020A7280 0,1
+real 020A7684 020A7280
