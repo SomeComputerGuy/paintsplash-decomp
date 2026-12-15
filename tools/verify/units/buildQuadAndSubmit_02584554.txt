@@ -1,0 +1,4 @@
+src cs_src/leaf/buildQuadAndSubmit_02584554.cpp
+poke * 100B5F7C u32 0x11223344
+observearg 02583D7C r3+0x0 16
+observearg 02583D7C r4+0x0 8
