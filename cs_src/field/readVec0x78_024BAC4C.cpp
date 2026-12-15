@@ -1,0 +1,47 @@
+#include "paintsplash.h"
+
+struct Src024BAC4C {
+    be<u32> mField0x0;
+    be<u32> mField0x4;
+};
+
+struct Obj024BAC4C {
+    u8 _pad0x78[0x78];
+    be<f32> mField0x78;
+    be<f32> mField0x7C;
+    be<f32> mField0x80;
+};
+
+PAINTSPLASH_OFFSET(Obj024BAC4C, mField0x78, 0x78);
+
+struct LockedMark024BAC4C {
+    u8 _pad0x14[0x14];
+    be<u32> mField0x14;
+};
+
+PAINTSPLASH_OFFSET(LockedMark024BAC4C, mField0x14, 0x14);
+
+static u32 lockGlobal024BAC4C()
+{
+    return gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3C));
+}
+
+static void markGlobalDirty024BAC4C()
+{
+    gabi::at<LockedMark024BAC4C>(lockGlobal024BAC4C())->mField0x14 = 1;
+}
+
+static void readVec0x78_024BAC4C(Src024BAC4C* src, be<f32>* outX, be<f32>* outY, be<f32>* outZ)
+{
+    PAINTSPLASH_FUNC(0x024BAC4C, void, src, outX, outY, outZ);
+    if ((src->mField0x0 | src->mField0x4) == 0) return;
+    if (gabi::call<u32>(0x02414A40, src) == 0) return;
+    u32 obj = gabi::call<u32>(0x02134D2C, gabi::call<u32>(0x02414A40, src));
+    Obj024BAC4C* found = gabi::at<Obj024BAC4C>(obj);
+    *outX = found->mField0x78;
+    *outY = found->mField0x7C;
+    *outZ = found->mField0x80;
+    markGlobalDirty024BAC4C();
+}
+
+VERIFY(0x024BAC4C, readVec0x78_024BAC4C);
