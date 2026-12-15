@@ -1,0 +1,6 @@
+src cs_src/nw/dispatchTrackMethodMask_02704DB4.cpp
+arg 02704DB4 r4 0,1,2,3,5,255,65535,32768
+field 02704DB4 r5+0x0 s16 0,4,-4
+field 02704DB4 r5+0x2 s16 -1,0,1,2
+field 02704DB4 r5+0x4 u32 0x02000020
+ret 026F0D6C 0,0x55000000
