@@ -1,0 +1,3 @@
+src cs_src/leaf/copyStringIfFieldSet_021C36CC.cpp
+poke 021C36CC r3+0x8 u32 0x100B6000
+poke 021C36CC 100B8E3C u32 0x00000000,0x100B7000
