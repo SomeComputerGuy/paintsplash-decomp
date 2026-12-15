@@ -1,0 +1,4 @@
+src cs_src/misc/loadNameString_0253CC68.cpp
+fieldstr 0253CC68 0x10074174 "a","aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+field 0253CC68 0x100B5EEC u32 0x100B5EFF
+field 0253CC68 0x100B5F3C u32 0x100B5000
