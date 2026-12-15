@@ -1,0 +1,5 @@
+src cs_src/misc/sleepForTicks_025E1D30.cpp
+field 025E1D30 r3+0x30 s32 0,1,2
+field 025E1D30 r3+0x8 u32 0,0x100B5000
+field 025E1D30 0x100B5077 u8 0,1
+stopat 025E1D30 C0004798 2
