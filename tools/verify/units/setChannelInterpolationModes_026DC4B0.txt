@@ -1,0 +1,2 @@
+src cs_src/misc/setChannelInterpolationModes_026DC4B0.cpp
+field * r3+0x368 u32 0,1,2,3
