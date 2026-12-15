@@ -1,0 +1,6 @@
+src cs_src/leaf/callFunctionForEachItem_02145FA8.cpp
+field 02145FA8 r3+0x1EC u32 0,0x100B5000
+field 02145FA8 r3+0x1F0 u32 0,1
+field 02145FA8 100B5008 u32 0,1
+field 02145FA8 100B5018 u32 0 3
+ret 0222AC3C 0,0x100B5100
