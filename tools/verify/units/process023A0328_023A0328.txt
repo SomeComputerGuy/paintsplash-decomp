@@ -1,0 +1,6 @@
+src cs_src/misc/process023A0328_023A0328.cpp
+ret 0239FCBC 0
+ret 023A0030 0
+ret 023A0038 0
+mockfield 0239FCC4 r3+0 u32 0,1
+mockfield 0239FCC4 r3+4 u32 0,1
