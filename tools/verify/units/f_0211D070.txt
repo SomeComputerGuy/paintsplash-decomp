@@ -1,0 +1,36 @@
+src cs_src/misc/f_0211D070.cpp
+field * r3+0xC u32 0x5D300000,0
+field * r3+0x10 u32 0
+field * r3+0x14 u32 0
+field * r3+0x18 u32 0
+field * r3+0x1C u32 0
+field * r3+0x20 u32 0
+field * r3+0x24 u32 0
+field * r3+0x28 u32 0
+field * r3+0x2C u32 0
+field * r3+0x30 u32 0
+field * r3+0x34 u32 0
+field * r3+0x38 u32 0
+field * r3+0x3C u32 0
+field * r3+0x40 u32 0
+field * r3+0x44 u32 0
+field * r3+0x48 u32 0
+field * r3+0x4C u32 0
+field * r3+0x50 u32 0
+field * r3+0x54 u32 0
+field * r3+0x58 u32 0
+field * r3+0x5C u32 0
+field * r3+0x60 u32 0
+field * r3+0x64 u32 0
+field * r3+0x68 u32 0
+field * r3+0x6C u32 0
+field * r3+0x70 u32 0
+field * r3+0x74 u32 0
+field * r3+0x78 u32 0
+field * r3+0x7C u32 0
+field * r3+0x80 u32 0
+field * r3+0x84 u32 0
+field * r3+0x88 u32 0
+poke * 5D300080 u32 0
+observearg 02414A6C r3+0 8
+observearg 02114CE4 r4+0 8
