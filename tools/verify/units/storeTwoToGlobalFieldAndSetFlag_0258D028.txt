@@ -1,0 +1,4 @@
+src cs_src/misc/storeTwoToGlobalFieldAndSetFlag_0258D028.cpp
+poke 0258D028 100B5F78 u32 0x100B6000
+poke 0258D028 100B5F3C u32 0x100B5300
+retarg 0211CF98 r3
