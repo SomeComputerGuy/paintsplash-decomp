@@ -1,0 +1,4 @@
+src cs_src/leaf/f_024BB63C.cpp
+observearg 0211CF98 r3+0 4
+poke 024BB63C 100B5F3C u32 0x10001000
+poke 024BB63C 10001000 u32 0x11223344
