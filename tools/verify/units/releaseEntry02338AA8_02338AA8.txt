@@ -1,0 +1,2 @@
+src cs_src/misc/releaseEntry02338AA8_02338AA8.cpp
+poke * 100B5EE4 u32 0x100B5500
