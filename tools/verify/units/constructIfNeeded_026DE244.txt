@@ -1,0 +1,4 @@
+src cs_src/leaf/constructIfNeeded_026DE244.cpp
+poke * 100AA5FC u32 0x11223344
+poke * 100AA600 u32 0x55667788
+observearg 0274F528 r4+0x0 20
