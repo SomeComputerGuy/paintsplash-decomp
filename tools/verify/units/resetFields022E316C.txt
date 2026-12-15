@@ -1,0 +1,3 @@
+src cs_src/misc/resetFields022E316C.cpp
+real 022E2644
+pointee 0225472C r3=180
