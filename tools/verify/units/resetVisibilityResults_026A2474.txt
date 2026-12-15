@@ -1,0 +1,8 @@
+src cs_src/agl/resetVisibilityResults_026A2474.cpp
+field * r3+0x40 u16 0 4
+field * r3+0x48 u32 0x40001000
+field * r3+0x2C u32 0x40002000
+field * 40001008 u32 0,1,2,3
+field * 40001024 u32 0,1,2,3
+field * 40001040 u32 0,1,2,3
+field * 4000105C u32 0,1,2,3
