@@ -1,0 +1,46 @@
+#include "paintsplash.h"
+
+struct StackObj0250C00C {
+    be<u32> mWord0x10;
+    be<u32> mWord0x14;
+    be<u32> mWord0x18;
+    be<u32> mWord0x1C;
+    be<u32> mWord0x20;
+    be<u32> mWord0x24;
+    be<u32> mWord0x28;
+    be<u32> mWord0x2C;
+    be<u32> mWord0x30;
+    be<u32> mWord0x34;
+    be<u32> mWord0x38;
+    be<u32> mWord0x3C;
+    be<u32> mWord0x40;
+    be<u32> mWord0x44;
+};
+
+struct AuxObj0250C00C {
+    be<f32> mValue0x0;
+    be<u32> mWord0x4;
+    be<u32> mWord0x8;
+};
+
+struct FlagHolder0250C00C {
+    u8 _pad0x14[0x14];
+    be<u32> mField0x14;
+};
+
+PAINTSPLASH_OFFSET(FlagHolder0250C00C, mField0x14, 0x14);
+
+static void registerWithManager0250C00C(u32 arg3, u32 arg4, u32 arg5, u32 arg6, f32 value)
+{
+    PAINTSPLASH_FUNC(0x0250C00C, void, arg3, arg4, arg5, arg6, value);
+    gabi::FrameLocal<StackObj0250C00C> obj(0x10);
+    gabi::FrameLocal<be<u32>> frameWord(8);
+    gabi::FrameLocal<AuxObj0250C00C> aux(0x48);
+    u32 singleton;
+    singleton = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)), obj->mWord0x10 = 0, obj->mWord0x14 = 0xFFFFFFFFu, obj->mWord0x18 = 0, obj->mWord0x1C = 0, obj->mWord0x20 = 0, obj->mWord0x24 = 0, obj->mWord0x28 = 0, obj->mWord0x30 = 0, obj->mWord0x34 = 0, obj->mWord0x38 = 1, obj->mWord0x3C = 0, obj->mWord0x40 = 0, obj->mWord0x44 = 0, *frameWord = 0;
+    gabi::call<void>(0x0250B810, singleton, obj.get(), arg4, arg5, arg6, 0xFFFFFFFFu, 0x18u, 0u);
+    gabi::call<void>(0x0274DF3C, aux.get(), 0xCu);
+    aux->mValue0x0 = value, obj->mWord0x40 = gabi::ea(aux.get()), gabi::at<FlagHolder0250C00C>(singleton)->mField0x14 = 1, gabi::call<void>(0x0224B440, arg3, obj.get());
+}
+
+VERIFY(0x0250C00C, registerWithManager0250C00C);
