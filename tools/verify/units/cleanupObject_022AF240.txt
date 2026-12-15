@@ -1,0 +1,3 @@
+src cs_src/misc/cleanupObject_022AF240.cpp
+poke * 100B497C u32 0x11223344
+poke * 100B4980 u32 0x55667788
