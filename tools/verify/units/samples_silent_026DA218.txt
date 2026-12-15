@@ -1,0 +1,22 @@
+src cs_src/misc/samples_silent_026DA218.cpp
+field * r4 u32 0,1
+field * r4+4 u32 0
+field * r4+8 u32 0
+field * r4+12 u32 0
+field * r4+16 u32 0
+field * r4+20 u32 0
+field * r4+24 u32 0
+field * r4+28 u32 0
+field * r4+32 u32 0
+field * r4+36 u32 0
+field * r4+40 u32 0
+field * r4+44 u32 0
+field * r4+48 u32 0
+field * r4+52 u32 0
+field * r4+56 u32 0
+field * r4+60 u32 0
+field * r4+64 u32 0
+field * r4+68 u32 0
+field * r4+72 u32 0
+field * r4+76 u32 0,1
+field * r4+80 u32 0,1
