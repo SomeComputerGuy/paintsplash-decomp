@@ -1,0 +1,4 @@
+src cs_src/misc/applyLinkedTransform_02518EF0.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
+observearg 0226DBCC r3+0 16
