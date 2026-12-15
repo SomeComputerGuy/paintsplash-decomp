@@ -1,0 +1,5 @@
+src cs_src/misc/convertVectorAndApply_02520A94.cpp
+observearg 0226DBCC r3+0 16
+observearg 022652E8 r3+0 16
+retarg 0211CF98 r3
+poke 02520A94 100B5F3C u32 0x100B6200
