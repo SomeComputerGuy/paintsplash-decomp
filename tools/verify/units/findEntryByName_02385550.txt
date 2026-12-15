@@ -1,0 +1,13 @@
+src cs_src/misc/findEntryByName_02385550.cpp
+field * r3+0x7c u32 0x40001000
+fill * 40001000 0x100 0
+field * 40001000 u32 0x40002000,0
+fill * 40002000 0x100 0
+fill * 40003000 0x100 0
+fill * 40004000 0x100 0
+field * 40002004 u32 0x40003000
+fieldstr * 40002010 "a","ab","ax","xyz",""
+field * 40003004 u32 0x40004000
+fieldstr * 40003010 "a","ab","ax","xyz",""
+fieldstr * 40004010 "a","ab","ax","xyz",""
+fieldstr * r4+0 "a","ab","ax","xyz",""
