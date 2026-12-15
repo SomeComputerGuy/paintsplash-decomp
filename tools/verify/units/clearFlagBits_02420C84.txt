@@ -1,0 +1,2 @@
+src cs_src/misc/clearFlagBits_02420C84.cpp
+field 02420C84 r3+0x118 u32 0,1,2,3,4
