@@ -1,0 +1,2 @@
+src cs_src/misc/replaceHeldObject_022A72B8.cpp
+field 022A72B8 100B5F24 u32 0x11111111,0x22222222
