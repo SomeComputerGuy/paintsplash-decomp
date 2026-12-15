@@ -1,0 +1,2 @@
+src cs_src/dispatch/readWordByIndexRange_02222EF0.cpp
+arg 02222EF0 r4 0,19999,20000,20001,39999,40000,40001,-1
