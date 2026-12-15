@@ -1,0 +1,8 @@
+src cs_src/misc/updateVolumeState02432D30_02432D30.cpp
+retarg C0004448 r3
+retarg 025DDDF4 r3
+ret C0004448 1,0
+ret C0004430 0,5
+ret 025DDDF4 0,2,4,6
+field * r3+0x64 u32 3,4,0
+field * 0x100B5EE4 u32 0x30000000,0x40000000
