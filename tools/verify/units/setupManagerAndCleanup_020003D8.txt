@@ -1,0 +1,2 @@
+# verify: -observe-pointees
+src cs_src/leaf/setupManagerAndCleanup_020003D8.cpp
