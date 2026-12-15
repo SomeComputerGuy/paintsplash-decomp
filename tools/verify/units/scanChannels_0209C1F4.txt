@@ -1,0 +1,2 @@
+src cs_src/snd/scanChannels_0209C1F4.cpp
+field 0209C1F4 r3+0x18 u32 0 16
