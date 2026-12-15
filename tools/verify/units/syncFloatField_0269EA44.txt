@@ -1,0 +1,4 @@
+src cs_src/misc/syncFloatField_0269EA44.cpp
+field 0269EA44 r3+0x20 s32 1,2
+field 0269EA44 r3+0x24 s32 0,1,2
+field 0269EA44 r3+0x28 f32 0,1.5
