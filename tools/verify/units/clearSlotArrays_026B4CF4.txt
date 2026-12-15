@@ -1,0 +1,4 @@
+src cs_src/misc/clearSlotArrays_026B4CF4.cpp
+field * r3+0x36C u32 0,1,2,3
+field * r3+0x370 u32 0,1,2,3
+field * r3+0x374 u32 0,1,2,3
