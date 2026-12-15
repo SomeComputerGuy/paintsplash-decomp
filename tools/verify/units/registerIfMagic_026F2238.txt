@@ -1,0 +1,3 @@
+src cs_src/misc/registerIfMagic_026F2238.cpp
+ret 026F21A4 0x30002000
+field 026F2238 0x30002000 u32 0x494E464F,0x494E464E
