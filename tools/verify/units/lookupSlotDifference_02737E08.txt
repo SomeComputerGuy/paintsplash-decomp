@@ -1,0 +1,7 @@
+src cs_src/leaf/lookupSlotDifference_02737E08.cpp
+ret 02737BE4 0,1,2,3
+field * r3+0x40 u32 1,2,3
+field * r3+0x6C u32 0x100B6100
+field * 0x100B6108 u32 0x11110001
+field * 0x100B610C u32 0x22220002
+field * 0x100B6110 u32 0x33330003
