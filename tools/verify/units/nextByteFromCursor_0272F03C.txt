@@ -1,0 +1,5 @@
+src cs_src/stream/nextByteFromCursor_0272F03C.cpp
+field 0272F03C r3+0x8 u32 0,1,0xFFFFFFFF
+field 0272F03C r3+0xC u32 0,1,2,0xFFFFFFFF
+field 0272F03C r3+0x18 u32 0,1,0xFFFFFFFF
+field 0272F03C r3+0x1C u32 0,1,2,0xFFFFFFFF
