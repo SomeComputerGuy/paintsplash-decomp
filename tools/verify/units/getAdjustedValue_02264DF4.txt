@@ -1,0 +1,3 @@
+src cs_src/misc/getAdjustedValue_02264DF4.cpp
+poke * 1002A734 f32 0.5
+fret 022540C0 0.5 1.5
