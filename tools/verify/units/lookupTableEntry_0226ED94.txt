@@ -1,0 +1,2 @@
+src cs_src/table/lookupTableEntry_0226ED94.cpp
+arg 0226ED94 r3 0,1,2,0xFFFFFFFF
