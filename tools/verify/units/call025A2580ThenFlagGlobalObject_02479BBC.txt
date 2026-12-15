@@ -1,0 +1,3 @@
+src cs_src/wrap/call025A2580ThenFlagGlobalObject_02479BBC.cpp
+observearg 0211CF98 r3+0 4
+field 02479BBC 0x100B5F3C u32 0x100B5000
