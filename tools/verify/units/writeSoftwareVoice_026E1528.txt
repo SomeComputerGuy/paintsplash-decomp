@@ -1,0 +1,2 @@
+src cs_src/nw_snd/writeSoftwareVoice_026E1528.cpp
+arg! 026E1528 r5 0,1,2,3,4,5,16,100
