@@ -1,0 +1,13 @@
+src cs_src/lyt/lookupMap_026986C4.cpp
+arg 026986C4 r5 0,1,10,15,20,25,30,35,40,999
+field 026986C4 r4+0x0 u16 0
+field 026986C4 r4+0x4 u16 0,1,2,3
+field 026986C4 r4+0xC u16 4
+field 026986C4 r4+0xE u16 40
+field 026986C4 r4+0x10 u16 400
+field 026986C4 r4+0x12 u16 10
+field 026986C4 r4+0x14 u16 100
+field 026986C4 r4+0x16 u16 20
+field 026986C4 r4+0x18 u16 200
+field 026986C4 r4+0x1A u16 30
+field 026986C4 r4+0x1C u16 300
