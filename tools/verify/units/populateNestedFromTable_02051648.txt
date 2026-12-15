@@ -1,0 +1,5 @@
+src cs_src/leaf/populateNestedFromTable_02051648.cpp
+field 02051648 r3+0x2C u32 0,1
+field 02051648 r3+0x30 u32 0x80000000,0x100B5000
+field 02051648 r3+0x38 u32 0x100B5000,0
+ret 02050AE8 -1,0,1
