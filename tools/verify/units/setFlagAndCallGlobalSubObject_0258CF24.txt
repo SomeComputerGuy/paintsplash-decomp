@@ -1,0 +1,4 @@
+src cs_src/misc/setFlagAndCallGlobalSubObject_0258CF24.cpp
+poke 0258CF24 100B5F3C u32 0x100B5300
+poke 0258CF24 100B5F78 u32 0x100B6000
+retarg 0211CF98 r3
