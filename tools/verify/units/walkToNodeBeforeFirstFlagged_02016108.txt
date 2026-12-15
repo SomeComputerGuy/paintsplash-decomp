@@ -1,0 +1,13 @@
+src cs_src/leaf/walkToNodeBeforeFirstFlagged_02016108.cpp
+field * r3+0x0 u32 0x40001000
+fill * 40001000 0x5000 0
+field * 0x40001000 u32 0x40002000
+field * 0x40002000 u32 0x40003000
+field * 0x40003000 u32 0x40004000
+field * 0x40004000 u32 0x40005000
+field * 0x40005000 u32 0x40005000
+field * 0x4000102D u8 0,1
+field * 0x4000202D u8 0,1
+field * 0x4000302D u8 0,1
+field * 0x4000402D u8 0,1
+field * 0x4000502D u8 1
