@@ -1,0 +1,5 @@
+src cs_src/leaf/clampAndApplyMeter_022C44C8.cpp
+poke 022C44C8 10031118 f32 -1.0
+poke 022C44C8 1003118C f32 1.0
+poke 022C44C8 10031190 f32 0.5
+field 022C44C8 r3+0x99C f32 0.5,0.25,-1.0,2.0
