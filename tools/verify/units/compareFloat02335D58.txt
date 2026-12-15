@@ -1,0 +1,2 @@
+src cs_src/trivial/compareFloat02335D58.cpp
+poke 02335D58 100384C8 f32 1.5,-2.25,3.75
