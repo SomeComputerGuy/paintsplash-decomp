@@ -1,0 +1,8 @@
+src cs_src/leaf/containsS16_02210DE8.cpp
+field * r3+0x0 s16 42
+field * r3+0x4 s16 45
+field * r3+0x8 s16 -22
+field * r3+0xF8 s16 47
+field * r3+0xFC s16 44
+field * r3+0x100 s16 43
+arg 02210DE8 r4 42,45,0xFFFFFFEA,47,44,43,0,1,0xFFFFFFFF
