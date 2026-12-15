@@ -1,0 +1,3 @@
+src cs_src/misc/f_024134B4.cpp
+poke 024134B4 10043A08 f32 0.25
+poke 024134B4 10043A0C f32 0.75
