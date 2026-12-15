@@ -1,0 +1,5 @@
+src cs_src/misc/collectEntries02262920_02262920.cpp
+ret 02271240 1 65535
+stackfill periodic
+observearg 02745FEC r3+0 64
+ret 021C7648 0x30000000,0x30001000
