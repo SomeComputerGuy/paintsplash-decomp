@@ -1,0 +1,4 @@
+src cs_src/misc/storeFields021AD8F8.cpp
+poke 021AD8F8 100B5F4C u32 0x100B6100
+poke 021AD8F8 100B5F50 u32 0x11223344
+pointee 021AD8DC r3=12248
