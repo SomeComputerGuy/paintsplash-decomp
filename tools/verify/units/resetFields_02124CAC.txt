@@ -1,0 +1,2 @@
+src cs_src/misc/resetFields_02124CAC.cpp
+poke * 100B5EC8 u32 0x11223344
