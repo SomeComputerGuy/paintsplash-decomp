@@ -1,0 +1,6 @@
+src cs_src/snd/exchangeWaveAddress_026F6C78.cpp
+arg 026F6C78 r4 0,1,2,15,16
+field * r3+0xC u8 0,1
+field * r3+0x8 u32 0,0x40001000
+fill * 40001000 0x100 0
+ret 026F6AE0 0,16
