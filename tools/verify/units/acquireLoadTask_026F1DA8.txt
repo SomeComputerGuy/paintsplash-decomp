@@ -1,0 +1,5 @@
+src cs_src/nw/acquireLoadTask_026F1DA8.cpp
+field 026F1DA8 r3+0x2B0 u32 0,0x70000000
+field * 70000014 u32 0,1
+field * 70000018 u32 0x9C,0x1000
+observeptr 02696688 r4 4
