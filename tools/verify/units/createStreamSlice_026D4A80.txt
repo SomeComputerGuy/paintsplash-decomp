@@ -1,0 +1,5 @@
+src cs_src/snd/createStreamSlice_026D4A80.cpp
+arg 026D4A80 r4 0,0x100B6500
+arg 026D4A80 r5 0,0x97,0x98,0x100
+field * r3+0x3A4 u8 0,1
+ret 026D49D8 0,0x100B6600
