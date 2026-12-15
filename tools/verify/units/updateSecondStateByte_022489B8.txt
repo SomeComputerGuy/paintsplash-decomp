@@ -1,0 +1,5 @@
+src cs_src/leaf/updateSecondStateByte_022489B8.cpp
+ret 02247770 0,1
+ret 0228553C 0,1,16,17
+ret 02247C64 0,1
+poke 022489B8 r4+0x118 u8 0,1
