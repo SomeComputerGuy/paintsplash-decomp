@@ -1,0 +1,2 @@
+src cs_src/thunk/forwardIndexed_0211E4A0_024FB314.cpp
+poke 024FB314 100B5F3C u32 0x100B6100
