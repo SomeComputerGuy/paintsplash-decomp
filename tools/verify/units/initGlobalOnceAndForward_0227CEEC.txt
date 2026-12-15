@@ -1,0 +1,2 @@
+src cs_src/leaf/initGlobalOnceAndForward_0227CEEC.cpp
+poke 0227CEEC 100D28FC u32 0,1
