@@ -1,0 +1,3 @@
+src cs_src/misc/initSelf02726208.cpp
+callee 0270A090 r3=heap44
+real 0272692C 027261CC
