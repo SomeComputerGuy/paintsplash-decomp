@@ -1,0 +1,6 @@
+src cs_src/misc/copyResult02245414_02245414.cpp
+retarg 02244DF8 r3
+real 022451F8 02244DF8
+stackfill periodic
+observearg 022451F8 r3+0 16
+observearg 0224535C r3+0 16
