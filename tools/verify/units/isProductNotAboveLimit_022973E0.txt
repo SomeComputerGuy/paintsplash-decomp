@@ -1,0 +1,4 @@
+src cs_src/misc/isProductNotAboveLimit_022973E0.cpp
+poke 022973E0 1002B7F8 f32 1.5,2.25,-0.75,0
+poke 022973E0 100B49FC f32 -3.5,0.25,7,1
+poke 022973E0 1012621C f32 4.5,-1,0,10
