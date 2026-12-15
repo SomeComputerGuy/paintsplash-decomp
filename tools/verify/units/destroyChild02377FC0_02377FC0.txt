@@ -1,0 +1,2 @@
+src cs_src/leaf/destroyChild02377FC0_02377FC0.cpp
+poke * r3+0x38 u32 0,0x100B5000
