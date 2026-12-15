@@ -1,0 +1,2 @@
+src cs_src/leaf/findClosestPointIndex_02131C90.cpp
+poke 02131C90 100179DC f32 -3.4e38,0,3.4e38
