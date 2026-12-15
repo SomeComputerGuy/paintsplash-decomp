@@ -1,0 +1,3 @@
+src cs_src/misc/queryIndexedEntry_025B81BC.cpp
+poke 025B81BC 10087978 f32 1.5,-2.25,3.75
+poke 025B81BC 1008797C u32 0x11223344
