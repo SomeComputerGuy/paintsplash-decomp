@@ -1,0 +1,4 @@
+src cs_src/misc/loadNestedFields_025E69FC.cpp
+arg! 025E69FC r3 0x40001000
+poke * 40001000 u32 0x40002000
+poke * 400020AC u32 0,38,39,7
