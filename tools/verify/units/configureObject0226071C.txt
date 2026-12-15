@@ -1,0 +1,3 @@
+src cs_src/construct/configureObject0226071C.cpp
+poke 0226071C 100D2800 u32 0,1
+field * r3+0x55C u32 0,1,0x100D28CC
