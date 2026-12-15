@@ -1,0 +1,5 @@
+src cs_src/misc/updateObjectWithPair_024CBC9C.cpp
+callee 021AE9C0 r4=out8
+callee 021B5404 r4=16
+poke 024CBC9C 100B5F3C u32 0x100B6100
+poke 024CBC9C 100B5F40 u32 0x11223344
