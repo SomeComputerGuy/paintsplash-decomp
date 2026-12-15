@@ -1,0 +1,12 @@
+src cs_src/misc/updateObject022C4FEC.cpp
+arg * r3 0x40001000
+arg * r4 0,1
+arg * r5 0,15,16,17,255,256,257
+field * 40001BA8 u8 0,1
+field * 40001B94 u32 0,1,0x40002000
+field * 40001B98 u32 0,1,0x11223344
+field * 9 u32 0,1,0x11223344
+field * 40001FF8 u32 0x55667788
+field * 40002000 u32 0xAABBCCDD
+field * 40002008 u32 0,1,0x11223344
+field * 4000200C u32 0x99AABBCC
