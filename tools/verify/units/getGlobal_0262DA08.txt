@@ -1,0 +1,4 @@
+src cs_src/misc/getGlobal_0262DA08.cpp
+ret 0243BE9C 0
+poke 0262DA08 100B5EDD u8 0xFF
+poke 0262DA08 100B5F61 u8 0xFF
