@@ -1,0 +1,2 @@
+src cs_src/nw/getSequenceVariable_027006B8.cpp
+arg 027006B8 r4 -1,0,15,16,31,32,33
