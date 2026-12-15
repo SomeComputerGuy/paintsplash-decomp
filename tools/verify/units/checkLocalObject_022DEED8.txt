@@ -1,0 +1,2 @@
+src cs_src/trivial/checkLocalObject_022DEED8.cpp
+callee 02250B0C r3=out12
