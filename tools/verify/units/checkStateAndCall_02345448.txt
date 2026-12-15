@@ -1,0 +1,5 @@
+src cs_src/leaf/checkStateAndCall_02345448.cpp
+poke 02345448 r3+0 u32 1,2
+poke 02345448 r3+4 u32 1,2
+poke 02345448 r3+8 u32 0,1
+poke 02345448 r3+12 u32 0,1,0xFFFFFFFF
