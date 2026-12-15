@@ -1,0 +1,2 @@
+src cs_src/snd/finalizeLockedHeap_026E32AC.cpp
+field * r3+0x34 u32 0,1
