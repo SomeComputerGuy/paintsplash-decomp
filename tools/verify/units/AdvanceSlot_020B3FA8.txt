@@ -1,0 +1,11 @@
+src cs_src/misc/AdvanceSlot_020B3FA8.cpp
+field * r3+0x0 u32 0x40001000
+field * r3+0x4 u32 0,1,2,3,0xFFFFFFFF
+fill * 40001000 0x1000 0
+field * 40001040 u32 0x40002000
+field * 40001044 u32 0,1,2,3
+fill * 40002000 0x1000 0
+field * 40002000 u32 0,1
+field * 40002004 u32 0,1
+field * 40002008 u32 0,1
+field * 4000200C u32 0,1
