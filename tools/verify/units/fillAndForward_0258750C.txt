@@ -1,0 +1,5 @@
+src cs_src/leaf/fillAndForward_0258750C.cpp
+callee 025E4910 r3=out16 r4=heap4
+callee 025E5B6C r3=4 r4=16
+poke 0258750C 100B5F7C u32 0x100B5000
+poke 0258750C 100B5F3C u32 0x100B5000
