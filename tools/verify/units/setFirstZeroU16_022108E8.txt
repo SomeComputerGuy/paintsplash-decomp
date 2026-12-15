@@ -1,0 +1,7 @@
+src cs_src/leaf/setFirstZeroU16_022108E8.cpp
+fill * r3+0x0 0xC6 1
+field * r3+0x0 u16 0,5
+field * r3+0x2 u16 0,5
+field * r3+0x4 u16 0,5
+field * r3+0xC6 u16 0,7
+arg 022108E8 r4 42,0,1,0xFFFF
