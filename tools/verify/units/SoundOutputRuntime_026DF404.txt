@@ -1,0 +1,9 @@
+src cs_src/nw/snd/SoundOutputRuntime_026DF404.cpp
+field 026DF404 r3+0x20 f32 0,1,-1,2.5
+field 026DF404 r3+0x24 f32 0,1,-1,2.5
+field 026DF404 r3+0x28 s32 0,1,2,3,-1
+field 026DF404 r3+0x2c s32 0,1,2,3,-1
+field 026DF404 r3+0x30 f32 0,1,-1,2.5
+field 026DF404 r3+0x34 f32 0,1,-1,2.5
+field 026DF404 r3+0x38 s32 0,1,2,3,-1
+field 026DF404 r3+0x3c s32 0,1,2,3,-1
