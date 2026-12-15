@@ -1,0 +1,5 @@
+src cs_src/leaf/updatePairedFloats_026C3B64.cpp
+field 026C3B64 r3+0x140 u32 0x100B6000
+field 026C3B64 r4+0x110 u32 0x100B6100
+field 026C3B64 100B67CC f32 1.5,2.5
+field 026C3B64 100B67D0 f32 1.5,3.5
