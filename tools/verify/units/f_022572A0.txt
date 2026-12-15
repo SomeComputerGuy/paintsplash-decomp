@@ -1,0 +1,7 @@
+src cs_src/leaf/f_022572A0.cpp
+mockfield 0226D7C4 r3+0 u32 0,1
+mockfield 0226D7C4 r3+4 u32 0,1
+mockfield 0226D7C4 r3+8 u32 0,7
+ret! 02414A40 0,268435456
+field 022572A0 10000000 u32 0,7
+field 022572A0 10000014 u32 0,7
