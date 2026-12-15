@@ -1,0 +1,3 @@
+src cs_src/nw/snd/StreamSource_026D4BFC.cpp
+field 026D4BFC r3+0x3A4 u8 0,1
+arg 026D4BFC r5 0,0x9F,0xA0,0x100
