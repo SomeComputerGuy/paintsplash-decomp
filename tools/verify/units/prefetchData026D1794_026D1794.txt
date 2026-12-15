@@ -1,0 +1,3 @@
+src cs_src/snd/prefetchData026D1794_026D1794.cpp
+field 026D1794 r3+0x18 u16 0x2210,0
+field 026D1794 r3+0x1C u32 0,1,0x10,0xFFFFFFFF
