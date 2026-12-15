@@ -1,0 +1,4 @@
+src cs_src/misc/updateObj022D9E1C.cpp
+ret! 022DBA58 0x0,0x1
+ret! 022DB3D8 0x0,0x1
+ret! 022DB798 0x0,0x1
