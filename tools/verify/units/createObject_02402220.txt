@@ -1,0 +1,2 @@
+src cs_src/leaf/createObject_02402220.cpp
+arg 02402220 r3 0,0xFFFFFFE8
