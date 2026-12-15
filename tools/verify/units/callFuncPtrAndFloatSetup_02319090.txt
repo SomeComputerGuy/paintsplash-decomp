@@ -1,0 +1,2 @@
+src cs_src/misc/callFuncPtrAndFloatSetup_02319090.cpp
+poke 02319090 10037240 f32 1.5,-2.25,3.75
