@@ -1,0 +1,5 @@
+src cs_src/misc/drainLinkedField_02643740.cpp
+callee 02696688 r4=4
+callee 0269663C r4=4 r5=4
+arg! 02643740 r5 4
+mockzero 02696688 r3 r5
