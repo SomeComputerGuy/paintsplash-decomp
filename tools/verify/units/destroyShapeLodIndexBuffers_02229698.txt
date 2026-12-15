@@ -1,0 +1,3 @@
+src cs_src/agl/destroyShapeLodIndexBuffers_02229698.cpp
+arg 02229698 r3 0,0x100B7000
+arg 02229698 r4 0,1
