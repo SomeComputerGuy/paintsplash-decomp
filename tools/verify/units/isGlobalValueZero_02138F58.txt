@@ -1,0 +1,7 @@
+src cs_src/leaf/isGlobalValueZero_02138F58.cpp
+poke * 100B5F28 u32 0x100C0000
+poke * 100C0028 u32 0x100D0000
+poke * 100D0010 u32 0,1
+poke * 100B5F2C u8 0x00
+poke * 100C002C u8 0x00
+poke * 100D0014 u8 0x01
