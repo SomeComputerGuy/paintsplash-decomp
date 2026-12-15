@@ -1,0 +1,4 @@
+src cs_src/dispatch/dispatchAndFlag024676D4_024676D4.cpp
+retarg 022352D4 r4
+poke 024676D4 100B5F64 u32 0x3C000002
+poke 024676D4 100B5F3C u32 0x3C000003
