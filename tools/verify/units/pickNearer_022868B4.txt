@@ -1,0 +1,5 @@
+src cs_src/leaf/pickNearer_022868B4.cpp
+field * r4+0xC f32 0,1,2
+field * r4+0x18 f32 0,1,2
+field * r5+0xC f32 0,1,2
+field * r5+0x18 f32 0,1,2
