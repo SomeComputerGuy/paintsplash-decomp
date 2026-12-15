@@ -1,0 +1,6 @@
+src cs_src/leaf/copyFieldsToOutputs_020AAD48.cpp
+arg! 020AAD48 r4 0,0x41000000
+arg! 020AAD48 r5 0,0x42000000
+arg! 020AAD48 r6 0,0x43000000
+arg! 020AAD48 r7 0,0x44000000
+arg! 020AAD48 r8 0,0x45000000
