@@ -1,0 +1,2 @@
+src cs_src/leaf/copyResolvedObject025E4910.cpp
+observearg 025E4448 r3+0x0 16
