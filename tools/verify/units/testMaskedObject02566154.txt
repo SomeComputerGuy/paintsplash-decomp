@@ -1,0 +1,2 @@
+src cs_src/leaf/testMaskedObject02566154.cpp
+poke 02566154 100B5F3C u32 0x100B5000
