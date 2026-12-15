@@ -1,0 +1,4 @@
+src cs_src/misc/resolveKindSlot_022D0ADC.cpp
+field * r3+0x4 u32 0 5
+field * r3+0x890 u8 0 1
+arg * r4 0 0
