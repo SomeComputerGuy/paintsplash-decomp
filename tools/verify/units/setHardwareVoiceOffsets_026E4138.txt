@@ -1,0 +1,2 @@
+src cs_src/nw_snd/setHardwareVoiceOffsets_026E4138.cpp
+field 026E4138 r3+0x144 u32 0,1,2,3
