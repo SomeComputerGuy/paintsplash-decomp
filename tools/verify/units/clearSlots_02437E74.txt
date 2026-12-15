@@ -1,0 +1,2 @@
+src cs_src/misc/clearSlots_02437E74.cpp
+poke 02437E74 100B5EE4 u32 0x11223344
