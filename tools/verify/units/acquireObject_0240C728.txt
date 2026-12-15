@@ -1,0 +1,4 @@
+src cs_src/object/acquireObject_0240C728.cpp
+stackfill
+callee 02256F84 r5=inout16
+observearg 02256F84 r5+0 16
