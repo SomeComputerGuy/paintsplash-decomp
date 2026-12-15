@@ -1,0 +1,2 @@
+src cs_src/leaf/f_022E3270.cpp
+observearg 022E2898 r3+0x0 4
