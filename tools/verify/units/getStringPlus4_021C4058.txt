@@ -1,0 +1,2 @@
+src cs_src/misc/getStringPlus4_021C4058.cpp
+poke * 100B5F54 u32 0x10000D40,0x10000E70,0x100216FC,0x100216F8
