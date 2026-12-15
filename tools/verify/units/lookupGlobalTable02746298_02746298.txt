@@ -1,0 +1,2 @@
+src cs_src/leaf/lookupGlobalTable02746298_02746298.cpp
+arg 02746298 r3 0,1,2,12,13,14,0xFFFFFFFF
