@@ -1,0 +1,3 @@
+src cs_src/thunk/callWithGlobalWhenFieldAtMostOne_022C7E20.cpp
+field 022C7E20 r4+0xA50 u32 0,1,2
+poke 022C7E20 100B4EF4 u32 1073741824
