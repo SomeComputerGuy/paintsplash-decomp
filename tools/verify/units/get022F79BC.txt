@@ -1,0 +1,6 @@
+src cs_src/leaf/get022F79BC.cpp
+field * 100D2288 u32 0,1
+field * 100D2610 f32 1.5
+field * 100D2614 f32 2.5
+field * 10035028 f32 1.5
+field * 1003502C u32 0xDEADBEEF
