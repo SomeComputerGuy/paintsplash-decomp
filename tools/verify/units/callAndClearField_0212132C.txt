@@ -1,0 +1,2 @@
+src cs_src/misc/callAndClearField_0212132C.cpp
+poke 0212132C r3+0x12B8 u32 0x11223344,0x55667788
