@@ -1,0 +1,4 @@
+src cs_src/leaf/classifyAndFreeObject_027099C4.cpp
+ret 02709314 0xFFFFFFFE,0,1,-1
+ret 02709328 0,1
+ret 0270AD60 0,1
