@@ -1,0 +1,3 @@
+src cs_src/leaf/initializeFlagAndDispatch_025DD49C.cpp
+poke 025DD49C 100B5EB2 u8 0,1
+poke 025DD49C 100B5F2C u32 0x100B6000
