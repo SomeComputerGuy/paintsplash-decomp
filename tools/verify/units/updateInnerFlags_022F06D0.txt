@@ -1,0 +1,2 @@
+src cs_src/fm3572/updateInnerFlags_022F06D0.cpp
+poke 022F06D0 100B5EC8 u32 0x100B6000
