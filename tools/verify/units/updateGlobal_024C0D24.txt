@@ -1,0 +1,2 @@
+src cs_src/misc/updateGlobal_024C0D24.cpp
+field 024C0D24 0x100B5F3C u32 0x100B5400
