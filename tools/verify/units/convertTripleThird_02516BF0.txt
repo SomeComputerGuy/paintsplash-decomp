@@ -1,0 +1,4 @@
+src cs_src/misc/convertTripleThird_02516BF0.cpp
+observearg 0226DBCC r3+0 16
+retarg 0211CF98 r3
+poke 02516BF0 100B5F3C u32 0x100B6200
