@@ -1,0 +1,5 @@
+src cs_src/wrap/callWithNestedLoadedField_022C7DB0.cpp
+poke * 100B5F54 u32 0x100B5000
+poke * 100B5F58 u32 0x55667788
+poke * 100B5568 u32 0x100B6000
+poke * 100B556C u32 0x100B6100
