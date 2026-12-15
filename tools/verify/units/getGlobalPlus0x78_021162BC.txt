@@ -1,0 +1,2 @@
+src cs_src/farm/getGlobalPlus0x78_021162BC.cpp
+field 021162BC 100B5F30 u32 0x01020304,0xA0B0C0D0
