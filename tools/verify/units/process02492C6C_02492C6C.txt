@@ -1,0 +1,3 @@
+src cs_src/misc/process02492C6C_02492C6C.cpp
+poke * 100B5F40 u32 0x55667788
+poke * 100B5F3C u32 0x11223344
