@@ -1,0 +1,47 @@
+#include "paintsplash.h"
+
+struct SubValues02492A7C {
+    be<u32> mValues[8];
+};
+
+struct Node02492A7C {
+    be<u32> mField0x00;
+    SubValues02492A7C mSub;
+    be<u32> mField0x24;
+    be<u32> mNext;
+};
+
+PAINTSPLASH_OFFSET(Node02492A7C, mField0x00, 0x00);
+PAINTSPLASH_OFFSET(Node02492A7C, mSub, 0x04);
+PAINTSPLASH_OFFSET(Node02492A7C, mField0x24, 0x24);
+PAINTSPLASH_OFFSET(Node02492A7C, mNext, 0x28);
+PAINTSPLASH_SIZE(Node02492A7C, 0x2C);
+PAINTSPLASH_SIZE(SubValues02492A7C, 0x20);
+
+static Node02492A7C* createNode02492A7C(Node02492A7C* obj, u32 field0x00, SubValues02492A7C* values, u32 field0x24)
+{
+    PAINTSPLASH_FUNC(0x02492A7C, Node02492A7C*, obj, field0x00, values, field0x24);
+    if (obj == nullptr) {
+        obj = gabi::at<Node02492A7C>(gabi::call<u32>(0x02413DAC, 0x2Cu));
+        if (obj == nullptr)
+            return nullptr;
+    }
+    u32 subAddress = gabi::ea(obj) + 0x04u;
+    if (subAddress == 0u)
+        subAddress = gabi::call<u32>(0x02413DAC, 0x20u);
+    if (subAddress != 0u) {
+        for (u32 i = 0; i < 0x19u; i++)
+            *gabi::at<be<u8>>(subAddress + i) = 0;
+        *gabi::at<be<u8>>(subAddress + 0x1Cu) = 0;
+    }
+    be<u32>* head = gabi::at<be<u32>>(0x100B33A8u);
+    obj->mNext = *head;
+    *head = gabi::ea(obj);
+    obj->mField0x00 = field0x00;
+    for (u32 i = 0; i < 8u; i++)
+        obj->mSub.mValues[i] = values->mValues[i];
+    obj->mField0x24 = field0x24;
+    return obj;
+}
+
+VERIFY(0x02492A7C, createNode02492A7C);
