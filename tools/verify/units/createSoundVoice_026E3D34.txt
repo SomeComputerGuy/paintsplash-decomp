@@ -1,0 +1,2 @@
+src cs_src/snd/createSoundVoice_026E3D34.cpp
+poke 026E3D34 100AA5D0 f32 1.5
