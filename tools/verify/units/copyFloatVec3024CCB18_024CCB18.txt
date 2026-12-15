@@ -1,0 +1,2 @@
+src cs_src/misc/copyFloatVec3024CCB18_024CCB18.cpp
+poke 024CCB18 100B5F3C u32 0x100B6100
