@@ -1,0 +1,3 @@
+src cs_src/trivial/forwardTo025BC834_025A312C.cpp
+poke 025A312C 100B5F2C u32 0x70000000
+fill 025A312C 70000378 4 165
