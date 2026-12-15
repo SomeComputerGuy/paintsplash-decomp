@@ -1,0 +1,2 @@
+src cs_src/leaf/compareNameAndTail02250D50.cpp
+fieldstr 02250D50 r5 32 "","a","me","ma","hello"
