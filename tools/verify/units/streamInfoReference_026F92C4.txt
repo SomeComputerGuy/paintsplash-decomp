@@ -1,0 +1,2 @@
+src cs_src/sound/streamInfoReference_026F92C4.cpp
+field 026F92C4 r3+0x0 u16 0x4100,0x4101,0
