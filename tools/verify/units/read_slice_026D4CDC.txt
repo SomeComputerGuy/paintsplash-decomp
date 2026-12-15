@@ -1,0 +1,5 @@
+src cs_src/misc/read_slice_026D4CDC.cpp
+field 026D4CDC r3+136 u32 8192
+field 026D4CDC r3+144 u32 8192
+field 026D4CDC r3+148 u32 250,256
+arg! 026D4CDC r5 0,1,249,250,251,4096
