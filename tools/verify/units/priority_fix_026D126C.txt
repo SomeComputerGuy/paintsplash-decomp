@@ -1,0 +1,4 @@
+src cs_src/nw/snd/priority_fix_026D126C.cpp
+field 026D126C r3+0xC u32 0,1,2,3
+field 026D126C r3+0x10 u32 0,256
+field 026D126C r3+0x14 u32 0,256
