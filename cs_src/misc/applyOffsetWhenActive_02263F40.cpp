@@ -1,0 +1,21 @@
+#include "paintsplash.h"
+
+struct ApplyOffsetWhenActive02263F40 {
+    be<u32> mField0x0;
+};
+
+static void applyOffsetWhenActive_02263F40(ApplyOffsetWhenActive02263F40* self, u32 argument)
+{
+    PAINTSPLASH_FUNC(0x02263F40, void, self, argument);
+    f32 scaled;
+    if (gabi::call<u32>(0x0225C55Cu, self) == 0) {
+        f32 base = gabi::call<f32>(0x0225C4FCu, self);
+        scaled = gabi::fadds_ppc(base, gabi::load<f32>(0x1002A72Cu));
+    } else {
+        f32 base = gabi::call<f32>(0x0225C4FCu, self);
+        scaled = gabi::fadds_ppc(base, gabi::load<f32>(0x1002A728u));
+    }
+    gabi::call<void>(0x022634A0u, self, argument, scaled);
+}
+
+VERIFY(0x02263F40, applyOffsetWhenActive_02263F40);
