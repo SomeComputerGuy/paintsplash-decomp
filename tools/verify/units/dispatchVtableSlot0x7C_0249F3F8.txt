@@ -1,0 +1,3 @@
+src cs_src/leaf/dispatchVtableSlot0x7C_0249F3F8.cpp
+poke 0249F3F8 100B5F3C u32 0x11223344
+poke 0249F3F8 100B5F40 u32 0x55667788
