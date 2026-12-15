@@ -1,0 +1,4 @@
+src cs_src/misc/sanitizeField025CC168_025CC168.cpp
+poke 025CC168 100880E4 f32 1.5
+poke 025CC168 100880EC f32 0.5,2.0
+arg! 025CC168 f2 1.5,7.5
