@@ -1,0 +1,3 @@
+src cs_src/misc/callIfObjectFieldNonzeroAndSetFlag_02590660.cpp
+poke 02590660 100B5F3C u32 0x100B5300
+retarg 0211CF98 r3
