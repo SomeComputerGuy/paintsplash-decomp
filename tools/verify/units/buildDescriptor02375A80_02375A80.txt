@@ -1,0 +1,3 @@
+src cs_src/descriptor/buildDescriptor02375A80_02375A80.cpp
+footprint 02375A80 64
+stackfill
