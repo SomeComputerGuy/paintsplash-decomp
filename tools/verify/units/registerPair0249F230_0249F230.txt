@@ -1,0 +1,5 @@
+src cs_src/misc/registerPair0249F230_0249F230.cpp
+poke * 100B5F3C u32 0x100B5100
+poke * 100B5F40 u32 0x100B5300
+poke * 100B5398 u32 0x100B5800
+observearg 0214ED60 r4+0 16
