@@ -1,0 +1,2 @@
+src cs_src/misc/callAndSetFlag02334CB8_02334CB8.cpp
+poke 02334CB8 100B5178 u32 0x100B6100
