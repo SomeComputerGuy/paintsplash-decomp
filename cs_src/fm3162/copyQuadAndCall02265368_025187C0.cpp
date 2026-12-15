@@ -1,0 +1,28 @@
+#include "paintsplash.h"
+
+struct SingletoncopyQuadAndCall02265368 {
+    u8 _pad0x14[0x14];
+    be<u32> mRegistered0x14;
+};
+
+struct QuadcopyQuadAndCall02265368 {
+    be<u32> mField0x0;
+    be<u32> mField0x4;
+    be<u32> mField0x8;
+    be<u32> mField0xC;
+};
+
+PAINTSPLASH_OFFSET(SingletoncopyQuadAndCall02265368, mRegistered0x14, 0x14);
+
+static void copyQuadAndCall02265368_025187C0(QuadcopyQuadAndCall02265368* self)
+{
+    PAINTSPLASH_FUNC(0x025187C0, void, self);
+    SingletoncopyQuadAndCall02265368* singleton = gabi::call<SingletoncopyQuadAndCall02265368*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    singleton->mRegistered0x14 = 1u;
+    gabi::Local<QuadcopyQuadAndCall02265368> copy;
+    *copy.get() = *self;
+    u32 converted = gabi::call<u32>(0x0226DBCC, copy.get());
+    gabi::call<void>(0x02265368, converted);
+}
+
+VERIFY(0x025187C0, copyQuadAndCall02265368_025187C0);
