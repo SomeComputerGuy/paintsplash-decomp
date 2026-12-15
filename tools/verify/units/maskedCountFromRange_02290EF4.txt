@@ -1,0 +1,4 @@
+src cs_src/leaf/maskedCountFromRange_02290EF4.cpp
+arg! 02290EF4 r3 1073741824
+poke 02290EF4 r3+0x4 u32 4096
+poke 02290EF4 r3+0x8 u32 4104,4100,4096,4088,0
