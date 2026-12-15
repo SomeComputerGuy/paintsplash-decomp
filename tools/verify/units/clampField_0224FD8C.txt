@@ -1,0 +1,6 @@
+src cs_src/leaf/clampField_0224FD8C.cpp
+poke * r3+0x18 u32 0x100B5000
+field * r3+0x1 u8 0,1
+field * r3+0x4 f32 -0,0,1,-1
+field * 100B5028 f32 -0,0,1,-1
+field * 10029E9C f32 -0,0,1,2
