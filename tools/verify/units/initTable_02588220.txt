@@ -1,0 +1,2 @@
+src cs_src/static_init/initTable_02588220.cpp
+observearg 0258B1DC r5+0 32
