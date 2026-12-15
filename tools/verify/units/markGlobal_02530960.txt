@@ -1,0 +1,2 @@
+src cs_src/misc/markGlobal_02530960.cpp
+poke 02530960 100B5F3C u32 0x100B6100
