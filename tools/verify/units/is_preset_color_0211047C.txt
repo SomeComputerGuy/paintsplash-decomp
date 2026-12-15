@@ -1,0 +1,5 @@
+src cs_src/color/is_preset_color_0211047C.cpp
+poke 0211047C r3+0x0 f32 1,0,-1,0.5
+poke 0211047C r3+0x4 f32 0,1,-1,0.5
+poke 0211047C r3+0x8 f32 0,1,0.5,-1
+poke 0211047C r3+0xC f32 1,0,0.5,-1
