@@ -1,0 +1,4 @@
+src cs_src/misc/initializeObject0232B97C.cpp
+stackfill
+observearg 0224D840 r5+0 8
+poke 0232B97C 100B5F27 u8 0xFF
