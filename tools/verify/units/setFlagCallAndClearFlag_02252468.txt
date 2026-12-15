@@ -1,0 +1,2 @@
+src cs_src/wrap/setFlagCallAndClearFlag_02252468.cpp
+observearg 02252218 r3+0x36 4
