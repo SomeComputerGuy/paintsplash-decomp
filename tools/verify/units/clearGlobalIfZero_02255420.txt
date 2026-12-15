@@ -1,0 +1,2 @@
+src cs_src/farm3012/clearGlobalIfZero_02255420.cpp
+field 02255420 100B493C u32 0 1
