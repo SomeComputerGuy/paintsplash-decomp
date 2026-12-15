@@ -1,0 +1,4 @@
+src cs_src/farm/setfieldglobal_0212A764.cpp
+poke 0212A764 100B5F40 u32 0,0x100B5000
+poke 0212A764 100B5F44 u32 0x11000000
+retarg 02130070 r3
