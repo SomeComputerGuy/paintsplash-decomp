@@ -1,0 +1,6 @@
+src cs_src/misc/visitOffsetEntries_026A5F00.cpp
+poke 026A5F00 r3+0x24 u16 0,1,2,3
+poke 026A5F00 r3+0x2C u32 0x100
+poke 026A5F00 r3+0x150 u32 0,0x20
+poke 026A5F00 r3+0x160 u32 0
+poke 026A5F00 r3+0x170 u32 0
