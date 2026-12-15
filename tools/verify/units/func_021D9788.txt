@@ -1,0 +1,3 @@
+src cs_src/misc/func_021D9788.cpp
+field 021D9788 r4+0x417C u32 0 16
+accessbudget 1000000
