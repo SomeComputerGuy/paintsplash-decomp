@@ -1,0 +1,3 @@
+src cs_src/global/getGlobalFloat_022F87BC.cpp
+poke 022F87BC 100B5F20 u32 0x100B5000
+poke 022F87BC 100BD944 u32 0x100B6000
