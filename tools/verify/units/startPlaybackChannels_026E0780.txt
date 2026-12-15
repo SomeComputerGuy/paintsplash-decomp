@@ -1,0 +1,2 @@
+src cs_src/nw/snd/startPlaybackChannels_026E0780.cpp
+field 026E0780 r3+0x368 s32 0,1,2,3
