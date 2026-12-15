@@ -1,0 +1,9 @@
+src cs_src/misc/updateValue025196E0_025196E0.cpp
+argf64 * f1 0,1,-1,0.5,-0.5,2,-2,100,-100
+callee 0226DBCC r3=16
+real 0226DBCC
+real 0211CF98
+stackfill
+field * 0x100B5F3C u32 0x30000000,0x30001000
+field * 0x100B5F3C u32 0x30000000,0x30001000
+observearg 0226DBCC r3+0 16
