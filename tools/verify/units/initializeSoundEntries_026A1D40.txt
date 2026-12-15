@@ -1,0 +1,4 @@
+src cs_src/snd/initializeSoundEntries_026A1D40.cpp
+field 026A1D40 r3+0x40 u16 0x0000,0x0001,0x0002,0x0004
+field 026A1D40 r3+0x2C u32 0x100B6000
+field 026A1D40 r3+0x48 u32 0x100B6200
