@@ -1,0 +1,2 @@
+src cs_src/leaf/resolveAndCall_02591F88.cpp
+poke 02591F88 100B5F3C u32 0x100B6100
