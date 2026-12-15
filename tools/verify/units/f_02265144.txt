@@ -1,0 +1,4 @@
+src cs_src/fm1029/f_02265144.cpp
+callee 02286E44 r3=88
+callee 02261400 r3=12
+fret 02265134 0,0,1,-1
