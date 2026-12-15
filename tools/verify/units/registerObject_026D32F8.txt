@@ -1,0 +1,2 @@
+src cs_src/misc/registerObject_026D32F8.cpp
+observearg 026D3244 r5+0 4
