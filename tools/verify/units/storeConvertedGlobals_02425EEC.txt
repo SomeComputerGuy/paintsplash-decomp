@@ -1,0 +1,2 @@
+src cs_src/leaf/storeConvertedGlobals_02425EEC.cpp
+poke 02425EEC 100B5EDC u32 0x01020304,0xA0B0C0D0,0x00000001
