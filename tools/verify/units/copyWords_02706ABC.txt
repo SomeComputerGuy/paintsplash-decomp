@@ -1,0 +1,2 @@
+src cs_src/misc/copyWords_02706ABC.cpp
+field * r6+0x0 u32 0x47667832,0
