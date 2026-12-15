@@ -1,0 +1,2 @@
+src cs_src/leaf/waitReadyAndNotify7_025BF134.cpp
+field 025BF134 r3+0x228 u32 8,0,7
