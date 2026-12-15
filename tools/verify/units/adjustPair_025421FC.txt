@@ -1,0 +1,6 @@
+src cs_src/leaf/adjustPair_025421FC.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
+poke * 100B5EFC u32 0x11223344
+poke * 100B5F00 u32 0x55667788
+observearg 02280CB8 r4+0x0 12
