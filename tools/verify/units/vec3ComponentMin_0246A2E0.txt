@@ -1,0 +1,7 @@
+src cs_src/leaf/vec3ComponentMin_0246A2E0.cpp
+field 0246A2E0 r4+0x0 f32 0.0,-0.0,1.5
+field 0246A2E0 r5+0x0 f32 0.0,-0.0,1.5
+field 0246A2E0 r4+0x4 f32 0.0,-0.0,1.5
+field 0246A2E0 r5+0x4 f32 0.0,-0.0,1.5
+field 0246A2E0 r4+0x8 f32 0.0,-0.0,1.5
+field 0246A2E0 r5+0x8 f32 0.0,-0.0,1.5
