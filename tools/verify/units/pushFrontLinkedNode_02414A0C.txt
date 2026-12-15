@@ -1,0 +1,4 @@
+src cs_src/field/pushFrontLinkedNode_02414A0C.cpp
+arg! 02414A0C r3 0x100B5000
+arg! 02414A0C r4 0x100B6000
+field 02414A0C 100B5010 u32 0,0x100B6100
