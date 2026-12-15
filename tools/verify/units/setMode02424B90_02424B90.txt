@@ -1,0 +1,3 @@
+src cs_src/leaf/setMode02424B90_02424B90.cpp
+arg 02424B90 r4 -1,0,1
+poke * 100464D4 f32 2.5
