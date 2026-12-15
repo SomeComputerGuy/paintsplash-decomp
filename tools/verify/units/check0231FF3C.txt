@@ -1,0 +1,9 @@
+src cs_src/leaf/check0231FF3C.cpp
+field * r3+0x510 u32 18,0
+field * r3+0xC00 u32 0x40001000
+field * r3+0x97C u32 0x20,0
+fill * 40001000 0x100 0
+field * 40001000 u32 4,2,0
+ret 0231FD88 0,1
+ret 0231FF2C 0x40001000
+ret 0231FF34 0x40001000
