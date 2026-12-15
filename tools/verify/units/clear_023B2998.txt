@@ -1,0 +1,3 @@
+src cs_src/misc/clear_023B2998.cpp
+field 023B2998 r3+0x4 u32 0,0x100B5000
+field 023B2998 r3+0x8 u32 0x100B5000,0x100B5028,0x100B5050
