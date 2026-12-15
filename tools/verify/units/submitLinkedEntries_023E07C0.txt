@@ -1,0 +1,4 @@
+src cs_src/misc/submitLinkedEntries_023E07C0.cpp
+poke 023E07C0 100B59C4 u8 1
+poke 023E07C0 100B59CE u8 0,1
+poke 023E07C0 100B59CF u8 1,0
