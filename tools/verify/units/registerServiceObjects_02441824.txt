@@ -1,0 +1,4 @@
+src cs_src/misc/registerServiceObjects_02441824.cpp
+poke * 100B5F0C u32 0x11223344
+poke * 100B5F18 u32 0x55667788
+poke * 100B5EC4 u32 0x33445566
