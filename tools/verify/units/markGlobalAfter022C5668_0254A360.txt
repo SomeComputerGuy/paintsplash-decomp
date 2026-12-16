@@ -1,0 +1,6 @@
+src cs_src/leaf/markGlobalAfter022C5668_0254A360.cpp
+real 0211CF98
+poke * 100B5F3C u32 0x100B6000
+poke * 100B5F40 u8 0xFF
+poke * 100B6114 u32 0x100B6200
+poke * 100B6118 u32 0x100B6200
