@@ -1,0 +1,2 @@
+src cs_src/misc/activateHandler_02512F68.cpp
+field 02512F68 0x100B5EF0 u32 0x11223344
