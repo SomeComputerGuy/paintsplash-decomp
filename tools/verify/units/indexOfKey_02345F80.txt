@@ -1,0 +1,8 @@
+src cs_src/leaf/indexOfKey_02345F80.cpp
+field * r3+0x14 u32 0,1,2,3,4,5
+poke * r3+0x4 u32 0x5D600000
+poke * 5D600004 u32 100
+poke * 5D60000C u32 200
+poke * 5D600014 u32 300
+poke * 5D60001C u32 400
+arg * r4 0,100,200,300,400,500
