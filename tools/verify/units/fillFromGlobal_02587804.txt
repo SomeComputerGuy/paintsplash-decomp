@@ -1,0 +1,5 @@
+src cs_src/misc/fillFromGlobal_02587804.cpp
+poke 02587804 100B5F7C u32 0x01020304
+poke 02587804 100B5F3C u32 0x05060708
+callee 025E5A9C r3=0 r4=16
+stackfill periodic
