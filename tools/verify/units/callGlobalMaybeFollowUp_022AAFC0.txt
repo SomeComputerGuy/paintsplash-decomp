@@ -1,0 +1,2 @@
+src cs_src/misc/callGlobalMaybeFollowUp_022AAFC0.cpp
+poke 022AAFC0 100B5F24 u32 0x100B6100
