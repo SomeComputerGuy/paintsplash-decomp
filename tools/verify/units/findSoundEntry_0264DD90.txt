@@ -1,0 +1,2 @@
+src cs_src/snd/findSoundEntry_0264DD90.cpp
+real 0264DD78
