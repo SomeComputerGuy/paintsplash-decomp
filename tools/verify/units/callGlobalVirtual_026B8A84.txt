@@ -1,0 +1,5 @@
+src cs_src/farm/callGlobalVirtual_026B8A84.cpp
+field * 0x100B648C u32 0x40001000
+field * 0x40001000 u32 0x40002000
+field * 0x40002014 u32 0x40003000
+field * 0x100B6488 u32 0x11111111,0x22222222
