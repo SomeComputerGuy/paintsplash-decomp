@@ -1,0 +1,3 @@
+src cs_src/leaf/markAndGetGlobal100B34A0_0249BC08.cpp
+poke 0249BC08 100B5F3C u32 0x100B5000
+callee 0211CF98 r3=0
