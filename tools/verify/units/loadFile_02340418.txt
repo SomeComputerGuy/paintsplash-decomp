@@ -1,0 +1,3 @@
+src cs_src/fm167c/loadFile_02340418.cpp
+ret! C0004470 0,-1
+ret! C0004440 0,-1
