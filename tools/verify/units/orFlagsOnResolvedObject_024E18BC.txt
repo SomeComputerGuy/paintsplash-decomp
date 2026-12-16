@@ -1,0 +1,4 @@
+src cs_src/misc/orFlagsOnResolvedObject_024E18BC.cpp
+callee 021AE9C0 r4=inout16
+field 024E18BC 0x100B5F3C u32 0x100B5000
+callee 0211CF98 r3=0
