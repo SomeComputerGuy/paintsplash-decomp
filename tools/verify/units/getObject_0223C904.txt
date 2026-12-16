@@ -1,0 +1,2 @@
+src cs_src/leaf/getObject_0223C904.cpp
+ret 02414A40 0,0x40001000
