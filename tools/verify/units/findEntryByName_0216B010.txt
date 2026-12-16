@@ -1,0 +1,10 @@
+src cs_src/core/findEntryByName_0216B010.cpp
+arg! * r3 0x100B5000
+arg! * r4 0x100B7000
+field * r3+0x468 s32 0,1,2,3
+poke 0216B010 100B5018 u32 0x100B6000
+poke 0216B010 100B501C u32 0
+poke 0216B010 100B5020 u32 0x100B6100
+fieldstr 0216B010 100B6044 "alpha","beta"
+fieldstr 0216B010 100B6144 "beta","alpha"
+fieldstr 0216B010 100B7000 "alpha","beta","zzz",""
