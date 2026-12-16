@@ -1,0 +1,2 @@
+src cs_src/thunk/registerLookupWithHandler_024CB8D4.cpp
+poke * 100B5F3C u32 0x11223344
