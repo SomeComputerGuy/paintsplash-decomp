@@ -1,0 +1,8 @@
+src cs_src/misc/callWithResultOfGlobal_0218ABA0.cpp
+observearg 023855E0 r3+0 4
+observearg 023855E0 r4+0 4
+observearg 026350EC r3+0 4
+observearg 026350EC r4+0 4
+observearg 026350EC r5+0 4
+poke * 100B5EC8 u32 0x100B7000
+poke * 100B7000 u32 0xA5C33C5A
