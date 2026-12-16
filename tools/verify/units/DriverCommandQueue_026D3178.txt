@@ -1,0 +1,3 @@
+src cs_src/nw/snd/DriverCommandQueue_026D3178.cpp
+field 026D3178 r3+0x494 u32 0,0x10000000
+field 026D3178 r3+0x8 u32 0,0x10000004
