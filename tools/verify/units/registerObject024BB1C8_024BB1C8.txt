@@ -1,0 +1,2 @@
+src cs_src/misc/registerObject024BB1C8_024BB1C8.cpp
+poke * 100B5F3C u32 0x100B5100
