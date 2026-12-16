@@ -1,0 +1,2 @@
+src cs_src/fm367a/resolveDispatch024ECAE8_024ECAE8.cpp
+poke 024ECAE8 100B5F3C u32 0x40002000
