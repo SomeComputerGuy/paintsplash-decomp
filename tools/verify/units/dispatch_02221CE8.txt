@@ -1,0 +1,4 @@
+src cs_src/misc/dispatch_02221CE8.cpp
+poke * 100B4734 u32 0x40001000
+fill * 40001000 0x100 0x5A
+observearg 02220ED8 r3+0 4
