@@ -1,0 +1,4 @@
+src cs_src/leaf/prepareStackObject_020A6D84.cpp
+mockfield 020A6630 r3+0xC u32 0,1,0x0FFFFFFF,0x80000000,0xFFFFFFFF
+mockfield 020A6630 r3+0x0 u32 0x11223344
+observearg 020A6680 r4+0 16
