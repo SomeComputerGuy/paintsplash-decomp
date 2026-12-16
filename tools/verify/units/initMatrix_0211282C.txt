@@ -1,0 +1,6 @@
+src cs_src/farm/initMatrix_0211282C.cpp
+field 0211282C 1001395C f32 1.5
+field 0211282C 100154C4 f32 2.5
+field 0211282C r4+0 f32 3.5
+field 0211282C r4+0x4 f32 4.5
+field 0211282C r4+0x8 f32 5.5
