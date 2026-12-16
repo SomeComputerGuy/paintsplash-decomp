@@ -1,0 +1,2 @@
+src cs_src/misc/callLinkedMethod_025A1F18.cpp
+poke 025A1F18 1008740C u32 0x11223344
