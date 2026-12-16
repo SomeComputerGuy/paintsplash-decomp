@@ -1,0 +1,2 @@
+src cs_src/misc/allocOrInitObject_021CA1DC.cpp
+poke 021CA1DC 10021A9C u32 0x01020304,0xA0B0C0D0,0x00000001
