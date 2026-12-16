@@ -1,0 +1,8 @@
+src cs_src/flags/setByte1F43_024C3938.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
+poke * 100B5F44 u32 0x100B6000
+poke * 100B5F48 u32 0x99AABBCC
+poke * 100B7F42 u8 0xCD
+poke * 100B7F43 u8 0xAB
+poke * 100B7F44 u8 0xEF
