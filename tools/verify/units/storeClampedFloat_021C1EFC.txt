@@ -1,0 +1,4 @@
+src cs_src/leaf/storeClampedFloat_021C1EFC.cpp
+arg! 021C1EFC f1 -2.0,-1.0,0.0,1.0,2.0,3.0
+poke * 10021374 f32 -1.0,0.0
+poke * 10021370 f32 1.0,2.0,-2.0,-0.0
