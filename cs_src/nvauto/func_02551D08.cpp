@@ -1,0 +1,14 @@
+#include "paintsplash.h"
+
+static void func_02551D08(f32 farg0)
+{
+    PAINTSPLASH_FUNC(0x02551D08, void, farg0);
+    s32 temp_r3;
+
+    temp_r3 = gabi::load<s32>(gabi::load<u32>(gabi::load<u32>(gabi::load<u32>(gabi::load<u32>(0x100B5EECu) + 0x188) + 8) + 0x5C));
+    if (temp_r3 != 0) {
+        gabi::call<s32>(0x02366E28, temp_r3, farg0);
+    }
+}
+
+VERIFY(0x02551D08, func_02551D08);
