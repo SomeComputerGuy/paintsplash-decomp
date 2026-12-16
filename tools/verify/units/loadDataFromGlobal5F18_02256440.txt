@@ -1,0 +1,4 @@
+src cs_src/leaf/loadDataFromGlobal5F18_02256440.cpp
+callee 022561B8 r3=out8
+callee 02414A40 r3=24
+poke 02256440 100B5F18 u32 305419896
