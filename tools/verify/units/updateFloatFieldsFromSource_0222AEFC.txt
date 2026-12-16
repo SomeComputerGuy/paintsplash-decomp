@@ -1,0 +1,7 @@
+src cs_src/leaf/updateFloatFieldsFromSource_0222AEFC.cpp
+field 0222AEFC r3+0x18 u32 0,1,2,3
+field 0222AEFC 100B5060 u32 0x100B5100
+field 0222AEFC 100B5110 u32 0x100B5200
+ret! 0222AED8 0,0x100B5000
+stable 100B5000 0x64
+stable 100B5100 0x30
