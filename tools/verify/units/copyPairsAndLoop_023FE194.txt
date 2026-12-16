@@ -1,0 +1,7 @@
+src cs_src/farm/copyPairsAndLoop_023FE194.cpp
+stackfill
+observearg 023FDAA4 r4+0 16
+field * r3+0x41760C u32 0x11111111
+field * r3+0x417614 u32 0x22222222
+field * r3+0x417F24 u32 0x33333333
+field * r3+0x417F2C u32 0x44444444
