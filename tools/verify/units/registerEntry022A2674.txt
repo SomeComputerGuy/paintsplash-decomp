@@ -1,0 +1,4 @@
+src cs_src/misc/registerEntry022A2674.cpp
+poke 022A2674 1002BD20 f32 1.5,-2.25,3.75
+poke 022A2674 1002BD24 f32 1.5,-2.25,3.75
+poke 022A2674 1002BD30 f32 1.5,-2.25,3.75
