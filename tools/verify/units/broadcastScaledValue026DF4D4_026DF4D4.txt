@@ -1,0 +1,6 @@
+src cs_src/leaf/broadcastScaledValue026DF4D4_026DF4D4.cpp
+arg! 026DF4D4 r3 0x100B5000
+field 026DF4D4 100D2600 u32 0,1
+field 026DF4D4 100B5368 u32 0,1,2,3
+field 026DF4D4 100B5388 f32 2
+fret 026DF404 -2 2
