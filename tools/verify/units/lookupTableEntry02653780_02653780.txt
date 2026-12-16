@@ -1,0 +1,2 @@
+src cs_src/leaf/lookupTableEntry02653780_02653780.cpp
+arg 02653780 r4 0xFFFFFFFF,0,5,0x1F,0x20,0x21,0x22,0x80000000
