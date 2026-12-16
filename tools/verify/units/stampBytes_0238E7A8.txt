@@ -1,0 +1,11 @@
+src cs_src/leaf/stampBytes_0238E7A8.cpp
+field * r3+0x44 u16 0,1,2,3
+poke * r3+0x68 u32 0x5D600000
+poke * 5D600000 u32 0x5D600100
+poke * 5D600004 u32 0x5D600140
+poke * 5D600008 u32 0x5D600180
+poke * 5D60011E u8 0,127,128,255
+poke * 5D60015E u8 0,127,128,255
+poke * 5D60019E u8 0,127,128,255
+arg * r4 0,1,171
+arg * r5 0,1,2,3,0xFFFFFFFF,0x80000000
