@@ -1,0 +1,6 @@
+src cs_src/leaf/storeClampedField_02400C2C.cpp
+arg! 02400C2C r3 0x20000000
+fill 02400C2C 20000000 16 0xAB
+arg! 02400C2C f1 1.5,-3
+arg! 02400C2C f2 0,-0,1,-1,2,0.5
+field 02400C2C 10043618 f32 0,-0,1,-1
