@@ -1,0 +1,2 @@
+src cs_src/nw/snd/StorePairByMode_02719A6C.cpp
+arg! 02719A6C r7 0,1,2,3,4,0xFFFFFFFF
