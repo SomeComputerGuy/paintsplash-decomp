@@ -1,0 +1,6 @@
+src cs_src/misc/loadVectorFromGlobal_0228C168.cpp
+field 0228C168 0x100B5EFC u32 0x100B5200
+field 0228C168 0x100BD28C u32 0,0x11223344
+mockfield 021D7164 r5+0x0 f32 1.5
+mockfield 021D7164 r5+0x4 f32 2.5
+mockfield 021D7164 r5+0x8 f32 3.5
