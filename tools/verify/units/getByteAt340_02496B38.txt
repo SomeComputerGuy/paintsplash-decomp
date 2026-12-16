@@ -1,0 +1,3 @@
+src cs_src/leaf/getByteAt340_02496B38.cpp
+fill * 100B5F3C 4 0x5A
+fill * 100B5F40 4 0x5C
