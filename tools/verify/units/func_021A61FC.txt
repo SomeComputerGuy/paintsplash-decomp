@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_021A61FC.cpp
+field 021A61FC 100B5EC8 u32 0 0xFFFFFFFF
