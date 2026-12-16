@@ -1,0 +1,8 @@
+src cs_src/leaf/getElementField_02164964.cpp
+arg! * r3 0x40001000
+arg * r4 0,1,2,-1
+fill * 40001000 0x2000 0
+field * 400012C4 u8 7
+field * 400013F4 u8 8
+field * 40001524 u8 9
+ret 0215F71C 0,1
