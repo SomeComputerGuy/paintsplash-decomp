@@ -1,0 +1,3 @@
+src cs_src/lazy/lazySingleton_02318FA4.cpp
+field 02318FA4 100B5110 u32 0x0,0x11223344
+field 02318FA4 100B5114 u32 0xFF000000
