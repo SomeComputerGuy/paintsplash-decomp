@@ -1,0 +1,3 @@
+src cs_src/leaf/isValueDifferent02401970_02401970.cpp
+poke * 10043614 f32 1.5
+fret 024006C0 1.5 2.5
