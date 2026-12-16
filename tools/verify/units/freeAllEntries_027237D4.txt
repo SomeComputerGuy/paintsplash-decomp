@@ -1,0 +1,2 @@
+src cs_src/leaf/freeAllEntries_027237D4.cpp
+field 027237D4 r3+0x14 u32 0,1,2,3,4
