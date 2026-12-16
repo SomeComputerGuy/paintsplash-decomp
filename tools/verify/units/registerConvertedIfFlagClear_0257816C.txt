@@ -1,0 +1,2 @@
+src cs_src/misc/registerConvertedIfFlagClear_0257816C.cpp
+poke 0257816C 100B5F3C u32 0x100B6100
