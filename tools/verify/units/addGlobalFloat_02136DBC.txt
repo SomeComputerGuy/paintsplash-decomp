@@ -1,0 +1,5 @@
+src cs_src/leaf/addGlobalFloat_02136DBC.cpp
+poke * 100B5F40 u32 0x10100000
+poke * 100B5F44 u8 0x11
+poke * 10100060 f32 2.0
+poke * 10000071 f32 -3.0
