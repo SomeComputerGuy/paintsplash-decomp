@@ -1,0 +1,2 @@
+src cs_src/misc/get_inverted_byte_023F7D24.cpp
+observearg 024005AC r3+0 16
