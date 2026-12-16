@@ -1,0 +1,4 @@
+src cs_src/leaf/clearListWordField_023FF470.cpp
+fill * 40002000 0xC00 0xFF
+field 023FF470 r3+0x419934 u32 0x40002000
+field 023FF470 r3+0x419938 u32 0,1,2,3
