@@ -1,0 +1,6 @@
+src cs_src/leaf/waitForDeviceReady_0243596C.cpp
+field 0243596C r3+0x40 u8 4,5
+field 0243596C r3+0x41 u8 0,4
+ret! 024358DC 0,1
+arg! 0243596C r3 0x100B5000
+mockglobal 0274E044 100B5040 u8 4
