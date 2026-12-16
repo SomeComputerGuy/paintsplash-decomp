@@ -1,0 +1,3 @@
+src cs_src/misc/queryLinkedObject_026D2270.cpp
+ret 026D21F8 0x100B6200
+poke 026D2270 100B6204 u32 0xFFFFFFFF,0x00000000
