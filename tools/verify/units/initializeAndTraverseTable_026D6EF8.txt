@@ -1,0 +1,4 @@
+src cs_src/farm/initializeAndTraverseTable_026D6EF8.cpp
+mockfield 02696688 r3+0 u32 0
+stackfill periodic
+footprint 026D6EF8 0x40
