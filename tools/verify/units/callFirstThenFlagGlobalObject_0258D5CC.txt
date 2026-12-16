@@ -1,0 +1,2 @@
+src cs_src/wrap/callFirstThenFlagGlobalObject_0258D5CC.cpp
+poke 0258D5CC 100B5F3C u32 0x40002000
