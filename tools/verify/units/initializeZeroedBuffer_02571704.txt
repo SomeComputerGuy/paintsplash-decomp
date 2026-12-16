@@ -1,0 +1,3 @@
+src cs_src/trivial/initializeZeroedBuffer_02571704.cpp
+alloc 02413DAC r3 0x100B6000
+allocfail 02413DAC 0,1
