@@ -1,0 +1,3 @@
+src cs_src/static_init/compare_pair_02282724.cpp
+poke 02282724 1002AD18 u32 0x00000000
+fretf64! 02265134 0,1
