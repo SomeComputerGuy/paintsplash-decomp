@@ -1,0 +1,5 @@
+src cs_src/range/checkRange_027343F4.cpp
+field 027343F4 r5+0x8 s32 0 1
+field 027343F4 r5+0xC u32 0 1
+field 027343F4 r5+0x18 s32 0 1
+field 027343F4 r5+0x1C u32 0 1
