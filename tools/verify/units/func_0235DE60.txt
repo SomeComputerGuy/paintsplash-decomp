@@ -1,0 +1,6 @@
+src cs_src/misc/func_0235DE60.cpp
+accessbudget 1000000
+arg! 0235DE60 r3 0,0xFFFFFFAC
+ret! 02413DAC 0,0x10000000
+field 0235DE60 10039BB0 f32 1.5,2.5
+field 0235DE60 10039BB4 f32 3.5,0.5
