@@ -1,0 +1,7 @@
+src cs_src/fm2083/tryProcessEntry_0272FFB0.cpp
+ret 0270A4E4 0
+ret 0272FE14 0
+ret 0272FBC4 0,0xFFFFFFFF
+arg 0272FFB0 r4 0,1
+field 0272FFB0 r3+0x10 u8 0,1
+callee 0272FE14 r4=inout4
