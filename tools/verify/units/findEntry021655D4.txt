@@ -1,0 +1,5 @@
+src cs_src/leaf/findEntry021655D4.cpp
+fill 021655D4 r3+0x18 0x590 0xFF
+field 021655D4 r3+0x18 u32 0,1
+field 021655D4 r3+0x5A8 u32 0,1
+field 021655D4 r3+0x28 u32 0,1
