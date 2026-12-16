@@ -1,0 +1,3 @@
+src cs_src/misc/copyPairCall025A4148_024C0218.cpp
+poke 024C0218 100B5F3C u32 0x100B6100
+real 025A4148
