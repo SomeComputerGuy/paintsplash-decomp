@@ -1,0 +1,4 @@
+src cs_src/leaf/init_0216C1DC.cpp
+field * r3+0x471 u8 0,1
+field * 100B5F54 u32 0x40001000
+fill * 40001000 0x100 0
