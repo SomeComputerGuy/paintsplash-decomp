@@ -1,0 +1,2 @@
+src cs_src/misc/registerObjectAndCopy0245FE38_0245FE38.cpp
+poke 0245FE38 100B5F3C u32 34721688
