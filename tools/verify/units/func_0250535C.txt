@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_0250535C.cpp
+poke 0250535C 100B5EEC u32 0x100B6000
