@@ -1,0 +1,2 @@
+src cs_src/trivial/registerIfLinked_022C274C.cpp
+poke 022C274C 100B4EF4 u32 0x12345678
