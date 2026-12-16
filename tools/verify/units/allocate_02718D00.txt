@@ -1,0 +1,6 @@
+src cs_src/unknown/allocate_02718D00.cpp
+field 02718D00 r3+0x8 u32 0,1,13,14,15,16,1037,1038,1039,1040,1041,1042
+field 02718D00 r3+0x10 u8 0,1
+ret 0272CD80 0,1
+ret 02718B44 0,1
+ret 02718A34 0,1
