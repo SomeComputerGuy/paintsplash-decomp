@@ -1,0 +1,2 @@
+src cs_src/nw/writeSoundChannelValues_027152FC.cpp
+field 027152FC r3+0x180 u32 0x74783367,0x11111111
