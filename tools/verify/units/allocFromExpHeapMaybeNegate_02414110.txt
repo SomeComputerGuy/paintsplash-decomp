@@ -1,0 +1,4 @@
+src cs_src/leaf/allocFromExpHeapMaybeNegate_02414110.cpp
+arg! 02414110 r3 0x1000,0x2000,0x100B5000
+arg 02414110 r4 -100,-1,0,1,100
+field 02414110 10130B50 u32 0x12345678
