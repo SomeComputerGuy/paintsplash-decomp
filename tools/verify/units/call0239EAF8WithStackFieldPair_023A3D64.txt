@@ -1,0 +1,5 @@
+src cs_src/thunk/call0239EAF8WithStackFieldPair_023A3D64.cpp
+callee 0239EAF8 r5=8
+pointee 023A3D64 r3=0x19C
+field 023A3D64 r3+0x190 u32 0x11111111,0x22222222
+field 023A3D64 r3+0x198 u32 0x33333333,0x44444444
