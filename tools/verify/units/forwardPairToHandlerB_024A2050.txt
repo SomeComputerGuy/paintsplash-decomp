@@ -1,0 +1,5 @@
+src cs_src/leaf/forwardPairToHandlerB_024A2050.cpp
+poke 024A2050 100B5F3C u32 0x100B6100
+observearg 02414A40 r3+0 16
+stackfill periodic
+footprint 024A2050 0x28
