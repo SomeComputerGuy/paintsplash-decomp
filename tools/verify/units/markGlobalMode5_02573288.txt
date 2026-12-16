@@ -1,0 +1,3 @@
+src cs_src/leaf/markGlobalMode5_02573288.cpp
+poke 02573288 100B5F20 u32 0x100B5100
+poke 02573288 100B5F3C u32 0x100B5200
