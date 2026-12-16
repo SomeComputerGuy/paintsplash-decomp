@@ -1,0 +1,3 @@
+src cs_src/misc/checkLocalValueAndMaybeCall_0230CB8C.cpp
+callee 022DEE38 r3=inout16 r4=0
+field 0230CB8C 0x100B5F04 u32 0x100B5200
