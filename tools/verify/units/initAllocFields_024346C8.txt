@@ -1,0 +1,18 @@
+src cs_src/farm/initAllocFields_024346C8.cpp
+stackfill
+arg * r3 0x60006000
+observearg 0267D640 r3+0 4
+observearg 0267D640 r4+0 24
+observearg 0267CD7C r5+0 8
+ret 0267D640 0,1
+ret 0267CD7C 0,1
+ret 02433654 0x12121212,0x34343434
+field * 0x60006B5C u32 0xFFFFFFFF,0
+field * 0x60006B60 u16 0x1111
+field * 0x60006B62 u16 0x2222
+field * 0x600060AC u32 0x60007178
+field * 0x600060B0 u32 0x33333333
+field * 0x600060BC u32 0x44444444
+field * 0x600060C0 u32 0x55555555
+field * 0x600060C4 u32 0x66666666
+poke * 600071A8 u32 0x12345678
