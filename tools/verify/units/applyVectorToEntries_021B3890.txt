@@ -1,0 +1,5 @@
+src cs_src/leaf/applyVectorToEntries_021B3890.cpp
+field 021B3890 r3+0x3414 u32 0x0,0x1,0x2,0x3
+arg 021B3890 r4 0x100B5000
+poke 021B3890 100B5000 u32 0,1
+poke 021B3890 100B5004 u32 0,1
