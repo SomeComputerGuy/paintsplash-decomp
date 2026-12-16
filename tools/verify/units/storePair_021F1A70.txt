@@ -1,0 +1,5 @@
+src cs_src/core/storePair_021F1A70.cpp
+arg! * r3 0x100B5000
+arg! * r4 -1,0,1,65535,65536
+arg! * r5 -1,0,1,65535,65536
+arg! * r6 0,1,2,3,4
