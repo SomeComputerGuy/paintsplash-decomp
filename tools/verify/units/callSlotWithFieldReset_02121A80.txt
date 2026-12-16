@@ -1,0 +1,6 @@
+src cs_src/core/callSlotWithFieldReset_02121A80.cpp
+arg! * r3 0x100B5000
+arg! * r4 0,1,2,3
+poke 02121A80 100B5004 u32 0x100B6000
+poke 02121A80 100B601C u32 0x100B7000
+observearg 100B7000 r3+0x40 4
