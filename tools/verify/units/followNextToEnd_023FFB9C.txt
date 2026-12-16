@@ -1,0 +1,4 @@
+src cs_src/list/followNextToEnd_023FFB9C.cpp
+arg! 023FFB9C r3 1073741824
+poke 023FFB9C 40000008 u32 0,0x40001000
+poke 023FFB9C 40001008 u32 0
