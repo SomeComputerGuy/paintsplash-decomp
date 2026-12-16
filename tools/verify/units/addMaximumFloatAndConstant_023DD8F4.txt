@@ -1,0 +1,4 @@
+src cs_src/leaf/addMaximumFloatAndConstant_023DD8F4.cpp
+field 023DD8F4 100412E0 f32 -0.0,1.0
+field 023DD8F4 r3+0x8 f32 -0.0,1.0
+field 023DD8F4 r3+0x10 f32 -1.0,0.0,2.0
