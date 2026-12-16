@@ -1,0 +1,3 @@
+src cs_src/leaf/storeResultToStackAndCall_02566BD4.cpp
+callee 022EF824 r3=4
+fill * 100B5F3C 4 0x5A
