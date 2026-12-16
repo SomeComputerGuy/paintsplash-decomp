@@ -1,0 +1,4 @@
+src cs_src/misc/checkIndexedEntry_0219A418.cpp
+observearg 02181898 r3+0 4
+field 0219A418 0x100B5F44 u32 0x100B5000
+field 0219A418 0x100B5024 u32 0x100B5100
