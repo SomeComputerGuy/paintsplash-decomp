@@ -1,0 +1,3 @@
+src cs_src/misc/formatWithGlobals_025E1A9C.cpp
+poke * 10166580 u32 0x11223344,0x55667788
+poke * 10166584 u32 0x99AABBCC,0xDDEEFF00
