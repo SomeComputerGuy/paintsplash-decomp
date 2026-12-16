@@ -1,0 +1,3 @@
+src cs_src/leaf/updateObjectWithScaledVectors_022ADA68.cpp
+field 022ADA68 r3+0xD u8 0,1
+field 022ADA68 r4+0x520 u32 0x40000,0x1,0x0
