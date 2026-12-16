@@ -1,0 +1,5 @@
+src cs_src/misc/findOrCreateByName_022E18A4.cpp
+poke * 100B5F04 u32 0x11223344
+poke * 100B5F08 u32 0x55667788
+callee 022DEE38 r3=8
+callee 0226DBCC r3=8
