@@ -1,0 +1,4 @@
+src cs_src/agl/min_of_three_02468B58.cpp
+arg! 02468B58 f1 -0,0,-1,2
+arg! 02468B58 f2 0,-0,1,-2
+arg! 02468B58 f3 1,-0,0,-1
