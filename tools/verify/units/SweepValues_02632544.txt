@@ -1,0 +1,5 @@
+src cs_src/misc/SweepValues_02632544.cpp
+field 02632544 r4+0x4 u32 0,1,2,0xFFFFFFFF
+field 02632544 r4+0x24 u32 0,1,0xFFFFFFFF
+field 02632544 r4+0x44 u32 0,1
+field 02632544 r4+0x64 u32 0,1
