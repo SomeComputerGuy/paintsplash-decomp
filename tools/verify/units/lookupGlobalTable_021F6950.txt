@@ -1,0 +1,2 @@
+src cs_src/farm/lookupGlobalTable_021F6950.cpp
+field 021F6950 100B40F8 u32 0x40000000,0x41000000
