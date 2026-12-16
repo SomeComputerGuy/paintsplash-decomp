@@ -1,0 +1,5 @@
+src cs_src/misc/submitThreeWords_02563568.cpp
+callee 022DFA28 r3=12
+poke 02563568 100B5F3C u32 0x100B6200
+retarg 0211CF98 r3
+observearg 022DFA28 r3+0 12
