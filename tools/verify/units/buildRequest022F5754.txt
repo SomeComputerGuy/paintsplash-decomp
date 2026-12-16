@@ -1,0 +1,6 @@
+src cs_src/misc/buildRequest022F5754.cpp
+observearg 02363824 r5+0x0 4
+observearg 02363824 r5+0x4 4
+observearg 02363824 r5+0x8 4
+observearg 02363824 r5+0xC 4
+observearg 02363824 r5+0x20 4
