@@ -1,0 +1,2 @@
+src cs_src/nw/snd/adpcmDecode_026E9E84.cpp
+arg 026E9E84 r4 0,1,2,3,4
