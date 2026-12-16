@@ -1,0 +1,9 @@
+src cs_src/leaf/clampAndInterpolateRange_02400C64.cpp
+arg 02400C64 r3 0x100B5000
+stable 100B5000 0x10
+field 02400C64 10043618 f32 100,-100,1,-1,0.5,-0.5,0,-0,2,3,-0,-0
+field 02400C64 100B5004 f32 0,-0,1,2
+field 02400C64 100B5008 f32 0,-0,1,2
+field 02400C64 100B500C f32 1,2,inf,inf
+arg! 02400C64 f1 0,-0
+arg! 02400C64 f2 1,-1
