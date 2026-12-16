@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_0210E220.cpp
+field 0210E220 100D22AC u32 0 0xFFFFFFFF
