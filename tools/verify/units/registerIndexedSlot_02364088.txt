@@ -1,0 +1,4 @@
+src cs_src/leaf/registerIndexedSlot_02364088.cpp
+arg! 02364088 r3 0,0x40001000,0xFFFFFFFC
+ret 02413DAC 0,0x40002000
+ret 02413FA0 0,1
