@@ -1,0 +1,3 @@
+src cs_src/misc/checkKeyField_02353D90.cpp
+poke 02353D90 r3+0xE8 u32 0,0x70000800
+poke 02353D90 70000810 u32 0x0269914C,0x12345678
