@@ -1,0 +1,2 @@
+src cs_src/misc/insertEntry02008DA0.cpp
+observearg 02006A58 r3+0 4
