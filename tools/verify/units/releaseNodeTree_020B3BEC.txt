@@ -1,0 +1,6 @@
+src cs_src/tree/releaseNodeTree_020B3BEC.cpp
+arg * r4 0,0x40001000
+fill * 40001000 0x100 0
+field * r4+0x24 u32 0x40001030,0
+field * 100B3338 u32 0x020FBA7C,0x0241406C
+field * 100B333C u32 0xDEADBEEF
