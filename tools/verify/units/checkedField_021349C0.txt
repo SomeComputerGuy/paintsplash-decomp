@@ -1,0 +1,8 @@
+src cs_src/leaf/checkedField_021349C0.cpp
+field 021349C0 r3+0x0 u32 0,1
+poke * 100B5F3C u32 0x10101000
+poke * 100B5F40 u8 0x34
+poke * 10101114 u32 0
+poke * 10101118 u32 0
+poke * 10100148 u32 0x22222222
+poke * 1010014C u32 0x33333333
