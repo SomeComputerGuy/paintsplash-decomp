@@ -1,0 +1,17 @@
+#include "paintsplash.h"
+
+struct Stack8_02568B60 {
+    u8 mBytes[0x8];
+};
+
+static void func_02568B60(s32 arg0)
+{
+    PAINTSPLASH_FUNC(0x02568B60, void, arg0);
+    gabi::Local<Stack8_02568B60> sp8;
+
+    gabi::store<s32>(gabi::ea(sp8.get()), gabi::call<s32>(0x0226DBCC, arg0));
+    gabi::call<s32>(0x022EE5D8, (s32)gabi::ea(sp8.get()));
+    gabi::store<s32>(gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu)) + 0x14, 1);
+}
+
+VERIFY(0x02568B60, func_02568B60);
