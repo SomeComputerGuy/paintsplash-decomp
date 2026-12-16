@@ -1,0 +1,8 @@
+src cs_src/leaf/findFreeSlot0220D648_0220D648.cpp
+arg! 0220D648 r3 0x40002000
+fill * 40002000 0xC8 1
+field * 40002000 u16 0,1
+field * 40002002 u16 0,1
+ret! 022035BC 0x40001000
+fill * 40001000 0x100 0
+field * 40001054 u32 0x80,0
