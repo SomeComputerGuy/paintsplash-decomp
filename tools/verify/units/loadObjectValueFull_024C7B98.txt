@@ -1,0 +1,3 @@
+src cs_src/leaf/loadObjectValueFull_024C7B98.cpp
+retarg 0211CF98 r3
+field 024C7B98 0x100B5F3C u32 0x100B6100
