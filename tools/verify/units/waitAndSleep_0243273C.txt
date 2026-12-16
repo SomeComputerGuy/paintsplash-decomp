@@ -1,0 +1,8 @@
+src cs_src/misc/waitAndSleep_0243273C.cpp
+arg! 0243273C r3 0x10000000
+field 0243273C r3+0xB3C u8 0,1
+field 0243273C r3+0xB3D u8 5
+field 0243273C r3+0xB3E u8 0,1
+mockglobal 0274E044 10000B3C u8 0,1
+observe 0274E044 10000B3D 1
+osmem sysinfo
