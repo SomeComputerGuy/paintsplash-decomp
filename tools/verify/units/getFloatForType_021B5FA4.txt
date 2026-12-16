@@ -1,0 +1,5 @@
+src cs_src/misc/getFloatForType_021B5FA4.cpp
+poke * 00000004 u32 2
+poke * 10020C04 f32 1.5
+poke * 10020C00 u32 0x40200000
+poke * 10020C08 u32 0x40400000
