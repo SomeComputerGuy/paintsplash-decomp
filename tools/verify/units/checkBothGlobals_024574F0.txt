@@ -1,0 +1,3 @@
+src cs_src/misc/checkBothGlobals_024574F0.cpp
+poke * 100B5EEC u32 0x11223344
+poke * 100B5EF0 u32 0x55667788
