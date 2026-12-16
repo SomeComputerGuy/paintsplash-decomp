@@ -1,0 +1,7 @@
+src cs_src/leaf/dispatchDerivedAndMarkGlobal_025452A4.cpp
+poke * 100B5F3C u32 0x100B6200
+poke * 100B6200 u32 0x11223344
+observearg 0211CF98 r3+0 4
+poke * 100B5EE8 u32 0x100B6400
+poke * 100B6400 u32 0x55667788
+observearg 023E0F2C r3+0 4
