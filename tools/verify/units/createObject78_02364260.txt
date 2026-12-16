@@ -1,0 +1,4 @@
+src cs_src/leaf/createObject78_02364260.cpp
+arg * r3 0,0xFFFFFFD0,0xFFFFFFAC,0x40001000
+alloc 02413DAC r3 0x40002000
+allocfail 02413DAC 0,1,2,3,4,5,6,7,8
