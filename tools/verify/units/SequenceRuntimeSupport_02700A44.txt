@@ -1,0 +1,5 @@
+src cs_src/nw/snd/SequenceRuntimeSupport_02700A44.cpp
+poke * 100ABBA4 u32 0x11111111
+poke * 100ABBA9 u32 0x33333333
+poke * 100ABBA8 u32 0x22222222
+poke * 100ABBAC u32 0x44444444
