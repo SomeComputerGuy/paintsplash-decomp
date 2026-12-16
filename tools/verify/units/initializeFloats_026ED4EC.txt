@@ -1,0 +1,3 @@
+src cs_src/misc/initializeFloats_026ED4EC.cpp
+field 026ED4EC 0x100AB888 f32 0,1
+field 026ED4EC 0x100AB88C f32 0,1
