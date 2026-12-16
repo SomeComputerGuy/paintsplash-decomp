@@ -1,0 +1,8 @@
+src cs_src/sound/mixRemoteChannels_026E68C4.cpp
+field 026E68C4 r4+0x18 u16 0,1,2,3,4,5
+field 026E68C4 r4+0x1A u16 0,1,2,3,4,5
+ret 0274F694 0,1
+mockfield 0274F694 [r4+0]+4 u32 0,1,2,3,4
+mockfield 0274F694 [r4+0]+0 u32 0,1024,2048,4096,8192,15360
+alloc 02413DAC r3 41000000
+allocfail 02413DAC 0,1,2
