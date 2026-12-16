@@ -1,0 +1,2 @@
+src cs_src/trivial/clearFlagsIfObject_02594390.cpp
+poke * 100B5F3C u32 0x99AABBCC,0xDDEEFF00
