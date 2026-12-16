@@ -1,0 +1,3 @@
+src cs_src/misc/copyGlobalsTo1016668C_025E3DC0.cpp
+field 025E3DC0 1008A104 f32 1.5
+field 025E3DC0 1008A108 f32 9.5
