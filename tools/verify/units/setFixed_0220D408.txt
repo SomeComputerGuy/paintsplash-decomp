@@ -1,0 +1,2 @@
+src cs_src/misc/setFixed_0220D408.cpp
+poke * 10023EF4 u32 0x40000000
