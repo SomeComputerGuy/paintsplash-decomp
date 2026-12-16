@@ -1,0 +1,7 @@
+src cs_src/text/matchesSharedStringA_0243EDF4.cpp
+fill * 40003200 0x100 0
+field 0243EDF4 0x100B5ED0 u32 0x40003000
+field 0243EDF4 40003048 u32 0x40003100
+field 0243EDF4 40003100 u32 0x40003200
+fieldstr 0243EDF4 40003200 "a","ab","ax","xyz",""
+poke * 10047CC4 u16 0x6100
