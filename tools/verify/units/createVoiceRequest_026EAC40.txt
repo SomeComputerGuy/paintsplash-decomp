@@ -1,0 +1,2 @@
+src cs_src/nw/createVoiceRequest_026EAC40.cpp
+ret 02413DAC 0,0x40001000
