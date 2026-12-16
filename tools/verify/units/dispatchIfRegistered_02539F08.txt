@@ -1,0 +1,3 @@
+src cs_src/trivial/dispatchIfRegistered_02539F08.cpp
+poke 02539F08 100B5F3C u32 0x12345678
+poke 02539F08 100B5F24 u32 0x23456789
