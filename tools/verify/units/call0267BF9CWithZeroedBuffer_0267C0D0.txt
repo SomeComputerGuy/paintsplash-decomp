@@ -1,0 +1,3 @@
+src cs_src/misc/call0267BF9CWithZeroedBuffer_0267C0D0.cpp
+stackfill
+callee 0267BF9C r3=72
