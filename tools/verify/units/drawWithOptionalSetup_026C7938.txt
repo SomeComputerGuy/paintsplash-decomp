@@ -1,0 +1,2 @@
+src cs_src/gx2/drawWithOptionalSetup_026C7938.cpp
+arg 026C7938 r9 0
