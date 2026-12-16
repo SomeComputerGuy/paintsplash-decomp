@@ -1,0 +1,3 @@
+src cs_src/misc/nameEquals_0233B078.cpp
+fieldstr * r3+8 64 "abc","abd","*abc","ax","abx","zz"
+fieldstr * r4 64 "abc","abd","*abc","ax","abx","zz"
