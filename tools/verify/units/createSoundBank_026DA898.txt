@@ -1,0 +1,2 @@
+src cs_src/snd/createSoundBank_026DA898.cpp
+poke 026DA898 100AA5D0 f32 1.5
