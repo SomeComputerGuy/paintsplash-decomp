@@ -1,0 +1,7 @@
+src cs_src/leaf/tickClock_025377A0.cpp
+poke * 10154428 u32 0x11111111
+poke * 1015442C u32 0x22222222
+poke * 1007348C f32 7.5
+fret 0274D90C -1000.0 1000.0
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
