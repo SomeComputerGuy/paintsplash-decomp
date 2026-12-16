@@ -1,0 +1,5 @@
+src cs_src/trivial/resetFieldsIfMode_025F0260.cpp
+poke * 1008BB68 u32 0x3F800000,0x40000000
+poke * 1008BB64 u32 0x11223344,0x55667788
+poke * 1008BFC8 u32 0x99AABBCC,0xDDEEFF00
+poke * r3+0x3C u32 3,4,0,5
