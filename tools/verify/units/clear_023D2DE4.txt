@@ -1,0 +1,3 @@
+src cs_src/misc/clear_023D2DE4.cpp
+field 023D2DE4 r3+0x4 u32 0,0x100B5000
+field 023D2DE4 r3+0x8 u32 0x100B5000,0x100B5018,0x100B5030
