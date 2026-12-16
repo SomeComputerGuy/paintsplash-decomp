@@ -1,0 +1,6 @@
+src cs_src/misc/createRecord_0230CD28.cpp
+arg * r3 0xFFFFFFDC,0xFFFFFFEC,0x40001000
+fill * 40001000 0x100 0
+fill * FFFFFFDC 0x24 0
+fill * FFFFFFEC 0x14 0
+ret 02413DAC 0,0x30001000
