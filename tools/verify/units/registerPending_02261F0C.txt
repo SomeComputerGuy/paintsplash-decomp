@@ -1,0 +1,2 @@
+src cs_src/misc/registerPending_02261F0C.cpp
+callee 02261E74 r4=8
