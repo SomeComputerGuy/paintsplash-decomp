@@ -1,0 +1,3 @@
+src cs_src/trivial/invokeWithStackObject02539510.cpp
+poke 02539510 100B5F3C u32 0x100B6100
+poke 02539510 100B5F40 u32 0x11223344
