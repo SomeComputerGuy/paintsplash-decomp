@@ -1,0 +1,4 @@
+src cs_src/global/isGlobalEnabled_023DCFFC.cpp
+poke 023DCFFC 100B5ECC u32 0x40001000
+poke 023DCFFC 40001000 u8 0,1,0x80
+poke 023DCFFC 100B59B6 u8 0,1,0x80
