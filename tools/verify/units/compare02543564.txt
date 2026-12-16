@@ -1,0 +1,6 @@
+src cs_src/misc/compare02543564.cpp
+observearg 0228C2E8 r3+0 12
+observearg 0228C2E8 r4+0 12
+observearg 0228C2E8 r5+0 12
+observearg 0228C2E8 r6+0 20
+observearg 0225CD1C r4+0 12
