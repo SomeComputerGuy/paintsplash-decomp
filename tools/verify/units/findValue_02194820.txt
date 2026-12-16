@@ -1,0 +1,8 @@
+src cs_src/search/findValue_02194820.cpp
+field * r3+0x0 u32 0xF4000000
+field * r4+0x0 u32 0xF4000000,0xF4000004,0xF4000008,0xF4000010
+field * r5+0x0 u32 0 1
+poke * F4000000 u32 0
+poke * F4000004 u32 1
+poke * F4000008 u32 0
+poke * F400000C u32 1
