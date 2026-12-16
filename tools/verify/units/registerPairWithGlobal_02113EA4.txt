@@ -1,0 +1,3 @@
+src cs_src/leaf/registerPairWithGlobal_02113EA4.cpp
+observearg 0211CB34 r4+0x0 8
+poke * 100B5F3C u32 0x10010000,0x20001000,0x00000000,0xDEADBEEF
