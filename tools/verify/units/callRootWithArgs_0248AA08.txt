@@ -1,0 +1,8 @@
+src cs_src/wrap/callRootWithArgs_0248AA08.cpp
+arg! * r3 0x40002000,0,0xFFFFFFFF
+arg! * r4 0,1,0xFFFFFFFF
+field * 100B5F40 u32 0x40001000
+fill * 40001000 0x100 0
+field * 100B5F3C u32 0x40001300
+ret! 0211CF98 0x40001200
+fill * 40001200 0x40 0
