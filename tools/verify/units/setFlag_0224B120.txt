@@ -1,0 +1,5 @@
+src cs_src/leaf/setFlag_0224B120.cpp
+arg! * r4 0x40001000
+fill * 40001000 0x1000 0
+field * r4+0x118 u8 0,1
+ret 02321AB4 0,0x12345678
