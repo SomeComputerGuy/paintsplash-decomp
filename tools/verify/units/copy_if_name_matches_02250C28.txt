@@ -1,0 +1,4 @@
+src cs_src/misc/copy_if_name_matches_02250C28.cpp
+fieldstr * r5+0x0 "AAAA","AAAB","BAAA","A"
+field * 10029F4C u32 0x00000000,0x41000000,0x41414141,0x41414142,0x42414141
+field * 10029F50 u32 0x00000000,0x41414141
