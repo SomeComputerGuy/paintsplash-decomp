@@ -1,0 +1,2 @@
+src cs_src/thunk/callLinkedObjectFunc0x34_022BADFC.cpp
+field 022BADFC r3+0x7848 u8 0,1
