@@ -1,0 +1,6 @@
+src cs_src/misc/resolve0270B41C.cpp
+mockfield 02719568 r4+0 u8 0,1
+mockfield 02719568 r5+0 u8 0,1
+mockfield 02719568 r6+0 u8 0,1
+arg 0270B41C r5 0,0xFFFFD3B0
+arg 0270B41C r7 0,1
