@@ -1,0 +1,2 @@
+src cs_src/leaf/copyQuadAndCallChain_025224A4.cpp
+observearg 0226DBCC r3+0 16
