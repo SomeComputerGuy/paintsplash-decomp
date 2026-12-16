@@ -1,0 +1,5 @@
+src cs_src/misc/call02191614WithGlobal_024C3DE0.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
+poke * 100B5F44 u32 0x99AABBCC
+poke * 100B5F48 u32 0xDDEEFF00
