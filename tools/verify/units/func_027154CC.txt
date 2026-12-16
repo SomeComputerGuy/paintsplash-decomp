@@ -1,0 +1,4 @@
+src cs_src/missingC/func_027154CC.cpp
+field 027154CC r4+0x28 u32 0x40002000
+field 027154CC 40002024 u32 0x02715124
+ret! 02715124 0,-129,-128,-1,7
