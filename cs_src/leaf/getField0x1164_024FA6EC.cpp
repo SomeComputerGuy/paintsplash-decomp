@@ -1,0 +1,26 @@
+#include "paintsplash.h"
+
+struct Singleton024FA6EC {
+    u8 _pad0x14[0x14];
+    be<u32> mField0x14;
+};
+
+PAINTSPLASH_OFFSET(Singleton024FA6EC, mField0x14, 0x14);
+
+struct FieldObject024FA6EC {
+    u8 _pad0x1164[0x1164];
+    be<u32> mField0x1164;
+};
+
+PAINTSPLASH_OFFSET(FieldObject024FA6EC, mField0x1164, 0x1164);
+
+static u32 getField0x1164_024FA6EC(u32 self)
+{
+    PAINTSPLASH_FUNC(0x024FA6EC, u32, self);
+    u32 object = gabi::call<u32>(0x021B5718, gabi::call<u32>(0x021348B0, gabi::call<u32>(0x02414A40, self)));
+    Singleton024FA6EC* singleton = gabi::at<Singleton024FA6EC>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    singleton->mField0x14 = 1;
+    return gabi::at<FieldObject024FA6EC>(object)->mField0x1164;
+}
+
+VERIFY(0x024FA6EC, getField0x1164_024FA6EC);
