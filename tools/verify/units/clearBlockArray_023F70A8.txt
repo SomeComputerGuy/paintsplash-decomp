@@ -1,0 +1,4 @@
+src cs_src/misc/clearBlockArray_023F70A8.cpp
+arg! 023F70A8 r3 0x0FC9B8CC
+field 023F70A8 0x100B5200 u32 0x100B5000
+field 023F70A8 0x100B5204 u32 0,1,2,3
