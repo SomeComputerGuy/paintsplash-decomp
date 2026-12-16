@@ -1,0 +1,2 @@
+src cs_src/snd/forwardTempPair_025A3620.cpp
+field 025A3620 100B5F2C u32 0,0xFFFFFFFF,0x12345678
