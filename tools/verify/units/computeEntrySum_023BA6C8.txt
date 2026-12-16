@@ -1,0 +1,4 @@
+src cs_src/farm/computeEntrySum_023BA6C8.cpp
+callee 02385160 r3=0
+poke 023BA6C8 100B5EC8 u32 256
+poke 023BA6C8 100B5ECC u8 255
