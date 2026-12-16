@@ -1,0 +1,5 @@
+src cs_src/nw/lyt/create_writer_02698C08.cpp
+field * 0x1009EBC7 u8 0
+field * 0x1009EBC8 f32 2
+field * 0x1009EBCC f32 3
+field * 0x1009EBD0 u8 0
