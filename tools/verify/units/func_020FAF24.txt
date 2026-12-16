@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_020FAF24.cpp
+observearg 020A66F8 r3+0 20
+observearg 020A6BE4 r3+0 20
+observearg 020D99C0 r4+0 20
