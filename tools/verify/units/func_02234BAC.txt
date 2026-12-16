@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_02234BAC.cpp
+field 02234BAC 100B5EC4 u32 0 0xFFFFFFFF
+field 02234BAC r3+0x14 u32 0x0,0x1,0xFFFFFFFF
