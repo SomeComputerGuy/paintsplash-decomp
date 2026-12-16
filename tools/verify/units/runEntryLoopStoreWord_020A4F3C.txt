@@ -1,0 +1,5 @@
+src cs_src/fm217c/runEntryLoopStoreWord_020A4F3C.cpp
+arg! 020A4F3C r4 0 8
+ret 020A758C 0 4
+ret 020A7280 0 1
+field 020A4F3C r3+0x10 s32 4,4,0
