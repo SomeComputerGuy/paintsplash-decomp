@@ -1,0 +1,2 @@
+src cs_src/leaf/releaseHeldObjects_025BD798.cpp
+poke 025BD798 100B5BC0 u32 0x11223344,0x55667788
