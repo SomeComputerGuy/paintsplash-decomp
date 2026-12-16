@@ -1,0 +1,5 @@
+src cs_src/leaf/getField021EEC68.cpp
+observearg 022B0920 r3+0 4
+poke * 100B5EEC u32 0x70000000
+poke * 700000B8 u32 0x70001000
+poke * 70001000 u32 0x11111111
