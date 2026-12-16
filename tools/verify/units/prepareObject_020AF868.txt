@@ -1,0 +1,2 @@
+src cs_src/misc/prepareObject_020AF868.cpp
+field 020AF868 r3+0x124 u8 0 255
