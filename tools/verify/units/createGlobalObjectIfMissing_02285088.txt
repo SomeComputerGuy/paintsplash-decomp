@@ -1,0 +1,4 @@
+src cs_src/leaf/createGlobalObjectIfMissing_02285088.cpp
+poke 02285088 100B4974 u32 0,1
+ret! 02413DAC 0,0x100B5100
+ret! 02284F34 0,0x100B5200
