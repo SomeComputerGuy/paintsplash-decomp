@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_026DD628.cpp
+field 026DD628 100D2600 u32 0 0xFFFFFFFF
