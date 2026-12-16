@@ -1,0 +1,5 @@
+src cs_src/misc/replaceAndNotify_02385700.cpp
+fill * 40001000 0x100 0
+field * r4+0x30 u32 0x40001000
+field * 4000102C u32 0x40002000
+ret 40002000 0,1
