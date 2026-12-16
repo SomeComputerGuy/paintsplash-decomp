@@ -1,0 +1,5 @@
+src cs_src/leaf/copyAndInitFloatFields_024D15F4.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
+poke * 1005C45C f32 1.5
+poke * 1005C460 f32 -2.25
