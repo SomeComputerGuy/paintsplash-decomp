@@ -1,0 +1,4 @@
+src cs_src/leaf/raiseCountIfNeeded_02269E34.cpp
+field 02269E34 r3+0x4 u32 0,1,2,3
+ret 023C062C 0,0x40001100
+field * 0x40001100 u32 0,1,2,3
