@@ -1,0 +1,3 @@
+src cs_src/leaf/callGlobalThenMark_0253A3D0.cpp
+poke 0253A3D0 100B5F24 u32 0x100B5100
+poke 0253A3D0 100B5F3C u32 0x100B5000
