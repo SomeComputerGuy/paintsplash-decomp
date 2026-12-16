@@ -1,0 +1,2 @@
+src cs_src/misc/registerAndEnable_022C3B3C.cpp
+poke 022C3B3C 100B4EF4 u32 0x11223344
