@@ -1,0 +1,6 @@
+src cs_src/misc/updateValue025D9F40.cpp
+poke 025D9F40 r3+44 u32 0x100B6000
+poke 025D9F40 100B617C f32 -0,1
+poke 025D9F40 10088750 f32 -1,-0
+poke 025D9F40 100887CC f32 2
+arg 025D9F40 f1 0,1.5,-0
