@@ -1,0 +1,5 @@
+src cs_src/misc/writeOrSet_0273FDA0.cpp
+field 0273FDA0 r3+0x1C u32 0,0x10,0x11
+framexact 0273FDA0 0x0273FDB0
+framexact 0273FDA0 0x0273FE00
+real 0274E910 0274E968
