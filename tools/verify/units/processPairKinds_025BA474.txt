@@ -1,0 +1,11 @@
+src cs_src/farm/processPairKinds_025BA474.cpp
+callee 025B9C5C r4=0
+pointee 025B9C5C r4=16
+callee 025B9DE4 r4=0
+pointee 025B9DE4 r4=16
+callee 025B9F58 r4=0
+pointee 025B9F58 r4=16
+callee 025BA078 r4=0
+pointee 025BA078 r4=16
+stackfill periodic
+footprint 025BA474 0x38
