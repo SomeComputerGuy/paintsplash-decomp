@@ -1,0 +1,3 @@
+src cs_src/misc/init_global_02230610.cpp
+poke 02230610 100D25C4 u32 0,1
+poke 02230610 100D251C u32 0,1,0x1000000
