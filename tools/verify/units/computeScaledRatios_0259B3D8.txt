@@ -1,0 +1,2 @@
+src cs_src/farm/computeScaledRatios_0259B3D8.cpp
+poke 0259B3D8 1008607C f32 1.5
