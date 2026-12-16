@@ -1,0 +1,28 @@
+#include "paintsplash.h"
+
+struct Out02287C1C {
+    be<u8> mField0x0;
+    be<u8> mField0x1;
+    be<u8> mField0x2;
+    u8 _pad0x3[0x1];
+    be<f32> mField0x4;
+    be<f32> mField0x8;
+    be<f32> mField0xC;
+};
+
+PAINTSPLASH_OFFSET(Out02287C1C, mField0x4, 0x4);
+PAINTSPLASH_OFFSET(Out02287C1C, mField0x8, 0x8);
+PAINTSPLASH_OFFSET(Out02287C1C, mField0xC, 0xC);
+
+static void initOutAndCall02286E7C_02287C1C(u32 unused, u32 second, u32 third, Out02287C1C* out)
+{
+    PAINTSPLASH_FUNC(0x02287C1C, void, unused, second, third, out);
+    if (static_cast<u32>(out->mField0x2) != 0u) {
+        f32 value = gabi::load<f32>(0x1002AE38u);
+        out->mField0x4 = value, out->mField0xC = value, out->mField0x8 = value;
+    }
+    u32 result = gabi::call<u32>(0x02286E7C, second + 4u, third);
+    out->mField0x1 = static_cast<u8>(result), out->mField0x0 = 1u;
+}
+
+VERIFY(0x02287C1C, initOutAndCall02286E7C_02287C1C);
