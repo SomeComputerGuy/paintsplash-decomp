@@ -1,0 +1,3 @@
+src cs_src/leaf/constructObjectWithScaledConstants_026ECE2C.cpp
+arg! 026ECE2C r3 0,0x100B5000,0xFFFFFFFC
+ret! 02413DAC 0,0x100B5000
