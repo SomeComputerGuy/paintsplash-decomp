@@ -1,0 +1,2 @@
+src cs_src/misc/guardedDispatch_024B32F4.cpp
+poke 024B32F4 100B5F40 u32 0x11223344
