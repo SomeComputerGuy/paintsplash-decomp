@@ -1,0 +1,4 @@
+src cs_src/leaf/invokeCopiedObject_02518888.cpp
+observeptr 226DBCC r3+0 16
+field * 100B5F3C u32 0x40001300
+fill * 40001300 0x10 0
