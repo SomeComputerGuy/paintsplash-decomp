@@ -1,0 +1,5 @@
+src cs_src/farm/callSecond_020E7A2C.cpp
+arg 020E7A2C r5 0,1,2,3,0xFFFFFFFF
+ret 020E7654 0,0x60002000
+poke * 60002000 u32 0x60003000
+poke * 60003024 u32 0x02414A40
