@@ -1,0 +1,4 @@
+src cs_src/misc/createObject_023960B0.cpp
+ret 02413DAC 0,0x100B5000
+ret 02413E40 0,1
+poke 023960B0 100B5EC8 u32 0x100B5000
