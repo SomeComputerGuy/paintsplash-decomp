@@ -1,0 +1,5 @@
+src cs_src/leaf/findEntry026F9B88_026F9B88.cpp
+poke * r3+0x10 u16 0,1,2,3
+poke * r3+0x14 u16 0x4004,1,0x4004
+poke * r3+0x18 u32 0,4,16
+poke * r3+0x20 u16 0x4004,2
