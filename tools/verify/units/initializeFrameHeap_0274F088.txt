@@ -1,0 +1,2 @@
+src cs_src/nw/ut/initializeFrameHeap_0274F088.cpp
+ret 0274EFDC 0x100B5000
