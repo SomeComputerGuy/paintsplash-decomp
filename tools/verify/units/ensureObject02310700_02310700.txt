@@ -1,0 +1,3 @@
+src cs_src/misc/ensureObject02310700_02310700.cpp
+ret 02413DAC 0,0x100B5000
+arg 02310700 r3 0,0xFFFFFFE8
