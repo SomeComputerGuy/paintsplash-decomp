@@ -1,0 +1,5 @@
+src cs_src/fm217c/runEntryLoopStoreByte_020A4DF8.cpp
+arg! 020A4DF8 r4 0 8
+ret 020A758C 0 1
+ret 020A7280 0 1
+field 020A4DF8 r3+0x10 s32 4,4,0
