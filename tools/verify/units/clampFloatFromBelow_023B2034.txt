@@ -1,0 +1,4 @@
+src cs_src/leaf/clampFloatFromBelow_023B2034.cpp
+poke 023B2034 1003F1A0 f32 0.0,0.5,-1.0
+poke 023B2034 1003F1A4 f32 1.0,-0.0,0.25
+arg 023B2034 f1 0.0,0.5,-1.0,1.0,0.25,-0.0,2.0
