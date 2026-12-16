@@ -1,0 +1,8 @@
+src cs_src/nw/snd/set_filter_026E99D8.cpp
+arg 026E99D8 f1 -0,0,-2,1,1000
+arg 026E99D8 r4 0,1,2
+field 026E99D8 r3+0x382 u8 0,1,2
+field 026E99D8 r3+0x39C f32 0,1
+field 026E99D8 100AA5C4 f32 0
+field 026E99D8 100AA5D0 f32 -2
+field 026E99D8 100AA5D1 u8 0
