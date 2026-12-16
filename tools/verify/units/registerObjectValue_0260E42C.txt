@@ -1,0 +1,2 @@
+src cs_src/snd/registerObjectValue_0260E42C.cpp
+field 0260E42C 100B5EC8 u32 0,0xFFFFFFFF,0x12345678
