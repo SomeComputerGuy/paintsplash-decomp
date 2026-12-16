@@ -1,0 +1,15 @@
+src cs_src/farm/prepareQuadCall_024BBF84.cpp
+stackfill
+footprint 024BBF84 0x28
+arg * r3 0x60007000
+arg * r4 0x60007040
+observearg 0215C4B8 r4+0 20
+ret 02414A40 0,1
+field * 0x60007000 u32 0,0x11111111
+field * 0x60007004 u32 0
+field * 0x60007040 u32 0x11111111
+field * 0x60007044 u32 0x22222222
+field * 0x60007048 u32 0x55555555
+field * 0x6000704C u32 0x66666666
+field * 0x100B5F3C u32 0x60000000 0x60000000
+field * 0x100B5F40 u32 0 0
