@@ -1,0 +1,21 @@
+#include "paintsplash.h"
+
+struct GlobalMark0250DC84 {
+    u8 _pad0x14[0x14];
+    be<u32> mValue0x14;
+};
+PAINTSPLASH_OFFSET(GlobalMark0250DC84, mValue0x14, 0x14);
+
+static u32 processDerivedAndMarkGlobal_0250DC84(u32 self)
+{
+    PAINTSPLASH_FUNC(0x0250DC84, u32, self);
+    u32 check = gabi::call<u32>(0x02414A40, self);
+    if (check == 0u) return check;
+    u32 next = gabi::call<u32>(0x02244E94, self);
+    gabi::call<u32>(0x02247194, next);
+    GlobalMark0250DC84* mark = gabi::call<GlobalMark0250DC84*>(0x0211CF98, (u32)gabi::load<u32>(0x100B5F3Cu));
+    mark->mValue0x14 = 1u;
+    return gabi::ea(mark);
+}
+
+VERIFY(0x0250DC84, processDerivedAndMarkGlobal_0250DC84);
