@@ -1,0 +1,4 @@
+src cs_src/leaf/clearIndexedObjectSlots_026B4AA0.cpp
+field 026B4AA0 r3+0x384 u32 0 3
+field 026B4AA0 r3+0x388 u32 0 3
+field 026B4AA0 r3+0x38C u32 0 3
