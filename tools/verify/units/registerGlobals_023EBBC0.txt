@@ -1,0 +1,2 @@
+src cs_src/leaf/registerGlobals_023EBBC0.cpp
+fill 023EBBC0 1012E6E0 32 0xAB
