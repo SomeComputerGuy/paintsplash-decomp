@@ -1,0 +1,8 @@
+src cs_src/nw/snd/sound_event_026F62A4.cpp
+arg 026F62A4 r4 0,1
+field 026F62A4 r3+0xC u32 8
+field 026F62A4 r3+0x8 u32 0,1,2
+field 026F62A4 r3+0x14 u16 0x5900,0
+field 026F62A4 r3+0x18 u32 0,8,16
+real 026F6298
+field 026F62A4 r3+0x10 u32 0,8,16
