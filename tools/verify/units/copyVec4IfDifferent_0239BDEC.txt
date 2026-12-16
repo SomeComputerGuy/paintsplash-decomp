@@ -1,0 +1,9 @@
+src cs_src/farm/copyVec4IfDifferent_0239BDEC.cpp
+field * r3+0xC4 f32 1.5
+field * r3+0xC8 f32 2.5
+field * r3+0xCC f32 3.5
+field * r3+0xD0 f32 4.5
+field * r4+0x0 f32 1.5,9.5
+field * r4+0x4 f32 2.5,9.5
+field * r4+0x8 f32 3.5,9.5
+field * r4+0xC f32 4.5,9.5
