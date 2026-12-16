@@ -1,0 +1,2 @@
+src cs_src/nw/snd/RemoteSpeaker_026D0248.cpp
+field 026D0248 r3+0x190C u32 0,1,30,31
