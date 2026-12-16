@@ -1,0 +1,5 @@
+src cs_src/leaf/initializeModulator_026F403C.cpp
+arg! 026F403C r3 0x20000000
+fill 026F403C 20000000 32 0xAB
+field 026F403C 100ABF28 f32 1,-2.5,0,-0
+field 026F403C 100ABCEC f32 3,0.5,-7,0
