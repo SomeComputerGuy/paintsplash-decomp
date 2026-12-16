@@ -1,0 +1,3 @@
+src cs_src/leaf/registerNamedTarget_021A1C84.cpp
+poke * 100B5EC8 u32 0x40001000
+poke * 100B5EC9 u32 0x40002000
