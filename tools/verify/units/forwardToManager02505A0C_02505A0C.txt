@@ -1,0 +1,3 @@
+src cs_src/misc/forwardToManager02505A0C_02505A0C.cpp
+poke 02505A0C 100B5EEC u32 0x100B6100
+arg 02505A0C r4 0,7
