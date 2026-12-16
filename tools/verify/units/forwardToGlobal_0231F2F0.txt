@@ -1,0 +1,2 @@
+src cs_src/leaf/forwardToGlobal_0231F2F0.cpp
+poke 0231F2F0 100B5EE8 u32 0x12345678
