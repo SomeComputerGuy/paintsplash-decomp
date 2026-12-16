@@ -1,0 +1,5 @@
+src cs_src/misc/dispatchToGlobal_026B8BA4.cpp
+arg 026B8BA4 r4 0,1,0xFFFFFFFF
+poke * 100B6490 u32 0x100B5F80
+poke * 100B5F80 u32 0x100B5F90
+poke * 100B5FAC u32 0x02000000
