@@ -1,0 +1,4 @@
+src cs_src/misc/normalizeFloat_02413A18.cpp
+poke * 10043A08 f32 10.0
+poke * 10043BB8 f32 2.5
+argf64! * f1 -20,0,7.5,7.5,10,10,2.5,2.5,5,12.5,20,0x7FF8000000000000
