@@ -1,0 +1,3 @@
+src cs_src/f383/addSignedValueToPairIfLarge_0270B234.cpp
+observearg 02722BBC r6+0 4
+ret! 02722BBC 0x1E848A,0,0x1E848B,0x1E8489
