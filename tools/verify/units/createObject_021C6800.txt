@@ -1,0 +1,3 @@
+src cs_src/leaf/createObject_021C6800.cpp
+alloc 02413DAC r3 0x40005000 4
+allocfail 02413DAC 1,99999
