@@ -1,0 +1,4 @@
+src cs_src/leaf/copyGlobalFloatPair_0214CE3C.cpp
+fill 0214CE3C 100D5AB8 12 0xAB
+field 0214CE3C 1001A40C f32 1,-2.5,0,-0
+field 0214CE3C 1001A410 f32 3,0.5,-7,0
