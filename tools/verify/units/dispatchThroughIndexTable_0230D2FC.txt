@@ -1,0 +1,2 @@
+src cs_src/leaf/dispatchThroughIndexTable_0230D2FC.cpp
+field 0230D2FC r3+0xC u32 0,9,10,11,0xFFFFFFFF
