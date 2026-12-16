@@ -1,0 +1,19 @@
+src cs_src/farm/vecDispatchMode29Const_0258533C.cpp
+callee 025E4910 r3=out16 r4=0
+callee 025E5624 r3=0 r4=0
+pointee 025E5624 r4=16
+callee 025E5684 r3=0 r4=0
+pointee 025E5684 r4=16
+callee 025E56E4 r3=0 r4=0
+pointee 025E56E4 r4=16
+callee 025E5734 r3=0 r4=0
+pointee 025E5734 r4=16
+callee 025E58A4 r3=0 r4=0
+pointee 025E58A4 r4=16
+callee 025E5914 r3=0 r4=0
+pointee 025E5914 r4=16
+poke 0258533C 100B5F7C u32 16777216
+callee 0211CF98 r3=0
+poke 0258533C 100B5F3C u32 256
+stackfill periodic
+footprint 0258533C 0x90
