@@ -1,0 +1,5 @@
+src cs_src/leaf/queryGlobalFlagAndCheckIdRange_024FAE18.cpp
+arg 024FAE18 r3 0x2A 0x65
+poke * 100B5F3C u32 0x100B6200
+poke * 100B6200 u32 0x11223344
+observearg 0211CF98 r3+0 4
