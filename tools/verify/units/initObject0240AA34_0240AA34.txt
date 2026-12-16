@@ -1,0 +1,2 @@
+src cs_src/misc/initObject0240AA34_0240AA34.cpp
+arg 0240AA34 r3 0xFFFFFCF0
