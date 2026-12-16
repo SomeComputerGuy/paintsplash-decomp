@@ -1,0 +1,4 @@
+src cs_src/misc/processObject_02521A2C.cpp
+ret 022637E0 0,1
+real 0226DBCC
+poke 02521A2C 100B5F3C u32 0x100B5000
