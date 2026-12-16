@@ -1,0 +1,3 @@
+src cs_src/node/lookupEntry_02265960.cpp
+poke * 100B5EFC u32 0x11223344
+poke * 100B5EFD u32 0x99AABBCC
