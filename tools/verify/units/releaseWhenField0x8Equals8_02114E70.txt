@@ -1,0 +1,2 @@
+src cs_src/misc/releaseWhenField0x8Equals8_02114E70.cpp
+poke 02114E70 r3+8 u32 8,9
