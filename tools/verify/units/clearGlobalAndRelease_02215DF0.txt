@@ -1,0 +1,5 @@
+src cs_src/misc/clearGlobalAndRelease_02215DF0.cpp
+field * 100B4720 u32 0,0x100B5000
+field * 100B5010 u32 0x100B5200
+field * 100B520C u32 0x100B5200
+field * 100D879C u32 0x100B5300
