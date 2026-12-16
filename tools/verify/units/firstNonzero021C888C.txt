@@ -1,0 +1,6 @@
+src cs_src/leaf/firstNonzero021C888C.cpp
+field 021C888C r3+0x0 s32 0,1
+field 021C888C r3+0x4 s32 0,1
+field 021C888C r3+0x8 s32 0,1
+field 021C888C r3+0xC s32 0,1
+field 021C888C r3+0x10 s32 0,1
