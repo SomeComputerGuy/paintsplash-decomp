@@ -1,0 +1,2 @@
+src cs_src/leaf/buildVec3AndCall_0263E61C.cpp
+observearg 0263E58C r4+0x0 12
