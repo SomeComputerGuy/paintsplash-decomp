@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_02460DBC.cpp
+field 02460DBC 100B5F3C u32 0 0xFFFFFFFF
