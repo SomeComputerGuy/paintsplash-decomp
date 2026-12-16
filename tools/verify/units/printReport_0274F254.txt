@@ -1,0 +1,3 @@
+src cs_src/sead/printReport_0274F254.cpp
+cr 0274F254 6 0,1
+observearg C00047B8 r4+0 112
