@@ -1,0 +1,2 @@
+src cs_src/leaf/isFloatBelowGlobal_0266294C.cpp
+poke * 10095154 u32 0x3F800000,0xBF800000,0x00000000,0x7F7FFFFF,0x80000000
