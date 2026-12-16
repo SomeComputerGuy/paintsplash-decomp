@@ -1,0 +1,7 @@
+src cs_src/leaf/toggleAndStore_0238A324.cpp
+arg * r3 0x5D600000
+poke * r3+0x14 u8 0,1
+poke * r3+0x18 u32 0,1,2
+poke * r3+0x20 u32 0x5D600018,0x5D600014,0x5D600020
+poke * r3+0x24 u32 0x11223344,0x80000000
+poke * r3+0x28 u32 0,1
