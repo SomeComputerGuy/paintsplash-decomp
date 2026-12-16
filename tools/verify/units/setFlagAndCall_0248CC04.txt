@@ -1,0 +1,3 @@
+src cs_src/misc/setFlagAndCall_0248CC04.cpp
+poke 0248CC04 100B5F40 u32 0x100B5000
+poke 0248CC04 100B5F3C u32 0x100B6000
