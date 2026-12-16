@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_020AC72C.cpp
+field 020AC72C r3+0x40 u32 0x0,0x1,0xFFFFFFFF
