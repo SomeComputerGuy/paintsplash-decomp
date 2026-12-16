@@ -1,0 +1,4 @@
+src cs_src/leaf/assignGlobal_02216D40.cpp
+arg! 02216D40 r3 0,50000000
+ret! 02413DAC 0,50001000
+poke * 50001010 u32 0x11111111,0x22222222
