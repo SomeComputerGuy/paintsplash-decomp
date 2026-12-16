@@ -1,0 +1,3 @@
+src cs_src/leaf/lookupThenCall024114D0_023E11AC.cpp
+poke 023E11AC 100B59F8 u32 0x100B5000
+callee 023FF0DC r3=0
