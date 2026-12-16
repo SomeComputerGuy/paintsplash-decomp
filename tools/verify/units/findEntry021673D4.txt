@@ -1,0 +1,12 @@
+src cs_src/misc/findEntry021673D4.cpp
+field 021673D4 r3+24 u32 0,1
+field 021673D4 r3+28 u32 0,0
+field 021673D4 r3+32 u32 0,0
+field 021673D4 r3+36 u32 0,0
+field 021673D4 r3+40 u32 0,0
+field 021673D4 r3+44 u32 0,0
+field 021673D4 r3+48 u32 0,0
+field 021673D4 r3+52 u32 0,0
+field 021673D4 r3+56 u32 0,0
+field 021673D4 r3+60 u32 0,1
+field 021673D4 r3+64 u32 0,1
