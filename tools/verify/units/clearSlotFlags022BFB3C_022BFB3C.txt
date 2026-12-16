@@ -1,0 +1,2 @@
+src cs_src/misc/clearSlotFlags022BFB3C_022BFB3C.cpp
+field 022BFB3C 0x100B5EC8 u32 0x100B5000
