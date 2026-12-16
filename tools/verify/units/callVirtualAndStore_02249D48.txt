@@ -1,0 +1,5 @@
+src cs_src/misc/callVirtualAndStore_02249D48.cpp
+observearg 023E0DCC r3+0 4
+observearg 023E0DCC r4+0 4
+poke * 100B5EE8 u32 0x100B7000
+poke * 100B7000 u32 0xA5C33C5A
