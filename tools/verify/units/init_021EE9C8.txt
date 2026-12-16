@@ -1,0 +1,5 @@
+src cs_src/leaf/init_021EE9C8.cpp
+field * 100B5F60 u32 0x40001000
+fill * 40001000 0x100 0
+field * 40001008 u32 0x40002000
+fill * 40002000 0x100 0
