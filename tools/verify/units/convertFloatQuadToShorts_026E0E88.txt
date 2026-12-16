@@ -1,0 +1,3 @@
+src cs_src/leaf/convertFloatQuadToShorts_026E0E88.cpp
+poke 026E0E88 100D2600 u32 0,1
+poke 026E0E88 100D1D24 u32 2,3
