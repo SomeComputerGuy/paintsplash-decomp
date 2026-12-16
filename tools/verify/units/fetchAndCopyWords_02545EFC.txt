@@ -1,0 +1,5 @@
+src cs_src/misc/fetchAndCopyWords_02545EFC.cpp
+poke 02545EFC 100B5F3C u32 0x100B5300
+poke 02545EFC 100B5314 u32 0x11223344
+retarg 0211CF98 r3
+callee 023C93A8 r4=0
