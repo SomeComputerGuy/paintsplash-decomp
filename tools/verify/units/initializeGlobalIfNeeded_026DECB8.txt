@@ -1,0 +1,4 @@
+src cs_src/leaf/initializeGlobalIfNeeded_026DECB8.cpp
+observearg 0274F694 r4+0 8
+stackfill
+observearg 0274F694 r3+0 16
