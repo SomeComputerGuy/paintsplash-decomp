@@ -1,0 +1,2 @@
+src cs_src/misc/callSingletonForward_025059A4.cpp
+poke * 100B5EEC u32 0x100B5F00
