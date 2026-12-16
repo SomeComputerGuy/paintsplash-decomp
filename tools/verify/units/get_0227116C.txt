@@ -1,0 +1,5 @@
+src cs_src/leaf/get_0227116C.cpp
+fill * 40001000 0x100 0
+field * 40001004 u32 42
+ret 021C7688 0,1
+ret 02271164 0x40001000
