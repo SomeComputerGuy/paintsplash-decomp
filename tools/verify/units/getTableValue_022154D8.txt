@@ -1,0 +1,10 @@
+src cs_src/leaf/getTableValue_022154D8.cpp
+arg * r3 0,1,2
+field * 100B4718 u32 0,0x40001000
+fill * 40001000 0x100 0
+field * 40001000 u32 0x40002000
+fill * 40002000 0x100 0
+field * 40002008 u32 111
+field * 4000201C u32 222
+field * 40002030 u32 333
+mockglobal 022151F4 100B4718 u32 0x40001000
