@@ -1,0 +1,9 @@
+src cs_src/leaf/getGlobalOrCreate_0257EEFC.cpp
+field * 100B5F3C u32 0x40001300
+fill * 40001300 0x40 0
+fill * 40001200 0x40 0
+ret! 0211CF98 0x40001200
+field * 100B5EF0 u32 0x40001900
+fill * 40001900 0x40 0
+ret! 02323844 0,0x40001500
+ret! 023271F8 0x40001600
