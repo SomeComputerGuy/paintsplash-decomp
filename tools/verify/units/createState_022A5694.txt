@@ -1,0 +1,4 @@
+src cs_src/leaf/createState_022A5694.cpp
+alloc 02413DAC r3 60000000
+allocfail 02413DAC 0,1,2,3
+arg! 022A5694 r3 0,-40,-48
