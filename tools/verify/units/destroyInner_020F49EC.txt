@@ -1,0 +1,2 @@
+src cs_src/misc/destroyInner_020F49EC.cpp
+poke 020F49EC 100B3338 u32 0x100B5000
