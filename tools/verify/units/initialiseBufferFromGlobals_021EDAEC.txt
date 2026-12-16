@@ -1,0 +1,3 @@
+src cs_src/leaf/initialiseBufferFromGlobals_021EDAEC.cpp
+poke 021EDAEC 100B5F54 u32 305419896
+poke 021EDAEC 100B5F58 u32 305419896
