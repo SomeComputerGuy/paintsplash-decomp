@@ -1,0 +1,13 @@
+src cs_src/leaf/callWithSecondArgField_0256B94C.cpp
+field * 100B5F3C u32 0x40001300
+fill * 40001300 0x40 0
+fill * 40001200 0x40 0
+ret! 0211CF98 0x40001200
+arg! * r3 0x40001000
+arg! * r4 0x40001100
+fill * 40001000 0x100 0
+fill * 40001100 0x100 0
+ret! 0226DBCC 0x40001500
+fill * 40001500 0xB00 0
+field * 40001AFC u32 0x77777777
+ret! 0211E278 0x40001900
