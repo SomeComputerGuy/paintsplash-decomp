@@ -1,0 +1,3 @@
+src cs_src/misc/registerNamedObject_0205156C.cpp
+ret 02050AE8 -1,0,1
+ret 02050AE8 -1,1
