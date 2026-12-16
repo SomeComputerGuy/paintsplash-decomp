@@ -1,0 +1,3 @@
+src cs_src/misc/markLoaded_024872CC.cpp
+field 024872CC 0x100B5F3C u32 0x100B6000
+field 024872CC 0x100B6000 u32 0
