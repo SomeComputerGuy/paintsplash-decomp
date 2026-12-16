@@ -1,0 +1,4 @@
+src cs_src/farm186/checkAndUpdate02310CA8_02310CA8.cpp
+callee 022DEE38 r3=inout24
+field * 100B5EF0 u32 0x11223344,0x55667788
+field * 100B5F04 u32 0x11223344,0x55667788
