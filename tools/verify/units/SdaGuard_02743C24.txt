@@ -1,0 +1,5 @@
+src cs_src/misc/SdaGuard_02743C24.cpp
+arg! * r13 0x40008000
+fill * 40000000 0x1000 0
+field * 40000164 u32 0,1
+field * 400005D4 u32 0,1,0xFFFFFFFF
