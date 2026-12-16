@@ -1,0 +1,2 @@
+src cs_src/leaf/encodeCount_02486038.cpp
+poke * 100B5F3C u32 0x11223344
