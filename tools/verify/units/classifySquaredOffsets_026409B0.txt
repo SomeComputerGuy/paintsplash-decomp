@@ -1,0 +1,5 @@
+src cs_src/leaf/classifySquaredOffsets_026409B0.cpp
+arg! 026409B0 r3 0x100B5000
+poke 026409B0 100933F4 f32 2.0
+poke 026409B0 100B5000 f32 2.0,3.0,1.0
+poke 026409B0 100B5008 f32 1.0,2.0,3.0
