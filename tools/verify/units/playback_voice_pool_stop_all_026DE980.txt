@@ -1,0 +1,8 @@
+src cs_src/nw_snd/playback_voice_pool_stop_all_026DE980.cpp
+arg! 026DE980 r3 0x5F700000
+field 026DE980 5F700004 s32 0,1,2
+field 026DE980 5F700008 u32 0x5F700000
+field 026DE980 5F6FFEDC u32 0,0xC1006100
+field 026DE980 5F6FFEE0 u32 0,7
+mockfield 026DC39C r3+0x4D4 s32 0,1,2
+callee C1006100 fixture r3=0 r4=0 r5=0
