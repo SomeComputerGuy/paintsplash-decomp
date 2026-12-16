@@ -1,0 +1,2 @@
+src cs_src/misc/resetObject_02600608.cpp
+arg 02600608 r3 0,0x40001000
