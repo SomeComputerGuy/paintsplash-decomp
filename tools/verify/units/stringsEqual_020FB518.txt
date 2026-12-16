@@ -1,0 +1,7 @@
+src cs_src/string/stringsEqual_020FB518.cpp
+arg! 020FB518 r3 0x100B5000
+arg! 020FB518 r4 0x100B6000
+field 020FB518 100B5000 u32 0,0xB,0xC
+field 020FB518 100B5004 u32 0x100B5100
+fieldstr 020FB518 100B5100 16 "alpha"
+fieldstr 020FB518 100B6000 16 "alpha"
