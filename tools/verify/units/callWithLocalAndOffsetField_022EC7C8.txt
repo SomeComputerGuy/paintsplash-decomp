@@ -1,0 +1,2 @@
+src cs_src/wrap/callWithLocalAndOffsetField_022EC7C8.cpp
+callee 02250B0C r3=out16
