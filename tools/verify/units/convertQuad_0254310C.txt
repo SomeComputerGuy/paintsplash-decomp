@@ -1,0 +1,12 @@
+src cs_src/farm/convertQuad_0254310C.cpp
+stackfill
+arg * r3 0x60007000
+observearg 02283B80 r4+0 20
+field * 0x100D28FC u32 0,1,0xFF000000
+field * 0x100D2900 u32 0
+field * 0x60007000 u32 0x11111111
+field * 0x60007004 u32 0x22222222
+field * 0x60007008 u32 0x33333333
+field * 0x6000700C u32 0x44444444
+field * 0x100B5F3C u32 0x60000000 0x60000000
+field * 0x100B5F40 u32 0 0
