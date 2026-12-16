@@ -1,0 +1,6 @@
+src cs_src/fm217main/getOrCreateLiveObjectKind5_0216B718.cpp
+ret 0216B010 0 1
+ret 0216AFC8 0 1
+stackfill periodic
+observearg 02414A6C r3+0x0 8
+observearg 0216AFC8 r4+0x0 4
