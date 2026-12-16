@@ -1,0 +1,2 @@
+src cs_src/misc/checkFlag_0231C038.cpp
+poke 0231C038 r3+0x510 u32 10,11,0,7,255
