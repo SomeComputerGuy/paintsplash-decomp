@@ -1,0 +1,6 @@
+src cs_src/misc/formatAndRegisterWide_02246948.cpp
+observearg 02747AE0 r3+0 4
+observearg 02747AE0 r4+0 4
+observearg 02747AE0 r5+0 4
+observearg 02747AE0 r6+0 4
+observearg 0211E278 r4+0 4
