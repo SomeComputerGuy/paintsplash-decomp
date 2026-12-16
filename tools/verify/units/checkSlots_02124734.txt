@@ -1,0 +1,3 @@
+src cs_src/misc2/checkSlots_02124734.cpp
+ret 0x02133F90 0,1
+ret 0x021B5890 0,1
