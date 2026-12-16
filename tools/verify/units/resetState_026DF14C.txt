@@ -1,0 +1,4 @@
+src cs_src/unknown/resetState_026DF14C.cpp
+field 026DF14C r3+0x368 s32 0,1,2,3
+field 026DF14C r3+0x374 u8 0,1
+field 026DF14C r3+0x376 u8 0,1
