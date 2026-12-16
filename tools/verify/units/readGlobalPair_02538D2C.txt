@@ -1,0 +1,2 @@
+src cs_src/misc/readGlobalPair_02538D2C.cpp
+poke 02538D2C 100B5EF0 u32 0x11223344
