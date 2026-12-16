@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_020BC22C.cpp
+field 020BC22C r3+0x8 u32 0x0,0x1,0xFFFFFFFF
+observearg 020D55B8 r5+0 4
+observearg 020D55B8 r6+0 4
