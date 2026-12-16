@@ -1,0 +1,3 @@
+src cs_src/misc/lookup_field_0267C720.cpp
+field 0267C720 r3+0x1C u32 0xFFFFFFFF,0,1,2,0xFFFFFFFE,0x7FFFFFFF
+arg 0267C720 r4 0,1,2,3
