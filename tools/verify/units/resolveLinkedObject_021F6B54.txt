@@ -1,0 +1,2 @@
+src cs_src/farm/resolveLinkedObject_021F6B54.cpp
+field 021F6B54 r3+0x24 u32 0,15,16,17,32
