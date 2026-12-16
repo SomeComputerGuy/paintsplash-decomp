@@ -1,0 +1,5 @@
+src cs_src/misc/updateSelf0261767C.cpp
+poke 0261767C 10090438 f32 1.5
+poke 0261767C 1009043C u32 0x11223344
+real 025A1C70
+real 02617500
