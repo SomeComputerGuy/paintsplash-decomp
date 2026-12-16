@@ -1,0 +1,14 @@
+src cs_src/nw_snd/wave_sound_load_task_02700E10.cpp
+stackfill
+arg! 02700E10 r3 0x5F700000
+field * 5F700038 u32 0x5F750000
+field * 5F70003C u32 0,0x5F751000
+field * 5F700044 u32 0,1,2,0xFFFFFFFF
+field * 5F700048 u32 0,0x5F800000
+field * 5F70004C u32 0,1,2,3
+field * 5F700058 u32 0x5F730000
+ret! 026E8124 0,1
+ret! 026E8460 0,1
+ret! 026D759C 0x5F800000
+ret! 026D85BC 0,0x5F860000
+footprint 02700E10 0x278
