@@ -1,0 +1,2 @@
+src cs_src/leaf/clampScaledField_02211B64.cpp
+poke * r3+0xF8 u32 1,50,75,100,2525,2550,2575,2600
