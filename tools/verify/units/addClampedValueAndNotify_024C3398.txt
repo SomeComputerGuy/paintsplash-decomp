@@ -1,0 +1,6 @@
+src cs_src/leaf/addClampedValueAndNotify_024C3398.cpp
+poke 024C3398 100B5F44 u32 0x100B5000
+poke 024C3398 100B5F3C u32 0x100B6100
+field 024C3398 1005B930 f32 1,2,3,0.5,-1,100,-0
+arg! 024C3398 f1 0,1,2
+fretf64! 0217D054 0,1
