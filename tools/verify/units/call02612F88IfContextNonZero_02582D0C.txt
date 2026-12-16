@@ -1,0 +1,2 @@
+src cs_src/misc/call02612F88IfContextNonZero_02582D0C.cpp
+poke 02582D0C 100B5F3C u32 0x100B6100
