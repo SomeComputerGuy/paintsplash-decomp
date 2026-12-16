@@ -1,0 +1,5 @@
+src cs_src/misc/insertListNode_02472E0C.cpp
+alloc 02413DAC r3 50000000
+allocfail 02413DAC 0,1,2
+arg * r3 0xFFFFFFF8,0,0x40000000,0x100B33B8
+arg * r6 0x40000008,0x40001000
