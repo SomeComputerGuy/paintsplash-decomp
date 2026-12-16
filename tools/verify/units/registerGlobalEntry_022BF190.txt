@@ -1,0 +1,5 @@
+src cs_src/leaf/registerGlobalEntry_022BF190.cpp
+callee 02230214 r4=16
+field 022BF190 0x100B5F28 u32 0x100B5000
+field 022BF190 0x100B52EC u32 0,0x100B6000
+field 022BF190 0x100B52F0 u8 0,1
