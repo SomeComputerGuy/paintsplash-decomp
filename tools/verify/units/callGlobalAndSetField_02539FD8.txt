@@ -1,0 +1,5 @@
+src cs_src/misc/callGlobalAndSetField_02539FD8.cpp
+field * 100B5F24 u32 0,0x100B6000
+field * 100B5F3C u32 0,0x100B6100
+observeptr 022A4D44 r3+0 16
+observeptr 0211CF98 r3+0 16
