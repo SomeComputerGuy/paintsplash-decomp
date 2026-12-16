@@ -1,0 +1,5 @@
+src cs_src/object/getOrCreateObject_021520B0.cpp
+arg * r3 0,0x100B6100
+alloc 02413DAC r3 0x100B6200
+allocfail 02413DAC 0,1
+real 021453CC 02745FEC
