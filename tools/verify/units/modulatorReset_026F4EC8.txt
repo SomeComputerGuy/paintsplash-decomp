@@ -1,0 +1,5 @@
+src cs_src/leaf/modulatorReset_026F4EC8.cpp
+arg! 026F4EC8 r3 0x20000000
+fill 026F4EC8 20000000 32 0xAB
+field 026F4EC8 100ABCEC f32 1,-2.5,0,-0
+field 026F4EC8 100ABCD8 f32 3,0.5,-7,0
