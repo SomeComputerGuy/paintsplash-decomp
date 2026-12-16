@@ -1,0 +1,2 @@
+src cs_src/misc/checkSubField0x97C_022EF7C0.cpp
+poke 022EF7C0 100B5F58 u32 0x12345678
