@@ -1,0 +1,6 @@
+src cs_src/misc/copyWordsAndApply_02563640.cpp
+poke 02563640 100B5F3C u32 0x100B5300
+poke 02563640 100B5314 u32 0x11223344
+retarg 0211CF98 r3
+stackfill periodic
+observearg 022DFC18 r3+0 12
