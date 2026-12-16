@@ -1,0 +1,3 @@
+src cs_src/leaf/isField0x70Equal1_022FDFD0.cpp
+field 022FDFD0 r3+4 u32 0,0x40001000
+field 022FDFD0 40001070 u32 0,1,2,3
