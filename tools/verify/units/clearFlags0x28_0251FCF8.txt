@@ -1,0 +1,2 @@
+src cs_src/misc/clearFlags0x28_0251FCF8.cpp
+poke 0251FCF8 100B5F3C u32 0x100B6100
