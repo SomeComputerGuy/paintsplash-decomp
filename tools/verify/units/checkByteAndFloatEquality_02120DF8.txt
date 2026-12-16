@@ -1,0 +1,3 @@
+src cs_src/f383/checkByteAndFloatEquality_02120DF8.cpp
+poke 02120DF8 100165B4 f32 1.0
+poke 02120DF8 r3+0x24 f32 0.0,1.0,2.0
