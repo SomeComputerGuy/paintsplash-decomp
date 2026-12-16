@@ -1,0 +1,4 @@
+src cs_src/leaf/selectFieldOrGlobal_023EDAB0.cpp
+arg! 023EDAB0 r3 0x40001000
+poke 023EDAB0 10043320 f32 0.0,-0.0,1.0,-1.0
+poke 023EDAB0 4000101C f32 0.0,-0.0,1.0,-1.0,0.5,2.0,-2.0
