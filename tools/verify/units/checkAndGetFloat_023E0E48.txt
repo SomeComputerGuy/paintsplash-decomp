@@ -1,0 +1,2 @@
+src cs_src/misc/checkAndGetFloat_023E0E48.cpp
+poke 023E0E48 100B59F8 u32 0x11223344
