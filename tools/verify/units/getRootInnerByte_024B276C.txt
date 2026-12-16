@@ -1,0 +1,9 @@
+src cs_src/wrap/getRootInnerByte_024B276C.cpp
+field * 100B5F40 u32 0x40001000
+fill * 40001000 0x100 0
+field * 40001080 u32 0x40001100
+ret! 02159148 0x40001400
+fill * 40001400 0xC00 0
+field * 400019D4 u8 0x2A,0x7B
+field * 100B5F3C u32 0x40001300
+ret! 0211CF98 0x100B5F2C
