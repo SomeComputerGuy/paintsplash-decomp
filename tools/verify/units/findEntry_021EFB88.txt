@@ -1,0 +1,15 @@
+src cs_src/util/findEntry_021EFB88.cpp
+field 021EFB88 r3+0x14 u32 0x40001000
+fill * 40001000 0x10 0
+field 021EFB88 40001000 u32 0,0x40001100
+field 021EFB88 40001004 u32 0x40001110
+field 021EFB88 40001008 u32 0x40001120
+fill * 40001100 0x30 0
+field 021EFB88 40001100 u32 0x40001200
+field 021EFB88 40001110 u32 0x40001210
+field 021EFB88 40001120 u32 0x40001220
+fill * 40001200 0x30 0
+fieldstr 021EFB88 40001200 "a","ab","ax","xyz",""
+fieldstr 021EFB88 40001210 "a","ab","ax","xyz",""
+fieldstr 021EFB88 40001220 "a","ab","ax","xyz",""
+fieldstr 021EFB88 r4+0 "a","ab","ax","xyz",""
