@@ -1,0 +1,5 @@
+src cs_src/misc/scaleValue_02493D28.cpp
+observearg 0211CF98 r3+0 4
+observearg 02122880 r3+0 4
+field 02493D28 0x100B5F3C u32 0x100B5000
+field 02493D28 0x100B5F40 u32 0x100B5000
