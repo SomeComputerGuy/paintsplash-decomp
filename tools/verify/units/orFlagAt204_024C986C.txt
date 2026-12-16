@@ -1,0 +1,4 @@
+src cs_src/flags/orFlagAt204_024C986C.cpp
+observearg 0211CF98 r3+0x0 16
+callee 0211CF98 r3=284
+field 024C986C 0x100B5F3C u32 0x100B5400
