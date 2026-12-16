@@ -1,0 +1,3 @@
+src cs_src/misc/f_0230B230.cpp
+arg 0230B230 r3 0,0xFFFFFFEC,0x40001000
+poke * 100360E4 f32 1.5
