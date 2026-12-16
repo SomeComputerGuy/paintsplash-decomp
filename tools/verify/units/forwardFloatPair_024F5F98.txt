@@ -1,0 +1,3 @@
+src cs_src/misc/forwardFloatPair_024F5F98.cpp
+observearg 0211CF98 r3+0 4
+field 024F5F98 0x100B5F3C u32 0x100B5000
