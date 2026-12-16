@@ -1,0 +1,3 @@
+src cs_src/leaf/refreshCachedPointers_025E5438.cpp
+poke 025E5438 100B5F68 u32 0x01020304
+poke 025E5438 100B5F6D u8 0xFF
