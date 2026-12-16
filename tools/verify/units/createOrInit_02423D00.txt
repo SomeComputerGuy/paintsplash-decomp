@@ -1,0 +1,5 @@
+src cs_src/fm125/createOrInit_02423D00.cpp
+poke * 100464D4 u32 0x80000000
+poke * 100464D8 u32 0x80000000
+poke * 100464DC u32 0x80000000
+poke * 100464E0 u32 0x80000000
