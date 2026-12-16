@@ -1,0 +1,3 @@
+src cs_src/leaf/clearGlobal1012E6F8_023EC230.cpp
+poke 023EC230 1012E6F8 u32 0x11223344
+callee 0241406C r3=0
