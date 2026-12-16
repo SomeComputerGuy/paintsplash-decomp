@@ -1,0 +1,4 @@
+src cs_src/leaf/updateObject_0232B328.cpp
+arg! * r3 0x40001000
+fill * 40001000 0x1000 0xFF
+ret! 02326BE0 0,1
