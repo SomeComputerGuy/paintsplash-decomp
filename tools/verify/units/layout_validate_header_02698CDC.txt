@@ -1,0 +1,9 @@
+src cs_src/nw/lyt/layout_validate_header_02698CDC.cpp
+field 02698CDC r3+0x0 u32 0,1
+arg 02698CDC r4 0,1
+field 02698CDC r3+0x4 u16 0xFEFF,0
+arg 02698CDC r5 0,1,0x10000,0x10001,0x1000000
+field 02698CDC r3+0x8 u32 0,1,0x10000,0x10001,0x1000000
+field 02698CDC r3+0xC u32 0,20,28,100000
+arg 02698CDC r6 0,1,2,10
+field 02698CDC r3+0x10 u16 0,1,2,10
