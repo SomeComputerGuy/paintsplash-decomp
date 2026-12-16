@@ -1,0 +1,3 @@
+src cs_src/misc331/initObject02286B3C_02286B3C.cpp
+ret 02413DAC 0,0x100B5000
+arg 02286B3C r3 0,0xFFFFFFF8
