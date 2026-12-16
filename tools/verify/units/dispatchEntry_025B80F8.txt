@@ -1,0 +1,7 @@
+src cs_src/farm/dispatchEntry_025B80F8.cpp
+ret 02414A40 0,0x60000000
+ret 60005000 0,1
+field * r3+0x738 u32 0,1
+field * r3+0x73C u32 2,3
+poke * 6000000C u32 0x60004000
+poke * 600040D4 u32 0x60005000
