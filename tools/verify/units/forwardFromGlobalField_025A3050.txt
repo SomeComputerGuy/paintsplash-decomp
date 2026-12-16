@@ -1,0 +1,2 @@
+src cs_src/leaf/forwardFromGlobalField_025A3050.cpp
+poke 025A3050 100B5F2C u32 0x12345678
