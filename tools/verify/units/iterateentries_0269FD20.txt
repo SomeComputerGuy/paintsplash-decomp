@@ -1,0 +1,4 @@
+src cs_src/misc/iterateentries_0269FD20.cpp
+field 0269FD20 r3+0 u32 0x100B8000
+field 0269FD20 100B8002 u16 0,1,2,3
+field 0269FD20 100B802C u32 0x20
