@@ -1,0 +1,3 @@
+src cs_src/misc/copyGlobalsTo101666A0_025ECB24.cpp
+field 025ECB24 1008AB10 f32 3.5
+field 025ECB24 1008A780 f32 12.5
