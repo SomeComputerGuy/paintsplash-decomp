@@ -1,0 +1,6 @@
+src cs_src/misc/clampAndBroadcast_023ED9D0.cpp
+arg! 023ED9D0 r3 0x40001000
+field 023ED9D0 r3+0x58 u32 0,1,2,3
+field 023ED9D0 r3+0x714 u32 0xBF800000
+poke * 10043354 u32 0x80000000
+arg! 023ED9D0 f1 1.0,0.5
