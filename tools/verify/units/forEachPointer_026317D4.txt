@@ -1,0 +1,4 @@
+src cs_src/leaf/forEachPointer_026317D4.cpp
+field * r3+0x30 u32 0x40001000
+field * r3+0x34 u32 0x40001000,0x40001004,0x40001010,0x40001040
+fill * 40001000 0x40 0x11
