@@ -1,0 +1,4 @@
+src cs_src/misc/getSingletonArrayEntryAndNotify_024F9C1C.cpp
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
+callee 02134328 r3=0
