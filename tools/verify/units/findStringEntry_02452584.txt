@@ -1,0 +1,9 @@
+src cs_src/misc/findStringEntry_02452584.cpp
+field 02452584 r3+0x44 u32 0,0x3F100000
+field 02452584 3F100008 u32 0x3F100100
+field 02452584 3F10000C u32 0,1,2,3
+field 02452584 3F100100 u32 0x3F100200
+field 02452584 3F100108 u32 0x3F100200
+field 02452584 3F100110 u32 0x3F100200
+fieldstr 02452584 3F100200 "a","ab","abc","b","x"
+fieldstr 02452584 r4+0 "a","ab","abc","abcd","b","x"
