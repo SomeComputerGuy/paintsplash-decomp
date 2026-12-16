@@ -1,0 +1,4 @@
+src cs_src/misc/createMissingEntry022872B4.cpp
+fill 022872B4 r3+0 4100 1
+poke 022872B4 r3+4092 u32 0,0x01010101
+poke 022872B4 r3+4096 u32 0,0x01010101
