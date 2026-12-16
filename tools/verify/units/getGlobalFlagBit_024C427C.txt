@@ -1,0 +1,5 @@
+src cs_src/leaf/getGlobalFlagBit_024C427C.cpp
+fill * 100B5F3C 4 0x5A
+ret 0211CF98 0x100B6200
+ret 0218860C 0x100B6400
+fill * 100B5F44 4 0x44
