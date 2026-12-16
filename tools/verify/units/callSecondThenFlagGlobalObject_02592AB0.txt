@@ -1,0 +1,2 @@
+src cs_src/wrap/callSecondThenFlagGlobalObject_02592AB0.cpp
+poke 02592AB0 100B5F3C u32 0x40002000
