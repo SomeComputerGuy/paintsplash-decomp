@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_020A7550.cpp
+field 020A7550 r3+0x4 u32 0x0,0x1,0xFFFFFFFF
