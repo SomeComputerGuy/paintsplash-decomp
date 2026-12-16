@@ -1,0 +1,3 @@
+src cs_src/fm217a/initObjectIfNull_02152FA0.cpp
+arg! 02152FA0 r3 0,0xFFFFFBA8,0xFFFFFB90,0x30000000
+callee 0274D65C r3=16
