@@ -1,0 +1,6 @@
+src cs_src/misc/copyFourViaGlobal_0253983C.cpp
+poke * 100B5F24 u32 0x11223344
+poke * 100B5F28 u32 0x55667788
+poke * 100B5F3C u32 0x11223344
+poke * 100B5F40 u32 0x55667788
+callee 022A4C98 r4=16
