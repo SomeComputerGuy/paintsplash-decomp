@@ -1,0 +1,6 @@
+src cs_src/object/flushPendingPair_024B2D28.cpp
+stackfill
+real 0211CF98
+poke 024B2D28 100B5F3C u32 0x100B6000
+poke 024B2D28 100B5F40 u32 0x100B6100
+callee 02414A40 r3=inout16
