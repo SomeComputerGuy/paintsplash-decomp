@@ -1,0 +1,5 @@
+src cs_src/leaf/runPairAlt_0247A1DC.cpp
+arg! * r3 0x40001000
+arg! * r4 0x40002000
+field * 100B5F3C u32 0x40007000
+fill * 40007000 0x40 0
