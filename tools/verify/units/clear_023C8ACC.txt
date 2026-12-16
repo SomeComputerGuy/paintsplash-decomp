@@ -1,0 +1,3 @@
+src cs_src/misc/clear_023C8ACC.cpp
+field 023C8ACC r3+0x4 u32 0,0x100B5000
+field 023C8ACC r3+0x8 u32 0x100B5000,0x100B5014,0x100B5028
