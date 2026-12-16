@@ -1,0 +1,3 @@
+src cs_src/misc/updateFieldFromFloats_02286CAC.cpp
+poke * 1002AE40 f32 2.5
+poke * 1002AE44 f32 -0.75
