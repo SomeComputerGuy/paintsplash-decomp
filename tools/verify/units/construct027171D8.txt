@@ -1,0 +1,2 @@
+src cs_src/farm/construct027171D8.cpp
+observearg 0270A090 r3+0x28 4
