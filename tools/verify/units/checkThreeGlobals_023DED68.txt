@@ -1,0 +1,5 @@
+src cs_src/misc/checkThreeGlobals_023DED68.cpp
+poke * 100B5EEC u32 0x11223344
+poke * 100B5EF0 u32 0x55667788
+poke * 100B5F20 u32 0x11223344
+poke * 100B5F24 u32 0x55667788
