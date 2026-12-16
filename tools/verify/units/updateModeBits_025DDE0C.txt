@@ -1,0 +1,4 @@
+src cs_src/global/updateModeBits_025DDE0C.cpp
+arg 025DDE0C r3 0,1
+field 025DDE0C 0x100B5F98 u32 0x11223344
+field 025DDE0C 0x100B5F9C u32 0x55667788
