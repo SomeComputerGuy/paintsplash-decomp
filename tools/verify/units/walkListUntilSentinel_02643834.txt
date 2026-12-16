@@ -1,0 +1,5 @@
+src cs_src/misc/walkListUntilSentinel_02643834.cpp
+arg! 02643834 r3 33554432
+poke * 0200000C u32 33554688
+poke * 02000100 u32 33554944
+poke * 02000200 u32 33554444
