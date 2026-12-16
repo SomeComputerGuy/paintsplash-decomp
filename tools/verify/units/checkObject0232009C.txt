@@ -1,0 +1,5 @@
+src cs_src/misc/checkObject0232009C.cpp
+poke 0232009C r3+0x97C u32 0x200,0x0
+ret 02320094 0x40003000
+poke 0232009C 40003000 u32 3,4
+ret 0231FD88 0,1
