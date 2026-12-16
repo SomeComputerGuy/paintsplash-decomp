@@ -1,0 +1,10 @@
+src cs_src/misc/convertLinkedField0x1268ToFloat_024F91CC.cpp
+poke * 100B5F3C u8 0
+poke * 100B5F3D u8 2
+poke * 100B5F3E u8 3
+poke * 100B5F3F u8 4
+poke * 100B5F40 u8 5
+poke * 00020418 u32 16777216
+poke * 0002041C u32 16777216
+poke * 02030519 u32 33554432
+poke * 0203051D u32 33554432
