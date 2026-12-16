@@ -1,0 +1,3 @@
+src cs_src/misc/countLeadingZerosXor20_02485FA0.cpp
+poke 02485FA0 100B5F3C u32 0x100B6100
+ret 025E1B88 0x20,0
