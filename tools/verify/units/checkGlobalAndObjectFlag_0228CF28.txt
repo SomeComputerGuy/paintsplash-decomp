@@ -1,0 +1,3 @@
+src cs_src/leaf/checkGlobalAndObjectFlag_0228CF28.cpp
+poke 0228CF28 100B5ECC u32 0x100B5200
+poke 0228CF28 100B5200 u8 0,1,2
