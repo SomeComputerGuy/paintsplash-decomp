@@ -1,0 +1,3 @@
+src cs_src/leaf/forwardShiftedHolder_024F86CC.cpp
+poke 024F86CC 100B5F3C u32 0x100B6100
+poke 024F86CC 100B5F40 u32 0x11223344
