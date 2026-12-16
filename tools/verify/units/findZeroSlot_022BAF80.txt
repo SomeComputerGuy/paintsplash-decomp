@@ -1,0 +1,4 @@
+src cs_src/leaf/findZeroSlot_022BAF80.cpp
+arg * r4 0,1,2,3
+fill * r3+0x4 0x2000 0
+poke * r3+0x804 u32 1
