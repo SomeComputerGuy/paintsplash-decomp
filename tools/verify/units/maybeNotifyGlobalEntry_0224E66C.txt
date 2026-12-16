@@ -1,0 +1,2 @@
+src cs_src/leaf/maybeNotifyGlobalEntry_0224E66C.cpp
+poke 0224E66C 100B5F28 u32 0x11223344
