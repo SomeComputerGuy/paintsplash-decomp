@@ -1,0 +1,5 @@
+src cs_src/nw/destroy_026FCA18.cpp
+field * 100CE5B4 u32 0,0x70000000
+field 026FCA18 r3+0x1598 u32 0,0x70000000
+arg 026FCA18 r3 0,0x70000000
+arg 026FCA18 r4 0,1
