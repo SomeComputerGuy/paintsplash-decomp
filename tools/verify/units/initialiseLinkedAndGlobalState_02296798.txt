@@ -1,0 +1,3 @@
+src cs_src/leaf/initialiseLinkedAndGlobalState_02296798.cpp
+poke 02296798 100B49F4 u8 0,1
+poke 02296798 100B5EC8 u32 305419896
