@@ -1,0 +1,6 @@
+src cs_src/misc/copyBuffer02586598.cpp
+poke 02586598 100B5F7C u32 0x100B6100
+poke 02586598 100B5F80 u32 0x11223344
+real 025E4910 0258652C
+pointee 025E60D8 r4=16
+callee 025E4448 r3=inout16
