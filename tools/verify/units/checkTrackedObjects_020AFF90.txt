@@ -1,0 +1,9 @@
+src cs_src/misc/checkTrackedObjects_020AFF90.cpp
+field 020AFF90 r3+0x3C u32 0,1
+field 020AFF90 r3+0xA8 u32 0,1
+field 020AFF90 r3+0x12C u32 0,1
+field 020AFF90 r3+0x140 u32 0,1
+field 020AFF90 r3+0x154 u32 0,1
+field 020AFF90 r3+0x168 u32 0,1
+ret 020B4240 0,1
+ret 02049670 0,1
