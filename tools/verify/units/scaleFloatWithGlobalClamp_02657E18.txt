@@ -1,5 +1,6 @@
+# verify: -strictnan
 src cs_src/scalar/scaleFloatWithGlobalClamp_02657E18.cpp
-poke 02657E18 10094C90 f32 0.5,-1.5
+poke 02657E18 10094C90 f32 0.5,-1.5,nan(0x1234)
 poke 02657E18 10094E14 f32 -0.0,0.25,2.5
-poke 02657E18 10094E18 f32 3.0,-1.25
-poke 02657E18 10094E1C f32 -0.0,0.75
+poke 02657E18 10094E18 f32 3.0,-1.25,nan(0x2345)
+poke 02657E18 10094E1C f32 -0.0,0.75,nan(0x3456)
