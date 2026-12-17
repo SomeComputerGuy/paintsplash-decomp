@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_024229B0.cpp
+observearg 0217FE2C r4+0 12
+observearg 02631CDC r3+0 12
