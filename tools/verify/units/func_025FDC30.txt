@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_025FDC30.cpp
+field 025FDC30 100B5EC4 u32 0 0xFFFFFFFF
