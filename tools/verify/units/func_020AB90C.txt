@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_020AB90C.cpp
+field 020AB90C 100B3338 u32 0 0xFFFFFFFF
+observearg 020AB90C r3+0x20 4
