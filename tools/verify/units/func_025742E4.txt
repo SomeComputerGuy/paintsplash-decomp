@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_025742E4.cpp
+arg 025742E4 r5 0x0,0x1,0xFFFFFFFF
