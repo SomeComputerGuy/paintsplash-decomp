@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_020BB2B4.cpp
+ret 020B79D0 0x0,0x1,0xFFFFFFFF
+callee 020B78A4 r4=inout16
+callee 020B79D0 r4=inout16
+callee 020B79FC r4=inout16
