@@ -20,12 +20,7 @@ PAINTSPLASH_OFFSET(Object0231D20C, mResults0x9B0, 0x9B0);
 static void subtractPairedFields_0231D20C(Object0231D20C* self)
 {
     PAINTSPLASH_FUNC(0x0231D20C, void, self);
-    f32 results[] = {
-        gabi::fsubs_ppc(self->mFirst0x288, self->mFourth0x294),
-        gabi::fsubs_ppc(self->mSecond0x28C, self->mFifth0x298),
-        gabi::fsubs_ppc(self->mThird0x290, self->mSixth0x29C),
-    };
-    for (u32 i = 0; i < 3; ++i) self->mResults0x9B0[i] = results[i];
+    self->mResults0x9B0[0] = gabi::fsubs_ppc(self->mFirst0x288, self->mFourth0x294), self->mResults0x9B0[1] = gabi::fsubs_ppc(self->mSecond0x28C, self->mFifth0x298), self->mResults0x9B0[2] = gabi::fsubs_ppc(self->mThird0x290, self->mSixth0x29C);
 }
 
 VERIFY(0x0231D20C, subtractPairedFields_0231D20C);
