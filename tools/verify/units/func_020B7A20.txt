@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_020B7A20.cpp
+field 020B7A20 r3+0x8 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+callee 020D55B8 r5=inout4 r6=inout4
+observearg 020B79FC r3+0 2
