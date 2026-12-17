@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_022E123C.cpp
+field 022E123C 100B5F04 u32 0 0xFFFFFFFF
+observearg 0226DBCC r3+0 16
+observearg 022DEE38 r3+0 16
