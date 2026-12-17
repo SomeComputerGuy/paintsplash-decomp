@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_02004CD4.cpp
+field 02004CD4 100B3338 u32 0 0xFFFFFFFF
+ret 020274B4 0x0,0x1,0xFFFFFFFF
+observearg 020274B4 r3+4 1
