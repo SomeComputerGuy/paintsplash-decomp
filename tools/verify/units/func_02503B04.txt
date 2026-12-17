@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_02503B04.cpp
+callee 0226D550 r3=inout20
+poke 02503B04 100B5EEC u32 0x100B6000
