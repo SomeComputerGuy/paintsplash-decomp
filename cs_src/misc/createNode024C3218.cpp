@@ -38,8 +38,14 @@ static Node024C3218* createNode024C3218(Node024C3218* obj, u32 field0x00, SubVal
     obj->mNext = *head;
     *head = gabi::ea(obj);
     obj->mField0x00 = field0x00;
-    for (u32 i = 0; i < 8u; i++)
-        obj->mSub.mValues[i] = values->mValues[i];
+    obj->mSub.mValues[0] = values->mValues[0];
+    obj->mSub.mValues[1] = values->mValues[1];
+    obj->mSub.mValues[2] = values->mValues[2];
+    obj->mSub.mValues[3] = values->mValues[3];
+    obj->mSub.mValues[4] = values->mValues[4];
+    obj->mSub.mValues[5] = values->mValues[5];
+    obj->mSub.mValues[6] = values->mValues[6];
+    obj->mSub.mValues[7] = values->mValues[7];
     obj->mField0x24 = field0x24;
     return obj;
 }
