@@ -1,0 +1,12 @@
+src cs_src/nvauto/func_026EF480.cpp
+field 026EF480 r3+0x184 u8 0x0,0x1,0xFF
+observearg 026EF054 r3+0x24 256
+observearg 026EF054 r3+0x124 128
+observearg 026EF14C r3+0x24 256
+observearg 026EF14C r3+0x124 128
+observearg 026EF1CC r3+0x24 256
+observearg 026EF1CC r3+0x124 128
+observearg 026EF3D0 r3+0x24 256
+observearg 026EF3D0 r3+0x124 128
+observearg C0004790 r3+0x24 256
+observearg C0004790 r3+0x124 128
