@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_0264DAC0.cpp
+field 0264DAC0 100B5F3C u32 0 0xFFFFFFFF
+ret 0211B634 0x0,0x1,0xFFFFFFFF
+ret 02414A40 0x0,0x1,0xFFFFFFFF
+callee 0211B634 r4=inout12
