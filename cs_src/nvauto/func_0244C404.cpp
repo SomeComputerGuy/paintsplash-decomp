@@ -1,0 +1,37 @@
+#include "paintsplash.h"
+
+static void func_0244C404(s32 arg0, s32 arg1)
+{
+    PAINTSPLASH_FUNC(0x0244C404, void, arg0, arg1);
+    u32 temp_r10;
+    u32 temp_r11;
+    u32 temp_r11_2;
+    u32 temp_r12;
+
+    temp_r12 = gabi::load<u32>(arg1);
+    gabi::store<u32>(arg1, gabi::load<u32>(temp_r12 + 8));
+    temp_r11 = gabi::load<u32>(temp_r12 + 8);
+    if ((s32)gabi::load<u8>(temp_r11 + 0x3D) == 0) {
+        gabi::store<s32>(temp_r11 + 4, arg1);
+    }
+    gabi::store<u32>(temp_r12 + 4, gabi::load<u32>(arg1 + 4));
+    temp_r10 = gabi::load<u32>(arg0 + 4);
+    if ((u32)arg1 == gabi::load<u32>(temp_r10 + 4)) {
+        gabi::store<u32>(temp_r10 + 4, temp_r12);
+        gabi::store<u32>(temp_r12 + 8, (u32)arg1);
+        gabi::store<u32>(arg1 + 4, temp_r12);
+        return;
+    }
+    temp_r11_2 = gabi::load<u32>(arg1 + 4);
+    if ((u32)arg1 == gabi::load<u32>(temp_r11_2 + 8)) {
+        gabi::store<u32>(temp_r11_2 + 8, temp_r12);
+        gabi::store<u32>(temp_r12 + 8, (u32)arg1);
+        gabi::store<u32>(arg1 + 4, temp_r12);
+        return;
+    }
+    gabi::store<u32>(temp_r11_2, temp_r12);
+    gabi::store<u32>(temp_r12 + 8, (u32)arg1);
+    gabi::store<u32>(arg1 + 4, temp_r12);
+}
+
+VERIFY(0x0244C404, func_0244C404);
