@@ -23,14 +23,7 @@ static u32 callFuncPtrWithPair_02349AF8(Self02349AF8* self, u32 unusedArgR4, u32
     PAINTSPLASH_FUNC(0x02349AF8, u32, self, unusedArgR4, first, second);
     u32 function = self->mFunc0xC;
     gabi::FrameLocal<Pair02349AF8> pair(offsetof(Frame02349AF8, mPair));
-    u32 values[2] = {first, second};
-    be<u32>* pairFields[2] = {
-        &pair.get()->mFirst, &pair.get()->mSecond,
-    };
-    static_assert(sizeof(values) / sizeof(values[0]) == sizeof(pairFields) / sizeof(pairFields[0]));
-    for (u32 index = 0; index < sizeof(pairFields) / sizeof(pairFields[0]); ++index) {
-        *pairFields[index] = values[index];
-    }
+    pair.get()->mFirst = first, pair.get()->mSecond = second;
     return gabi::call_ptr<u32>(function, self, pair.get(), 0);
 }
 
