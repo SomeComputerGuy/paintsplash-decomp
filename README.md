@@ -6,24 +6,29 @@ A decompilation of Paper Mario: Color Splash (Wii U) into C++, one function at a
 [Paint Splash](https://github.com/SomeComputerGuy/paintsplash), the native Android port.
 
 Every function here is checked against the original game before it is merged: it must give the
-same results on 10,000 generated inputs (two seeds), reach every branch, and catch all of 1,000
-mutated versions of itself.
+same results on 10,000 generated inputs (two seeds), reach every branch, and catch every one of up
+to 200 mutated versions of itself.
 
 ## Progress
 
-| | Done | Total | |
+| | First pass (verified) | Total | |
 |---|---:|---:|---:|
-| Functions | 14,725 | 24,643 | 59.8% |
-| Code size (instructions) | 353,819 | 1,911,514 | 18.5% |
+| Functions | 14,743 | 24,643 | 59.8% |
+| Code size (instructions) | 354,710 | 1,911,514 | 18.6% |
 
-Updated 2026-12-17 04:31 UTC. Functions are done from the leaves (small functions that call nothing) upward
+First pass means the function is proven to behave exactly like the original, not that it is
+finished source. Most still use per-function structs, raw addresses and placeholder names, and
+many come from an automated m2c pass. Every function needs a second pass (shared game types, real
+names and globals); none has had it yet.
+
+Updated 2026-12-17 04:50 UTC. Functions are done from the leaves (small functions that call nothing) upward
 through the call graph, so progress by count runs ahead of progress by size.
 
 ## Status
 
 - [x] Verification harness (differential test, branch coverage, mutation test) retargeted to Color Splash
-- [x] Functions decompiled one at a time, each checked automatically before it is merged
-- [ ] Shared game object types (one header per class) in place of per-function structs
+- [x] First pass: functions decompiled one at a time, each checked automatically before it is merged
+- [ ] Second pass: shared game object types (one header per class), real names and globals
 - [ ] Library code (NintendoWare sound, layout, fonts) reused from the Wind Waker HD decompilation
 - [ ] Reference build tool in Paint Splash, so anyone can check functions against their own game
 - [ ] Decompiled playthrough in Paint Splash
