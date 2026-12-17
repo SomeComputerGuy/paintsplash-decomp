@@ -1,1 +1,7 @@
 src cs_src/leaf/findMatchingEntry_021BAF88.cpp
+ret 021B25D0 1,1,1,1,1,1,1,0
+ret 021B362C 0,1
+ret 021B3704 0,1
+ret 021B175C 0,1
+ret 021B37DC 0,1
+ret 021B3818 0,1
