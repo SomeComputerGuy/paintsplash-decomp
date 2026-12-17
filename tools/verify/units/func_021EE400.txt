@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_021EE400.cpp
+field 021EE400 r3+0x8 u8 0x0,0x1,0xFF
+ret 021EDCC4 0x0,0x1,0xFFFFFFFF
+observearg 021EE200 r3+8 1
