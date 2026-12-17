@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_02181AD4.cpp
+observearg 0217E5AC r3+0x4EC 44
+poke 02181AD4 100B5F54 u32 0x100B6000
