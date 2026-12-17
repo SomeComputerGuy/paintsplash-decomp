@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_023272EC.cpp
+arg 023272EC r4 0x0,0x1,0xFFFFFFFF
+observearg 02267178 r3+0 16
+observearg 02267328 r4+0 16
+observearg 0226DCAC r4+0 16
