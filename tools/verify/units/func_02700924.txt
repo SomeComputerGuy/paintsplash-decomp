@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_02700924.cpp
+field 02700924 100ABB90 u32 0 0xFFFFFFFF
+field 02700924 100ABB94 u32 0 0xFFFFFFFF
+callee 027050CC r5=inout8
