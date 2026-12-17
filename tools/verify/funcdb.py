@@ -413,7 +413,7 @@ class Dataflow:
         self.unknown_reads_args = unknown_reads_args
         self.cfgs = {} if cfgs is None else cfgs
         self.li, self.md = {}, {}
-        self.busy_li, self.busy_md = set(), set()
+        self.busy_li = set()
 
     def cfg(self, addr):
         if addr not in self.cfgs:
@@ -425,21 +425,32 @@ class Dataflow:
             return self.md[addr]
         if addr not in self.gen.loc:
             return set(VOLATILE)
-        if addr in self.busy_md:
-            return set()
-        self.busy_md.add(addr)
-        g = self.cfg(addr)
-        r = set()
-        for k in g.reach:
-            r |= g.defs[k]
-            for t in g.calls[k]:
-                r |= self.maydef(t)
-            if g.indirect[k]:
-                r |= VOLATILE
-        self.busy_md.discard(addr)
-        r &= VOLATILE
-        self.md[addr] = r
-        return r
+        own, calls, todo = {}, {}, [addr]
+        while todo:
+            a = todo.pop()
+            if a in own or a in self.md or a not in self.gen.loc:
+                continue
+            g = self.cfg(a)
+            r, cs = set(), set()
+            for k in g.reach:
+                r |= g.defs[k]
+                cs.update(g.calls[k])
+                if g.indirect[k]:
+                    r |= VOLATILE
+            own[a] = r & VOLATILE
+            calls[a] = cs
+            todo.extend(cs)
+        changed = True
+        while changed:
+            changed = False
+            for a, cs in calls.items():
+                for t in cs:
+                    add = (own[t] if t in own else self.md.get(t, VOLATILE)) - own[a]
+                    if add:
+                        own[a] |= add
+                        changed = True
+        self.md.update(own)
+        return own[addr]
 
     def livein(self, addr):
         if addr in self.li:
