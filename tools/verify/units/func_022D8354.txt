@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_022D8354.cpp
+field 022D8354 r3+0x4 u32 0x0,0x1,0xFFFFFFFF
+poke 022D8354 100B5EC8 u32 0x100B6000
