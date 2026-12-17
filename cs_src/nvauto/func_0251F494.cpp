@@ -1,0 +1,22 @@
+#include "paintsplash.h"
+
+struct Frame_0251F494 {
+    u8 sp8[0x4];
+    u8 spC[0x4];
+    u8 sp10[0x8];
+    u8 sp18[0x4];
+    u8 sp1C[0x4];
+    u8 sp20[0x4];
+    u8 sp24[0x4];
+};
+
+static void func_0251F494(s32 arg0, s32 arg1, f32 farg0)
+{
+    PAINTSPLASH_FUNC(0x0251F494, void, arg0, arg1, farg0);
+    gabi::Local<Frame_0251F494> frame;
+
+    gabi::store<s32>(gabi::ea(frame.get()->sp18), gabi::load<s32>(arg0)); gabi::store<s32>(gabi::ea(frame.get()->sp1C), gabi::load<s32>(arg0 + 4)); gabi::store<s32>(gabi::ea(frame.get()->sp20), gabi::load<s32>(arg0 + 8)); gabi::store<s32>(gabi::ea(frame.get()->sp24), gabi::load<s32>(arg0 + 0xC)); gabi::store<s32>(gabi::ea(frame.get()->sp8), gabi::load<s32>(arg1)); gabi::store<s32>(gabi::ea(frame.get()->spC), gabi::load<s32>(arg1 + 4)); gabi::store<s32>(gabi::ea(frame.get()->sp10), gabi::load<s32>(arg1 + 8));
+    gabi::call<void>(0x02515948, (s32)gabi::ea(frame.get()->sp18), (s32)gabi::ea(frame.get()->sp8), 0x1006C4EC, 0x1006C4EA, farg0);
+}
+
+VERIFY(0x0251F494, func_0251F494);
