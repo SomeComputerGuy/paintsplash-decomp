@@ -3,7 +3,7 @@
 struct Src02276950 {
     u8 _pad0x6C[0x6C];
     be<u32> mTag0x6C;
-    be<f32> mField0x70;
+    be<u32> mField0x70;
     u8 _pad0xAC[0x38];
     be<u32> mField0xAC;
     u8 _pad0xB4[4];
@@ -18,7 +18,7 @@ struct Src02276950 {
 };
 
 struct Out02276950 {
-    be<f32> mField0x0;
+    be<u32> mField0x0;
     be<u8> mField0x4;
     u8 _pad0x8[3];
     be<u32> mField0x8;
@@ -50,8 +50,6 @@ PAINTSPLASH_OFFSET(Out02276950, mField0x18, 0x18);
 PAINTSPLASH_OFFSET(Out02276950, mField0x1C, 0x1C);
 PAINTSPLASH_OFFSET(Out02276950, mField0x20, 0x20);
 
-static const u32 kSrcOff02276950[8] = {0x70u, 0xB8u, 0xBCu, 0xC0u, 0xC4u, 0xC8u, 0xCCu, 0xACu};
-static const u32 kDstOff02276950[8] = {0x0u, 0x8u, 0xCu, 0x10u, 0x14u, 0x18u, 0x1Cu, 0x20u};
 
 static u32 copyFieldsIfTagMatches_02276950(u32 unused, Src02276950* source, u32 expected, Out02276950* out)
 {
@@ -59,11 +57,7 @@ static u32 copyFieldsIfTagMatches_02276950(u32 unused, Src02276950* source, u32 
     Src02276950* resolved = gabi::call<Src02276950*>(0x0231C030, source);
     if (resolved->mTag0x6C != expected) return 0;
     if (out == nullptr) return 1;
-    u32 srcAddr = gabi::ea(resolved), outAddr = gabi::ea(out);
-    gabi::store<u8>(outAddr + 4u, gabi::load<u8>(srcAddr + 0xB4u));
-    for (u32 i = 0; i < 8u; ++i) {
-        gabi::store<u32>(outAddr + kDstOff02276950[i], gabi::load<u32>(srcAddr + kSrcOff02276950[i]));
-    }
+    out->mField0x0 = resolved->mField0x70, out->mField0x4 = resolved->mField0xB4, out->mField0x8 = resolved->mField0xB8, out->mField0xC = resolved->mField0xBC, out->mField0x10 = resolved->mField0xC0, out->mField0x14 = resolved->mField0xC4, out->mField0x18 = resolved->mField0xC8, out->mField0x1C = resolved->mField0xCC, out->mField0x20 = resolved->mField0xAC;
     return 1;
 }
 
