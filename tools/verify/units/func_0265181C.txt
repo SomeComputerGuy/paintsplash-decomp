@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_0265181C.cpp
+field 0265181C r3+0x4 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+callee 0265177C r4=inout16
+observearg 0265177C r3+8 4
