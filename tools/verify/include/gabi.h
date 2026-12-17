@@ -2387,6 +2387,7 @@ inline f32 fnmsubs(f32 a, f32 c, f32 b) { return ppc_nan3(a, b, c, (f32)(-((f64)
 inline f64 fmadd(f64 a, f64 c, f64 b) { return ppc_nan3(a, b, c, std::fma(a, c, b), ppc_dnan64()); }
 inline f64 fmsub(f64 a, f64 c, f64 b) { return ppc_nan3(a, b, c, std::fma(a, c, -b), ppc_dnan64()); }
 inline f64 ppc_fnm(f64 r) { volatile f64 v = r; f64 x = v; return x != x ? x : -x; }
+inline f64 fnmadd(f64 a, f64 c, f64 b) { return ppc_nan3(a, b, c, ppc_fnm(std::fma(a, c, b)), ppc_dnan64()); }
 inline f64 fnmsub(f64 a, f64 c, f64 b) { return ppc_nan3(a, b, c, ppc_fnm(std::fma(a, c, -b)), ppc_dnan64()); }
 /* float -> s32 conversion (fctiwz: truncating, saturating, NaN -> INT_MIN) */
 inline s32 ftoi(f64 d) { return (s32)(u32)ppc_fctiwz(d); }
