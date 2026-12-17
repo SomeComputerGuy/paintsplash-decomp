@@ -37,14 +37,7 @@ static void init023C3B70(Self023C3B70* self, u32 count, u32 flag)
         size = count * 0xC * 0x1C;
     }
     u32 buffer = gabi::call<u32>(0x02413F50, size, 0x40);
-    u32 values[8] = {buffer, buffer, buffer + 0x10, buffer + 0xC, 0, count, 0x1C, flag};
-    for (u32 index = 0; index < sizeof(values) / sizeof(values[0]); ++index) {
-        if (index == 7) {
-            gabi::store<u8>(gabi::ea(self) + 0x38, (u8)values[index]);
-        } else {
-            gabi::store<u32>(gabi::ea(self) + 0x1C + index * 4, values[index]);
-        }
-    }
+    self->mField0x30 = count, self->mField0x20 = buffer, self->mField0x34 = 0x1C, self->mField0x24 = buffer + 0x10, self->mField0x28 = buffer + 0xC, self->mField0x1C = buffer, self->mField0x2C = 0, self->mField0x38 = (u8)flag;
     self->mField0x50 = gabi::call<u32>(0x02413F0C, count);
 }
 
