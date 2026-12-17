@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_02298088.cpp
+callee 02294FDC r4=inout24
