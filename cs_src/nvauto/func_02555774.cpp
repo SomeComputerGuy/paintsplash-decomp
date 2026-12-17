@@ -1,0 +1,31 @@
+#include "paintsplash.h"
+
+struct Frame_02555774 {
+    u8 sp8[0x10];
+    u8 sp18[0x14];
+};
+
+static void func_02555774(s32 arg0, s32 arg1)
+{
+    PAINTSPLASH_FUNC(0x02555774, void, arg0, arg1);
+    gabi::Local<Frame_02555774> frame;
+    s32 temp_r30;
+    s32 temp_r3;
+    s32 callRet0;
+    s32 callRet1;
+    s32 callRet2;
+
+    temp_r3 = gabi::call<s32>(0x022D9420, gabi::load<s32>(0x100B5EF4u));
+    gabi::call<void>(0x022D90C8, (s32)gabi::ea(frame.get()->sp8), temp_r3);
+    callRet0 = gabi::call<s32>(0x0226DBCC, (s32)gabi::ea(frame.get()->sp8));
+    if (callRet0 != 0) {
+        gabi::call<void>(0x022D90C8, (s32)gabi::ea(frame.get()->sp18), temp_r3);
+        temp_r30 = gabi::call<s32>(0x0226DBCC, (s32)gabi::ea(frame.get()->sp18));
+        callRet1 = gabi::call<s32>(0x0211E564, arg0);
+        gabi::call<void>(0x022C8BB8, temp_r30, callRet1, arg1);
+    }
+    callRet2 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    gabi::store<s32>(callRet2 + 0x14, 1);
+}
+
+VERIFY(0x02555774, func_02555774);
