@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_0230CAEC.cpp
+field 0230CAEC 100B5F04 u32 0 0xFFFFFFFF
+ret 02414A40 0x0,0x1,0xFFFFFFFF
+callee 0226DBCC r3=inout20
+callee 022DEE38 r3=inout20
+callee 02414A40 r3=inout20
