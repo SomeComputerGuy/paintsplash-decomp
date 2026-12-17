@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_02260FBC.cpp
+ret 02414A40 0x0,0x1,0xFFFFFFFF
+callee 025A3A84 r3=inout12
