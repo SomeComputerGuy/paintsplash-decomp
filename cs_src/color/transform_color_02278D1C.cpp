@@ -15,10 +15,9 @@ struct TransformColorQuat02278D1C {
 static void transformColor_02278D1C(TransformColorOut02278D1C* out, TransformColorIn02278D1C* in, TransformColorQuat02278D1C* quat)
 {
     PAINTSPLASH_FUNC(0x02278D1C, void, out, in, quat);
-    f32 matrix[] = {in->m[0], in->m[1], in->m[2], in->m[3], in->m[4], in->m[5], in->m[6], in->m[7], in->m[8], in->m[9], in->m[10], in->m[11]}, q0 = quat->m[0], q1 = quat->m[1], q2 = quat->m[2];
-    for (u32 i = 0; i < 3u; i++) {
-        out->m[i] = gabi::fadds_ppc(gabi::fmadds(matrix[i * 4u + 2u], q2, gabi::fmuls_ppc(matrix[i * 4u], q0)), gabi::fmadds(matrix[i * 4u + 3u], 1.0f, gabi::fmuls_ppc(matrix[i * 4u + 1u], q1)));
-    }
+    f32 q0 = quat->m[0], q1 = quat->m[1], q2 = quat->m[2];
+    f32 row0 = gabi::fadds_ppc(gabi::fmadds(in->m[2], q2, gabi::fmuls_ppc(in->m[0], q0)), gabi::fmadds(in->m[3], 1.0f, gabi::fmuls_ppc(in->m[1], q1))), row1 = gabi::fadds_ppc(gabi::fmadds(in->m[6], q2, gabi::fmuls_ppc(in->m[4], q0)), gabi::fmadds(in->m[7], 1.0f, gabi::fmuls_ppc(in->m[5], q1))), row2 = gabi::fadds_ppc(gabi::fmadds(in->m[10], q2, gabi::fmuls_ppc(in->m[8], q0)), gabi::fmadds(in->m[11], 1.0f, gabi::fmuls_ppc(in->m[9], q1)));
+    out->m[2] = row2, out->m[0] = row0, out->m[1] = row1;
 }
 
 VERIFY(0x02278D1C, transformColor_02278D1C);
