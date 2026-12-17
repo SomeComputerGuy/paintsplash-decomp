@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_0245B728.cpp
+field 0245B728 100B5F3C u32 0 0xFFFFFFFF
+field 0245B728 100B5F58 u32 0 0xFFFFFFFF
