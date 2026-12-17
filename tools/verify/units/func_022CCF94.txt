@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_022CCF94.cpp
+field 022CCF94 r5+0x299 u8 0x0,0x1,0xFF
+callee 02011918 r3=inout32
+callee 0211E278 r3=inout32
+callee 022CB708 r4=inout8
