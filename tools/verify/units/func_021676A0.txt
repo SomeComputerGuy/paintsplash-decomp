@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_021676A0.cpp
+field 021676A0 r3+0x48 u32 0x0,0xFFFFFFFE,0xFFFFFFFF
