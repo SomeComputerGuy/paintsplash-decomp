@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_0269CBCC.cpp
+field 0269CBCC r3+0x4 u32 0x0,0x4,0x55555555,0xAAAAAAAA,0xFFFFFFFB,0xFFFFFFFF
+field 0269CBCC 1009EC78 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
