@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_020E8114.cpp
+field 020E8114 100B3334 u32 0 0xFFFFFFFF
+ret 020A5D88 0x0,0x1,0xFFFFFFFF
