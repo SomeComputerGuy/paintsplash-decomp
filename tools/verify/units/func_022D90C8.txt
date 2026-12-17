@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_022D90C8.cpp
+field 022D90C8 r4+0xA28 u32 0x0,0x1,0xFFFFFFFF
+observearg 02414A6C r3+0 4
