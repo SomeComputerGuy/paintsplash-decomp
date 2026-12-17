@@ -1,0 +1,29 @@
+#include "paintsplash.h"
+
+static void func_02435AEC(s32 arg0)
+{
+    PAINTSPLASH_FUNC(0x02435AEC, void, arg0);
+    s32 temp_r30;
+    u8 temp_r0;
+
+    if ((s32)gabi::load<u8>(arg0 + 0x42) == 0) {
+        temp_r30 = gabi::call<s32>(0x02435A18, arg0);
+        gabi::call<void>(0xC0004708, arg0);
+        temp_r0 = gabi::load<u8>(arg0 + 0x40);
+        if (temp_r0 >= 3) {
+            if (temp_r0 <= 3 && temp_r30 < 8) {
+                gabi::call<void>(0x02435A54, arg0, 2);
+                gabi::call<void>(0xC00047B0, arg0);
+                return;
+            }
+            goto block_7;
+        }
+        if (temp_r30 > 0x20) {
+            gabi::call<void>(0x02434C98, arg0, 2);
+        }
+block_7:
+        gabi::call<void>(0xC00047B0, arg0);
+    }
+}
+
+VERIFY(0x02435AEC, func_02435AEC);
