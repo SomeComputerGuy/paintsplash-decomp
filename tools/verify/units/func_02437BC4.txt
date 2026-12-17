@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_02437BC4.cpp
+arg 02437BC4 r4 0x0,0x1,0xFF000000,0xFFFFFFFF
+ret C0004728 0x0,0x1,0xFFFFFFFF
+callee C0004728 r4=inout16
