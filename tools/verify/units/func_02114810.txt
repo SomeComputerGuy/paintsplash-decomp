@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_02114810.cpp
+field 02114810 r3+0x4 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+callee 02114394 r4=inout8
