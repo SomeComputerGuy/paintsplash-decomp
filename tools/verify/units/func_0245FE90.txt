@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_0245FE90.cpp
+field 0245FE90 100B5F3C u32 0 0xFFFFFFFF
+observearg 02011918 r3+0 36
+observearg 0211E278 r3+0 36
+poke 0245FE90 100B5EF8 u32 0x100B6000
