@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_0224E8CC.cpp
+field 0224E8CC 100B5F28 u32 0 0xFFFFFFFF
+field 0224E8CC 1002990C f32 1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,2.0,0.0,1.5,-3.0,1e+30,nan,3.75
+callee 0222FED0 r6=inout8
+callee 02414A6C r3=inout16
