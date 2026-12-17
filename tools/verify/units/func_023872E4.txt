@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_023872E4.cpp
+field 023872E4 r3+0xE4 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
