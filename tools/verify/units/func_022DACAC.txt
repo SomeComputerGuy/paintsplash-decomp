@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_022DACAC.cpp
+field 022DACAC r3+0x8A8 u8 0x0,0x1,0xFF
