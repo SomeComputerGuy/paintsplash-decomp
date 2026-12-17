@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_022EAE34.cpp
+field 022EAE34 r3+0x8A8 u8 0x0,0x1,0xFF
+ret 0225A624 0x0,0x1,0xFFFFFFFF
+observearg 0225A624 r3+0x8A8 1
+observearg 02267370 r3+0x8A8 1
