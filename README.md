@@ -21,7 +21,7 @@ finished source. Most still use per-function structs, raw addresses and placehol
 many come from an automated m2c pass. Every function needs a second pass (shared game types, real
 names and globals); none has had it yet.
 
-Updated 2026-12-17 20:57 UTC. Functions are done from the leaves (small functions that call nothing) upward
+Updated 2026-12-17 21:36 UTC. Functions are done from the leaves (small functions that call nothing) upward
 through the call graph, so progress by count runs ahead of progress by size.
 
 ## Status
