@@ -413,7 +413,6 @@ class Dataflow:
         self.unknown_reads_args = unknown_reads_args
         self.cfgs = {} if cfgs is None else cfgs
         self.li, self.md = {}, {}
-        self.busy_li = set()
 
     def cfg(self, addr):
         if addr not in self.cfgs:
@@ -455,40 +454,67 @@ class Dataflow:
     def livein(self, addr):
         if addr in self.li:
             return self.li[addr]
-        if addr not in self.gen.loc or addr in self.busy_li:
+        if addr not in self.gen.loc:
             return set()
-        self.busy_li.add(addr)
-        g = self.cfg(addr)
-        n = len(g.insns)
-        use, defs = [], []
-        for k in range(n):
-            u, d = set(g.use[k]), set(g.defs[k])
-            if k in g.reach:
-                for t in g.calls[k]:
-                    u |= self.livein(t) - d
-                    d |= self.maydef(t)
-                if g.indirect[k]:
-                    if self.unknown_reads_args:
-                        u |= ARGS - d
-                    d |= VOLATILE
-            use.append(u)
-            defs.append(d)
-        live = [set() for _ in range(n)]
-        changed = True
-        while changed:
-            changed = False
-            for k in range(n - 1, -1, -1):
-                out = set()
-                for j in g.succ[k]:
-                    out |= live[j]
-                new = use[k] | (out - defs[k])
-                if new != live[k]:
-                    live[k] = new
-                    changed = True
-        self.busy_li.discard(addr)
-        r = (live[0] & ARGS) if n else set()
-        self.li[addr] = r
-        return r
+        steps, callers, todo = {}, {}, [addr]
+        while todo:
+            a = todo.pop()
+            if a in steps or a in self.li or a not in self.gen.loc:
+                continue
+            g = self.cfg(a)
+            st = []
+            for k in range(len(g.insns)):
+                u, d, reads = g.use[k], g.defs[k], ()
+                if k in g.reach and (g.calls[k] or g.indirect[k]):
+                    u, d, reads = set(u), set(d), []
+                    for t in g.calls[k]:
+                        reads.append((t, frozenset(d)))
+                        d |= self.maydef(t)
+                        callers.setdefault(t, set()).add(a)
+                        todo.append(t)
+                    if g.indirect[k]:
+                        if self.unknown_reads_args:
+                            u |= ARGS - d
+                        d |= VOLATILE
+                st.append((u, d, reads))
+            steps[a] = st
+        cur = dict.fromkeys(steps, frozenset())
+        work = list(steps)
+        queued = set(work)
+        while work:
+            a = work.pop()
+            queued.discard(a)
+            g, st = self.cfg(a), steps[a]
+            n = len(st)
+            use = []
+            for u, _, reads in st:
+                if reads:
+                    u = set(u)
+                    for t, before in reads:
+                        u |= (cur[t] if t in cur else self.li.get(t, set())) - before
+                use.append(u)
+            live = [set() for _ in range(n)]
+            changed = True
+            while changed:
+                changed = False
+                for k in range(n - 1, -1, -1):
+                    out = set()
+                    for j in g.succ[k]:
+                        out |= live[j]
+                    new = use[k] | (out - st[k][1])
+                    if new != live[k]:
+                        live[k] = new
+                        changed = True
+            r = frozenset(live[0] & ARGS) if n else frozenset()
+            if r != cur[a]:
+                cur[a] = r
+                for c in callers.get(a, ()):
+                    if c not in queued:
+                        queued.add(c)
+                        work.append(c)
+        for a, r in cur.items():
+            self.li[a] = set(r)
+        return self.li[addr]
 
 
 # ---------------------------------------------------------------- return value width
