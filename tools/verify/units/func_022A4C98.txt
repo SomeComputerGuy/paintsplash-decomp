@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_022A4C98.cpp
+field 022A4C98 r3+0x14 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+ret 02413DAC 0x0,0x1,0xFFFFFFFF
+callee 0229ADCC r4=inout20
