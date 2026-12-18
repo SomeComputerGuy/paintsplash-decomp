@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_02432C74.cpp
+ret 02434C98 0x0,0x1,0xFFFFFFFF
