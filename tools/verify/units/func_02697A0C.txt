@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_02697A0C.cpp
+arg 02697A0C r3 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFFFFFFFE,0xFFFFFFFF
+field 02697A0C 1009E7E8 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+ret 02413DAC 0x0,0x1,0xFFFFFFFF
