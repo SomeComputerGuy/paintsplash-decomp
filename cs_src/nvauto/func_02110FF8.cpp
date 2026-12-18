@@ -1,0 +1,31 @@
+#include "paintsplash.h"
+
+static void func_02110FF8(s32 arg0)
+{
+    PAINTSPLASH_FUNC(0x02110FF8, void, arg0);
+    f32 temp_f0;
+    f32 temp_f13;
+    u32 var_r9;
+    s32 var_ctr;
+    u32 var_r10;
+
+    if (gabi::load<s32>(0x100D22A4u) == 0) {
+        gabi::store<s32>(0x100D22A4u, 1);
+        temp_f13 = gabi::load<f32>(0x1001395Cu); temp_f0 = gabi::load<f32>(0x100154C4u);
+        gabi::store<f32>(0x100D2690u, temp_f13); gabi::store<f32>(0x100D2694u, temp_f0); gabi::store<f32>(0x100D2698u, temp_f0); gabi::store<f32>(0x100D269Cu, temp_f0); gabi::store<f32>(0x100D26A0u, temp_f0); gabi::store<f32>(0x100D26A4u, temp_f13); gabi::store<f32>(0x100D26A8u, temp_f0); gabi::store<f32>(0x100D26ACu, temp_f0); gabi::store<f32>(0x100D26B0u, temp_f0); gabi::store<f32>(0x100D26B4u, temp_f0); gabi::store<f32>(0x100D26B8u, temp_f13); gabi::store<f32>(0x100D26BCu, temp_f0);
+    }
+    if ((u32)arg0 != 0x100D2690) {
+        var_r9 = 0x100D2690u - 4; var_ctr = 3; var_r10 = (u32)(arg0 - 4);
+        do {
+            gabi::store<s32>(var_r10 + 4, gabi::load<s32>(var_r9 + 4));
+            gabi::store<s32>(var_r10 + 8, gabi::load<s32>(var_r9 + 8));
+            gabi::store<s32>(var_r10 + 0xC, gabi::load<s32>(var_r9 + 0xC));
+            var_r9 += 0x10;
+            gabi::store<s32>(var_r10 + 0x10, gabi::load<s32>(var_r9));
+            var_r10 += 0x10;
+            var_ctr -= 1;
+        } while (var_ctr != 0);
+    }
+}
+
+VERIFY(0x02110FF8, func_02110FF8);
