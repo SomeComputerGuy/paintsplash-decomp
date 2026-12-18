@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_0264FD78.cpp
+field 0264FD78 r3+0x16E0 u32 0x0,0xFF000000,0xFFFFFFFE,0xFFFFFFFF
+field 0264FD78 r3+0x16E4 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0
+observearg 0264FCD4 r3+0x16E4 4
