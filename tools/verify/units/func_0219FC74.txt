@@ -1,0 +1,7 @@
+src cs_src/nvauto/func_0219FC74.cpp
+field 0219FC74 100B5F44 u32 0 0xFFFFFFFF
+ret 0219CAFC 0x0,0x1,0xFFFFFFFF
+ret 0219FA44 0x0,0x1,0xFFFFFFFF
+observearg 021990A0 r3+0x2C4A 1
+observearg 0219CAFC r3+0x2C4A 1
+observearg 0219FA44 r3+0x2C4A 1
