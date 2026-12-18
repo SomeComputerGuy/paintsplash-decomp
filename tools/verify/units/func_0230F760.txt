@@ -1,0 +1,9 @@
+src cs_src/nvauto/func_0230F760.cpp
+field 0230F760 100B5F04 u32 0 0xFFFFFFFF
+field 0230F760 10036670 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+ret 02414A40 0x0,0x1,0xFFFFFFFF
+callee 0226DBCC r3=inout20
+callee 022DEE38 r3=inout20
+callee 02414A40 r3=inout20
+observearg 02306A78 r3+0xC 4
+observearg 02306AC4 r3+0xC 4
