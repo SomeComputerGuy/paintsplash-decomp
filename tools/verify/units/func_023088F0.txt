@@ -1,0 +1,8 @@
+src cs_src/nvauto/func_023088F0.cpp
+field 023088F0 100B5EF0 u32 0 0xFFFFFFFF
+field 023088F0 r3+0x28 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 023088F0 10035D0C f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+ret 02301ED0 0x0,0x1,0xFFFFFFFF
+ret 02323844 0x0,0x1,0xFFFFFFFF
+observearg 02306A78 r3+0xC 16
+observearg 0230805C r3+0xC 16
