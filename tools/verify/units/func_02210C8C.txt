@@ -1,0 +1,7 @@
+src cs_src/nvauto/func_02210C8C.cpp
+ret 0220330C 0x0,0x1,0xFFFFFFFF
+ret 022035BC 0x0,0x1,0xFFFFFFFF
+ret 0243D35C 0x0,0x1,0xFFFFFFFF
+callee 0220330C r3=inout256
+callee 0243D35C r5=inout256
+callee 02746684 r3=inout256
