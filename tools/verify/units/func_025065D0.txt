@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_025065D0.cpp
+field 025065D0 100B5EEC u32 0 0xFFFFFFFF
+field 025065D0 100B5F3C u32 0 0xFFFFFFFF
+field 025065D0 10069558 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+ret 02362354 0x0,0x1,0xFFFFFFFF
+callee 02362354 r4=inout12
