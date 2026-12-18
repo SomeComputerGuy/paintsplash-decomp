@@ -49,8 +49,9 @@ static void lookupEntry_02265960(LookupOwner02265960* self, u32 index)
     LookupHolder02265960* holder = self->mHolder;
     holder->mField0x08 = fieldAC, holder->mField0x0C = fieldB0, holder->mField0x10 = fieldB4;
     if (*gabi::at<be<u8>>(recordAddress + 0x124u) != 0) {
+        u32 dstBase = gabi::ea(self->mHolder) + 0x14u;
         for (u32 i = 0; i < 3u; i++) {
-            u32 src = recordAddress + 0xC0u + i * 0x10u; u32 dst = gabi::ea(self->mHolder) + 0x14u + i * 0x10u;
+            u32 src = recordAddress + 0xC0u + i * 0x10u; u32 dst = dstBase + i * 0x10u;
             *gabi::at<be<u32>>(dst + 4u) = *gabi::at<be<u32>>(src + 4u), *gabi::at<be<u32>>(dst + 8u) = *gabi::at<be<u32>>(src + 8u),
             *gabi::at<be<u32>>(dst + 0x0Cu) = *gabi::at<be<u32>>(src + 0x0Cu), *gabi::at<be<u32>>(dst + 0x10u) = *gabi::at<be<u32>>(src + 0x10u);
         }
