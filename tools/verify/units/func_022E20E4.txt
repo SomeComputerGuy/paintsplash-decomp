@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_022E20E4.cpp
+ret 022E59AC 0x0,0x1,0xFFFFFFFF
+ret 022E5FAC 0x0,0x1,0xFFFFFFFF
+ret 022E63C0 0x0,0x1,0xFFFFFFFF
+callee 022E5888 r3=inout12
+callee 022E59AC r3=inout12
