@@ -1,0 +1,47 @@
+#include "paintsplash.h"
+
+static s32 func_0237FC34(s32 arg0)
+{
+    PAINTSPLASH_FUNC(0x0237FC34, s32, arg0);
+    f32 temp_f0;
+    f32 temp_f13;
+    u32 var_r10;
+    s32 temp_r11;
+    s32 temp_r3;
+    s32 var_ctr;
+    u32 var_r11;
+
+    temp_r3 = gabi::call<s32>(0x02413DAC, 0x50);
+    if (temp_r3 != 0) {
+        gabi::call<void>(0x0237F52C, temp_r3, arg0);
+        gabi::store<s32>(temp_r3 + 0x1C, 0x1003C1D8); gabi::store<s32>(temp_r3 + 0x14, 0x1003C2A8);
+        if (gabi::load<s32>(0x100D22A4u) == 0) {
+            gabi::store<s32>(0x100D22A4u, 1);
+            temp_f0 = gabi::load<f32>(0x1003C2E8u); temp_f13 = gabi::load<f32>(0x1003C2E4u);
+            gabi::store<f32>(0x100D2690u, temp_f0); gabi::store<f32>(0x100D2694u, temp_f13); gabi::store<f32>(0x100D2698u, temp_f13); gabi::store<f32>(0x100D269Cu, temp_f13); gabi::store<f32>(0x100D26A0u, temp_f13); gabi::store<f32>(0x100D26A4u, temp_f0); gabi::store<f32>(0x100D26A8u, temp_f13); gabi::store<f32>(0x100D26ACu, temp_f13); gabi::store<f32>(0x100D26B0u, temp_f13); gabi::store<f32>(0x100D26B4u, temp_f13); gabi::store<f32>(0x100D26B8u, temp_f0); gabi::store<f32>(0x100D26BCu, temp_f13);
+        }
+        var_r10 = 0x100D2690u - 4; var_ctr = 3; var_r11 = (u32)(temp_r3 + 0x1C);
+        do {
+            gabi::store<s32>(var_r11 + 4, gabi::load<s32>(var_r10 + 4));
+            gabi::store<s32>(var_r11 + 8, gabi::load<s32>(var_r10 + 8));
+            gabi::store<s32>(var_r11 + 0xC, gabi::load<s32>(var_r10 + 0xC));
+            var_r10 += 0x10;
+            gabi::store<s32>(var_r11 + 0x10, gabi::load<s32>(var_r10));
+            var_r11 += 0x10;
+            var_ctr -= 1;
+        } while (var_ctr != 0);
+    }
+    temp_r11 = gabi::load<s32>(arg0 + 0x10);
+    gabi::store<s32>(temp_r3 + temp_r11, 0);
+    gabi::store<s32>(temp_r3 + temp_r11 + 4, 0);
+    if (gabi::load<s32>(gabi::load<u32>(arg0 + 4)) == 0) {
+        gabi::store<s32>(arg0 + 8, temp_r3); gabi::store<s32>(arg0 + 0xC, temp_r3);
+    } else {
+        gabi::store<s32>(gabi::load<s32>(arg0 + 0xC) + gabi::load<s32>(arg0 + 0x10) + 4, temp_r3);
+        gabi::store<s32>(temp_r3 + gabi::load<s32>(arg0 + 0x10), gabi::load<s32>(gabi::load<u32>(arg0 + 4)));
+        gabi::store<s32>(arg0 + 0xC, temp_r3);
+    }
+    return temp_r3;
+}
+
+VERIFY(0x0237FC34, func_0237FC34);
