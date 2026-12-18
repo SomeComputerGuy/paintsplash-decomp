@@ -1,0 +1,24 @@
+src cs_src/nvauto/func_026FF4A0.cpp
+field 026FF4A0 r3+0x184 u8 0x0,0x1,0xFF
+ret 026FE788 0x0,0x1,0xFFFFFFFF
+ret 026FEA08 0x0,0x1,0xFFFFFFFF
+ret 026FEA8C 0x0,0x1,0xFFFFFFFF
+ret 026FEB3C 0x0,0x1,0xFFFFFFFF
+callee 026F9BF0 r3=inout16
+callee 026F9C74 r3=inout16
+callee 026FE788 r4=inout16
+callee 026FF258 r4=inout16
+observearg 026EF14C r3+0x187 256
+observearg 026EF14C r3+0x287 5
+observearg 026EF9A4 r3+0x187 256
+observearg 026EF9A4 r3+0x287 5
+observearg 026FE788 r3+0x187 256
+observearg 026FE788 r3+0x287 5
+observearg 026FEA08 r3+0x187 256
+observearg 026FEA08 r3+0x287 5
+observearg 026FEA8C r3+0x187 256
+observearg 026FEA8C r3+0x287 5
+observearg 026FEB3C r3+0x187 256
+observearg 026FEB3C r3+0x287 5
+observearg 026FF258 r3+0x187 256
+observearg 026FF258 r3+0x287 5
