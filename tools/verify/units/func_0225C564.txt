@@ -1,0 +1,38 @@
+src cs_src/nvauto/func_0225C564.cpp
+arg 0225C564 r5 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFF000000,0xFFFFFFFE,0xFFFFFFFF
+field 0225C564 r3+0x524 u32 0x0,0x4,0x55555555,0xAAAAAAAA,0xFFFFFFFB,0xFFFFFFFF
+field 0225C564 r3+0x54C u8 0x0,0x1,0xFF
+field 0225C564 r3+0x844 u32 0x0,0x8,0x9,0xA,0xFF000000
+field 0225C564 r3+0x88C u8 0x0,0x1,0xFF
+field 0225C564 r3+0x2EC f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0
+ret 02252088 0x0,0x1,0xFFFFFFFF
+ret 0225C554 0x0,0x1,0xFFFFFFFF
+ret 0226FFD4 0x0,0x1,0x2,0x3,0x4,0xFFFFFFFF
+ret 02271460 0x0,0x1,0xFFFFFFFF
+ret 02271468 0x0,0x1,0xFFFFFFFF
+ret 02271470 0x0,0x1,0xFFFFFFFF
+callee 02252218 r5=inout16
+callee 02252468 r5=inout16
+callee 0225C434 r3=inout16
+callee 02414A40 r3=inout12
+observearg 0225A598 r3+0x2EC 256
+observearg 0225A598 r3+0x3EC 256
+observearg 0225A598 r3+0x4EC 60
+observearg 0225C434 r4+0x2EC 256
+observearg 0225C434 r4+0x3EC 256
+observearg 0225C434 r4+0x4EC 60
+observearg 0225C4EC r3+0x2EC 256
+observearg 0225C4EC r3+0x3EC 256
+observearg 0225C4EC r3+0x4EC 60
+observearg 0225C4F4 r3+0x2EC 256
+observearg 0225C4F4 r3+0x3EC 256
+observearg 0225C4F4 r3+0x4EC 60
+observearg 0225C4FC r3+0x2EC 256
+observearg 0225C4FC r3+0x3EC 256
+observearg 0225C4FC r3+0x4EC 60
+observearg 0225C554 r3+0x2EC 256
+observearg 0225C554 r3+0x3EC 256
+observearg 0225C554 r3+0x4EC 60
+observearg 0225C55C r3+0x2EC 256
+observearg 0225C55C r3+0x3EC 256
+observearg 0225C55C r3+0x4EC 60
