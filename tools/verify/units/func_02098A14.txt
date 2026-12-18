@@ -1,0 +1,18 @@
+src cs_src/nvauto/func_02098A14.cpp
+arg 02098A14 r8 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFFFFFFFE,0xFFFFFFFF
+field 02098A14 r3+0x3C u8 0x0,0x1,0xFF
+callee 020FBA7C r3=inout16
+callee 020FBB4C r3=inout16
+observearg 0204E660 r3+0x60 4
+observearg 02050BC8 r3+0x60 4
+observearg 02050E78 r3+0x60 4
+observearg 02051060 r3+0x60 4
+observearg 0205114C r3+0x60 4
+observearg 02051350 r3+0x60 4
+observearg 02054AB4 r3+0x60 4
+observearg 02054B30 r3+0x60 4
+observearg 0205511C r3+0x60 4
+observearg 02055230 r3+0x60 4
+observearg 020838E8 r3+0x60 4
+observearg 020838E8 r4+0x60 4
+observearg 02096CBC r3+0x60 4
