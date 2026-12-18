@@ -1,0 +1,9 @@
+#include "paintsplash.h"
+
+static void func_026F8A58(s32 arg0, s32 arg1)
+{
+    PAINTSPLASH_FUNC(0x026F8A58, void, arg0, arg1);
+    gabi::store<s32>(arg0 + 0x104, arg1);
+}
+
+VERIFY(0x026F8A58, func_026F8A58);
