@@ -1,0 +1,9 @@
+#include "paintsplash.h"
+
+static s32 func_0238A8A4(s32 arg0)
+{
+    PAINTSPLASH_FUNC(0x0238A8A4, s32, arg0);
+    return arg0 + 0x30;
+}
+
+VERIFY(0x0238A8A4, func_0238A8A4);
