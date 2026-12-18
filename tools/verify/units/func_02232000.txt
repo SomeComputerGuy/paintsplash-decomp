@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_02232000.cpp
+callee 0223138C r4=inout8
+observearg 02230824 r4+8 88
