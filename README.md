@@ -13,15 +13,15 @@ to 200 mutated versions of itself.
 
 | | First pass (verified) | Total | |
 |---|---:|---:|---:|
-| Functions | 16,642 | 24,643 | 67.5% |
-| Code size (instructions) | 425,146 | 1,911,514 | 22.2% |
+| Functions | 16,743 | 24,643 | 67.9% |
+| Code size (instructions) | 432,430 | 1,911,514 | 22.6% |
 
 First pass means the function is proven to behave exactly like the original, not that it is
 finished source. Most still use per-function structs, raw addresses and placeholder names, and
 many come from an automated m2c pass. Every function needs a second pass (shared game types, real
 names and globals); none has had it yet.
 
-Updated 2026-12-18 04:47 UTC. Functions are done from the leaves (small functions that call nothing) upward
+Updated 2026-12-18 05:48 UTC. Functions are done from the leaves (small functions that call nothing) upward
 through the call graph, so progress by count runs ahead of progress by size.
 
 ## Status
