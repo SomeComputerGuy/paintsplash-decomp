@@ -1,0 +1,52 @@
+#include "paintsplash.h"
+
+struct Frame_02144848 {
+    u8 sp8[0x4];
+    u8 spC[0x4];
+    u8 sp10[0x4];
+    u8 sp14[0x4];
+    u8 sp18[0x4];
+    u8 sp1C[0x4];
+    u8 sp20[0x4];
+    u8 sp24[0x8];
+};
+
+static void func_02144848(s32 arg0, s32 arg1, s32 arg2)
+{
+    PAINTSPLASH_FUNC(0x02144848, void, arg0, arg1, arg2);
+    gabi::Local<Frame_02144848> frame;
+    s32 temp_r0;
+    s32 temp_r3;
+    s32 temp_r3_2;
+    u32 temp_r28;
+    u32 temp_r28_2;
+    s32 callRet0;
+    s32 callRet1;
+    s32 callRet2;
+
+    callRet0 = gabi::call<s32>(0x02414A40, arg0 + 0x1138);
+    temp_r3 = gabi::call<s32>(0x021348B0, callRet0);
+    gabi::store<s32>(arg0 + 0x1158, arg2); gabi::store<s32>(arg0 + 0x115C, 0); gabi::store<s32>(arg0 + 0x1164, 0); gabi::store<s32>(arg0 + 0x1168, 0); temp_r28 = (u32)(arg0 + arg1 * 0x98); gabi::store<s8>(arg0 + 0x1278, (s8)0);
+    gabi::store<s32>(gabi::ea(frame.get()->sp8), gabi::load<s32>(temp_r28 + 0x138)); gabi::store<s32>(gabi::ea(frame.get()->spC), gabi::load<s32>(temp_r28 + 0x13C)); temp_r28_2 = temp_r28 + 0x128; gabi::store<s32>(gabi::ea(frame.get()->sp14), 0); gabi::store<s32>(gabi::ea(frame.get()->sp10), 0);
+    if ((gabi::load<s32>(gabi::ea(frame.get()->sp8)) | gabi::load<s32>(gabi::ea(frame.get()->spC))) != 0 && gabi::call<s32>(0x02414A40, (s32)gabi::ea(frame.get()->sp8)) != 0) {
+        gabi::store<s32>(gabi::ea(frame.get()->sp18), gabi::load<s32>(temp_r28_2 + 0x20)); gabi::store<s32>(gabi::ea(frame.get()->sp1C), gabi::load<s32>(temp_r28_2 + 0x24)); gabi::store<s32>(gabi::ea(frame.get()->sp20), 0); gabi::store<s32>(gabi::ea(frame.get()->sp24), 0);
+        if ((gabi::load<s32>(gabi::ea(frame.get()->sp18)) | gabi::load<s32>(gabi::ea(frame.get()->sp1C))) != 0 && gabi::call<s32>(0x02414A40, (s32)gabi::ea(frame.get()->sp18)) != 0) {
+            callRet1 = gabi::call<s32>(0x02414A40, (s32)gabi::ea(frame.get()->sp8));
+            temp_r3_2 = gabi::call<s32>(0x021348B0, callRet1);
+            callRet2 = gabi::call<s32>(0x021B25D0, temp_r3_2);
+            if (callRet2 != 0) {
+                gabi::store<s32>(arg0 + 0x1158, 1);
+            } else if (gabi::load<s32>(temp_r3_2 + 0x204) & 0x100000) {
+                gabi::store<s32>(arg0 + 0x1158, 2);
+            }
+            gabi::call<void>(0x021B56C0, temp_r3);
+            gabi::call<void>(0x021B69EC, temp_r3_2);
+            temp_r0 = gabi::load<s32>(arg0 + 0x1158);
+            if (temp_r0 != 2 && temp_r0 != 1) {
+                gabi::call<void>(0x021B1B6C, temp_r3_2);
+            }
+        }
+    }
+}
+
+VERIFY(0x02144848, func_02144848);
