@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_0242C740.cpp
+arg 0242C740 r4 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFFFFFFFE,0xFFFFFFFF
+field 0242C740 100464D4 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+ret 02425C20 0x0,0x1,0xFFFFFFFF
+observearg 02130128 r3+0xBC 4
+observearg 024273E4 r3+0xBC 4
