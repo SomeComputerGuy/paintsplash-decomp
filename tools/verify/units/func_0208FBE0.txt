@@ -1,0 +1,16 @@
+src cs_src/nvauto/func_0208FBE0.cpp
+field 0208FBE0 r6+0x0 u32 0x0,0x19,0x1A,0x1B,0xFF000000
+ret 0208F3D8 0x0,0x1,0xFFFFFFFF
+ret 020A6DD4 0x0,0x1,0xFFFFFFFF
+ret 020A71DC 0x0,0x1,0xFFFFFFFF
+ret 020A72D8 0x0,0x1,0xFFFFFFFF
+callee 020A6680 r3=inout16
+callee 020A66F8 r3=inout16
+callee 020A6B80 r3=inout16
+callee 020A6DD4 r3=inout16
+callee 020A6E9C r4=inout16
+callee 020A7124 r3=inout16
+callee 020A7138 r3=inout16
+callee 020A71DC r3=inout16
+callee 020FBA7C r3=inout16
+callee 020FBB4C r3=inout16
