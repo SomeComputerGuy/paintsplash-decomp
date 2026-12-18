@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_02561214.cpp
+field 02561214 r3+0x4 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 02561214 r3+0x8 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+callee 02561174 r4=inout8
+observearg 02561174 r3+8 4
