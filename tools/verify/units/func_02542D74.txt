@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_02542D74.cpp
+ret 02542AB8 0x0,0x1,0xFFFFFFFF
+callee 02011918 r3=inout32
+callee 02011D3C r3=inout32
+callee 02542AB8 r4=inout32
