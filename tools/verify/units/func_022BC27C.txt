@@ -1,0 +1,9 @@
+src cs_src/nvauto/func_022BC27C.cpp
+field 022BC27C 100B5F58 u32 0 0xFFFFFFFF
+field 022BC27C r3+0x7849 u8 0x0,0x1,0xFF
+ret 022150C8 0x0,0x1,0xFFFFFFFF
+ret 0222199C 0x0,0x1,0xFFFFFFFF
+ret 022BAA5C 0x0,0x1,0xFFFFFFFF
+callee 022BAA5C r4=inout64
+callee 022BB238 r4=inout64
+callee 02747AE0 r3=inout64
