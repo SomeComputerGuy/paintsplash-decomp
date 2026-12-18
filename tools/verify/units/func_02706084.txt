@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_02706084.cpp
+field 02706084 100CE7D4 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+callee 0274DF3C r3=inout20
+callee C0004608 r5=inout20
