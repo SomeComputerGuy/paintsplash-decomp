@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_024CE410.cpp
+callee 024CD560 r3=inout16
