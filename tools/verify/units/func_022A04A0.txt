@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_022A04A0.cpp
+field 022A04A0 r3+0x34 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0
+observearg 022A0120 r3+0x34 4
+observearg 022A0224 r3+0x34 4
+observearg 022A02F4 r3+0x34 4
+observearg 022A043C r3+0x34 4
