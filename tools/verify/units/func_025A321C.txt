@@ -1,0 +1,7 @@
+src cs_src/nvauto/func_025A321C.cpp
+field 025A321C 100B5F54 u32 0 0xFFFFFFFF
+ret 02216228 0x0,0x1,0xFFFFFFFF
+callee 02011918 r3=inout36
+callee 0211E564 r3=inout36
+callee 025A1AF0 r3=inout36
+poke 025A321C 100B5F2C u32 0x100B6000
