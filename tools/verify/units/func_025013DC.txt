@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_025013DC.cpp
+field 025013DC 100B5EEC u32 0 0xFFFFFFFF
+ret 025033C4 0x0,0x1,0xFFFFFFFF
+callee 02008C98 r4=inout32
+callee 02011918 r3=inout32
+callee 0211E278 r3=inout32
