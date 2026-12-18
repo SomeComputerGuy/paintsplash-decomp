@@ -1,0 +1,8 @@
+src cs_src/nvauto/func_022A2844.cpp
+field 022A2844 100B5F04 u32 0 0xFFFFFFFF
+field 022A2844 100B5F18 u32 0 0xFFFFFFFF
+ret 022A7434 0x0,0x1,0xFFFFFFFF
+callee 0226DBCC r3=inout20
+callee 022DEE38 r3=inout20
+observearg 0229D45C r3+0x21 1
+observearg 022A7434 r3+0x21 1
