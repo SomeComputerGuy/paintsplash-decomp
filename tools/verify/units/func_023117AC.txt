@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_023117AC.cpp
+field 023117AC 100B5EF0 u32 0 0xFFFFFFFF
+ret 02323844 0x0,0x1,0xFFFFFFFF
+ret 02414A40 0x0,0x1,0xFFFFFFFF
+callee 025A386C r3=inout8
