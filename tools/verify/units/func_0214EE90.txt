@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_0214EE90.cpp
+field 0214EE90 r3+0x88C u32 0x0,0x1,0x2,0xFF000000,0xFFFFFFFE,0xFFFFFFFF
+field 0214EE90 r3+0x9 u8 0x0,0x1,0xFF
+callee 0214ED60 r4=inout20
+callee 02414A6C r3=inout20
