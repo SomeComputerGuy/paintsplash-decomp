@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_0212500C.cpp
+field 0212500C 100B5F28 u32 0 0xFFFFFFFF
+field 0212500C r3+0x9 u8 0x0,0x1,0xFF
+field 0212500C r3+0xCF8 u8 0x0,0x1,0xFF
+poke 0212500C 100B5EC8 u32 0x100B6000
