@@ -1,0 +1,11 @@
+src cs_src/nvauto/func_025D476C.cpp
+arg 025D476C r4 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFFFFFFFE,0xFFFFFFFF
+field 025D476C r3+0x2C u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 025D476C r3+0x5C u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 025D476C r3+0x71 u8 0x0,0x1,0xFF
+field 025D476C 10088750 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+callee 02414A6C r3=inout8
+callee 025C5F28 r4=inout12
+observearg 0241406C r3+0xC 84
+observearg 025CB5DC r3+0xC 84
+observearg 025D4664 r3+0xC 84
