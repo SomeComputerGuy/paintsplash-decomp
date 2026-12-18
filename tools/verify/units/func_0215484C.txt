@@ -1,0 +1,12 @@
+src cs_src/nvauto/func_0215484C.cpp
+arg 0215484C r6 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFFFFFFFE,0xFFFFFFFF
+field 0215484C 100B5F3C u32 0 0xFFFFFFFF
+ret 02114D74 0x0,0x1,0xFFFFFFFF
+callee 02011918 r3=inout36
+callee 0211BCFC r5=inout8
+callee 0211CB34 r4=inout8
+callee 0211D010 r4=inout8
+callee 0211E278 r3=inout36
+callee 0211E564 r3=inout32
+callee 021545FC r3=inout32
+callee 0215464C r3=inout32
