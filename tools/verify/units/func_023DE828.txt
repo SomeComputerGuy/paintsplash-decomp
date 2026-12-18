@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_023DE828.cpp
+field 023DE828 100D2994 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+callee 0229ACF0 r3=inout20
+callee 022B0440 r3=inout20
+callee 023EB064 r3=inout20
+observearg 023DE7E0 r3+0x11 2
