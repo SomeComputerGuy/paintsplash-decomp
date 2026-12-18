@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_020F8844.cpp
+arg 020F8844 r5 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 020F8844 100B3334 u32 0 0xFFFFFFFF
+callee 020F849C r4=inout8
+observearg 020F849C r3+0xCC 4
