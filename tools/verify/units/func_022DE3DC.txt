@@ -1,0 +1,7 @@
+src cs_src/nvauto/func_022DE3DC.cpp
+field 022DE3DC 100B5F3C u32 0 0xFFFFFFFF
+ret 0211B634 0x0,0x1,0xFFFFFFFF
+ret 0211B9C8 0x0,0x1,0xFFFFFFFF
+ret 02414A40 0x0,0x1,0xFFFFFFFF
+callee 0211B634 r4=inout8
+callee 0211B9C8 r4=inout12
