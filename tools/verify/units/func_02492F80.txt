@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_02492F80.cpp
+field 02492F80 100B5F3C u32 0 0xFFFFFFFF
+field 02492F80 100B5F40 u32 0 0xFFFFFFFF
+callee 02121874 r4=inout20
