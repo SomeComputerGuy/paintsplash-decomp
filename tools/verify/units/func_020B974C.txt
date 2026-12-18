@@ -1,0 +1,17 @@
+src cs_src/nvauto/func_020B974C.cpp
+arg 020B974C r4 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFFFFFFFE,0xFFFFFFFF
+arg 020B974C r5 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFF000000,0xFFFFFFFE,0xFFFFFFFF
+field 020B974C r3+0x0 u8 0x0,0x1,0xFF
+field 020B974C r3+0x1 u8 0x0,0x1,0xFF
+callee 020B78A4 r4=inout12
+callee 020B7A20 r4=inout16 r5=inout12
+callee 020B7A9C r4=inout16 r5=inout12
+callee 020B7CA0 r4=inout16
+callee 020FBA7C r3=inout16
+observearg 020B7760 r3+3 17
+observearg 020B78A4 r3+3 17
+observearg 020B7A20 r3+3 17
+observearg 020B7A9C r3+3 17
+observearg 020B7CA0 r3+3 17
+observearg 020B90CC r3+3 17
+observearg 020B9244 r3+3 17
