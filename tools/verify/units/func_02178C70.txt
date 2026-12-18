@@ -1,0 +1,7 @@
+src cs_src/nvauto/func_02178C70.cpp
+ret 021B25D0 0x0,0x1,0xFFFFFFFF
+ret 021B3818 0x0,0x1,0xFFFFFFFF
+ret 021B5AC4 0x0,0x1,0xFFFFFFFF
+ret 02414A40 0x0,0x1,0xFFFFFFFF
+callee 0212EAD0 r4=inout20
+callee 02414A40 r3=inout20
