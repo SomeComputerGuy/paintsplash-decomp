@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_0213A3E0.cpp
+arg 0213A3E0 r4 0x0,0xFF000000,0xFFFFFFFE,0xFFFFFFFF
+callee 02134270 r3=inout152
