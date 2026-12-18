@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_0237C7A8.cpp
+arg 0237C7A8 r5 0x0,0x1,0xFF000000,0xFFFFFFFF
+callee 0234230C r6=inout12
