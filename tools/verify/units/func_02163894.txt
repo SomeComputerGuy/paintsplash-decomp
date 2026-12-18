@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_02163894.cpp
+callee 02414A40 r3=inout8
+callee 025A7E84 r4=inout8
