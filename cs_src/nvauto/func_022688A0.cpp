@@ -1,0 +1,66 @@
+#include "paintsplash.h"
+
+struct Frame_022688A0 {
+    u8 sp8[0x4];
+    u8 spC[0x4];
+};
+
+static void func_022688A0(s32 arg0)
+{
+    PAINTSPLASH_FUNC(0x022688A0, void, arg0);
+    gabi::Local<Frame_022688A0> frame;
+    s32 temp_r31_2;
+    s32 temp_r31_3;
+    s32 temp_r31_4;
+    s32 temp_r4;
+    u8 temp_r31;
+    s32 callRet0;
+    s32 callRet1;
+    s32 callRet2;
+    s32 callRet3;
+    s32 callRet4;
+
+    temp_r31 = (u8)(gabi::load<u32>(arg0 + 0x520) >> 0x15 & 1 ^ 1);
+    callRet0 = gabi::call<s32>(0x0226FCE0, arg0 + 0x67C);
+    if (callRet0 == 0) {
+        callRet1 = gabi::call<s32>(0x0225BB58, arg0);
+        gabi::call<void>(0x0226FA24, arg0 + 0x67C, callRet1, 0, 0);
+    }
+    if ((s32)temp_r31 == 0) {
+        gabi::call<void>(0x02271230, arg0 + 0x67C);
+    }
+    temp_r31_2 = gabi::load<s32>(arg0 + 0x940);
+    if (temp_r31_2 != 0) {
+        callRet2 = gabi::call<s32>(0x0225BB58, arg0);
+        gabi::call<void>(0x0226E188, temp_r31_2, callRet2, 0, 0);
+    }
+    temp_r31_3 = gabi::load<s32>(arg0 + 0x944);
+    if (temp_r31_3 != 0) {
+        callRet3 = gabi::call<s32>(0x0225BB58, arg0);
+        gabi::call<void>(0x02259AB4, temp_r31_3, callRet3, 0, 0);
+    }
+    temp_r31_4 = gabi::load<s32>(arg0 + 0x948);
+    if (temp_r31_4 != 0) {
+        callRet4 = gabi::call<s32>(0x0225BB58, arg0);
+        gabi::call<void>(0x02272370, temp_r31_4, callRet4, 0, 0);
+    }
+    if (gabi::load<u32>(arg0 + 0x528) >> 6 & 1) {
+        gabi::store<s8>(gabi::ea(frame.get()->spC), (s8)1); gabi::store<s32>(gabi::ea(frame.get()->sp8), 0x1002A508);
+        gabi::call<void>(0x02261E74, arg0, (s32)gabi::ea(frame.get()->sp8), 1);
+    }
+    gabi::call<void>(0x02268634, arg0);
+    gabi::call<void>(0x0225C4EC, arg0);
+    gabi::call<void>(0x022634A0, arg0, 1, (f32)gabi::cpu->f[1].ps0);
+    temp_r4 = gabi::load<s32>(arg0 + 0x4E8);
+    if (temp_r4 >= 0) {
+        gabi::call<void>(0x0226864C, arg0, temp_r4);
+        gabi::call<void>(0x0225DFE4, arg0);
+        gabi::call<void>(0x0225C1D8, arg0);
+        return;
+    }
+    gabi::call<void>(0x02268898, arg0);
+    gabi::call<void>(0x0225DFE4, arg0);
+    gabi::call<void>(0x0225C1D8, arg0);
+}
+
+VERIFY(0x022688A0, func_022688A0);
