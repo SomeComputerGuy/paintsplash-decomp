@@ -1,0 +1,4 @@
+src cs_src/nvauto/func_022BF034.cpp
+field 022BF034 r3+0x7849 u8 0x0,0x1,0xFF
+observearg 022BBA94 r3+0x7850 256
+observearg 022BBA94 r3+0x7950 134
