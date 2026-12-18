@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_0225FA54.cpp
+field 0225FA54 r3+0x565 u8 0x0,0x1,0xFF
