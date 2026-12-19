@@ -29,7 +29,7 @@ static u32 indexInStringSet_02417D00(u32 base, u32 index)
         end = entry->mEnd0x8;
     }
     u32 diff = current ^ end;
-    u32 leading = diff != 0u ? (u32)__builtin_clz(diff) : 32u;
+    u32 leading = (u32)gabi::cntlzw(diff);
     return (((leading << 27) | (leading >> 5)) & 0x07FFFFFFu);
 }
 
