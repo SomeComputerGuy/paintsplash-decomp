@@ -25,7 +25,7 @@ static u32 findMismatch02445A38_02445A38(Class_10049384* self)
             if (((value ^ 1u) & 0xFFu) != 0) break;
             else cursor += 4;
         }
-        u32 diff = end ^ cursor, leadingZeros = diff != 0 ? (u32)__builtin_clz(diff) : 32;
+        u32 diff = end ^ cursor, leadingZeros = (u32)gabi::cntlzw(diff);
         result = (leadingZeros << 27 | leadingZeros >> 5) & 0x07FFFFFFu;
     }
     return result;
