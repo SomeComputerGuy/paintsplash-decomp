@@ -11,7 +11,7 @@ static u32 leadingZerosMaskedField0x2281C_02169010(Obj02169010* self)
 {
     PAINTSPLASH_FUNC(0x02169010, u32, self);
     u32 value = self->mField0x2281C;
-    u32 leadingZeros = value != 0u ? (u32)__builtin_clz(value) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(value);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
