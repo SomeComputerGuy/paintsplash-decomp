@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_027253C8.cpp
+ret 02725228 0x0,0x1,0xFFFFFFFF
+callee 02725228 r5=inout8
