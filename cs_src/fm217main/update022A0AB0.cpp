@@ -38,7 +38,7 @@ PAINTSPLASH_OFFSET(Ret022A0AB0, mField0x14, 0x14);
 static void maybeNotify022A0AB0(Self022A0AB0* self, f32 constant)
 {
     u32 combined = self->mWord0x40.get() | self->mWord0x44.get();
-    u32 clz = combined ? (u32)__builtin_clz(combined) : 32u;
+    u32 clz = (u32)gabi::cntlzw(combined);
     u32 rotated = ((clz << 27) | (clz >> 5)) & 0x07FFFFFFu;
     if (rotated != 0) {
         return;
