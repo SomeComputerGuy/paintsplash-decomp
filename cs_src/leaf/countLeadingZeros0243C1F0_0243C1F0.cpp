@@ -19,7 +19,7 @@ static u32 countLeadingZeros0243C1F0(BaseObject0243C1F0* self)
         return 1u;
     }
     u32 value = object->mField0x30;
-    u32 leading = value != 0 ? (u32)__builtin_clz(value) : 32u;
+    u32 leading = (u32)gabi::cntlzw(value);
     return ((leading << 27) | (leading >> 5)) & 0x07FFFFFFu;
 }
 
