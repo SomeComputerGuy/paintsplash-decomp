@@ -14,7 +14,7 @@ static u32 checkMaskedField_025EFF88(Self025EFF88* self)
 {
     PAINTSPLASH_FUNC(0x025EFF88, u32, self);
     u32 combined = self->mField0x1B8 | self->mField0x1BC;
-    u32 leadingZeros = combined != 0 ? (u32)__builtin_clz(combined) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(combined);
     u32 rotated = (leadingZeros << 27) | (leadingZeros >> 5);
     if ((rotated & 0x07FFFFFFu) != 0) {
         return 0;
