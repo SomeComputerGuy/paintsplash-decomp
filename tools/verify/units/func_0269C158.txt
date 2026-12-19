@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_0269C158.cpp
+callee 0269BE24 r4=inout12
+callee 0269C028 r4=inout24 r5=inout16 r6=inout12
+callee 0274D65C r3=inout12
+observearg 0269BE24 r3+0x78 8
