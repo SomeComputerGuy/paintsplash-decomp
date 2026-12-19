@@ -14,7 +14,7 @@ static void configure022A6D94(Class_1002D0FC* self, u32 arg4, u32 arg5, u32 arg6
         self->field_0xF = 1;
     }
     u32 result = gabi::call<u32>(0x025DDDF4, self);
-    u32 leading = (result != 0u) ? (u32)__builtin_clz(result) : 32u;
+    u32 leading = (u32)gabi::cntlzw(result);
     self->field_0xC = (u8)(((leading << 27) | (leading >> 5)) & 0x07FFFFFFu);
 }
 
