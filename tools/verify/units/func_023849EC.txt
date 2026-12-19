@@ -1,0 +1,10 @@
+src cs_src/nvauto/func_023849EC.cpp
+field 023849EC 100B51AC u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 023849EC 100B5F88 u32 0 0xFFFFFFFF
+field 023849EC r3+0xF8 u8 0x0,0x1,0xFF
+observearg 023849B4 r3+0xF8 256
+observearg 023849B4 r3+0x1F8 256
+observearg 023849B4 r3+0x2F8 72
+observearg 023849D0 r3+0xF8 256
+observearg 023849D0 r3+0x1F8 256
+observearg 023849D0 r3+0x2F8 72
