@@ -14,7 +14,7 @@ static u32 maskedClzOfTableValue023E0A24(u8* self, u32* argument)
         return 0;
     }
     u32 value = gabi::load<u32>(target + 0x34BC8u);
-    u32 count = value != 0 ? static_cast<u32>(__builtin_clz(value)) : 32u;
+    u32 count = (u32)gabi::cntlzw(value);
     u32 rotated = (count << 27) | (count >> 5);
     return ((rotated & 0x07FFFFFFu) ^ 1u) & 0xFFu;
 }
