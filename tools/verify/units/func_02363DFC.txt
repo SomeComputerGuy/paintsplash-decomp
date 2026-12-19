@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_02363DFC.cpp
+field 02363DFC 1012B304 u32 0 0xFFFFFFFF
+field 02363DFC r3+0x1014 u32 0x0,0x1,0x2,0x3
