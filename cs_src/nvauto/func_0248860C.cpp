@@ -58,7 +58,7 @@ static void func_0248860C(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
                     pcVar1 = pcVar6 + 1;
                 } while (gabi::load<s8>(pcVar1) != '\0');
                 uVar4 = gabi::call<u32>(0x02012994, arg2, 0, gabi::load<s32>((u32)(arg2 + 0x18)), 0x10051de4, (s32)(pcVar6 + -0x10051de3));
-                uVar4 = (u32)((uVar4 ? __builtin_clz(uVar4) : 32));
+                uVar4 = (u32)((gabi::cntlzw(uVar4)));
                 if (((uVar4 >> 5 ^ 1) & 0xff) != 0) {
                     gabi::call<void>(0x02211D6C, (s32)g_100B5F54.get());
                     iVar2 = gabi::call<s32>(0x0211E564, arg2);
@@ -130,7 +130,7 @@ static void func_0248860C(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
                 pcVar1 = pcVar6 + 1;
             } while (gabi::load<s8>(pcVar1) != '\0');
             uVar4 = gabi::call<u32>(0x02012994, arg2, 0, gabi::load<s32>((u32)(arg2 + 0x18)), 0x10051de4, (s32)(pcVar6 + -0x10051de3));
-            uVar4 = (u32)((uVar4 ? __builtin_clz(uVar4) : 32));
+            uVar4 = (u32)((gabi::cntlzw(uVar4)));
             if (((uVar4 >> 5 ^ 1) & 0xff) != 0) {
                 gabi::call<void>(0x02211FB0, (s32)g_100B5F54.get());
                 gabi::call<void>(0x0260AE90, (s32)g_100B5F78.get() + 8);
