@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_022F78A4.h"
 
-static s32 func_022F78A4(s32 arg0, s32 arg1)
+static s32 func_022F78A4(Class_022F78A4* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x022F78A4, s32, arg0, arg1);
     s32 temp_r10;
@@ -10,7 +11,7 @@ static s32 func_022F78A4(s32 arg0, s32 arg1)
     u8 temp_r8;
     u32 var_r4;
 
-    if (arg1 != 0 && ((var_r4 = gabi::load<u32>(gabi::load<s32>(arg0))), var_r4 == 0u == 0)) {
+    if (arg1 != 0 && ((var_r4 = gabi::load<u32>((s32)arg0->field_0x0.get())), var_r4 == 0u == 0)) {
 loop_2:
         temp_r10 = gabi::load<s32>(var_r4 + 8);
         if (temp_r10 != 0) {
@@ -30,7 +31,7 @@ loop_4:
             }
         } else {
 block_7:
-            var_r4 = (u32)gabi::call<s32>(0x022F7884, arg0, (s32)var_r4);
+            var_r4 = (u32)gabi::call<s32>(0x022F7884, gabi::ea(arg0), (s32)var_r4);
             if (var_r4 == 0u) {
                 goto block_8;
             }

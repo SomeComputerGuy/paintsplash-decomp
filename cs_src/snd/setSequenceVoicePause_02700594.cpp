@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02700594.h"
 
-static void setSequenceVoicePause02700594(u32 self, u32 paused)
+static void setSequenceVoicePause02700594(Class_02700594* self, u32 paused)
 {
     PAINTSPLASH_FUNC(0x02700594, void, self, paused);
-    u32 voice = gabi::load<u32>(self + 0x218u);
+    u32 voice = self->field_0x218.get();
     if (voice == 0) {
         return;
     }

@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "Class_02712B60.h"
 
-static void func_02712B60(s32 arg0)
+static void func_02712B60(Class_02712B60* arg0)
 {
     PAINTSPLASH_FUNC(0x02712B60, void, arg0);
     u32 temp_r6;
 
-    temp_r6 = gabi::load<u32>(arg0 + 0x30);
+    temp_r6 = arg0->field_0x30.get();
     gabi::store<s32>(temp_r6 + 0x5C, 0);
     gabi::store<s32>(temp_r6 + 0x20, 0);
     gabi::store<s32>(temp_r6, 0x6D703476);

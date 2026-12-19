@@ -1,45 +1,47 @@
 #include "paintsplash.h"
+#include "Class_021250F8.h"
+#include "g_globals.h"
 
-static void func_02125CB8(s32 arg0)
+static void func_02125CB8(Class_021250F8* arg0)
 {
     PAINTSPLASH_FUNC(0x02125CB8, void, arg0);
     u32 temp_r11;
 
-    if ((s32)gabi::load<u8>(arg0 + 9) != 0) {
-        temp_r11 = gabi::load<u32>(arg0 + 0x14);
+    if ((s32)arg0->field_0x9.get() != 0) {
+        temp_r11 = arg0->field_0x14.get();
         if ((s32)gabi::load<u8>(temp_r11 + 0x36) == 0) {
-            gabi::call<void>(0x022302F0, gabi::load<s32>(0x100B5F28u));
-            gabi::call<void>(0x0237A8FC, gabi::load<s32>(arg0 + 0x1C));
-            gabi::store<s32>(gabi::load<u32>(arg0 + 0x24) + 0x180, 0);
-            gabi::call<void>(0x023854BC, gabi::load<s32>(0x100B5EC8u), (s32)gabi::load<u32>(arg0 + 0x24));
-            gabi::call<void>(0x02385428, gabi::load<s32>(0x100B5EC8u), gabi::load<s32>(arg0 + 0x1C));
-            gabi::store<s32>(gabi::load<u32>(arg0 + 0x354) + 0x180, 0);
-            gabi::call<void>(0x023854BC, gabi::load<s32>(0x100B5EC8u), (s32)gabi::load<u32>(arg0 + 0x354));
-            gabi::call<void>(0x02385428, gabi::load<s32>(0x100B5EC8u), gabi::load<s32>(arg0 + 0x34C));
-            gabi::store<s32>(gabi::load<u32>(arg0 + 0x684) + 0x180, 0);
-            gabi::call<void>(0x023854BC, gabi::load<s32>(0x100B5EC8u), (s32)gabi::load<u32>(arg0 + 0x684));
-            gabi::call<void>(0x02385428, gabi::load<s32>(0x100B5EC8u), gabi::load<s32>(arg0 + 0x67C));
-            gabi::store<s32>(gabi::load<u32>(arg0 + 0x9B4) + 0x180, 0);
-            gabi::call<void>(0x023854BC, gabi::load<s32>(0x100B5EC8u), (s32)gabi::load<u32>(arg0 + 0x9B4));
-            gabi::call<void>(0x02385428, gabi::load<s32>(0x100B5EC8u), gabi::load<s32>(arg0 + 0x9AC));
-            gabi::store<s8>(arg0 + 0xD0A, (s8)0); gabi::store<s8>(arg0 + 0xCF8, (s8)0); gabi::store<s8>(arg0 + 0xD09, (s8)0);
-            gabi::store<f32>(arg0 + 0xD0C, gabi::load<f32>(0x10016B70u));
+            gabi::call<void>(0x022302F0, (s32)g_100B5F28.get());
+            gabi::call<void>(0x0237A8FC, (s32)arg0->field_0x1C.get());
+            gabi::store<s32>(arg0->field_0x24.get() + 0x180, 0);
+            gabi::call<void>(0x023854BC, (s32)g_100B5EC8.get(), (s32)arg0->field_0x24.get());
+            gabi::call<void>(0x02385428, (s32)g_100B5EC8.get(), (s32)arg0->field_0x1C.get());
+            gabi::store<s32>(arg0->field_0x354.get() + 0x180, 0);
+            gabi::call<void>(0x023854BC, (s32)g_100B5EC8.get(), (s32)arg0->field_0x354.get());
+            gabi::call<void>(0x02385428, (s32)g_100B5EC8.get(), (s32)arg0->field_0x34C.get());
+            gabi::store<s32>(arg0->field_0x684.get() + 0x180, 0);
+            gabi::call<void>(0x023854BC, (s32)g_100B5EC8.get(), (s32)arg0->field_0x684.get());
+            gabi::call<void>(0x02385428, (s32)g_100B5EC8.get(), (s32)arg0->field_0x67C.get());
+            gabi::store<s32>(arg0->field_0x9B4.get() + 0x180, 0);
+            gabi::call<void>(0x023854BC, (s32)g_100B5EC8.get(), (s32)arg0->field_0x9B4.get());
+            gabi::call<void>(0x02385428, (s32)g_100B5EC8.get(), (s32)arg0->field_0x9AC.get());
+            gabi::store<s8>(gabi::ea(arg0) + 0xD0A, (s8)0); gabi::store<s8>(gabi::ea(arg0) + 0xCF8, (s8)0); gabi::store<s8>(gabi::ea(arg0) + 0xD09, (s8)0);
+            arg0->field_0xD0C = g_10016B70.get();
             return;
         }
         if ((s32)gabi::load<u8>(temp_r11 + 0x36) != 0 && (s32)gabi::load<u8>(temp_r11 + 0x37) == 0) {
-            gabi::call<void>(0x0235D460, gabi::load<s32>(gabi::load<u32>(arg0 + 0x24) + 0x1BC), 2);
+            gabi::call<void>(0x0235D460, gabi::load<s32>(arg0->field_0x24.get() + 0x1BC), 2);
         }
-        gabi::store<s32>(arg0 + 0x67C, gabi::load<s32>(arg0 + 0xCE8));
-        gabi::store<u32>(arg0 + 0x24, gabi::load<u32>(arg0 + 0xCDC));
-        gabi::store<u32>(arg0 + 0x684, gabi::load<u32>(arg0 + 0xCEC));
-        gabi::store<s32>(arg0 + 0x34C, gabi::load<s32>(arg0 + 0xCE0));
-        gabi::store<s32>(arg0 + 0x1C, gabi::load<s32>(arg0 + 0xCD8));
-        gabi::store<u32>(arg0 + 0x354, gabi::load<u32>(arg0 + 0xCE4));
-        gabi::store<s32>(gabi::load<u32>(arg0 + 0x9B4) + 0x180, 0);
-        gabi::call<void>(0x023854BC, gabi::load<s32>(0x100B5EC8u), (s32)gabi::load<u32>(arg0 + 0x9B4));
-        gabi::call<void>(0x02385428, gabi::load<s32>(0x100B5EC8u), gabi::load<s32>(arg0 + 0x9AC));
-        gabi::store<s8>(arg0 + 0xD0A, (s8)0); gabi::store<s8>(arg0 + 0xCF8, (s8)0); gabi::store<s8>(arg0 + 0xD09, (s8)0);
-        gabi::store<f32>(arg0 + 0xD0C, gabi::load<f32>(0x10016B70u));
+        gabi::store<s32>(gabi::ea(arg0) + 0x67C, (s32)arg0->field_0xCE8.get());
+        gabi::store<u32>(gabi::ea(arg0) + 0x24, arg0->field_0xCDC.get());
+        gabi::store<u32>(gabi::ea(arg0) + 0x684, arg0->field_0xCEC.get());
+        gabi::store<s32>(gabi::ea(arg0) + 0x34C, (s32)arg0->field_0xCE0.get());
+        gabi::store<s32>(gabi::ea(arg0) + 0x1C, (s32)arg0->field_0xCD8.get());
+        gabi::store<u32>(gabi::ea(arg0) + 0x354, arg0->field_0xCE4.get());
+        gabi::store<s32>(arg0->field_0x9B4.get() + 0x180, 0);
+        gabi::call<void>(0x023854BC, (s32)g_100B5EC8.get(), (s32)arg0->field_0x9B4.get());
+        gabi::call<void>(0x02385428, (s32)g_100B5EC8.get(), (s32)arg0->field_0x9AC.get());
+        gabi::store<s8>(gabi::ea(arg0) + 0xD0A, (s8)0); gabi::store<s8>(gabi::ea(arg0) + 0xCF8, (s8)0); gabi::store<s8>(gabi::ea(arg0) + 0xD09, (s8)0);
+        arg0->field_0xD0C = g_10016B70.get();
     }
 }
 

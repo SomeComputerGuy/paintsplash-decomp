@@ -1,10 +1,11 @@
 #include "paintsplash.h"
+#include "Class_023825A4.h"
 
 struct Frame_023825A4 {
     u8 sp8[0x4];
 };
 
-static void func_023825A4(s32 arg0)
+static void func_023825A4(Class_023825A4* arg0)
 {
     PAINTSPLASH_FUNC(0x023825A4, void, arg0);
     gabi::Local<Frame_023825A4> frame;
@@ -13,9 +14,9 @@ static void func_023825A4(s32 arg0)
     s32 callRet1;
     s32 callRet2;
 
-    if ((s32)gabi::load<u8>(arg0 + 0x13C) != 0) {
-        gabi::call<void>(0x023761A4, gabi::load<s32>(arg0 + 0x140));
-        temp_r3 = gabi::load<s32>(arg0 + 0x140);
+    if ((s32)arg0->field_0x13C.get() != 0) {
+        gabi::call<void>(0x023761A4, (s32)arg0->field_0x140.get());
+        temp_r3 = (s32)arg0->field_0x140.get();
         if (gabi::load<s32>(gabi::load<u32>(temp_r3 + 0x18) + 8) != 0) {
             gabi::call<void>(0x023761FC, temp_r3);
             gabi::call<void>(0xC0004EA0);

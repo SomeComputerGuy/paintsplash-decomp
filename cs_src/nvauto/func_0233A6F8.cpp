@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0233A6F8.h"
 
-static s32 func_0233A6F8(s32 arg0, s32 arg1)
+static s32 func_0233A6F8(Class_0233A6F8* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x0233A6F8, s32, arg0, arg1);
     u32 var_r10;
@@ -53,7 +54,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
     u32 var_r9_3;
 
     gabi::store<s8>(arg1, (s8)0);
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x1F != 0) {
+    if (arg0->field_0x208.get() >> 0x1F != 0) {
         var_r11 = (u32)(arg1 - 1);
         do {
             var_r11 += 1;
@@ -66,7 +67,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r11_2 += 1;
         } while (temp_r0 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x1E & 1) {
+    if (arg0->field_0x208.get() >> 0x1E & 1) {
         var_r8 = (u32)(arg1 - 1);
         do {
             var_r8 += 1;
@@ -79,7 +80,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r8_2 += 1;
         } while (temp_r10 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x1D & 1) {
+    if (arg0->field_0x208.get() >> 0x1D & 1) {
         var_r11_3 = (u32)(arg1 - 1);
         do {
             var_r11_3 += 1;
@@ -92,7 +93,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r11_4 += 1;
         } while (temp_r7 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x1C & 1) {
+    if (arg0->field_0x208.get() >> 0x1C & 1) {
         var_r9_2 = (u32)(arg1 - 1);
         do {
             var_r9_2 += 1;
@@ -105,7 +106,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r9_3 += 1;
         } while (temp_r11 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x1B & 1) {
+    if (arg0->field_0x208.get() >> 0x1B & 1) {
         var_r12_3 = (u32)(arg1 - 1);
         do {
             var_r12_3 += 1;
@@ -118,7 +119,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r12_4 += 1;
         } while (temp_r8 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x1A & 1) {
+    if (arg0->field_0x208.get() >> 0x1A & 1) {
         var_r10_2 = (u32)(arg1 - 1);
         do {
             var_r10_2 += 1;
@@ -131,7 +132,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r10_3 += 1;
         } while (temp_r12 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x19 & 1) {
+    if (arg0->field_0x208.get() >> 0x19 & 1) {
         var_r7_2 = (u32)(arg1 - 1);
         do {
             var_r7_2 += 1;
@@ -144,7 +145,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r7_3 += 1;
         } while (temp_r9 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x18 & 1) {
+    if (arg0->field_0x208.get() >> 0x18 & 1) {
         var_r11_6 = (u32)(arg1 - 1);
         do {
             var_r11_6 += 1;
@@ -157,7 +158,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r11_7 += 1;
         } while (temp_r0_2 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x17 & 1) {
+    if (arg0->field_0x208.get() >> 0x17 & 1) {
         var_r8_4 = (u32)(arg1 - 1);
         do {
             var_r8_4 += 1;
@@ -170,7 +171,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r8_5 += 1;
         } while (temp_r10_2 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x16 & 1) {
+    if (arg0->field_0x208.get() >> 0x16 & 1) {
         var_r10_4 = (u32)(arg1 - 1);
         do {
             var_r10_4 += 1;
@@ -183,7 +184,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r10_5 += 1;
         } while (temp_r12_2 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x15 & 1) {
+    if (arg0->field_0x208.get() >> 0x15 & 1) {
         var_r12_6 = (u32)(arg1 - 1);
         do {
             var_r12_6 += 1;
@@ -196,7 +197,7 @@ static s32 func_0233A6F8(s32 arg0, s32 arg1)
             var_r12_7 += 1;
         } while (temp_r10_3 != 0);
     }
-    if (gabi::load<u32>(arg0 + 0x208) >> 0x14 & 1) {
+    if (arg0->field_0x208.get() >> 0x14 & 1) {
         var_r8_6 = (u32)(arg1 - 1);
         do {
             var_r8_6 += 1;

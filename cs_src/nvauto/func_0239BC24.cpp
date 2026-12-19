@@ -1,18 +1,19 @@
 #include "paintsplash.h"
+#include "Class_1003EE20.h"
 
-static void func_0239BC24(s32 arg0, s32 arg1)
+static void func_0239BC24(Class_1003EE20* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x0239BC24, void, arg0, arg1);
     s32 temp_r3;
 
-    if (gabi::load<s32>(arg0 + 0xB8) != 0 && (s32)gabi::load<u8>(arg0 + 0xC0) != 0) {
-        gabi::store<u8>(arg0 + 0xC0, 0u);
-        if (gabi::call<s32>(0x0239BA50, gabi::load<s32>(arg0 + 0xB4)) != 0) {
-            temp_r3 = gabi::load<s32>(arg0 + 0xBC);
+    if ((s32)arg0->field_0xB8.get() != 0 && (s32)arg0->field_0xC0.get() != 0) {
+        arg0->field_0xC0 = 0u;
+        if (gabi::call<s32>(0x0239BA50, (s32)arg0->field_0xB4.get()) != 0) {
+            temp_r3 = (s32)arg0->mObject0xBC.get();
             if (temp_r3 != 0) {
                 gabi::call<s32>(0x0239B588, temp_r3);
             }
-            gabi::call<s32>(0x0235A8CC, gabi::load<s32>(arg0 + 0xB4));
+            gabi::call<s32>(0x0235A8CC, (s32)arg0->field_0xB4.get());
         }
     }
 }

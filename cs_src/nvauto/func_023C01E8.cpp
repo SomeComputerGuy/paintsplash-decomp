@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_023C01E8.h"
 
-static s32 func_023C01E8(s32 arg0, s32 arg1)
+static s32 func_023C01E8(Class_023C01E8* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x023C01E8, s32, arg0, arg1);
     u32 var_r31;
@@ -22,13 +23,13 @@ static s32 func_023C01E8(s32 arg0, s32 arg1)
     u32 var_r3_2;
     u32 var_r4;
 
-    temp_r3 = gabi::load<u32>(arg0 + 0x98);
-    gabi::store<s32>(arg0 + 0xA0, arg1);
+    temp_r3 = arg0->field_0x98.get();
+    gabi::store<s32>(gabi::ea(arg0) + 0xA0, arg1);
     temp_r10 = gabi::load<s32>(temp_r3 + 0x24); var_r12 = 0u; var_r26 = gabi::load<u8>(arg1 + 9);
     if (temp_r10 != 0) {
         var_r12 = temp_r3 + 0x24 + temp_r10;
     }
-    var_r31 = (u32)(arg0 + 0x9C + 8);
+    var_r31 = (u32)(gabi::ea(arg0) + 0x9C + 8);
     if ((s32)var_r26 != 0) {
         var_r25 = 0;
         do {
@@ -49,7 +50,7 @@ static s32 func_023C01E8(s32 arg0, s32 arg1)
             if (temp_r3_2 == 0) {
                 gabi::store<s32>(var_r31, 0);
             } else {
-                temp_r6_2 = gabi::load<u32>(arg0 + 0x98);
+                temp_r6_2 = arg0->field_0x98.get();
                 temp_r0_3 = gabi::load<s32>(temp_r6_2 + 0x30); var_r3_2 = 0u;
                 if (temp_r0_3 != 0) {
                     var_r3_2 = temp_r6_2 + 0x30 + temp_r0_3;
@@ -64,7 +65,7 @@ static s32 func_023C01E8(s32 arg0, s32 arg1)
             var_r31 += 4;
         } while (var_r26 != 0);
     }
-    gabi::call<void>(0x026A1384, (s32)gabi::load<u32>(arg0 + 0x98), arg1);
+    gabi::call<void>(0x026A1384, (s32)arg0->field_0x98.get(), arg1);
     return -0x10000;
 }
 

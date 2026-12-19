@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_026F4DB0.h"
 
-static s32 func_026F4DB0(s32 arg0, s32 arg1, s32 arg2)
+static s32 func_026F4DB0(Class_026F4DB0* arg0, s32 arg1, s32 arg2)
 {
     PAINTSPLASH_FUNC(0x026F4DB0, s32, arg0, arg1, arg2);
     s32 temp_r3;
@@ -13,7 +14,7 @@ static s32 func_026F4DB0(s32 arg0, s32 arg1, s32 arg2)
     s8 callRet5;
     s8 callRet6;
 
-    gabi::call<void>(0x026F4A20, gabi::load<s32>(arg0 + 4), arg2);
+    gabi::call<void>(0x026F4A20, (s32)arg0->field_0x4.get(), arg2);
     temp_r3 = gabi::call<s32>(0x026F4A08, (s32)gabi::cpu->r[3]);
     callRet0 = gabi::call<f32>(0x026F4A70, temp_r3);
     gabi::store<f32>(arg1, callRet0);
@@ -25,7 +26,7 @@ static s32 func_026F4DB0(s32 arg0, s32 arg1, s32 arg2)
     temp_r3_2 = (u32)gabi::call<s32>(0x026F4BE4, temp_r3);
     gabi::store<s32>(arg1 + 4, gabi::load<s32>(temp_r3_2));
     gabi::store<u8>(arg1 + 8, gabi::load<u8>(temp_r3_2 + 4));
-    callRet3 = gabi::call<s32>(0x026F4C58, arg0);
+    callRet3 = gabi::call<s32>(0x026F4C58, gabi::ea(arg0));
     if (callRet3 != 0) {
         callRet4 = gabi::call<s8>(0x026F4C78, temp_r3);
         gabi::store<s8>(arg1 + 0xF, callRet4);

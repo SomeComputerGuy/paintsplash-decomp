@@ -1,23 +1,24 @@
 #include "paintsplash.h"
+#include "Class_0271AC4C.h"
 
-static s32 func_0271AC4C(s32 arg0)
+static s32 func_0271AC4C(Class_0271AC4C* arg0)
 {
     PAINTSPLASH_FUNC(0x0271AC4C, s32, arg0);
     s32 var_r11;
     u8 temp_r0;
     u8 temp_r9;
 
-    temp_r9 = gabi::load<u8>(arg0 + 0x940); var_r11 = 0;
+    temp_r9 = arg0->field_0x940.get(); var_r11 = 0;
     if ((s32)temp_r9 == 0x42 || (s32)temp_r9 == 0x4D || (s32)temp_r9 == 0x58) {
-        if ((s32)gabi::load<u8>(arg0 + 0x942) == 0xB) {
-            if ((gabi::load<u8>(arg0 + 0x941) >> 4 & 1) != 0) {
+        if ((s32)arg0->field_0x942.get() == 0xB) {
+            if ((arg0->field_0x941.get() >> 4 & 1) != 0) {
                 return 0x15E * 0x3E8;
             }
             return 0x1F4 * 0x3E8;
         }
         return var_r11 * 0x3E8;
     }
-    temp_r0 = gabi::load<u8>(arg0 + 0x942);
+    temp_r0 = arg0->field_0x942.get();
     if (temp_r0 < 0x28) {
         if (temp_r0 >= 0xB) {
             if (temp_r0 > 0xD) {

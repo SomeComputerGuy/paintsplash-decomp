@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_02655C08(s32 arg0, s32 arg1, s32 arg2, f32 farg0, f32 farg1)
 {
@@ -22,13 +23,13 @@ static void func_02655C08(s32 arg0, s32 arg1, s32 arg2, f32 farg0, f32 farg1)
     f32 spC;
     f32 sp8;
 
-    var_f2 = farg1; temp_f11 = gabi::load<f32>(0x10094A20u);
-    if (farg0 > gabi::load<f32>(0x10094A30u)) {
+    var_f2 = farg1; temp_f11 = g_10094A20.get();
+    if (farg0 > g_10094A30.get()) {
         if (!(var_f2 > farg0)) {
             var_f2 *= gabi::fmuls_ppc(gabi::fdivs_ppc(temp_f11, gabi::fnmsubs(farg0, farg0, gabi::fmuls_ppc(2.0f, farg0))), var_f2);
             var_f7 = gabi::fsubs_ppc(temp_f11, var_f2);
         } else {
-            var_f2 = gabi::fmadds(gabi::fdivs_ppc(temp_f11, gabi::fnmsubs(farg0, gabi::load<f32>(0x10094AC0u), temp_f11)), var_f2, gabi::fdivs_ppc(temp_f11, gabi::fsubs_ppc(temp_f11, gabi::fdivs_ppc(gabi::load<f32>(0x10094ABCu), farg0))));
+            var_f2 = gabi::fmadds(gabi::fdivs_ppc(temp_f11, gabi::fnmsubs(farg0, g_10094AC0.get(), temp_f11)), var_f2, gabi::fdivs_ppc(temp_f11, gabi::fsubs_ppc(temp_f11, gabi::fdivs_ppc(g_10094ABC.get(), farg0))));
             goto block_4;
         }
     } else {

@@ -1,19 +1,20 @@
 #include "paintsplash.h"
+#include "Class_100880A4.h"
 
-static void clearFieldAndMaybeCall_025CB5DC(u32 self, u32 arg)
+static void clearFieldAndMaybeCall_025CB5DC(Class_100880A4* self, u32 arg)
 {
     PAINTSPLASH_FUNC(0x025CB5DC, void, self, arg);
-    if (self == 0u) {
+    if (gabi::ea(self) == 0u) {
         return;
     }
-    u32 field = gabi::load<u32>(self + 8u);
-    gabi::store<u32>(self + 0xCu, 0x100880A4u);
+    u32 field = self->field_0x8.get();
+    gabi::store<u32>(gabi::ea(self) + 0xCu, 0x100880A4u);
     if (field != 0u) {
         gabi::call<u32>(0x024140A0u, field);
-        gabi::store<u32>(self + 8u, 0u);
+        self->field_0x8 = 0u;
     }
     if ((arg & 1u) != 0u) {
-        gabi::call<u32>(0x0241406Cu, self);
+        gabi::call<u32>(0x0241406Cu, gabi::ea(self));
     }
 }
 

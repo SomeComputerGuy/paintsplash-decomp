@@ -1,0 +1,11 @@
+#pragma once
+#include "paintsplash.h"
+
+struct Class_026EC034 {
+    u8 _pad0x0[0x34];
+    be<u32> field_0x34;
+    be<u8> field_0x38;
+};
+
+PAINTSPLASH_OFFSET(Class_026EC034, field_0x34, 0x34);
+PAINTSPLASH_OFFSET(Class_026EC034, field_0x38, 0x38);

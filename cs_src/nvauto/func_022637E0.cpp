@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_022637E0.h"
 
-static u8 func_022637E0(s32 arg0)
+static u8 func_022637E0(Class_022637E0* arg0)
 {
     PAINTSPLASH_FUNC(0x022637E0, u8, arg0);
-    return gabi::load<u8>(arg0 + 0x3BC);
+    return arg0->field_0x3BC.get();
 }
 
 VERIFY(0x022637E0, func_022637E0);

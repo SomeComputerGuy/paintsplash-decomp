@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_02363D10.h"
 
 struct Header02363D10 {
     u32 matBase;
@@ -6,10 +7,10 @@ struct Header02363D10 {
     s32 count;
 };
 
-static u32 transformMatrixRows_02363D10(u32 self)
+static u32 transformMatrixRows_02363D10(Class_02363D10* self)
 {
     PAINTSPLASH_FUNC(0x02363D10, u32, self);
-    Header02363D10 hdr{gabi::load<u32>(self + 0x1020u) + 0xA0u, gabi::load<u32>(self + 0x1018u), (s32)gabi::load<u32>(self + 0x1014u)};
+    Header02363D10 hdr{self->field_0x1020.get() + 0xA0u, self->field_0x1018.get(), (s32)self->field_0x1014.get()};
     if (hdr.count > 0) {
         for (s32 i = 0; i < hdr.count; i++) {
             f32 a = gabi::load<f32>(hdr.dst + 0x10u), m24 = gabi::load<f32>(hdr.matBase + 0x24u), m20 = gabi::load<f32>(hdr.matBase + 0x20u);
@@ -19,14 +20,14 @@ static u32 transformMatrixRows_02363D10(u32 self)
             hdr.dst += 0x78u;
         }
     }
-    gabi::store<u32>(0x1012B304u, self);
+    gabi::store<u32>(0x1012B304u, gabi::ea(self));
     if (hdr.count > 0) {
-        for (s32 i = 0; i < hdr.count; i++) gabi::store<u16>(gabi::load<u32>(self + 0x101Cu) + (u32)i * 2u, (u16)i);
+        for (s32 i = 0; i < hdr.count; i++) gabi::store<u16>(self->field_0x101C.get() + (u32)i * 2u, (u16)i);
     }
-    gabi::call<void>(0x0274A510, gabi::load<u32>(self + 0x101Cu), (u32)hdr.count, 2u, 0x2363F9Cu);
-    gabi::store<u32>(self + 0x100Cu, 0xFFFFFFFFu);
-    gabi::store<u32>(self + 0x1010u, 0u);
-    return gabi::call<u32>(0x02363BA8, self, 6u);
+    gabi::call<void>(0x0274A510, self->field_0x101C.get(), (u32)hdr.count, 2u, 0x2363F9Cu);
+    gabi::store<u32>(gabi::ea(self) + 0x100Cu, 0xFFFFFFFFu);
+    gabi::store<u32>(gabi::ea(self) + 0x1010u, 0u);
+    return gabi::call<u32>(0x02363BA8, gabi::ea(self), 6u);
 }
 
 VERIFY(0x02363D10, transformMatrixRows_02363D10);

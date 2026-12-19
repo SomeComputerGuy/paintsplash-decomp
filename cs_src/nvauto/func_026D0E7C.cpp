@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_026D0370.h"
 
-static void func_026D0E7C(s32 arg0, s32 arg1)
+static void func_026D0E7C(Class_026D0370* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x026D0E7C, void, arg0, arg1);
-    gabi::call<void>(0x026D0E44, gabi::load<s32>(arg0), arg1);
+    gabi::call<void>(0x026D0E44, (s32)arg0->field_0x0.get(), arg1);
 }
 
 VERIFY(0x026D0E7C, func_026D0E7C);

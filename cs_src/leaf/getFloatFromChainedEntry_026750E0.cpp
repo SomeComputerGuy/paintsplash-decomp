@@ -1,9 +1,11 @@
 #include "paintsplash.h"
+#include "Class_0267544C.h"
+#include "g_globals.h"
 
-static f32 getFloatFromChainedEntry_026750E0(u32 holderAddress)
+static f32 getFloatFromChainedEntry_026750E0(Class_0267544C* holderAddress)
 {
     PAINTSPLASH_FUNC(0x026750E0, f32, holderAddress);
-    u32 object = gabi::load<u32>(holderAddress);
+    u32 object = holderAddress->field_0x0.get();
     u32 step = gabi::call<u32>(0x02661918, object);
     step = gabi::call<u32>(0x021C7648, step, 0u);
     step = gabi::call<u32>(0x021C888C, step);
@@ -17,7 +19,7 @@ static f32 getFloatFromChainedEntry_026750E0(u32 holderAddress)
         entryAddress = firstEntry + 0x38u + firstOffset;
     }
     f32 result;
-    u32 index = (result = gabi::load<f32>(0x100958C0u), gabi::call<u32>(0x026A117C, entryAddress, 0x10095948u));
+    u32 index = (result = g_100958C0.get(), gabi::call<u32>(0x026A117C, entryAddress, 0x10095948u));
     if ((s32)index < 0) return result;
     {
         u32 secondEntry = gabi::load<u32>(entries);

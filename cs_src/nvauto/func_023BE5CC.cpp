@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_023BE5CC.h"
 
-static s32 func_023BE5CC(s32 arg0)
+static s32 func_023BE5CC(Class_023BE5CC* arg0)
 {
     PAINTSPLASH_FUNC(0x023BE5CC, s32, arg0);
     u32 var_r12;
@@ -9,10 +10,10 @@ static s32 func_023BE5CC(s32 arg0)
     u32 var_r3;
     s32 callRet0;
 
-    if (arg0 != 0) {
-        temp_r0 = gabi::load<s32>(arg0 + 0x24); var_r12 = 0u;
+    if (gabi::ea(arg0) != 0) {
+        temp_r0 = (s32)arg0->field_0x24.get(); var_r12 = 0u;
         if (temp_r0 != 0) {
-            var_r12 = (u32)(arg0 + 0x24 + temp_r0);
+            var_r12 = (u32)(gabi::ea(arg0) + 0x24 + temp_r0);
         }
         if (var_r12 != 0u) {
             temp_r0_2 = gabi::load<s32>(var_r12); var_r3 = 0u;

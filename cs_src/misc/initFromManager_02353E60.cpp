@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_02353E60.h"
 
-static u32 initFromManager_02353E60(u32 self, u32 src, u32 value, u32 limit)
+static u32 initFromManager_02353E60(Class_02353E60* self, u32 src, u32 value, u32 limit)
 {
     PAINTSPLASH_FUNC(0x02353E60, u32, self, src, value, limit);
     u32 manager = src + 4;
@@ -10,14 +11,14 @@ static u32 initFromManager_02353E60(u32 self, u32 src, u32 value, u32 limit)
     if (gabi::load<u32>(manager + 4) > limit) {
         return 0;
     }
-    gabi::store<u32>(self + 0x10, value);
+    self->field_0x10 = value;
     {
         u32 node = gabi::load<u32>(manager);
         u32 result = gabi::load<u32>(node);
         if ((s32)result != 0) {
             result = ((value + 0x3F) & 0xFFFFFFC0u) + gabi::load<u32>(node + 4);
         }
-        u32 field = self;
+        u32 field = gabi::ea(self);
         u16 tag;
         gabi::store<u32>(field, result);
         field += 0xC;

@@ -1,10 +1,11 @@
 #include "paintsplash.h"
+#include "Class_0270DAA8.h"
 
 struct Frame_0270EC0C {
     u8 sp8[0x34];
 };
 
-static s32 func_0270EC0C(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
+static s32 func_0270EC0C(Class_0270DAA8* arg0, s32 arg1, s32 arg2, s32 arg3)
 {
     PAINTSPLASH_FUNC(0x0270EC0C, s32, arg0, arg1, arg2, arg3);
     gabi::Local<Frame_0270EC0C> frame;
@@ -21,11 +22,11 @@ static s32 func_0270EC0C(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
     s32 callRet0;
     u32 temp_retR4;
 
-    var_r26 = 0; temp_r31 = gabi::load<u32>(gabi::load<u32>(gabi::load<u32>(arg0 + 0x18)) + 0x4C);
+    var_r26 = 0; temp_r31 = gabi::load<u32>(gabi::load<u32>(arg0->field_0x18.get()) + 0x4C);
     if (arg1 != 0) {
         callRet0 = gabi::call<s32>(0x0270A800, 1);
         temp_r25 = (u32)(gabi::load<s32>(callRet0 * 4 + gabi::load<s32>(temp_r31 + 0x50)) + 0x128);
-        if ((s32)gabi::load<u8>(gabi::load<u32>(arg0 + 0x18) + 0x439) == 0) {
+        if ((s32)gabi::load<u8>(arg0->field_0x18.get() + 0x439) == 0) {
             if (arg2 == 0) {
                 return -1;
             }
@@ -35,9 +36,9 @@ static s32 func_0270EC0C(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
                 gabi::call<void>(0x0270B028, (s32)gabi::ea(frame.get()->sp8));
                 return -0x989678;
             }
-            if (gabi::load<u32>(arg0 + 0x40) != temp_r9) {
+            if (arg0->field_0x40.get() != temp_r9) {
                 var_r26 = gabi::load<s32>(temp_r30 + 0x98C) + gabi::load<s32>(temp_r30 + 0x990);
-                gabi::store<u32>(arg0 + 0x40, temp_r9);
+                gabi::store<u32>(gabi::ea(arg0) + 0x40, temp_r9);
             }
             gabi::store<s32>(arg2 + 0x5C, var_r26);
             temp_ret = gabi::call<s32>(0x0271B8D8, arg2, (s32)gabi::ea(frame.get()->sp8), gabi::load<s32>(arg1 + 4), (s32)gabi::load<u8>(temp_r30 + 0x98B)); temp_retR4 = gabi::cpu->r[4];
@@ -59,8 +60,8 @@ static s32 func_0270EC0C(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
         if ((s32)(temp_r9_2 - 1) >= gabi::load<s32>(temp_r25 + 0x60) || gabi::load<s32>(gabi::load<s32>(temp_r25 + 0x48) + temp_r9_2 * 4 + -4) == 0) {
             return -0x989678;
         }
-        if (gabi::load<u32>(arg0 + 0x40) != temp_r9_2) {
-            gabi::store<u32>(arg0 + 0x40, temp_r9_2);
+        if (arg0->field_0x40.get() != temp_r9_2) {
+            arg0->field_0x40 = temp_r9_2;
         }
         return 0;
     }

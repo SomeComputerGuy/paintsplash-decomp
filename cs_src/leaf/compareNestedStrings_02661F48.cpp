@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02661F48.h"
 
-static u32 compareNestedStrings_02661F48(u32 selfEa, u8* other)
+static u32 compareNestedStrings_02661F48(Class_02661F48* selfEa, u8* other)
 {
     PAINTSPLASH_FUNC(0x02661F48, u32, selfEa, other);
-    u32 innerEa = gabi::load<u32>(selfEa), firstEa = gabi::load<u32>(innerEa);
+    u32 innerEa = selfEa->field_0x0.get(), firstEa = gabi::load<u32>(innerEa);
     u32 otherEa = gabi::ea(other);
     u32 firstByte = 0u, otherByte = 0u;
     for (;;) {

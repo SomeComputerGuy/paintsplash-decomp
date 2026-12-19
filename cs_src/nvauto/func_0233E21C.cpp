@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0233D148.h"
 
 struct Frame_0233E21C {
     u8 sp8[0x4];
@@ -6,7 +7,7 @@ struct Frame_0233E21C {
     u8 sp10[0x104];
 };
 
-static s32 func_0233E21C(s32 arg0, s32 arg1)
+static s32 func_0233E21C(Class_0233D148* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x0233E21C, s32, arg0, arg1);
     gabi::Local<Frame_0233E21C> frame;
@@ -23,9 +24,9 @@ static s32 func_0233E21C(s32 arg0, s32 arg1)
     s32 callRet0;
     s32 callRet1;
 
-    temp_r3 = gabi::load<s32>(arg0 + 0xC14);
+    temp_r3 = (s32)arg0->field_0xC14.get();
     if (temp_r3 != 0 && gabi::call<s32>(0x0233A9A8, temp_r3) != 0) {
-        temp_r29 = gabi::load<s32>(arg0 + 0xC14);
+        temp_r29 = (s32)arg0->field_0xC14.get();
         temp_r30 = gabi::load<u32>(temp_r29 + 0x2B8);
         if (temp_r30 != 0u) {
             callRet0 = gabi::call<s32>(0x02639DB8, arg1, 0);

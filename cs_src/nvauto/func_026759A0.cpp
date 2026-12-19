@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_026759A0.h"
 
-static void func_026759A0(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
+static void func_026759A0(Class_026759A0* arg0, s32 arg1, s32 arg2, s32 arg3)
 {
     PAINTSPLASH_FUNC(0x026759A0, void, arg0, arg1, arg2, arg3);
     s32 temp_r28;
@@ -9,7 +10,7 @@ static void func_026759A0(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
     f32 callRet2;
     f32 callRet3;
 
-    callRet0 = gabi::call<s32>(0x02660E04, gabi::load<s32>(arg0));
+    callRet0 = gabi::call<s32>(0x02660E04, (s32)arg0->field_0x0.get());
     temp_r28 = gabi::load<s32>(callRet0 + 0x78);
     callRet1 = gabi::call<f32>(0x023584E0, temp_r28, 0);
     gabi::store<f32>(arg1, callRet1);

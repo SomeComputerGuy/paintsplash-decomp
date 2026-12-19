@@ -1,24 +1,25 @@
 #include "paintsplash.h"
+#include "Class_0264D990.h"
 
-static void func_0264DCAC(s32 arg0)
+static void func_0264DCAC(Class_0264D990* arg0)
 {
     PAINTSPLASH_FUNC(0x0264DCAC, void, arg0);
     s32 callRet0;
 
-    callRet0 = gabi::call<s32>(0x02414A40, arg0 + 8);
-    if ((s32)gabi::load<u8>(callRet0 + 0xA1) != 0 && gabi::load<s32>(arg0 + 0x18) != 0 && gabi::call<s32>(0x0264DB5C, arg0) == 0) {
-        if ((s32)gabi::load<u8>(arg0 + 0x1C) != 0) {
-            if (gabi::load<u32>(arg0 + 0x3C) >= 0x10) {
-                gabi::call<void>(0x0264DB64, arg0, gabi::load<s32>(arg0 + 0x18), gabi::load<s32>(arg0 + 0x34), gabi::load<s32>(arg0 + 0x40));
-                gabi::store<s32>(arg0 + 0x18, 0);
+    callRet0 = gabi::call<s32>(0x02414A40, gabi::ea(arg0) + 8);
+    if ((s32)gabi::load<u8>(callRet0 + 0xA1) != 0 && (s32)arg0->field_0x18.get() != 0 && gabi::call<s32>(0x0264DB5C, gabi::ea(arg0)) == 0) {
+        if ((s32)arg0->field_0x1C.get() != 0) {
+            if (arg0->field_0x3C.get() >= 0x10) {
+                gabi::call<void>(0x0264DB64, gabi::ea(arg0), (s32)arg0->field_0x18.get(), (s32)arg0->field_0x34.get(), (s32)arg0->field_0x40.get());
+                arg0->field_0x18 = 0;
                 return;
             }
-            gabi::call<void>(0x0264DB64, arg0, gabi::load<s32>(arg0 + 0x18), arg0 + 0x24, gabi::load<s32>(arg0 + 0x40));
-            gabi::store<s32>(arg0 + 0x18, 0);
+            gabi::call<void>(0x0264DB64, gabi::ea(arg0), (s32)arg0->field_0x18.get(), gabi::ea(arg0) + 0x24, (s32)arg0->field_0x40.get());
+            arg0->field_0x18 = 0;
             return;
         }
-        gabi::call<void>(0x0264DB64, arg0, gabi::load<s32>(arg0 + 0x18), 0, gabi::load<s32>(arg0 + 0x40));
-        gabi::store<s32>(arg0 + 0x18, 0);
+        gabi::call<void>(0x0264DB64, gabi::ea(arg0), (s32)arg0->field_0x18.get(), 0, (s32)arg0->field_0x40.get());
+        arg0->field_0x18 = 0;
     }
 }
 

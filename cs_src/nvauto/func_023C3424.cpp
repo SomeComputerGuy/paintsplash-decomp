@@ -1,12 +1,13 @@
 #include "paintsplash.h"
+#include "Class_023C3424.h"
 
-static f32 func_023C3424(s32 arg0)
+static f32 func_023C3424(Class_023C3424* arg0)
 {
     PAINTSPLASH_FUNC(0x023C3424, f32, arg0);
     u32 temp_r3;
 
-    temp_r3 = gabi::load<u32>(arg0 + 0x4C);
-    return (f32)(f64)gabi::call_ptr<s32>(gabi::load<u32>(gabi::load<u32>(temp_r3 + 4) + 0x1C), temp_r3) * gabi::load<f32>(arg0 + 0xC);
+    temp_r3 = arg0->field_0x4C.get();
+    return (f32)(f64)gabi::call_ptr<s32>(gabi::load<u32>(gabi::load<u32>(temp_r3 + 4) + 0x1C), temp_r3) * arg0->field_0xC.get();
 }
 
 VERIFY(0x023C3424, func_023C3424);

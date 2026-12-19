@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0270DAA8.h"
 
-static s32 func_0270E954(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
+static s32 func_0270E954(Class_0270DAA8* arg0, s32 arg1, s32 arg2, s32 arg3)
 {
     PAINTSPLASH_FUNC(0x0270E954, s32, arg0, arg1, arg2, arg3);
     s32 var_r3_2;
@@ -16,19 +17,19 @@ static s32 func_0270E954(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
                 if ((u32)arg1 != 3) {
                     return 0x40;
                 }
-                var_r3 = gabi::load<u32>(arg0 + 8);
+                var_r3 = arg0->field_0x8.get();
                 if (var_r3 != 0u) {
                     goto block_12;
                 }
                 goto block_17;
             }
-            var_r3 = gabi::load<u32>(arg0 + 4);
+            var_r3 = arg0->field_0x4.get();
             if (var_r3 != 0u) {
                 goto block_12;
             }
             goto block_17;
         }
-        var_r3 = gabi::load<u32>(arg0);
+        var_r3 = arg0->field_0x0.get();
         if (var_r3 != 0u) {
 block_12:
             temp_r11 = gabi::load<u32>(var_r3 + 0x18);

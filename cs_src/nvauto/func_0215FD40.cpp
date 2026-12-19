@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0215FD40.h"
 
-static void func_0215FD40(s32 arg0)
+static void func_0215FD40(Class_0215FD40* arg0)
 {
     PAINTSPLASH_FUNC(0x0215FD40, void, arg0);
     s32 temp_r3_2;
@@ -18,19 +19,19 @@ static void func_0215FD40(s32 arg0)
     u32 temp_retR4;
     u32 temp_ret_2R4;
 
-    temp_r30 = (u32)(arg0 + gabi::load<s32>(arg0 + 0x57CC) * 0x28);
-    gabi::store<u8>(arg0 + 0x5822, 1u);
+    temp_r30 = (u32)(gabi::ea(arg0) + (s32)arg0->field_0x57CC.get() * 0x28);
+    gabi::store<u8>(gabi::ea(arg0) + 0x5822, 1u);
     var_r3 = gabi::load<s32>(temp_r30 + 0x38); temp_r30_2 = temp_r30 + 0x28;
     if (var_r3 != 0) {
-        if ((s32)gabi::load<u8>(arg0 + 0x5823) == 0) {
-            gabi::call<u64>(0x023778F4, var_r3, gabi::load<s32>(arg0 + 0x1C));
+        if ((s32)arg0->field_0x5823.get() == 0) {
+            gabi::call<u64>(0x023778F4, var_r3, (s32)arg0->field_0x1C.get());
             var_r3 = gabi::load<s32>(temp_r30_2 + 0x10);
         }
         if ((s32)gabi::load<u8>(var_r3 + 0xE4) == 0) {
             temp_ret = gabi::call_ptr<u32>(gabi::load<u32>(gabi::load<u32>(var_r3 + 0x24) + 0xB4), var_r3); temp_retR4 = gabi::cpu->r[4];
             temp_r3 = temp_ret;
             gabi::store<s32>(temp_r3 + 0x84, gabi::load<s32>(temp_r3 + 0x84) | 2);
-            if ((s32)gabi::load<u8>(arg0 + 0x5821) != 0) {
+            if ((s32)arg0->field_0x5821.get() != 0) {
                 temp_r3_2 = gabi::load<s32>(temp_r30_2 + 0x10);
                 temp_ret_2 = gabi::call_ptr<u32>(gabi::load<u32>(gabi::load<u32>(temp_r3_2 + 0x24) + 0xB4), temp_r3_2, temp_retR4); temp_ret_2R4 = gabi::cpu->r[4];
                 temp_r3_3 = temp_ret_2;
@@ -46,7 +47,7 @@ static void func_0215FD40(s32 arg0)
             }
             gabi::store<s8>(gabi::load<s32>(temp_r30_2 + 0x10) + 0xE4, (s8)1);
         }
-        gabi::store<u8>(arg0 + 0x5820, gabi::load<u8>(arg0 + 0x5822));
+        arg0->field_0x5820 = arg0->field_0x5822.get();
     }
 }
 

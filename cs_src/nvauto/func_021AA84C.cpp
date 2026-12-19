@@ -1,10 +1,11 @@
 #include "paintsplash.h"
+#include "Class_021AA8EC.h"
 
 struct Frame_021AA84C {
     u8 sp8[0x8];
 };
 
-static s32 func_021AA84C(s32 arg0, s32 arg1, s32 arg2)
+static s32 func_021AA84C(Class_021AA8EC* arg0, s32 arg1, s32 arg2)
 {
     PAINTSPLASH_FUNC(0x021AA84C, s32, arg0, arg1, arg2);
     gabi::Local<Frame_021AA84C> frame;
@@ -12,15 +13,15 @@ static s32 func_021AA84C(s32 arg0, s32 arg1, s32 arg2)
     s32 temp_r12;
     s32 var_r8;
 
-    temp_r12 = gabi::load<s32>(arg1); temp_r11 = gabi::load<s32>(arg0 + 4);
-    if (temp_r11 == 0 || gabi::load<s32>(arg0 + 8) - temp_r11 >> 2 == 0) {
+    temp_r12 = gabi::load<s32>(arg1); temp_r11 = (s32)arg0->field_0x4.get();
+    if (temp_r11 == 0 || (s32)arg0->field_0x8.get() - temp_r11 >> 2 == 0) {
         gabi::store<s32>(gabi::ea(frame.get()->sp8), temp_r12);
-        gabi::call<void>(0x021AA23C, arg0, (s32)gabi::ea(frame.get()->sp8), 1, arg2);
-        var_r8 = gabi::load<s32>(arg0 + 4);
+        gabi::call<void>(0x021AA23C, gabi::ea(arg0), (s32)gabi::ea(frame.get()->sp8), 1, arg2);
+        var_r8 = (s32)arg0->field_0x4.get();
     } else {
         gabi::store<s32>(gabi::ea(frame.get()->sp8), temp_r12);
-        gabi::call<void>(0x021AA23C, arg0, (s32)gabi::ea(frame.get()->sp8), 1, arg2);
-        var_r8 = gabi::load<s32>(arg0 + 4) + (temp_r12 - temp_r11 >> 2) * 4;
+        gabi::call<void>(0x021AA23C, gabi::ea(arg0), (s32)gabi::ea(frame.get()->sp8), 1, arg2);
+        var_r8 = (s32)arg0->field_0x4.get() + (temp_r12 - temp_r11 >> 2) * 4;
     }
     return var_r8;
 }

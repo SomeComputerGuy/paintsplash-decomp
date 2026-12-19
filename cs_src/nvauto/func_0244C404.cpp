@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0244C404.h"
 
-static void func_0244C404(s32 arg0, s32 arg1)
+static void func_0244C404(Class_0244C404* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x0244C404, void, arg0, arg1);
     u32 temp_r10;
@@ -15,7 +16,7 @@ static void func_0244C404(s32 arg0, s32 arg1)
         gabi::store<s32>(temp_r11 + 4, arg1);
     }
     gabi::store<u32>(temp_r12 + 4, gabi::load<u32>(arg1 + 4));
-    temp_r10 = gabi::load<u32>(arg0 + 4);
+    temp_r10 = arg0->field_0x4.get();
     if ((u32)arg1 == gabi::load<u32>(temp_r10 + 4)) {
         gabi::store<u32>(temp_r10 + 4, temp_r12);
         gabi::store<u32>(temp_r12 + 8, (u32)arg1);

@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0270D180.h"
 
-static s32 func_0270D180(s32 arg0, s32 arg1, s32 arg2)
+static s32 func_0270D180(Class_0270D180* arg0, s32 arg1, s32 arg2)
 {
     PAINTSPLASH_FUNC(0x0270D180, s32, arg0, arg1, arg2);
     s32 temp_r0;
@@ -14,7 +15,7 @@ static s32 func_0270D180(s32 arg0, s32 arg1, s32 arg2)
     s8 callRet5;
     s32 callRet6;
 
-    temp_r30 = gabi::load<s32>(gabi::load<u32>(arg0 + 0x34));
+    temp_r30 = gabi::load<s32>(arg0->field_0x34.get());
     callRet0 = gabi::call<u32>(0x02720344, temp_r30, 1);
     if ((u32)arg1 == callRet0) {
         if (arg2 == 0) {

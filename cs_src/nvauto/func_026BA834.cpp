@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_026BA834.h"
 
-static void func_026BA834(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
+static void func_026BA834(Class_026BA834* arg0, s32 arg1, s32 arg2, s32 arg3)
 {
     PAINTSPLASH_FUNC(0x026BA834, void, arg0, arg1, arg2, arg3);
     s32 var_ctr;
@@ -60,9 +61,9 @@ block_20:
             gabi::store<s32>(arg1, gabi::load<s32>(arg1) | var_r12);
         }
     }
-    gabi::store<f32>(arg0 + 4, (f32)(f64)gabi::load<s16>(arg2 + 0x30));
-    gabi::store<f32>(arg0, (f32)(f64)gabi::load<s16>(arg2 + 0x32)); var_ctr = 0x20; var_r8_2 = (u32)(arg0 + 0xC); var_r7_2 = 0;
-    gabi::store<f32>(arg0 + 8, (f32)(f64)gabi::load<u8>(arg2 + 5));
+    gabi::store<f32>(gabi::ea(arg0) + 4, (f32)(f64)gabi::load<s16>(arg2 + 0x30));
+    gabi::store<f32>(gabi::ea(arg0), (f32)(f64)gabi::load<s16>(arg2 + 0x32)); var_ctr = 0x20; var_r8_2 = (u32)(gabi::ea(arg0) + 0xC); var_r7_2 = 0;
+    gabi::store<f32>(gabi::ea(arg0) + 8, (f32)(f64)gabi::load<u8>(arg2 + 5));
     do {
         temp_r0 = gabi::load<u8>(arg2 + 0xC + var_r7_2);
         var_r7_2 += 1;

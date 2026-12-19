@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02145EDC.h"
 
-static void scanHeadListAndInvoke_02145EDC(u32 self, u32 arg, f32 value)
+static void scanHeadListAndInvoke_02145EDC(Class_02145EDC* self, u32 arg, f32 value)
 {
     PAINTSPLASH_FUNC(0x02145EDC, void, self, arg, value);
-    u32 head = gabi::load<u32>(self + 0x1ECu); if (head == 0u) return; if (gabi::load<u32>(head + 8u) != gabi::load<u32>(self + 0x1F0u)) return; u32 remaining = gabi::load<u32>(head + 0x18u); if ((s32)remaining <= 0) return; u32 index = 0u;
+    u32 head = self->field_0x1EC.get(); if (head == 0u) return; if (gabi::load<u32>(head + 8u) != self->field_0x1F0.get()) return; u32 remaining = gabi::load<u32>(head + 0x18u); if ((s32)remaining <= 0) return; u32 index = 0u;
     while (true) {
         u32 found = gabi::call<u32>(0x0222AD5C, head, index);
         if (found != 0u) {
@@ -11,7 +12,7 @@ static void scanHeadListAndInvoke_02145EDC(u32 self, u32 arg, f32 value)
         }
         remaining--;
         index++;
-        if (remaining == 0u) return; head = gabi::load<u32>(self + 0x1ECu);
+        if (remaining == 0u) return; head = self->field_0x1EC.get();
     }
 }
 

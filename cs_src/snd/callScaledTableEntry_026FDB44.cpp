@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_026FE4F8.h"
 
-static u32 callScaledTableEntry_026FDB44(u32 self, u32 second, u32 factorPtr, u32 multiplier)
+static u32 callScaledTableEntry_026FDB44(Class_026FE4F8* self, u32 second, u32 factorPtr, u32 multiplier)
 {
     PAINTSPLASH_FUNC(0x026FDB44, u32, self, second, factorPtr, multiplier);
-    u32 inner = gabi::load<u32>(self + 0x14u), factor = gabi::load<u32>(factorPtr), table = gabi::load<u32>(inner + 0xCu);
+    u32 inner = self->field_0x14.get(), factor = gabi::load<u32>(factorPtr), table = gabi::load<u32>(inner + 0xCu);
     u32 product = factor * multiplier;
     u32 fn = gabi::load<u32>(table + 0x24u);
     u32 result = gabi::call_ptr<u32>(fn, inner, second, product);

@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0262EC14.h"
 
-static void registerLiveObject_0262EDC4(u32 self)
+static void registerLiveObject_0262EDC4(Class_0262EC14* self)
 {
     PAINTSPLASH_FUNC(0x0262EDC4, void, self);
-    u32 ctx = gabi::call<u32>(0x02387274, gabi::load<u32>(self + 0x88u)); u32 aux = gabi::load<u32>(self + 0x8Cu);
+    u32 ctx = gabi::call<u32>(0x02387274, self->field_0x88.get()); u32 aux = self->field_0x8C.get();
     u32 result = gabi::call<u32>(0x02413E40, 0x20u, 4u, 0x6C697665u);
     if ((s32)result != 0) result = gabi::call<u32>(0x023C7638, result, ctx, aux);
     u32 capacityAt = gabi::load<u32>(ctx + 0x38u);
@@ -13,13 +14,13 @@ static void registerLiveObject_0262EDC4(u32 self)
     if (firstWord == 0) {
         gabi::store<u32>(ctx + 0x30u, result);
         gabi::store<u32>(ctx + 0x34u, result);
-        gabi::call<void>(0x02414A6C, self + 0xA0u, result);
+        gabi::call<void>(0x02414A6C, gabi::ea(self) + 0xA0u, result);
     } else {
         u32 endAt = gabi::load<u32>(ctx + 0x34u); u32 cap = gabi::load<u32>(ctx + 0x38u);
         gabi::store<u32>(endAt + cap + 4u, result);
         gabi::store<u32>(result + gabi::load<u32>(ctx + 0x38u), gabi::load<u32>(gabi::load<u32>(ctx + 0x2Cu)));
         gabi::store<u32>(ctx + 0x34u, result);
-        gabi::call<void>(0x02414A6C, self + 0xA0u, result);
+        gabi::call<void>(0x02414A6C, gabi::ea(self) + 0xA0u, result);
     }
 }
 

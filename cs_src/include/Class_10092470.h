@@ -1,0 +1,161 @@
+#pragma once
+#include "paintsplash.h"
+
+struct Class_10092470 {
+    u8 _pad0x0[0x34];
+    be<u32> field_0x34;
+    be<u32> field_0x38;
+    be<u32> field_0x3C;
+    be<u32> field_0x40;
+    be<u32> field_0x44;
+    be<u32> field_0x48;
+    be<u32> field_0x4C;
+    be<u32> field_0x50;
+    be<u32> field_0x54;
+    be<u32> field_0x58;
+    be<u32> field_0x5C;
+    be<u32> field_0x60;
+    u8 _pad0x64[0x4];
+    be<u32> field_0x68;
+    u8 _pad0x6C[0x4];
+    be<u32> field_0x70;
+    be<u32> field_0x74;
+    be<u32> field_0x78;
+    be<u32> field_0x7C;
+    u8 _pad0x80[0x50];
+    be<u32> field_0xD0;
+    u8 _pad0xD4[0x4];
+    be<u32> mBegin0xD8;
+    be<u32> mEnd0xDC;
+    u8 _pad0xE0[0x8];
+    be<u32> field_0xE8;
+    be<u32> field_0xEC;
+    u8 _pad0xF0[0x4];
+    be<u32> field_0xF4;
+    be<u32> field_0xF8;
+    be<u32> field_0xFC;
+    u8 _pad0x100[0x4];
+    be<u32> field_0x104;
+    be<u32> field_0x108;
+    u8 _pad0x10C[0x4];
+    be<u32> field_0x110;
+    be<u32> field_0x114;
+    be<u32> field_0x118;
+    be<u32> field_0x11C;
+    union {
+        be<u32> field_0x120;
+        be<f32> field_0x120_f32;
+    };
+    union {
+        be<u32> field_0x124;
+        be<f32> field_0x124_f32;
+    };
+    union {
+        be<u32> field_0x128;
+        be<f32> field_0x128_f32;
+    };
+    union {
+        be<u32> field_0x12C;
+        be<f32> field_0x12C_f32;
+    };
+    union {
+        be<u32> field_0x130;
+        be<f32> field_0x130_f32;
+    };
+    be<u32> field_0x134;
+    union {
+        be<u32> field_0x138;
+        be<f32> field_0x138_f32;
+    };
+    union {
+        be<u32> field_0x13C;
+        be<f32> field_0x13C_f32;
+    };
+    union {
+        be<u32> field_0x140;
+        be<f32> field_0x140_f32;
+    };
+    union {
+        be<u32> field_0x144;
+        be<f32> field_0x144_f32;
+    };
+    union {
+        be<u32> field_0x148;
+        be<f32> field_0x148_f32;
+    };
+    be<u32> field_0x14C;
+    be<f32> field_0x150;
+    be<f32> field_0x154;
+    be<f32> field_0x158;
+    be<f32> field_0x15C;
+    be<f32> field_0x160;
+    be<u32> field_0x164;
+    be<u32> field_0x168;
+    be<u32> field_0x16C;
+    be<u32> field_0x170;
+    be<u32> field_0x174;
+};
+
+PAINTSPLASH_OFFSET(Class_10092470, field_0x34, 0x34);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x38, 0x38);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x3C, 0x3C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x40, 0x40);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x44, 0x44);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x48, 0x48);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x4C, 0x4C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x50, 0x50);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x54, 0x54);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x58, 0x58);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x5C, 0x5C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x60, 0x60);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x68, 0x68);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x70, 0x70);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x74, 0x74);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x78, 0x78);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x7C, 0x7C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0xD0, 0xD0);
+PAINTSPLASH_OFFSET(Class_10092470, mBegin0xD8, 0xD8);
+PAINTSPLASH_OFFSET(Class_10092470, mEnd0xDC, 0xDC);
+PAINTSPLASH_OFFSET(Class_10092470, field_0xE8, 0xE8);
+PAINTSPLASH_OFFSET(Class_10092470, field_0xEC, 0xEC);
+PAINTSPLASH_OFFSET(Class_10092470, field_0xF4, 0xF4);
+PAINTSPLASH_OFFSET(Class_10092470, field_0xF8, 0xF8);
+PAINTSPLASH_OFFSET(Class_10092470, field_0xFC, 0xFC);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x104, 0x104);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x108, 0x108);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x110, 0x110);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x114, 0x114);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x118, 0x118);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x11C, 0x11C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x120, 0x120);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x120_f32, 0x120);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x124, 0x124);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x124_f32, 0x124);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x128, 0x128);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x128_f32, 0x128);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x12C, 0x12C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x12C_f32, 0x12C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x130, 0x130);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x130_f32, 0x130);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x134, 0x134);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x138, 0x138);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x138_f32, 0x138);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x13C, 0x13C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x13C_f32, 0x13C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x140, 0x140);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x140_f32, 0x140);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x144, 0x144);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x144_f32, 0x144);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x148, 0x148);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x148_f32, 0x148);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x14C, 0x14C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x150, 0x150);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x154, 0x154);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x158, 0x158);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x15C, 0x15C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x160, 0x160);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x164, 0x164);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x168, 0x168);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x16C, 0x16C);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x170, 0x170);
+PAINTSPLASH_OFFSET(Class_10092470, field_0x174, 0x174);

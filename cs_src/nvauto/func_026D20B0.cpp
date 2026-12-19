@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "Class_026D03F8.h"
 
-static s32 func_026D20B0(s32 arg0, s32 arg1, s32 arg2)
+static s32 func_026D20B0(Class_026D03F8* arg0, s32 arg1, s32 arg2)
 {
     PAINTSPLASH_FUNC(0x026D20B0, s32, arg0, arg1, arg2);
     s32 temp_r3;
 
-    temp_r3 = gabi::call<s32>(0x026D05B0, gabi::load<s32>(arg0 + 0x3C), arg1);
+    temp_r3 = gabi::call<s32>(0x026D05B0, (s32)arg0->mInner.get(), arg1);
     if (temp_r3 == 0) {
         return 0;
     }

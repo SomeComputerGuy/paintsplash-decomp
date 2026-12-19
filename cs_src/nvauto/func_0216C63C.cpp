@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "Class_0216C63C.h"
 
-static void func_0216C63C(s32 arg0)
+static void func_0216C63C(Class_0216C63C* arg0)
 {
     PAINTSPLASH_FUNC(0x0216C63C, void, arg0);
-    if ((s32)gabi::load<u8>(arg0 + 0x471) != 0) {
-        gabi::call<s32>(0x0216C630, arg0);
-        gabi::call<s32>(0x0216A630, gabi::load<s32>(arg0 + 0x448));
+    if ((s32)arg0->field_0x471.get() != 0) {
+        gabi::call<s32>(0x0216C630, gabi::ea(arg0));
+        gabi::call<s32>(0x0216A630, (s32)arg0->field_0x448.get());
     }
 }
 

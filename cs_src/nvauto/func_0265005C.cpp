@@ -1,6 +1,8 @@
 #include "paintsplash.h"
+#include "Class_0264FB6C.h"
+#include "g_globals.h"
 
-static void func_0265005C(s32 arg0, s32 arg1)
+static void func_0265005C(Class_0264FB6C* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x0265005C, void, arg0, arg1);
     f32 var_f31;
@@ -9,17 +11,17 @@ static void func_0265005C(s32 arg0, s32 arg1)
     s32 temp_r0;
     s32 var_r30;
 
-    temp_r0 = gabi::load<s32>(arg0 + 0x1654);
+    temp_r0 = (s32)arg0->field_0x1654.get();
     if (arg1 != 0) {
-        var_r30 = 0; var_f31 = gabi::load<f32>(0x10094444u);
+        var_r30 = 0; var_f31 = g_10094444.get();
         if (temp_r0 > 0) {
             goto block_4;
         }
     } else {
-        var_r30 = 0; var_f31 = gabi::load<f32>(0x10094440u);
+        var_r30 = 0; var_f31 = g_10094440.get();
         if (temp_r0 > 0) {
 block_4:
-            var_r31 = (u32)(arg0 + 0xD50);
+            var_r31 = (u32)(gabi::ea(arg0) + 0xD50);
             do {
                 var_r31 += 4;
                 temp_r11 = gabi::load<u32>(var_r31);
@@ -27,7 +29,7 @@ block_4:
                     gabi::call<void>(0x0264FFA0, gabi::load<s32>(temp_r11), var_f31);
                 }
                 var_r30 += 1;
-            } while (var_r30 < gabi::load<s32>(arg0 + 0x1654));
+            } while (var_r30 < (s32)arg0->field_0x1654.get());
         }
     }
 }

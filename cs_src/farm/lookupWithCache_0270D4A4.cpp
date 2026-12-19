@@ -1,10 +1,11 @@
 #include "paintsplash.h"
+#include "Class_0270D5F8.h"
 
-static s32 lookupWithCache0270D4A4(u32 source, u32 unused, u32 arg5, u32 arg6, u32 arg7)
+static s32 lookupWithCache0270D4A4(Class_0270D5F8* source, u32 unused, u32 arg5, u32 arg6, u32 arg7)
 {
     PAINTSPLASH_FUNC(0x0270D4A4, s32, source, unused, arg5, arg6, arg7);
     const s32 errorBase = (s32)0xFF676984u;
-    u32 holder = gabi::load<u32>(gabi::load<u32>(source + 0x34u));
+    u32 holder = gabi::load<u32>(source->field_0x34.get());
     s32 checked = gabi::call<s32>(0x02721D30u, holder, unused);
     if (checked < 0) {
         return errorBase + 6;

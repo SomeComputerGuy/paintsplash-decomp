@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_02400A40.h"
 
-static void func_02400A40(s32 arg0, s32 arg1, s32 arg2, f32 farg0, f32 farg1, f32 farg2, f32 farg3)
+static void func_02400A40(Class_02400A40* arg0, s32 arg1, s32 arg2, f32 farg0, f32 farg1, f32 farg2, f32 farg3)
 {
     PAINTSPLASH_FUNC(0x02400A40, void, arg0, arg1, arg2, farg0, farg1, farg2, farg3);
     s32 temp_r8;
@@ -8,7 +9,7 @@ static void func_02400A40(s32 arg0, s32 arg1, s32 arg2, f32 farg0, f32 farg1, f3
     u32 temp_r12;
     u32 temp_r12_2;
 
-    temp_r12 = (u32)(arg0 + gabi::load<s32>(arg0 + 0x474) * 0xC);
+    temp_r12 = (u32)(gabi::ea(arg0) + (s32)arg0->field_0x474.get() * 0xC);
     temp_r12_2 = temp_r12 + 0x48;
     if (gabi::load<u32>(temp_r12 + 0x4C) != gabi::load<u32>(temp_r12 + 0x50)) {
         temp_r8 = gabi::load<s32>(temp_r12_2 + 8);

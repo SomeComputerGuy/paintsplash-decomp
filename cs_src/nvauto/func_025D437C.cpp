@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_025D437C.h"
 
-static s32 func_025D437C(s32 arg0, s32 arg1)
+static s32 func_025D437C(Class_025D437C* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x025D437C, s32, arg0, arg1);
     u32 temp_ctr;
@@ -11,7 +12,7 @@ static s32 func_025D437C(s32 arg0, s32 arg1)
     s32 callRet0;
     s32 callRet1;
 
-    var_r31 = gabi::load<u32>(gabi::load<u32>(arg0 + 0xF0));
+    var_r31 = gabi::load<u32>(arg0->field_0xF0.get());
     if (var_r31 != 0u) {
 loop_1:
         temp_r3 = var_r31; temp_ctr = gabi::load<u32>(gabi::load<u32>(var_r31 + 0xC) + 0xCC);
@@ -26,7 +27,7 @@ loop_1:
         return 1;
     }
 block_3:
-    var_r3 = gabi::load<u32>(gabi::load<u32>(arg0 + 0x104));
+    var_r3 = gabi::load<u32>(arg0->field_0x104.get());
     if (var_r3 != 0u) {
 loop_4:
         temp_r31 = gabi::load<u32>(var_r3 + 0xC0);

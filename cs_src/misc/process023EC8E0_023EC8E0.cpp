@@ -1,15 +1,16 @@
 #include "paintsplash.h"
+#include "Class_023EC9FC.h"
 
-static void process023EC8E0_023EC8E0(u32 selfAddr, u32 arg)
+static void process023EC8E0_023EC8E0(Class_023EC9FC* selfAddr, u32 arg)
 {
     PAINTSPLASH_FUNC(0x023EC8E0, void, selfAddr, arg);
     if (arg == 0) {
         return;
     }
-    u32 index = gabi::load<u32>(selfAddr + 0x58u);
-    u32 base = selfAddr + 0x170u;
+    u32 index = selfAddr->mEntryCount0x58.get();
+    u32 base = gabi::ea(selfAddr) + 0x170u;
     u32 table = gabi::load<u32>(base - 0x120u);
-    gabi::store<u32>(selfAddr + 0x58u, index + 1u);
+    gabi::store<u32>(gabi::ea(selfAddr) + 0x58u, index + 1u);
     gabi::store<u32>(table + ((index << 2) & 0xFFFFFFFCu), arg);
     u32 prev = 0;
     if (index != 0) {

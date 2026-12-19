@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0215C300.h"
 
 struct Frame_0215C300 {
     u8 sp8[0x4];
@@ -9,7 +10,7 @@ struct Frame_0215C300 {
     u8 sp1C[0xC];
 };
 
-static void func_0215C300(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4)
+static void func_0215C300(Class_0215C300* arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4)
 {
     PAINTSPLASH_FUNC(0x0215C300, void, arg0, arg1, arg2, arg3, arg4);
     gabi::Local<Frame_0215C300> frame;
@@ -22,7 +23,7 @@ static void func_0215C300(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4)
     s32 callRet1;
     s32 callRet2;
 
-    callRet0 = gabi::call<s32>(0x02414A40, arg0 + 0x530);
+    callRet0 = gabi::call<s32>(0x02414A40, gabi::ea(arg0) + 0x530);
     temp_r3 = (u32)gabi::call<s32>(0x02134AD0, callRet0);
     if ((s32)gabi::load<u8>(temp_r3 + 1) != 0 && (gabi::load<s32>(arg2) | gabi::load<s32>(arg2 + 4)) != 0 && gabi::call<s32>(0x02414A40, arg2) != 0) {
         callRet1 = gabi::call<s32>(0x02414A40, arg2);
@@ -33,7 +34,7 @@ static void func_0215C300(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4)
         callRet2 = gabi::call<s32>(0x02414A40, arg2);
         temp_r3_3 = (u32)gabi::call<s32>(0x02134D2C, callRet2);
         gabi::store<s32>(temp_r3_3 + 0x120, gabi::load<s32>(temp_r3_3 + 0x120) | 4);
-        gabi::store<s32>(arg0 + 0x120, gabi::load<s32>(arg0 + 0x120) | 4);
+        arg0->field_0x120 = (s32)((s32)arg0->field_0x120.get() | 4);
     }
 }
 

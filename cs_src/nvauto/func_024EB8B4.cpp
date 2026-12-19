@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_024EB8B4 {
     u8 sp38[0x14];
@@ -52,24 +53,24 @@ static void func_024EB8B4(s32 arg0, s32 arg1, f32 farg0, f32 farg1)
     var_f26 = farg0;
     gabi::call<void>(0x02414A40, arg0);
     temp_r29 = gabi::call<s32>(0x021348B0, (s32)gabi::cpu->r[3]);
-    callRet0 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    callRet0 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     gabi::call<void>(0x021AE9C0, temp_r29, (s32)gabi::ea(frame.get()->sp38), arg1, callRet0);
     gabi::call<void>(0x02414A40, (s32)gabi::ea(frame.get()->sp38));
     temp_r3 = (u32)gabi::call<s32>(0x021349C0, (s32)gabi::cpu->r[3]);
     temp_f29 = gabi::load<f32>(temp_r3 + 0x4C); temp_r30 = temp_r3 + 0x16C; temp_f28 = gabi::load<f32>(temp_r3 + 0x48); temp_r29_2 = temp_r3;
     temp_f30 = gabi::load<f32>(temp_r29_2 + 0x50);
-    temp_ret = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
-    temp_f31 = gabi::load<f32>(0x10061084u);
+    temp_ret = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
+    temp_f31 = g_10061084.get();
     if (gabi::load<s32>(temp_ret + 0x68) & 0x80000000u) {
         temp_f8 = gabi::load<f32>(temp_r30 + 0x30); temp_f7 = gabi::load<f32>(temp_r30 + 0x34);
         if (var_f26 == temp_f31) {
-            var_f26 = gabi::fmuls_ppc(gabi::load<f32>(temp_r30 + 0x48), gabi::fdivs_ppc(farg1, gabi::load<f32>(0x101478E8u)));
+            var_f26 = gabi::fmuls_ppc(gabi::load<f32>(temp_r30 + 0x48), gabi::fdivs_ppc(farg1, g_101478E8.get()));
         }
         temp_f9 = gabi::fmuls_ppc(temp_f7, temp_f7); gabi::store<f32>(temp_r30 + 0x40, temp_f31);
         temp_f12 = gabi::load<f32>(temp_r30 + 0x38);
         temp_f1 = gabi::fmadds(temp_f12, temp_f12, gabi::fmadds(temp_f8, temp_f8, temp_f9)); gabi::store<f32>(temp_r30 + 0x44, var_f26);
         callRet1 = gabi::call<f32>(0x0274C924, temp_f1);
-        temp_f10 = gabi::fdivs_ppc(gabi::load<f32>(0x10061090u), callRet1); sp14 = gabi::load<f32>(temp_r30 + 0x30); sp18 = gabi::load<f32>(temp_r30 + 0x34);
+        temp_f10 = gabi::fdivs_ppc(g_10061090.get(), callRet1); sp14 = gabi::load<f32>(temp_r30 + 0x30); sp18 = gabi::load<f32>(temp_r30 + 0x34);
         sp20 = gabi::fmuls_ppc(sp14, temp_f10); sp24 = gabi::fmuls_ppc(sp18, temp_f10);
         sp8 = sp20; spC = sp24; temp_f0 = gabi::load<f32>(temp_r30 + 0x48);
         sp14 = sp8; sp18 = spC;
@@ -79,11 +80,11 @@ static void func_024EB8B4(s32 arg0, s32 arg1, f32 farg0, f32 farg1)
     temp_r0 = gabi::load<s32>(temp_r29_2 + 0x120);
     if (temp_r0 & 0x100) {
         gabi::store<s32>(temp_r29_2 + 0x120, (s32)(temp_r0 & 0xFFFFFFBFu));
-        callRet2 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        callRet2 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         gabi::store<s32>(callRet2 + 0x14, 2);
         return;
     }
-    temp_f1_2 = gabi::call<f32>(0x0212F118, gabi::load<s32>(0x100B5F40u), (s32)temp_r29_2);
+    temp_f1_2 = gabi::call<f32>(0x0212F118, (s32)g_100B5F40.get(), (s32)temp_r29_2);
     temp_f28_2 = gabi::fmadds(gabi::load<f32>(temp_r30 + 0x24), temp_f1_2, temp_f28); temp_f29_2 = gabi::fmadds(gabi::load<f32>(temp_r30 + 0x28), temp_f1_2, temp_f29);
     gabi::store<f32>(temp_r30 + 0x30, gabi::fsubs_ppc(temp_f28_2, gabi::load<f32>(temp_r29_2 + 0x48)));
     temp_f30_2 = gabi::fmadds(gabi::load<f32>(temp_r30 + 0x2C), temp_f1_2, temp_f30);
@@ -92,7 +93,7 @@ static void func_024EB8B4(s32 arg0, s32 arg1, f32 farg0, f32 farg1)
     if (!(temp_f29_2 > temp_f31)) {
         temp_r6 = gabi::load<s32>(temp_r29_2 + 0x120);
         gabi::store<f32>(temp_r29_2 + 0x4C, temp_f31); gabi::store<f32>(temp_r29_2 + 0x48, temp_f28_2); gabi::store<s32>(temp_r29_2 + 0x120, (s32)(temp_r6 & 0xFFFFFFBFu)); gabi::store<f32>(temp_r29_2 + 0x50, temp_f30_2);
-        callRet3 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        callRet3 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         gabi::store<s32>(callRet3 + 0x14, 2);
         return;
     }
@@ -100,7 +101,7 @@ static void func_024EB8B4(s32 arg0, s32 arg1, f32 farg0, f32 farg1)
     temp_f30_3 = gabi::fmadds(gabi::load<f32>(temp_r30 + 0x48), temp_f1_2, gabi::load<f32>(temp_r30 + 0x40));
     gabi::store<f32>(temp_r30 + 0x40, temp_f30_3);
     temp_f31_2 = gabi::load<f32>(temp_r30 + 0x44);
-    temp_r3_2 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    temp_r3_2 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     var_r10 = 0;
     if (!(temp_f30_3 < temp_f31_2)) {
         var_r10 = 2;

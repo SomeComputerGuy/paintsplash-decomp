@@ -1,20 +1,21 @@
 #include "paintsplash.h"
+#include "Class_02400234.h"
 
-static void func_02400158(s32 arg0)
+static void func_02400158(Class_02400234* arg0)
 {
     PAINTSPLASH_FUNC(0x02400158, void, arg0);
     s32 var_r29;
     u32 var_r30;
 
-    gabi::call<s32>(0x02400008, arg0);
-    gabi::call<s32>(0x024140A0, gabi::load<s32>(arg0 + 0x30));
-    gabi::store<s32>(arg0 + 0x34, 0);
-    gabi::store<s32>(arg0 + 0x30, 0);
-    gabi::call<s32>(0x024140A0, gabi::load<s32>(arg0 + 0x28));
-    gabi::store<s32>(arg0 + 0x28, 0);
-    gabi::store<s32>(arg0 + 0x2C, 0);
+    gabi::call<s32>(0x02400008, gabi::ea(arg0));
+    gabi::call<s32>(0x024140A0, (s32)arg0->field_0x30.get());
+    gabi::store<s32>(gabi::ea(arg0) + 0x34, 0);
+    gabi::store<s32>(gabi::ea(arg0) + 0x30, 0);
+    gabi::call<s32>(0x024140A0, (s32)arg0->field_0x28.get());
+    gabi::store<s32>(gabi::ea(arg0) + 0x28, 0);
+    gabi::store<s32>(gabi::ea(arg0) + 0x2C, 0);
     var_r29 = 2;
-    var_r30 = (u32)(arg0 + 0x30);
+    var_r30 = (u32)(gabi::ea(arg0) + 0x30);
     do {
         gabi::call<s32>(0x0274616C, gabi::load<s32>(var_r30 + 0x58), -1, 0x30, 0, 1);
         gabi::store<s32>(var_r30 + 0x58, 0);

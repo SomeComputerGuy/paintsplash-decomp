@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_023C76D4.h"
 
-static void func_023C76D4(s32 arg0)
+static void func_023C76D4(Class_023C76D4* arg0)
 {
     PAINTSPLASH_FUNC(0x023C76D4, void, arg0);
     s32 var_ctr;
@@ -11,8 +12,8 @@ static void func_023C76D4(s32 arg0)
 
     var_r9 = 0;
     var_r11 = 3;
-    var_r10 = (u32)(arg0 - 0x80);
-    gabi::store<s32>(arg0 + 4, gabi::call<s32>(0x02413FA0, 0xA00000, 0x20, 0x6D656D32));
+    var_r10 = (u32)(gabi::ea(arg0) - 0x80);
+    gabi::store<s32>(gabi::ea(arg0) + 4, gabi::call<s32>(0x02413FA0, 0xA00000, 0x20, 0x6D656D32));
     do {
         gabi::store<s32>(var_r10 + 0x90, 0);
         var_r10 += 0x90;

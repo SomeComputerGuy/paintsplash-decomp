@@ -1,18 +1,19 @@
 #include "paintsplash.h"
+#include "Class_0215A074.h"
 
-static void func_02159F3C(s32 arg0)
+static void func_02159F3C(Class_0215A074* arg0)
 {
     PAINTSPLASH_FUNC(0x02159F3C, void, arg0);
     s32 temp_r12;
 
-    if (gabi::call<s32>(0x02162EB4, gabi::call<s32>(0x02134AD0, gabi::call<s32>(0x02414A40, arg0 + 0x530)), 0) != 0) {
-        temp_r12 = gabi::load<s32>(arg0 + 0x52C);
+    if (gabi::call<s32>(0x02162EB4, gabi::call<s32>(0x02134AD0, gabi::call<s32>(0x02414A40, gabi::ea(arg0) + 0x530)), 0) != 0) {
+        temp_r12 = (s32)arg0->field_0x52C.get();
         if (temp_r12 != 0) {
-            gabi::store<s32>(arg0 + 0x52C, temp_r12 - 1);
+            arg0->field_0x52C = (s32)(temp_r12 - 1);
             return;
         }
-        gabi::call<s32>(0x021612D0, gabi::call<s32>(0x02134AD0, gabi::call<s32>(0x02414A40, arg0 + 0x530)), gabi::load<s32>(arg0 + 0x318), 0, 0, 0);
-        gabi::store<s32>(arg0 + 0x544, 0);
+        gabi::call<s32>(0x021612D0, gabi::call<s32>(0x02134AD0, gabi::call<s32>(0x02414A40, gabi::ea(arg0) + 0x530)), (s32)arg0->field_0x318.get(), 0, 0, 0);
+        arg0->field_0x544 = 0;
     }
 }
 

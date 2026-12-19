@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02374F8C.h"
 
-static u32 findEntryByName_02375E90(u32 container, u32 needle)
+static u32 findEntryByName_02375E90(Class_02374F8C* container, u32 needle)
 {
     PAINTSPLASH_FUNC(0x02375E90, u32, container, needle);
-    u32 current = gabi::load<u32>(gabi::load<u32>(container + 0x1A8u));
+    u32 current = gabi::load<u32>(container->field_0x1A8.get());
     while (current != 0u) {
         u32 entryPtr = current + 0x10u, needlePtr = needle;
         u8 entryByte;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_0237654C(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
 {
@@ -58,7 +59,7 @@ static void func_0237654C(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
     temp_f8_2 = gabi::fmsubs(sp24, temp_f13_2, gabi::fmuls_ppc(temp_f11, sp30)); temp_f29 = gabi::fmsubs(sp20, sp30, gabi::fmuls_ppc(sp24, sp2C)); sp38 = temp_f0; sp3C = temp_f0_ps1; temp_f10 = gabi::fsubs_ppc(temp_f5, temp_f3); temp_f4_2 = gabi::load<f32>(arg2 + 4); temp_f9 = gabi::fmsubs(temp_f11, sp2C, gabi::fmuls_ppc(sp20, temp_f13_2)); sp48 = gabi::fsubs_ppc(temp_f5_ps1, temp_f3_ps1); temp_f5_2 = gabi::load<f32>(arg2); temp_f11_2 = gabi::fsubs_ppc(temp_f1, temp_f12_2); temp_f3_2 = gabi::load<f32>(arg2 + 8);
     temp_f8_3 = gabi::fmadds(temp_f3_2, temp_f31, gabi::fmadds(temp_f5_2, temp_f2, gabi::fmuls_ppc(temp_f4_2, temp_f30)));
     temp_f11_3 = gabi::fdivs_ppc(gabi::fmadds(temp_f3_2, temp_f29, gabi::fmadds(temp_f5_2, temp_f8_2, gabi::fmuls_ppc(temp_f4_2, temp_f9))), temp_f8_3);
-    temp_f0_2 = gabi::fsubs_ppc(gabi::load<f32>(0x1003B5B8u), temp_f11_3); temp_f13_3 = gabi::fdivs_ppc(gabi::fmadds(temp_f3_2, gabi::fmsubs(sp38, sp48, gabi::fmuls_ppc(sp3C, temp_f10)), gabi::fmadds(temp_f5_2, gabi::fmsubs(sp3C, temp_f11_2, gabi::fmuls_ppc(temp_f13_2, sp48)), gabi::fmuls_ppc(temp_f4_2, gabi::fmsubs(temp_f13_2, temp_f10, gabi::fmuls_ppc(sp38, temp_f11_2))))), temp_f8_3);
+    temp_f0_2 = gabi::fsubs_ppc(g_1003B5B8.get(), temp_f11_3); temp_f13_3 = gabi::fdivs_ppc(gabi::fmadds(temp_f3_2, gabi::fmsubs(sp38, sp48, gabi::fmuls_ppc(sp3C, temp_f10)), gabi::fmadds(temp_f5_2, gabi::fmsubs(sp3C, temp_f11_2, gabi::fmuls_ppc(temp_f13_2, sp48)), gabi::fmuls_ppc(temp_f4_2, gabi::fmsubs(temp_f13_2, temp_f10, gabi::fmuls_ppc(sp38, temp_f11_2))))), temp_f8_3);
     gabi::store<f32>(arg0, temp_f11_3); gabi::store<f32>(arg0 + 4, temp_f13_3); gabi::store<f32>(arg0 + 8, gabi::fsubs_ppc(temp_f0_2, temp_f13_3));
 }
 

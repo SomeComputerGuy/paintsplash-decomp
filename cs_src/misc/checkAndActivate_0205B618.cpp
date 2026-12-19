@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0205B618.h"
 
-static u32 checkAndActivate0205B618(u32 self, u32 second)
+static u32 checkAndActivate0205B618(Class_0205B618* self, u32 second)
 {
     PAINTSPLASH_FUNC(0x0205B618, u32, self, second);
-    u32 target = gabi::load<u32>(self + 0x48u);
+    u32 target = self->field_0x48.get();
     if ((s32)target == 0)
         return 1;
     if ((gabi::load<u32>(second + 0x10u) & 0x40000000u) != 0)

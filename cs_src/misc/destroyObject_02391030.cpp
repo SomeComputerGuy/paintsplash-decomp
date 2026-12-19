@@ -1,13 +1,14 @@
 #include "paintsplash.h"
+#include "Class_02391030.h"
 
-static void destroyObject_02391030(u32 self, u32 flags)
+static void destroyObject_02391030(Class_02391030* self, u32 flags)
 {
     PAINTSPLASH_FUNC(0x02391030, void, self, flags);
-    if (self == 0) return;
-    if ((self + 0x2Cu) != 0) gabi::call<void>(0x02390D64u, gabi::load<u32>(self + 0x2Cu), 3u);
-    if ((self + 0x28u) != 0) gabi::call<void>(0x02390C64u, gabi::load<u32>(self + 0x28u), 3u);
-    if ((self + 0xCu) != 0) gabi::call<void>(0x024140A0u, gabi::load<u32>(self + 0xCu));
-    if ((flags & 1u) != 0) gabi::call<void>(0x0241406Cu, self);
+    if (gabi::ea(self) == 0) return;
+    if ((gabi::ea(self) + 0x2Cu) != 0) gabi::call<void>(0x02390D64u, self->field_0x2C.get(), 3u);
+    if ((gabi::ea(self) + 0x28u) != 0) gabi::call<void>(0x02390C64u, self->field_0x28.get(), 3u);
+    if ((gabi::ea(self) + 0xCu) != 0) gabi::call<void>(0x024140A0u, self->field_0xC.get());
+    if ((flags & 1u) != 0) gabi::call<void>(0x0241406Cu, gabi::ea(self));
 }
 
 VERIFY(0x02391030, destroyObject_02391030);

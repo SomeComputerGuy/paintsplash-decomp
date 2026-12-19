@@ -1,11 +1,13 @@
 #include "paintsplash.h"
+#include "Class_0215CF28.h"
+#include "g_globals.h"
 
 struct Frame_0215DA94 {
     u8 sp8[0x4];
     u8 spC[0x10];
 };
 
-static void func_0215DA94(s32 arg0)
+static void func_0215DA94(Class_0215CF28* arg0)
 {
     PAINTSPLASH_FUNC(0x0215DA94, void, arg0);
     gabi::Local<Frame_0215DA94> frame;
@@ -19,13 +21,13 @@ static void func_0215DA94(s32 arg0)
     u32 var_r30;
     u32 temp_retR4;
 
-    temp_f30 = gabi::load<f32>(0x1001B768u); var_r30 = (u32)(arg0 + 0x218); temp_f31 = gabi::load<f32>(0x1001B76Cu); var_r29 = 0xC;
-    gabi::store<f32>(arg0 + 0x9F8, temp_f30);
+    temp_f30 = g_1001B768.get(); var_r30 = (u32)(gabi::ea(arg0) + 0x218); temp_f31 = g_1001B76C.get(); var_r29 = 0xC;
+    gabi::store<f32>(gabi::ea(arg0) + 0x9F8, temp_f30);
     do {
         gabi::store<s32>(var_r30 + 0x60, 0);
         var_r30 += 0x60;
         gabi::store<s32>(var_r30 + 4, 0); temp_r28 = var_r30 + 0x20;
-        gabi::call<void>(0x0214F15C, gabi::load<s32>(gabi::load<u32>(arg0 + 0x1E8) + 0x98), (s32)gabi::ea(frame.get()->sp8), arg0 + 0x6F8, 1, temp_f30, temp_f30, temp_f30, temp_f31);
+        gabi::call<void>(0x0214F15C, gabi::load<s32>(arg0->field_0x1E8.get() + 0x98), (s32)gabi::ea(frame.get()->sp8), gabi::ea(arg0) + 0x6F8, 1, temp_f30, temp_f30, temp_f30, temp_f31);
         gabi::store<s32>(var_r30 + 0x20, gabi::load<s32>(gabi::ea(frame.get()->sp8))); gabi::store<s32>(var_r30 + 0x24, gabi::load<s32>(gabi::ea(frame.get()->spC)));
         gabi::call<void>(0x02414A40, (s32)temp_r28);
         temp_r3 = (u32)gabi::call<s32>(0x02135090, (s32)gabi::cpu->r[3]);

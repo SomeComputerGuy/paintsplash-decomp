@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_025BD91C.h"
 
-static void func_025BD91C(s32 arg0, s32 arg1)
+static void func_025BD91C(Class_025BD91C* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x025BD91C, void, arg0, arg1);
     u32 temp_r8;
@@ -11,7 +12,7 @@ static void func_025BD91C(s32 arg0, s32 arg1)
     u32 var_r31;
 
     var_r28 = 4;
-    var_r31 = (u32)(arg0 + 0x180);
+    var_r31 = (u32)(gabi::ea(arg0) + 0x180);
     do {
         var_ctr = 0xA;
         var_r7 = 0;
@@ -28,7 +29,7 @@ loop_2:
         var_r28 -= 1;
         var_r31 += 0x44;
     } while (var_r28 != 0);
-    gabi::store<s16>(arg0 + 0x29A, (s16)arg1);
+    gabi::store<s16>(gabi::ea(arg0) + 0x29A, (s16)arg1);
 }
 
 VERIFY(0x025BD91C, func_025BD91C);

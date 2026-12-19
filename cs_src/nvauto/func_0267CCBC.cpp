@@ -1,16 +1,17 @@
 #include "paintsplash.h"
+#include "Class_0267CC88.h"
 
-static u16 func_0267CCBC(s32 arg0, s32 arg1)
+static u16 func_0267CCBC(Class_0267CC88* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x0267CCBC, u16, arg0, arg1);
     u16 var_r31;
 
     var_r31 = 0u;
-    if (gabi::load<u16>(arg0 + 0xA) > 0) {
+    if (arg0->field_0xA.get() > 0) {
 loop_1:
-        if (gabi::call<s32>(0x0267C320, gabi::load<s32>(arg0 + 0xC) + var_r31 * 0x10 + 4, arg1, 4) == 0) {
+        if (gabi::call<s32>(0x0267C320, (s32)arg0->field_0xC.get() + var_r31 * 0x10 + 4, arg1, 4) == 0) {
             var_r31 += 1;
-            if (var_r31 >= gabi::load<u16>(arg0 + 0xA)) {
+            if (var_r31 >= arg0->field_0xA.get()) {
                 goto block_3;
             }
             goto loop_1;

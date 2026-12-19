@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_022DCF44.h"
 
-static void func_022DCF44(s32 arg0)
+static void func_022DCF44(Class_022DCF44* arg0)
 {
     PAINTSPLASH_FUNC(0x022DCF44, void, arg0);
     s32 temp_r30;
@@ -10,11 +11,11 @@ static void func_022DCF44(s32 arg0)
     u32 temp_r3;
     u32 temp_retR4;
 
-    if ((s32)gabi::load<u8>(arg0) == 0) {
-        gabi::call<void>(0x02251378, arg0 + 0xC);
+    if ((s32)arg0->field_0x0.get() == 0) {
+        gabi::call<void>(0x02251378, gabi::ea(arg0) + 0xC);
         return;
     }
-    temp_r30 = arg0 + 0x34;
+    temp_r30 = gabi::ea(arg0) + 0x34;
     temp_ret = gabi::call<s32>(0x022504A0, temp_r30); temp_retR4 = gabi::cpu->r[4];
     var_r4 = temp_retR4; var_r31 = temp_ret;
     if (var_r31 != 0) {

@@ -1,6 +1,8 @@
 #include "paintsplash.h"
+#include "Class_02636DC0.h"
+#include "g_globals.h"
 
-static s32 func_02636DC0(s32 arg0, s32 arg1)
+static s32 func_02636DC0(Class_02636DC0* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x02636DC0, s32, arg0, arg1);
     f32 temp_f0;
@@ -21,7 +23,7 @@ static s32 func_02636DC0(s32 arg0, s32 arg1)
     u32 var_r3_2;
     u32 callRet0;
 
-    callRet0 = gabi::call_ptr<u32>(gabi::load<u32>(gabi::load<u32>(arg0 + 0x24) + 0x84), arg0, arg1);
+    callRet0 = gabi::call_ptr<u32>(gabi::load<u32>(arg0->field_0x24.get() + 0x84), gabi::ea(arg0), arg1);
     temp_r6 = gabi::load<u32>(gabi::load<u32>(callRet0 + 0x18));
     temp_r0 = gabi::load<s32>(temp_r6 + 0x10); var_r3_2 = 0u;
     if (temp_r0 != 0) {
@@ -31,12 +33,12 @@ static s32 func_02636DC0(s32 arg0, s32 arg1)
     if (temp_r3 < 0) {
         return 0;
     }
-    temp_r3_2 = gabi::call<s32>(0x023883B4, gabi::load<s32>(arg0 + 0x7C), temp_r3);
+    temp_r3_2 = gabi::call<s32>(0x023883B4, (s32)arg0->field_0x7C.get(), temp_r3);
     gabi::call<void>(0x0238789C, temp_r3_2);
     temp_r30 = gabi::call<s32>(0x02387274, temp_r3_2);
     var_r3 = gabi::call<s32>(0x02413E40, 0x60, 4, 0x6C697665);
     if (var_r3 != 0) {
-        var_r3 = gabi::call<s32>(0x023C3EE4, var_r3, temp_r30, arg0);
+        var_r3 = gabi::call<s32>(0x023C3EE4, var_r3, temp_r30, gabi::ea(arg0));
     }
     temp_r11 = gabi::load<s32>(temp_r30 + 0x38);
     gabi::store<s32>(var_r3 + temp_r11, 0);
@@ -46,7 +48,7 @@ static s32 func_02636DC0(s32 arg0, s32 arg1)
         gabi::call<void>(0x023C48AC, var_r3, 0, 0, 0);
         gabi::call<void>(0x023C3B70, var_r3, 0x400, 0);
         gabi::call<void>(0x023C4844, var_r3);
-        temp_r11_2 = gabi::load<u32>(var_r3 + 0x18); temp_f0 = gabi::load<f32>(0x10092784u);
+        temp_r11_2 = gabi::load<u32>(var_r3 + 0x18); temp_f0 = g_10092784.get();
         gabi::store<f32>(temp_r11_2 + 0x24, temp_f0); gabi::store<f32>(temp_r11_2 + 0x28, temp_f0);
     } else {
         gabi::store<s32>(gabi::load<s32>(temp_r30 + 0x34) + gabi::load<s32>(temp_r30 + 0x38) + 4, var_r3);
@@ -55,7 +57,7 @@ static s32 func_02636DC0(s32 arg0, s32 arg1)
         gabi::call<void>(0x023C48AC, var_r3, 0, 0, 0);
         gabi::call<void>(0x023C3B70, var_r3, 0x400, 0);
         gabi::call<void>(0x023C4844, var_r3);
-        temp_r11_3 = gabi::load<u32>(var_r3 + 0x18); temp_f0_2 = gabi::load<f32>(0x10092784u);
+        temp_r11_3 = gabi::load<u32>(var_r3 + 0x18); temp_f0_2 = g_10092784.get();
         gabi::store<f32>(temp_r11_3 + 0x24, temp_f0_2); gabi::store<f32>(temp_r11_3 + 0x28, temp_f0_2);
     }
     temp_r30_2 = gabi::load<s32>(gabi::load<u32>(var_r3 + 0x18));

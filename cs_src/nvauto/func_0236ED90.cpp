@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0236EE18.h"
 
-static void func_0236ED90(s32 arg0, s32 arg1)
+static void func_0236ED90(Class_0236EE18* arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x0236ED90, void, arg0, arg1);
     f32 temp_f0;
@@ -9,13 +10,13 @@ static void func_0236ED90(s32 arg0, s32 arg1)
     u32 temp_r10;
     u32 temp_r8;
 
-    temp_r8 = gabi::load<u32>(arg0 + 0x6C);
+    temp_r8 = arg0->field_0x6C.get();
     if (temp_r8 != 0u) {
-        gabi::store<f32>(temp_r8 + 0x24, gabi::load<f32>(arg0 + 0xB4));
-        gabi::store<f32>(temp_r8 + 0x28, gabi::load<f32>(arg0 + 0xB8));
-        gabi::store<f32>(temp_r8 + 0x2C, gabi::load<f32>(arg0 + 0xBC));
-        gabi::store<f32>(temp_r8 + 0x30, gabi::load<f32>(arg0 + 0xC0));
-        gabi::store<f32>(temp_r8 + 0x3C, gabi::fmuls_ppc(gabi::load<f32>(arg0 + 0xC4), gabi::load<f32>(gabi::load<u32>(arg1 + 0x178) + 0xC)));
+        gabi::store<f32>(temp_r8 + 0x24, arg0->field_0xB4_f32.get());
+        gabi::store<f32>(temp_r8 + 0x28, arg0->field_0xB8_f32.get());
+        gabi::store<f32>(temp_r8 + 0x2C, arg0->field_0xBC_f32.get());
+        gabi::store<f32>(temp_r8 + 0x30, arg0->field_0xC0_f32.get());
+        gabi::store<f32>(temp_r8 + 0x3C, gabi::fmuls_ppc(arg0->field_0xC4_f32.get(), gabi::load<f32>(gabi::load<u32>(arg1 + 0x178) + 0xC)));
         temp_r10 = gabi::load<u32>(arg1 + 0x160);
         temp_f11 = gabi::load<f32>(temp_r10 + 4); temp_f0 = gabi::load<f32>(temp_r10);
         temp_f13 = gabi::fsubs_ppc(temp_f11, temp_f0);

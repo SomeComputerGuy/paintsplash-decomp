@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_022DBAA8.h"
 
-static void func_022DBAA8(s32 arg0, s32 arg1, s32 arg2)
+static void func_022DBAA8(Class_022DBAA8* arg0, s32 arg1, s32 arg2)
 {
     PAINTSPLASH_FUNC(0x022DBAA8, void, arg0, arg1, arg2);
     u32 temp_r12;
@@ -14,7 +15,7 @@ static void func_022DBAA8(s32 arg0, s32 arg1, s32 arg2)
     u32 temp_r3;
     s32 callRet0;
 
-    temp_r12 = gabi::load<u32>(arg0 + 0x998);
+    temp_r12 = arg0->field_0x998.get();
     if (temp_r12 != 0u) {
         var_r12 = (u32)(arg1 - 1); var_r11 = (u32)(gabi::load<s32>(temp_r12) - 1);
 loop_2:
@@ -33,23 +34,23 @@ loop_2:
     } else {
 block_5:
         callRet0 = gabi::call<s32>(0x021EED60, arg1);
-        gabi::call<void>(0x022DA880, arg0, callRet0);
+        gabi::call<void>(0x022DA880, gabi::ea(arg0), callRet0);
     }
-    temp_r3 = (u32)gabi::call<s32>(0x02271B34, arg0 + 0x67C);
+    temp_r3 = (u32)gabi::call<s32>(0x02271B34, gabi::ea(arg0) + 0x67C);
     temp_r0 = gabi::load<s32>(temp_r3 + 0x14); var_r4 = 0;
     if (temp_r0 != 0) {
-        gabi::call<void>(0x0226F4AC, arg0 + 0x67C, temp_r0, 0, 0);
-        gabi::call<void>(0x022DAD5C, arg0);
-        gabi::call<void>(0x02268484, arg0, arg1, arg2);
+        gabi::call<void>(0x0226F4AC, gabi::ea(arg0) + 0x67C, temp_r0, 0, 0);
+        gabi::call<void>(0x022DAD5C, gabi::ea(arg0));
+        gabi::call<void>(0x02268484, gabi::ea(arg0), arg1, arg2);
         return;
     }
     temp_r8_2 = gabi::load<s32>(temp_r3 + 0x10);
     if (temp_r8_2 != 0 && temp_r8_2 & 1) {
         var_r4 = 0x100330E0;
     }
-    gabi::call<void>(0x0226F4AC, arg0 + 0x67C, var_r4, 0, 0);
-    gabi::call<void>(0x022DAD5C, arg0);
-    gabi::call<void>(0x02268484, arg0, arg1, arg2);
+    gabi::call<void>(0x0226F4AC, gabi::ea(arg0) + 0x67C, var_r4, 0, 0);
+    gabi::call<void>(0x022DAD5C, gabi::ea(arg0));
+    gabi::call<void>(0x02268484, gabi::ea(arg0), arg1, arg2);
 }
 
 VERIFY(0x022DBAA8, func_022DBAA8);

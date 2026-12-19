@@ -1,18 +1,20 @@
 #include "paintsplash.h"
+#include "Class_021224FC.h"
+#include "g_globals.h"
 
 struct Stack8_021224FC {
     u8 mBytes[0x14];
 };
 
-static void func_021224FC(s32 arg0, s32 arg1, s32 arg2)
+static void func_021224FC(Class_021224FC* arg0, s32 arg1, s32 arg2)
 {
     PAINTSPLASH_FUNC(0x021224FC, void, arg0, arg1, arg2);
     gabi::Local<Stack8_021224FC> sp8;
 
-    gabi::call<s32>(0x02138B58, arg0 + 0x28);
-    if ((s32)gabi::load<u8>(gabi::load<u32>(arg0 + 0x18) + 0x131D) != 0) {
-        gabi::call<s32>(0x02134754, arg0 + 0x150 + arg2 * 0x98, (s32)gabi::ea(sp8.get()));
-        gabi::call<s32>(0x0217C248, gabi::load<s32>(gabi::load<u32>(0x100B5F44u) + 0x34), (s32)gabi::ea(sp8.get()));
+    gabi::call<s32>(0x02138B58, gabi::ea(arg0) + 0x28);
+    if ((s32)gabi::load<u8>(arg0->field_0x18.get() + 0x131D) != 0) {
+        gabi::call<s32>(0x02134754, gabi::ea(arg0) + 0x150 + arg2 * 0x98, (s32)gabi::ea(sp8.get()));
+        gabi::call<s32>(0x0217C248, gabi::load<s32>(g_100B5F44.get() + 0x34), (s32)gabi::ea(sp8.get()));
     }
 }
 

@@ -1,6 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0267E1F0.h"
 
-static void func_0268CE20(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
+static void func_0268CE20(Class_0267E1F0* arg0, s32 arg1, s32 arg2, s32 arg3)
 {
     PAINTSPLASH_FUNC(0x0268CE20, void, arg0, arg1, arg2, arg3);
     s32 var_r9;
@@ -13,7 +14,7 @@ static void func_0268CE20(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
 loop_1:
         temp_r11 = gabi::load<u8>(arg1 + var_r9);
         if ((s8)temp_r11 < var_r10 || (s8)temp_r11 > 0x40) {
-            gabi::store<s32>(arg0 + 0x124BC, 5);
+            arg0->field_0x124BC = 5;
             return;
         }
         var_r9 += 1;
@@ -25,7 +26,7 @@ loop_1:
     }
 block_5:
     if (arg3 >= arg2) {
-        gabi::store<s32>(arg0 + 0x124BC, 4);
+        arg0->field_0x124BC = 4;
     }
 }
 

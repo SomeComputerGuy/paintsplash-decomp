@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0215FB88.h"
 
 struct Frame_0215FB88 {
     u8 sp8[0x4];
@@ -7,7 +8,7 @@ struct Frame_0215FB88 {
     u8 sp14[0x8];
 };
 
-static void func_0215FB88(s32 arg0)
+static void func_0215FB88(Class_0215FB88* arg0)
 {
     PAINTSPLASH_FUNC(0x0215FB88, void, arg0);
     gabi::Local<Frame_0215FB88> frame;
@@ -35,11 +36,11 @@ static void func_0215FB88(s32 arg0)
     u32 temp_ret_3R4;
     u32 temp_ret_4R4;
 
-    temp_r30 = (u32)(arg0 + gabi::load<s32>(arg0 + 0x57CC) * 0x28);
-    gabi::store<u8>(arg0 + 0x5822, 0u);
+    temp_r30 = (u32)(gabi::ea(arg0) + (s32)arg0->field_0x57CC.get() * 0x28);
+    gabi::store<u8>(gabi::ea(arg0) + 0x5822, 0u);
     var_r3 = gabi::load<s32>(temp_r30 + 0x38); temp_r30_2 = temp_r30 + 0x28;
     if (var_r3 != 0) {
-        if ((s32)gabi::load<u8>(arg0 + 0x5823) == 0) {
+        if ((s32)arg0->field_0x5823.get() == 0) {
             gabi::call<u64>(0x023778A8, var_r3);
             var_r3 = gabi::load<s32>(temp_r30_2 + 0x10);
         }
@@ -73,7 +74,7 @@ static void func_0215FB88(s32 arg0)
             }
             gabi::store<s8>(gabi::load<s32>(temp_r30_2 + 0x10) + 0xE4, (s8)0);
         }
-        gabi::store<u8>(arg0 + 0x5820, gabi::load<u8>(arg0 + 0x5822));
+        arg0->field_0x5820 = arg0->field_0x5822.get();
     }
 }
 

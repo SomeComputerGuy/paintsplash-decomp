@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_026E8124.h"
 
 struct Frame_026E7B30 {
     u8 sp8[0x14];
@@ -7,7 +8,7 @@ struct Frame_026E7B30 {
     u8 sp21[0x7];
 };
 
-static void func_026E7B30(s32 arg0, s32 arg1, s32 arg2)
+static void func_026E7B30(Class_026E8124* arg0, s32 arg1, s32 arg2)
 {
     PAINTSPLASH_FUNC(0x026E7B30, void, arg0, arg1, arg2);
     gabi::Local<Frame_026E7B30> frame;
@@ -23,12 +24,12 @@ static void func_026E7B30(s32 arg0, s32 arg1, s32 arg2)
         var_r8 += 4;
         var_ctr -= 1;
     } while (var_ctr != 0);
-    callRet0 = gabi::call<s32>(0x026D13F4, gabi::load<s32>(arg0), arg1, (s32)gabi::ea(frame.get()->sp8));
+    callRet0 = gabi::call<s32>(0x026D13F4, (s32)arg0->mArchive.get(), arg1, (s32)gabi::ea(frame.get()->sp8));
     if (callRet0 != 0) {
         var_r29 = gabi::ea(frame.get()->sp8); var_r28 = 4;
         do {
             var_r29 += 4;
-            gabi::call<void>(0x026E7A78, arg0, gabi::load<s32>(var_r29), arg2);
+            gabi::call<void>(0x026E7A78, gabi::ea(arg0), gabi::load<s32>(var_r29), arg2);
             var_r28 -= 1;
         } while (var_r28 != 0);
     }
