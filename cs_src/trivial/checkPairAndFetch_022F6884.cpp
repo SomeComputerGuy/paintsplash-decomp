@@ -5,7 +5,7 @@ static u32 checkPairAndFetch_022F6884(Class_022F690C* self)
 {
     PAINTSPLASH_FUNC(0x022F6884, u32, self);
     u32 combined = self->field_0x8880.get() | self->field_0x8884.get();
-    u32 lead = combined ? static_cast<u32>(__builtin_clz(combined)) : 32u;
+    u32 lead = (u32)gabi::cntlzw(combined);
     u32 mask = ((lead << 27) | (lead >> 5)) & 0x07FFFFFFu;
     if (mask != 0)
         return 0;
