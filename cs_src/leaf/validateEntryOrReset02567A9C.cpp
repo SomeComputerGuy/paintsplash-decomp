@@ -4,7 +4,7 @@
 
 static u32 rotatedClz02567A9C(u32 value)
 {
-    u32 leadingZeros = value != 0u ? (u32)__builtin_clz(value) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(value);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
