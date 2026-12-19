@@ -1,0 +1,15 @@
+src cs_src/nvauto/func_0202ADB4.cpp
+arg 0202ADB4 r7 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 0202ADB4 r3+0x0 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+ret 020B9A04 0x0,0x1,0xFFFFFFFF
+callee 02028B60 r4=inout16 r6=inout56
+callee 0202AB94 r4=inout16 r7=inout56
+callee 020A66F8 r3=inout16
+callee 020A6E9C r4=inout16
+callee 020B76EC r3=inout52
+callee 020B77CC r3=inout52
+callee 020B9A04 r3=inout52 r4=inout56
+callee 020C1910 r3=inout52
+callee 020D4C58 r3=inout56
+callee 020D4CE0 r3=inout56
+callee 020D55AC r3=inout56
