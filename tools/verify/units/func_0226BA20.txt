@@ -1,0 +1,3 @@
+src cs_src/nvauto/func_0226BA20.cpp
+field 0226BA20 r3+0x4 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+callee 0226B504 r4=inout8
