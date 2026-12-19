@@ -20,7 +20,7 @@ static u32 cacheValue_026EF58C(Class_026EF58C* self)
     if ((u32)self->field_0x19C != 0u) {
         return 1;
     }
-    u32 inner = self->field_0x198;
+    u32 inner = self->mInner0x198;
     if (inner == 0u) {
         return 0;
     }

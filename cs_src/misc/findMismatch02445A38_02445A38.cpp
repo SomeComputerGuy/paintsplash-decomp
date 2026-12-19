@@ -15,8 +15,8 @@ PAINTSPLASH_OFFSET(Entry02445A38, mEnd0x8, 0x8);
 static u32 findMismatch02445A38_02445A38(Class_10049384* self)
 {
     PAINTSPLASH_FUNC(0x02445A38, u32, self);
-    u32 begin = self->field_0x90.get(), result;
-    if (!begin || !((s32)(self->field_0x94.get() - begin) >> kEntryShift02445A38)) {
+    u32 begin = self->mBegin0x90.get(), result;
+    if (!begin || !((s32)(self->mEnd0x94.get() - begin) >> kEntryShift02445A38)) {
         result = 1;
     } else {
         u32 cursor = gabi::at<Entry02445A38>(begin)->mCursor0x4.get(), end = gabi::at<Entry02445A38>(begin)->mEnd0x8.get();

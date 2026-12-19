@@ -18,7 +18,7 @@ static void update026A2028(Class_026A1F90* self, u32 dest, f32 value)
     u32 step = 0;
     gabi::Local<ScaleLocal026A2028> local;
     for (;;) {
-        u32 entryOffset = (u32)self->field_0x10;
+        u32 entryOffset = (u32)self->mEntries;
         u32 entryAddr = (s32)entryOffset == 0 ? 0 : base + entryOffset;
         u32 itemAddr = entryAddr + step;
         local->mValue =

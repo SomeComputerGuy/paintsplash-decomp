@@ -4,7 +4,7 @@
 static void processOffsetEntries_026A58D8(Class_026A58D8* self)
 {
     PAINTSPLASH_FUNC(0x026A58D8, void, self);
-    u16 count = self->field_0x6.get();
+    u16 count = self->mCount0x6.get();
     for (u32 index = 0; index < count; index++) {
         u32 delta = gabi::load<u32>(gabi::ea(self) + 0x58u);
         u32 baseAddress = delta ? gabi::ea(self) + 0x58u + delta : 0u;

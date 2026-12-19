@@ -23,7 +23,7 @@ static Entry021EFAE0* findEntry021EFAE0(Class_021EF900* self, const char* name)
 {
     PAINTSPLASH_FUNC(0x021EFAE0, Entry021EFAE0*, self, name);
     u32 nameAddr;
-    be<u32>* entries = (nameAddr = gabi::ea(name), gabi::at<be<u32>>(self->field_0x14.get()));
+    be<u32>* entries = (nameAddr = gabi::ea(name), gabi::at<be<u32>>(self->mEntries0x14.get()));
     if (gabi::at<Entry021EFAE0>(entries[0].get()) == nullptr) return nullptr;
     for (u32 i = 0; ; i += 1u) {
         Entry021EFAE0* current = gabi::at<Entry021EFAE0>(entries[i].get());

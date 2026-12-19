@@ -4,10 +4,10 @@
 static void setSwapInterval_02385748(Class_02385748* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x02385748, void, self, value);
-    if (self->field_0x0 == value) {
+    if (self->mSwapInterval == value) {
         return;
     }
-    self->field_0x0 = value, gabi::call<void>(0xC0005138u, value);
+    self->mSwapInterval = value, gabi::call<void>(0xC0005138u, value);
 }
 
 VERIFY(0x02385748, setSwapInterval_02385748);

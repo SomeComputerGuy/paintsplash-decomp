@@ -13,10 +13,10 @@ struct LinkedPairOut020F69C4 {
 static u32 getLinkedPairValue_020F69C4(Class_10012CFC* self, LinkedPairOut020F69C4* output)
 {
     PAINTSPLASH_FUNC(0x020F69C4, u32, self, output);
-    u32 linked = self->field_0xD0;
+    u32 linked = self->mLinked;
     if ((s32)linked == 0) return 0;
     if (output != nullptr) {
-        output->mValue = gabi::at<LinkedPair020F69C4>(linked)->mField0x4; linked = self->field_0xD0;
+        output->mValue = gabi::at<LinkedPair020F69C4>(linked)->mField0x4; linked = self->mLinked;
     }
     LinkedPair020F69C4* pair = gabi::at<LinkedPair020F69C4>(linked);
     if ((s32)pair->mField0x4 == 0) return 0;

@@ -26,14 +26,14 @@ static void initObj022F2BD8(Class_022F2BD8* self, u32 arg2, u32 arg3)
         objAddr = gabi::call<u32>(0x022F4DBC, objAddr, arg3, arg2);
     }
     gabi::call<void>(0x0237A164, arg3, objAddr);
-    self->field_0x0 = objAddr;
+    self->mObj0x0 = objAddr;
     if (objAddr != 0) {
         gabi::call<void>(0x023778A8, objAddr);
-        gabi::call<void>(0x022F52A8, self->field_0x0.get(), g_100349CC.get());
-        gabi::call<void>(0x022F55E0, self->field_0x0.get(), 0u, 0u);
-        gabi::at<Obj022F2BD8>(self->field_0x0.get())->mField0x10 = 0x81u,
-        gabi::at<Obj022F2BD8>(self->field_0x0.get())->mField0x71 = 0u,
-        gabi::at<Obj022F2BD8>(self->field_0x0.get())->mField0x70 = 0u;
+        gabi::call<void>(0x022F52A8, self->mObj0x0.get(), g_100349CC.get());
+        gabi::call<void>(0x022F55E0, self->mObj0x0.get(), 0u, 0u);
+        gabi::at<Obj022F2BD8>(self->mObj0x0.get())->mField0x10 = 0x81u,
+        gabi::at<Obj022F2BD8>(self->mObj0x0.get())->mField0x71 = 0u,
+        gabi::at<Obj022F2BD8>(self->mObj0x0.get())->mField0x70 = 0u;
     }
     f32 scale = g_100349C8.get();
     self->field_0x10 = 0u, self->field_0x8 = scale, self->field_0x4 = scale;

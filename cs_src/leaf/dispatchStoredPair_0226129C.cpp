@@ -20,7 +20,7 @@ static u32 dispatchStoredPair_0226129C(Class_0226129C* self)
     PAINTSPLASH_FUNC(0x0226129C, u32, self);
     if ((self->field_0x540.get() | self->field_0x544.get()) == 0u) return 0;
     if (gabi::call<s32>(0x02414A40, gabi::at<be<u32>>(gabi::ea(self) + 0x540u)) == 0) return 0;
-    Holder0226129C* holder = gabi::at<Holder0226129C>(self->field_0x570.get());
+    Holder0226129C* holder = gabi::at<Holder0226129C>(self->mHolder0x570.get());
     gabi::call_ptr<void>(holder->mFunc0x14.get(), gabi::at<u8>(gabi::ea(self) + 0x56Cu));
     gabi::FrameLocal<Pair0226129C> pair(kPairOffset);
     pair->mSecond = self->field_0x544.get(); pair->mFirst = self->field_0x540.get();

@@ -14,7 +14,7 @@ PAINTSPLASH_OFFSET(SearchEntry02163100, mKey0x40, 0x40);
 static void dispatchObjectForKey_02163100(Class_02163100* self, u32 key)
 {
     PAINTSPLASH_FUNC(0x02163100, void, self, key);
-    u32 index = self->field_0x57CC;
+    u32 index = self->mIndex0x57CC;
     SearchEntry02163100* entry = gabi::at<SearchEntry02163100>(gabi::ea(self) + index * 0x28u);
     if ((s32)key >= (s32)entry->mKey0x40) {
         return;

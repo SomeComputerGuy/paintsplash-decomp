@@ -9,7 +9,7 @@ struct ActivateObj02163434 {
 static void activateEntry_02163434(Class_02163434* self)
 {
     PAINTSPLASH_FUNC(0x02163434, void, self);
-    u32 index = self->field_0x57CC;
+    u32 index = self->mIndex0x57CC;
     u32 entryEa = gabi::ea(self) + index * 0x28u;
     u32 objEa = *gabi::at<be<u32>>(entryEa + 0x38u);
     if (objEa != 0) {

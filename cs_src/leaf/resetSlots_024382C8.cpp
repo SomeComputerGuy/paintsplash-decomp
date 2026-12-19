@@ -15,20 +15,20 @@ static void resetSlots_024382C8(Class_024382C8* self, u32 flags)
         remaining -= 1;
         index += 1;
     } while (remaining != 0);
-    if (self->field_0x8 != 0) {
-        u32 old = self->field_0x8;
+    if (self->mSlot0x8 != 0) {
+        u32 old = self->mSlot0x8;
         gabi::call<void>(0x0233D954, g_100B5EE4.get(), old);
-        self->field_0x8 = 0;
+        self->mSlot0x8 = 0;
     }
-    if (self->field_0x4 != 0) {
-        u32 old = self->field_0x4;
+    if (self->mSlot0x4 != 0) {
+        u32 old = self->mSlot0x4;
         gabi::call<void>(0x0267C884, old);
-        self->field_0x4 = 0;
+        self->mSlot0x4 = 0;
     }
-    if (self->field_0x0 != 0) {
-        u32 old = self->field_0x0;
+    if (self->mSlot0x0 != 0) {
+        u32 old = self->mSlot0x0;
         gabi::call<void>(0x0233D954, g_100B5EE4.get(), old);
-        self->field_0x0 = 0;
+        self->mSlot0x0 = 0;
     }
     if ((flags & 1u) != 0) {
         gabi::call<void>(0x0241406C, self);

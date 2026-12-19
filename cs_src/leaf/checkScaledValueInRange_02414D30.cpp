@@ -4,8 +4,8 @@
 static u32 checkScaledValueInRange_02414D30(Class_10043DD8* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x02414D30, u32, self, value);
-    u32 flags = self->field_0x34;
-    u32 scaledValue = (flags & 0x20u) != 0 ? 0u : (value - self->field_0x3C) >> (flags & 31u);
+    u32 flags = self->mShift0x34;
+    u32 scaledValue = (flags & 0x20u) != 0 ? 0u : (value - self->mBase0x3C) >> (flags & 31u);
     if ((s32)scaledValue < 0) {
         return 0;
     }

@@ -6,7 +6,7 @@ static f32 resolveFirstPresent_025AAD18(Class_025AAD18* self)
 {
     PAINTSPLASH_FUNC(0x025AAD18, f32, self);
     u32 selfAddr = gabi::ea(self);
-    if (self->field_0xD0 != 0) {
+    if (self->mFlag0xD0 != 0) {
         return gabi::call<f32>(0x025A2D5C, self);
     }
     u32 first = gabi::call<u32>(0x02414A40, selfAddr + 0x20);

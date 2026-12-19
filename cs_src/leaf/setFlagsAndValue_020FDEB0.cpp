@@ -5,13 +5,13 @@ static void setFlagsAndValue_020FDEB0(Class_020FDEB0* self, u32 passthrough, u32
 {
     PAINTSPLASH_FUNC(0x020FDEB0, void, self, passthrough, value, flag);
     gabi::call<void>(0x020FDE58, self, passthrough);
-    u32 flags = self->field_0x10;
+    u32 flags = self->mFlags0x10;
     flags |= 1u << 28;
     if ((flag & 1u) != 0u)
         flags |= 1u << 30;
     else
         flags &= ~(1u << 30);
-    self->field_0x10 = flags;
+    self->mFlags0x10 = flags;
     gabi::store<u16>(gabi::ea(self) + 0x12u, (u16)value);
 }
 

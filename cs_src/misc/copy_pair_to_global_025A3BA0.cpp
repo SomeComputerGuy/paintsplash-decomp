@@ -16,7 +16,7 @@ static u32 copyPairToGlobal_025A3BA0(Class_025A3BA0* source, f32 scale)
 {
     PAINTSPLASH_FUNC(0x025A3BA0, u32, source, scale);
     gabi::Local<Pair025A3BA0> pair;
-    pair->mFirst = source->field_0x0; pair->mSecond = source->field_0x4;
+    pair->mFirst = source->mFirst; pair->mSecond = source->mSecond;
     return gabi::call<u32>(0x025C5A98, (u32)gabi::at<GlobalValue025A3BA0>(kGlobalAddress025A3BA0)->mValue, pair.get(), scale);
 }
 

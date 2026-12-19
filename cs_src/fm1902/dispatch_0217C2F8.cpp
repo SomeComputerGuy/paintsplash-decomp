@@ -17,7 +17,7 @@ PAINTSPLASH_OFFSET(Target0217C2F8, mFunc0x44, 0x44);
 static u32 dispatch_0217C2F8(Class_0217C39C* self)
 {
     PAINTSPLASH_FUNC(0x0217C2F8, u32, self);
-    if (self->field_0x1 == 0)
+    if (self->mFlag0x01 == 0)
         return gabi::ea(self);
     u32 base = gabi::ea(self);
     for (u32 remaining = 5; remaining != 0; remaining -= 1u) {
@@ -28,7 +28,7 @@ static u32 dispatch_0217C2F8(Class_0217C39C* self)
             gabi::call<u32>(0x0217AA04, entryAddr);
         }
     }
-    u32 targetAddr = self->field_0x4;
+    u32 targetAddr = self->mObject0x04;
     Target0217C2F8* target = gabi::at<Target0217C2F8>(targetAddr);
     gabi::call_ptr<u32>(target->mFunc0x44, self);
     return gabi::call<u32>(0x0217AD38, self);

@@ -29,11 +29,11 @@ static u32 update_0231BE20(Class_0231D158* self)
     Inner0231BE20* inner = gabi::at<Inner0231BE20>(innerAddr);
     if ((((inner->mField0x18 >> 7) & 1u)) == 0)
         return innerAddr;
-    s32 count = (s32)self->field_0xA60;
+    s32 count = (s32)self->mCount0xA60;
     if (count == 0)
         return gabi::call<u32>(0x0231BDC0, self);
     count -= 1;
-    self->field_0xA60 = (u32)count;
+    self->mCount0xA60 = (u32)count;
     u32 check = gabi::call<u32>(0x0231BCC8, self);
     if (check == 0)
         return check;

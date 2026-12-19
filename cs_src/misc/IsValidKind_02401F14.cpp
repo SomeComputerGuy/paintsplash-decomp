@@ -4,7 +4,7 @@
 static u32 isValidKind_02401F14(Class_02401F14* self)
 {
     PAINTSPLASH_FUNC(0x02401F14, u32, self);
-    u32 kind = self->field_0x8.get();
+    u32 kind = self->mKind.get();
     switch (kind) {
     case 5:
     case 7:

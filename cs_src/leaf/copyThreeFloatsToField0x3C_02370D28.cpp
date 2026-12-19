@@ -14,7 +14,7 @@ PAINTSPLASH_OFFSET(Source02370D28, mThird0x8, 0x8);
 static void copyThreeFloatsToField0x3C_02370D28(Class_02370D28* destination, Source02370D28* source)
 {
     PAINTSPLASH_FUNC(0x02370D28, void, destination, source);
-    destination->field_0x3C = source->mFirst0x0; destination->field_0x40 = source->mSecond0x4; destination->field_0x44 = source->mThird0x8;
+    destination->mFirst0x3C = source->mFirst0x0; destination->mSecond0x40 = source->mSecond0x4; destination->mThird0x44 = source->mThird0x8;
 }
 
 VERIFY(0x02370D28, copyThreeFloatsToField0x3C_02370D28);

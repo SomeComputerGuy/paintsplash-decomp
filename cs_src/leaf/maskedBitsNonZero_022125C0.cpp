@@ -4,7 +4,7 @@
 static u32 maskedBitsNonZero_022125C0(Class_021EF95C* self, u32 shift)
 {
     PAINTSPLASH_FUNC(0x022125C0, u32, self, shift);
-    u32 selected = ((shift & 0x20u) ? (u32)self->field_0x568 : (u32)self->field_0x56C) & (1u << (shift & 31u));
+    u32 selected = ((shift & 0x20u) ? (u32)self->mLow0x568 : (u32)self->mHigh0x56C) & (1u << (shift & 31u));
     return (selected != 0u) ? 1u : 0u;
 }
 

@@ -4,10 +4,10 @@
 static u32 countRangeElements_021F6C98(Class_021F6C98* self)
 {
     PAINTSPLASH_FUNC(0x021F6C98, u32, self);
-    u32 begin = self->field_0x4;
+    u32 begin = self->mBegin;
     if (begin == 0)
         return 0;
-    u32 end = self->field_0x8;
+    u32 end = self->mEnd;
     return (u32)(((s32)(end - begin)) >> 2);
 }
 

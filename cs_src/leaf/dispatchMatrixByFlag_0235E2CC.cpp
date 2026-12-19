@@ -21,7 +21,7 @@ PAINTSPLASH_OFFSET(MatrixValues0235E2CC, mFlag0x28, 0x28);
 static void dispatchMatrixByFlag_0235E2CC(Class_0235E2CC* self)
 {
     PAINTSPLASH_FUNC(0x0235E2CC, void, self);
-    u32 matrix = self->field_0x94, field80 = self->field_0x80, field90 = self->field_0x90;
+    u32 matrix = self->mMatrix0x94, field80 = self->field_0x80, field90 = self->field_0x90;
     MatrixValues0235E2CC* values = gabi::at<MatrixValues0235E2CC>(matrix);
     f32 first = values->mFloat0x0, second = values->mFloat0x4;
     if (values->mFlag0x28 != 0) {

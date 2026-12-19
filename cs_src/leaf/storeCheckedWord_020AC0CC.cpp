@@ -11,11 +11,11 @@ PAINTSPLASH_OFFSET(Inner020AC0CC, mFlags0x48, 0x48);
 static s32 storeCheckedWord_020AC0CC(Class_020AC0CC* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x020AC0CC, s32, self, value);
-    u32 inner = self->field_0x8;
+    u32 inner = self->mInner0x8;
     if (gabi::call<u32>(0x020A7280, inner + 0x3Cu) != 0u) {
         return -12;
     }
-    inner = self->field_0x8;
+    inner = self->mInner0x8;
     if ((gabi::at<Inner020AC0CC>(inner)->mFlags0x48 & 0x80000000u) != 0u) {
         return -12;
     }

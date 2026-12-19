@@ -25,7 +25,7 @@ PAINTSPLASH_OFFSET(SiblingArg026B8778, mField0x140, 0x140);
 static u32 getField0xA44_026B8778(Class_026B4C44* self, SiblingArg026B8778* arg)
 {
     PAINTSPLASH_FUNC(0x026B8778, u32, self, arg);
-    u32 index = self->field_0x9D4;
+    u32 index = self->mIndex0x9D4;
     if (index == 0) index = arg->mField0x140->mIndex0x34;
     return gabi::at<SiblingEntry026B8778>(gabi::ea(self) + index * 4)->mField0xA44;
 }

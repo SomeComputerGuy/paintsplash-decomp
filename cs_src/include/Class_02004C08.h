@@ -2,7 +2,7 @@
 #include "paintsplash.h"
 
 struct Class_02004C08 {
-    be<u32> field_0x0;
+    be<u32> vtable;
 };
 
-PAINTSPLASH_OFFSET(Class_02004C08, field_0x0, 0x0);
+PAINTSPLASH_OFFSET(Class_02004C08, vtable, 0x0);

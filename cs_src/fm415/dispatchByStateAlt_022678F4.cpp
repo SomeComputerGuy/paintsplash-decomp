@@ -11,9 +11,9 @@ PAINTSPLASH_OFFSET(DispatchInner022678F4, mFunc0x10C, 0x10C);
 static u32 dispatchByStateAlt_022678F4(Class_022678F4* self, u32 argument)
 {
     PAINTSPLASH_FUNC(0x022678F4, u32, self, argument);
-    u32 state = self->field_0x930;
+    u32 state = self->mState0x930;
     if ((s32)state == 0) {
-        u32 owner = self->field_0x974;
+        u32 owner = self->mOwner0x974;
         u32 func = gabi::at<DispatchInner022678F4>(owner)->mFunc0x10C;
         return gabi::call_ptr<u32>(func, self, argument, 0u, 0u);
     }

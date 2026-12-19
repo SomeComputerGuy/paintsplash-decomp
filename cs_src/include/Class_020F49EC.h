@@ -4,8 +4,8 @@
 struct Class_020F49EC {
     be<u32> field_0x0;
     u8 _pad0x4[0x28];
-    be<u32> field_0x2C;
+    be<u32> mCount;
 };
 
 PAINTSPLASH_OFFSET(Class_020F49EC, field_0x0, 0x0);
-PAINTSPLASH_OFFSET(Class_020F49EC, field_0x2C, 0x2C);
+PAINTSPLASH_OFFSET(Class_020F49EC, mCount, 0x2C);

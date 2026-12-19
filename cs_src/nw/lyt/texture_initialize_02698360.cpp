@@ -5,13 +5,13 @@ static void textureInitialize02698360(Class_02698360* self, u32 width, u32 heigh
 {
     PAINTSPLASH_FUNC(0x02698360, void, self, width, height, depth, mipLevels, format, dimension, components);
     u32 value = dimension;
-    self->field_0x0 = value;
+    self->mDimension = value;
     value = 0;
     self->field_0x18 = value;
     value = 1;
-    self->field_0x1C = value;
+    self->mUsage = value;
     value = components;
-    self->field_0x84 = value;
+    self->mComponents = value;
     value = 0;
     self->field_0x30 = value;
     value = mipLevels;
@@ -19,21 +19,21 @@ static void textureInitialize02698360(Class_02698360* self, u32 width, u32 heigh
     value = 0;
     self->field_0x34 = value;
     value = width;
-    self->field_0x4 = value;
+    self->mWidth = value;
     value = 0;
     self->field_0x74 = value;
     value = format;
-    self->field_0x14 = value;
+    self->mFormat = value;
     value = depth;
     self->field_0x80 = value;
     value = 0;
     self->field_0x7C = value;
     value = height;
-    self->field_0x8 = value;
+    self->mHeight = value;
     value = mipLevels;
     self->field_0x10 = value;
     value = depth;
-    self->field_0xC = value;
+    self->mDepth = value;
     gabi::call<void>(0xC0004E40, self);
     gabi::call<void>(0xC0004F68, self);
 }

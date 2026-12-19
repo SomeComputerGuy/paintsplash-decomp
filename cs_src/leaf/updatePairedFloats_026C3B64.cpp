@@ -34,7 +34,7 @@ PAINTSPLASH_OFFSET(FloatHolder026C3B64, mFloat0x7D8, 0x7D8);
 static void updatePairedFloats_026C3B64(Class_026C3B64* source, Target026C3B64* target)
 {
     PAINTSPLASH_FUNC(0x026C3B64, void, source, target);
-    u32 first = source->field_0x2A0, second = source->field_0x2A4;
+    u32 first = source->mPtr0x2A0, second = source->mPtr0x2A4;
     f32 saved = gabi::call<f32>(0x026BE1AC, first, target, 0x2Eu);
     u32 middle = gabi::call<u32>(0x026CDAD0, first, saved);
     f32 firstResult = gabi::call<f32>(0x026CDB20, first, middle, saved);
@@ -46,7 +46,7 @@ static void updatePairedFloats_026C3B64(Class_026C3B64* source, Target026C3B64* 
     holder = gabi::at<FloatHolder026C3B64>(target->mPtr0x110);
     f32 scaled2 = gabi::fmuls_ppc(secondResult, holder->mFloat0x7D8);
     f32 value74 = gabi::fmuls_ppc(scaled2, source->field_0x234);
-    FloatHolder026C3B64* otherHolder = ((void)value74, gabi::at<FloatHolder026C3B64>(source->field_0x140));
+    FloatHolder026C3B64* otherHolder = ((void)value74, gabi::at<FloatHolder026C3B64>(source->mPtr0x140));
     f32 limitA = ((void)(target->mFloat0x74 = ((void)otherHolder, value74)), otherHolder->mFloat0x7D0), limitB = otherHolder->mFloat0x7CC, const0 = g_100A6EB0.get(), rotated = gabi::fnmsubs(limitB, target->mFloat0x144, const0), base70 = target->mFloat0x70;
     if (limitB == limitA) {
         f32 product70 = gabi::fmuls_ppc(base70, rotated), product74 = gabi::fmuls_ppc(target->mFloat0x74, rotated);

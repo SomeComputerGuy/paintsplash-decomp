@@ -6,19 +6,19 @@ static void updateFlags0225BC58(Class_0225BC58* object, f32 first, f32 second, f
 {
     PAINTSPLASH_FUNC(0x0225BC58, void, object, first, second, third);
     f32 temp = first;
-    object->field_0x358 = temp;
+    object->mFirst0x358 = temp;
     temp = second;
-    object->field_0x35C = temp;
+    object->mSecond0x35C = temp;
     temp = third;
-    object->field_0x360 = temp;
+    object->mThird0x360 = temp;
     if (object->field_0x898 != 0) {
         gabi::call<void>(0x02286D1C, object->field_0x898.get(), object->field_0x37C.get(), object);
     }
     f32 product = first * second;
     if (product == g_1002A628.get()) {
-        object->field_0x520 |= 0x2000u;
+        object->mFlags0x520 |= 0x2000u;
     } else {
-        object->field_0x520 &= ~0x2000u;
+        object->mFlags0x520 &= ~0x2000u;
     }
 }
 

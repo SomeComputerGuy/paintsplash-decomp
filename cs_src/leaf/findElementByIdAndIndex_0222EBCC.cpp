@@ -18,7 +18,7 @@ static Element0222EBCC* findElementByIdAndIndex0222EBCC(Class_0222EBCC* self, Ke
 {
     PAINTSPLASH_FUNC(0x0222EBCC, Element0222EBCC*, self, key);
     u32 index = key->mIndexWord >> 16;
-    Element0222EBCC* element = gabi::at<Element0222EBCC>(self->field_0x338 + index * 0x6Cu);
+    Element0222EBCC* element = gabi::at<Element0222EBCC>(self->mBase + index * 0x6Cu);
     if (element->mId == key->mId) return element;
     return nullptr;
 }

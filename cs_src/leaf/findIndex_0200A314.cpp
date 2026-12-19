@@ -10,7 +10,7 @@ static s32 findIndex_0200A314(Class_0200A3D8* self, u32 index, Cell0200A314* key
     PAINTSPLASH_FUNC(0x0200A314, s32, self, index, keyHolder);
     u32 end = gabi::call<u32>(0x020075F8, self);
     u32 remaining = end - index;
-    if ((self->field_0x14 & 0x40000000u) != 0) {
+    if ((self->mFlags0x14 & 0x40000000u) != 0) {
         u32 key = keyHolder->mValue0x0;
         if (index >= end) {
             return -1;

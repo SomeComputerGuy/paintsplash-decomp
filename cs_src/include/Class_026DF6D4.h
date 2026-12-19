@@ -2,7 +2,7 @@
 #include "paintsplash.h"
 
 struct Class_026DF6D4 {
-    be<u32> field_0x0;
+    be<u32> mCurve;
 };
 
-PAINTSPLASH_OFFSET(Class_026DF6D4, field_0x0, 0x0);
+PAINTSPLASH_OFFSET(Class_026DF6D4, mCurve, 0x0);

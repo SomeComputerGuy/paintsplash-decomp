@@ -7,7 +7,7 @@ static u32 constructAndMaybeRegister_021521CC(Class_021521CC* self, u32 flags)
     if (self == nullptr) {
         return 0u;
     }
-    self->field_0x4 = 0x1001AD0Cu;
+    self->mVtable0x4 = 0x1001AD0Cu;
     gabi::call<u32>(0x0215219C, self);
     u32 current = gabi::call<u32>(0x02145634, self, 0u);
     if ((flags & 1u) == 0u) {

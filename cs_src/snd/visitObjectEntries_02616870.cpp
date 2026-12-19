@@ -4,7 +4,7 @@
 static void visitObjectEntries_02616870(Class_100901C8* obj)
 {
     PAINTSPLASH_FUNC(0x02616870, void, obj);
-    u32 cursor = obj->field_0x38.get(), end = obj->field_0x3C.get();
+    u32 cursor = obj->mBegin0x38.get(), end = obj->mEnd0x3C.get();
     while (cursor != end) {
         gabi::call<void>(0x02377884, gabi::load<u32>(cursor));
         cursor += 4u;

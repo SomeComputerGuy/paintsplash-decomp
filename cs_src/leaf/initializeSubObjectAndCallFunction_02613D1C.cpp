@@ -35,7 +35,7 @@ PAINTSPLASH_OFFSET(SubObject02613D1C, mField0x110, 0x110);
 static void initializeSubObjectAndCallFunction_02613D1C(Class_02613D1C* self)
 {
     PAINTSPLASH_FUNC(0x02613D1C, void, self);
-    SubObject02613D1C* subObject = gabi::at<SubObject02613D1C>(self->field_0x64.get());
+    SubObject02613D1C* subObject = gabi::at<SubObject02613D1C>(self->mSubObject0x64.get());
     if ((s32)subObject->mState0x108 != 247) {
         f32 firstConstant = g_1008FABC.get(), secondConstant = g_1008F000.get(); u32 savedField = subObject->mField0x10C;
         subObject->mField0x104 = savedField; subObject->mSecond0x100 = firstConstant; subObject->mField0x110 = 11u; subObject->mFirst0xFC = secondConstant; subObject->mState0x108 = 247u;
@@ -43,7 +43,7 @@ static void initializeSubObjectAndCallFunction_02613D1C(Class_02613D1C* self)
     GlobalObject02613D1C* global = gabi::at<GlobalObject02613D1C>(g_100B5EC8.get());
     u32 found = gabi::call<u32>(0x02385674, global, 0x1008FE98u);
     if (gabi::load<u32>(gabi::ea(global) + 0x108u) == found) {
-        SubObject02613D1C* currentSubObject = gabi::at<SubObject02613D1C>(self->field_0x64.get());
+        SubObject02613D1C* currentSubObject = gabi::at<SubObject02613D1C>(self->mSubObject0x64.get());
         HolderObject02613D1C* holder = gabi::at<HolderObject02613D1C>(currentSubObject->mHolder0x24.get());
         gabi::call_ptr<void>(holder->mFunction0xB4, currentSubObject, 1u);
     }

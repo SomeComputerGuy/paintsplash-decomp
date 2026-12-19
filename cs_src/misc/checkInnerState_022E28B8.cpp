@@ -4,7 +4,7 @@
 static u32 checkInnerState_022E28B8(Class_022E28B8* self)
 {
     PAINTSPLASH_FUNC(0x022E28B8, u32, self);
-    u32 inner = self->field_0x0; u32 result = 0;
+    u32 inner = self->mInner; u32 result = 0;
     if (gabi::call<s32>(0x02267828, inner) != 0 && gabi::call<s32>(0x02267858, inner) == 2) {
         result = 1;
     }

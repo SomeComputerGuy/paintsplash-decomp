@@ -4,9 +4,9 @@
 static u32 rangeLength_027118E4(Class_100AFB58* self)
 {
     PAINTSPLASH_FUNC(0x027118E4, u32, self);
-    u32 start = self->field_0x0; u32 end = self->field_0x4;
+    u32 start = self->mIndex; u32 end = self->mEnd;
     if (start > end)
-        return end + (self->field_0x8 - start);
+        return end + (self->mCount - start);
     return end - start;
 }
 

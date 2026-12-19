@@ -3,7 +3,7 @@
 
 struct Class_022524A4 {
     u8 _pad0x0[0x10];
-    be<u32> field_0x10;
+    be<u32> mBits0x10;
 };
 
-PAINTSPLASH_OFFSET(Class_022524A4, field_0x10, 0x10);
+PAINTSPLASH_OFFSET(Class_022524A4, mBits0x10, 0x10);

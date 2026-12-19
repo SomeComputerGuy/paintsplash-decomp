@@ -8,10 +8,10 @@ static u32 ensureSlot02267D50(Class_02267D50* self)
     if (result != 0u) {
         result = gabi::call<u32>(0x0226E090, result);
     }
-    u32 slot = self->field_0x940;
+    u32 slot = self->mSlot0x940;
     if (slot != result) {
         u32 updated = gabi::call<u32>(0x0226E0E0, slot, 3u);
-        return (self->field_0x940 = result, updated);
+        return (self->mSlot0x940 = result, updated);
     }
     return result;
 }

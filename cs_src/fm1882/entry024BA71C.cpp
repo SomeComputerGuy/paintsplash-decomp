@@ -4,7 +4,7 @@
 static void decomp024BA71C(Class_024BA71C* self, f32 argF1, f32 argF2, f32 argF3)
 {
     PAINTSPLASH_FUNC(0x024BA71C, void, self, argF1, argF2, argF3);
-    if (((u32)self->field_0x0 | (u32)self->field_0x4) == 0)
+    if (((u32)self->mPtr0x0 | (u32)self->mPtr0x4) == 0)
         return;
     if (gabi::call<u32>(0x02414A40, self) == 0)
         return;

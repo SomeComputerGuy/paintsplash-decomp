@@ -7,7 +7,7 @@ static u32 lookup020489C0(Class_02048A1C* self, u32 key)
     if (gabi::call<u32>(0x020489AC, self, key) == 0) {
         return 0;
     }
-    return gabi::load<u32>(self->field_0x40.get() + ((key << 2) & 0xFFFFFFFCu));
+    return gabi::load<u32>(self->mTable0x40.get() + ((key << 2) & 0xFFFFFFFCu));
 }
 
 VERIFY(0x020489C0, lookup020489C0);

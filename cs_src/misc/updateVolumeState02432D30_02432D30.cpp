@@ -27,11 +27,11 @@ static void updateVolumeState02432D30_02432D30(Class_02432E20* self)
     bool useSecondPath;
     result = gabi::call<u32>(0x025DDDF4, lastResult), bit = (u8)((result >> 4) & 1u), self->field_0xB41 = bit, useSecondPath = self->field_0xB40 == 0 && self->field_0xB3F == 0 && bit == 0;
     if (useSecondPath) {
-        if ((s32)self->field_0x64 == 3) {
+        if ((s32)self->mState0x64 == 3) {
             gabi::call<void>(0x02432C74, self);
         }
     } else {
-        if ((s32)self->field_0x64 == 4) {
+        if ((s32)self->mState0x64 == 4) {
             gabi::call<void>(0x02432BC8, self);
             return;
         }

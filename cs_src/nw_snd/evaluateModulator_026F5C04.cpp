@@ -13,23 +13,23 @@ static f64 unsignedToDouble026F5C04(u32 value)
 static f32 evaluateModulator_026F5C04(Class_026F5C04* self)
 {
     PAINTSPLASH_FUNC(0x026F5C04, f32, self);
-    f32 zero = g_100ABCEC.get(), depth = self->field_0x0.get();
+    f32 zero = g_100ABCEC.get(), depth = self->mDepth.get();
     if (depth == zero) return zero;
-    if (self->field_0x10.get() < self->field_0x8.get()) return zero;
-    u32 shape = self->field_0xD.get();
+    if (self->mDelay.get() < self->field_0x8.get()) return zero;
+    u32 shape = self->mShape.get();
     u32 callback = gabi::load<u32>(0x100CE5C0u + ((shape << 2) & 0xFFFFFFFCu));
     f64 sample;
     if (callback == 0) {
         sample = gabi::fpr_from(g_100ABCD8.get());
-    } else if (shape == 4u && self->field_0x1D.get() == 0) {
-        sample = gabi::fpr_from(self->field_0x18.get());
+    } else if (shape == 4u && self->mWrapped.get() == 0) {
+        sample = gabi::fpr_from(self->mCached.get());
     } else if (shape == 4u) {
-        sample = gabi::call_ptr<f64>(callback, self->field_0x14.get()), depth = self->field_0x0.get(), self->field_0x18.set(gabi::f32_from_fpr(sample));
+        sample = gabi::call_ptr<f64>(callback, self->mPhase.get()), depth = self->mDepth.get(), self->mCached.set(gabi::f32_from_fpr(sample));
     } else {
-        sample = gabi::call_ptr<f64>(callback, self->field_0x14.get()), depth = self->field_0x0.get();
+        sample = gabi::call_ptr<f64>(callback, self->mPhase.get()), depth = self->mDepth.get();
     }
     f32 scaled = gabi::fmuls_fpr(sample, gabi::fpr_from(depth));
-    return gabi::fmuls_ppc(scaled, gabi::f32_from_fpr(unsignedToDouble026F5C04(self->field_0xC.get())));
+    return gabi::fmuls_ppc(scaled, gabi::f32_from_fpr(unsignedToDouble026F5C04(self->mRange.get())));
 }
 
 VERIFY(0x026F5C04, evaluateModulator_026F5C04);

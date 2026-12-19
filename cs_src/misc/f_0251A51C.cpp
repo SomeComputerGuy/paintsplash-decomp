@@ -15,7 +15,7 @@ static u32 update0251A51C(Class_0251A51C* src, u32 param)
     u32 flagObj = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(flagObj + 0x14, 1);
     gabi::FrameLocal<Local0251A51C> local(sizeof(Local0251A51C));
-    local->mX = src->field_0x0, local->mY = src->field_0x4, local->mZ = src->field_0x8, local->mW = src->field_0xC;
+    local->mX = src->mX, local->mY = src->mY, local->mZ = src->mZ, local->mW = src->mW;
     u32 result = gabi::call<u32>(0x0226DBCC, local.get());
     u32 inner = gabi::call<u32>(0x0211E564, param);
     u32 called = gabi::call<u32>(0x0225A598, result);

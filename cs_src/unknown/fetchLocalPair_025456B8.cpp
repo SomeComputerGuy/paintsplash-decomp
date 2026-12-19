@@ -26,7 +26,7 @@ static void fetchLocalPair_025456B8(Class_025456B8* self, u32 value)
     u32 result = gabi::call<u32>(0x0211E564, value);
     gabi::Local<FloatTriple025456B8> local;
     gabi::call<void>(0x023E105C, local.get(), g_100B5EE8.get(), result);
-    self->field_0x8 = local->mZ0x8.get(), self->field_0x4 = local->mY0x4.get(), self->field_0x0 = local->mX0x0.get();
+    self->mZ0x8 = local->mZ0x8.get(), self->mY0x4 = local->mY0x4.get(), self->mX0x0 = local->mX0x0.get();
 }
 
 VERIFY(0x025456B8, fetchLocalPair_025456B8);

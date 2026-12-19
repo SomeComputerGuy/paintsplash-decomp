@@ -8,12 +8,12 @@ static void destroyNested_021EDA50(Class_021EDA50* self, u32 flags)
         return;
     }
     gabi::call<void>(0x021ED9D4u, self);
-    u32 inner = self->field_0x0;
+    u32 inner = self->mInner0x0;
     if ((s32)inner != 0) {
         gabi::call<void>(0x02220E7Cu, inner + 0x28u, 2u);
         gabi::call<void>(0x0241406Cu, inner);
     }
-    gabi::call<void>(0x0241406Cu, self->field_0x4.get());
+    gabi::call<void>(0x0241406Cu, self->mSecond0x4.get());
     if ((flags & 1u) == 0u) {
         return;
     }

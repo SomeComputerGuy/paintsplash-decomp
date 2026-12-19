@@ -8,7 +8,7 @@ static u32 advanceBase_021EB0BC(Class_021EB0BC* self, u32 firstArg, u32 secondAr
     gabi::FrameLocal<be<u32>> slot(8u);
     slot.get()->set(token);
     u32 advanced = gabi::call<u32>(0x021EAF04, self, slot.get());
-    return self->field_0x4.get() + ((advanced << 4) & 0xFFFFFFF0u);
+    return self->mBase0x4.get() + ((advanced << 4) & 0xFFFFFFF0u);
 }
 
 VERIFY(0x021EB0BC, advanceBase_021EB0BC);

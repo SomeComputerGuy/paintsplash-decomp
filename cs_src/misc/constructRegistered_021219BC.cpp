@@ -7,7 +7,7 @@ static void constructRegistered_021219BC(Class_021219BC* self, u32 flags)
     if (self == nullptr) {
         return;
     }
-    self->field_0x4 = 0x100167ECu, self->field_0xC = 0x1001682Cu;
+    self->mVTable0x4 = 0x100167ECu, self->field_0xC = 0x1001682Cu;
     gabi::call<void>(0x02121924u, self);
     gabi::call<void>(0x021302B0u, gabi::ea(self) + 8u, 0u);
     gabi::call<void>(0x02130E3Cu, self, 0u);

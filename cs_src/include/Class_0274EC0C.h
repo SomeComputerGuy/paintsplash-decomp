@@ -3,9 +3,9 @@
 
 struct Class_0274EC0C {
     u8 _pad0x0[0x28];
-    be<u32> field_0x28;
-    be<u32> field_0x2C;
+    be<u32> mHead;
+    be<u32> mTail;
 };
 
-PAINTSPLASH_OFFSET(Class_0274EC0C, field_0x28, 0x28);
-PAINTSPLASH_OFFSET(Class_0274EC0C, field_0x2C, 0x2C);
+PAINTSPLASH_OFFSET(Class_0274EC0C, mHead, 0x28);
+PAINTSPLASH_OFFSET(Class_0274EC0C, mTail, 0x2C);

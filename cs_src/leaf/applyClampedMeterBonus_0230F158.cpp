@@ -18,9 +18,9 @@ static void applyClampedMeterBonus_0230F158(Class_0230F3E4* self)
     u32 target = gabi::call<u32>(0x02323844, gabi::load<u32>(kTargetGlobalAddress0230F158));
     if (target == 0u) return;
     LinkedObject0230F158* linked = gabi::call<LinkedObject0230F158*>(0x02306A94, self);
-    self->field_0x10 = gabi::fadds_ppc(self->field_0x10.get(), linked->mField0x200.get());
+    self->mMeter0x10 = gabi::fadds_ppc(self->mMeter0x10.get(), linked->mField0x200.get());
     f32 remaining = gabi::call<f32>(0x02260AF4, target);
-    remaining = gabi::fsubs_ppc(remaining, self->field_0x10.get());
+    remaining = gabi::fsubs_ppc(remaining, self->mMeter0x10.get());
     gabi::call<void>(0x02262F08, target, remaining);
     f32 bonus = gabi::call<f32>(0x0225BD28, target);
     linked = gabi::call<LinkedObject0230F158*>(0x02306A94, self);

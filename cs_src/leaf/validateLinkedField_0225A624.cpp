@@ -23,10 +23,10 @@ static u32 validateLinkedField0225A624(Class_0225A624* self)
 {
     PAINTSPLASH_FUNC(0x0225A624, u32, self);
     u32 result = 0;
-    if (self->field_0x8A4 == 0) {
+    if (self->mLinked0x8A4 == 0) {
         return result;
     }
-    Linked0225A624* linked = gabi::at<Linked0225A624>(self->field_0x8A4);
+    Linked0225A624* linked = gabi::at<Linked0225A624>(self->mLinked0x8A4);
     u32 combined = linked->mFirst0x0 | linked->mSecond0x4;
     u32 leadingZeros = combined != 0 ? (u32)__builtin_clz(combined) : 32u;
     u32 rotated = (leadingZeros << 27) | (leadingZeros >> 5);

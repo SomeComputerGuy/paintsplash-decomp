@@ -20,13 +20,13 @@ PAINTSPLASH_OFFSET(TargetVTable02006870, mFn0x23C, 0x23C);
 static s32 run02006870(Class_02006870* self, u32 out, u32 flags)
 {
     PAINTSPLASH_FUNC(0x02006870, s32, self, out, flags);
-    u32 kind = self->field_0x18;
+    u32 kind = self->mKind;
     if ((flags & 0x40000000u) == 0) {
         if ((flags & 0x1C000000u) != 0) {
             if (kind != flags) {
                 return 0;
             }
-            u32 target = self->field_0x8;
+            u32 target = self->mTarget;
             TargetVTable02006870* vtable = gabi::at<TargetVTable02006870>(gabi::load<u32>(target));
             u32 first = gabi::call_ptr<u32>(vtable->mFn0x1D4.get(), target, kind);
             u32 self10 = gabi::load<u32>(gabi::ea(self) + 0x10);
@@ -34,10 +34,10 @@ static s32 run02006870(Class_02006870* self, u32 out, u32 flags)
             return 1;
         }
         if (kind == flags) {
-            u32 target = self->field_0x8;
+            u32 target = self->mTarget;
             TargetVTable02006870* vtable = gabi::at<TargetVTable02006870>(gabi::load<u32>(target));
             u32 size = gabi::call_ptr<u32>(vtable->mFn0x1EC.get(), target, flags);
-            gabi::call<void*>(0xC0004888, out, gabi::ea(&self->field_0x10), size);
+            gabi::call<void*>(0xC0004888, out, gabi::ea(&self->mValue), size);
             return 1;
         }
         if (kind == 5u) {
@@ -50,7 +50,7 @@ static s32 run02006870(Class_02006870* self, u32 out, u32 flags)
         if (kind != 11u || flags != 5u) {
             return 0;
         }
-        Pair32 p = gabi::call<Pair32>(0x0274DA5C, (f64)self->field_0x10);
+        Pair32 p = gabi::call<Pair32>(0x0274DA5C, (f64)self->mValue);
         gabi::store<u32>(out, p.r3);
         gabi::store<u32>(out + 4, p.r4);
         return 1;
@@ -58,10 +58,10 @@ static s32 run02006870(Class_02006870* self, u32 out, u32 flags)
     if ((kind & 0x1C000000u) == 0) {
         return 0;
     }
-    u32 target = self->field_0x8;
+    u32 target = self->mTarget;
     TargetVTable02006870* vtable = gabi::at<TargetVTable02006870>(gabi::load<u32>(target));
     u32 first = gabi::call_ptr<u32>(vtable->mFn0x1D4.get(), target, kind);
-    u32 secondTarget = self->field_0x8;
+    u32 secondTarget = self->mTarget;
     u32 second = gabi::call_ptr<u32>(vtable->mFn0x1D4.get(), secondTarget, flags);
     s32 ok = gabi::call_ptr<s32>(vtable->mFn0x23C.get(), target, gabi::load<u32>(gabi::ea(self) + 0x10), first, second, out, 0u);
     if (ok != 0) {

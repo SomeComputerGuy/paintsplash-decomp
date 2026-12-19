@@ -18,7 +18,7 @@ PAINTSPLASH_OFFSET(Holder021633DC, mPtr0x38, 0x38);
 static void clearFlag1AndNestedByte_021633DC(Class_021633DC* self)
 {
     PAINTSPLASH_FUNC(0x021633DC, void, self);
-    self->field_0x57D0 &= 0xFFFFFFFEu; Holder021633DC* holder = gabi::at<Holder021633DC>(gabi::ea(self) + self->field_0x57CC * 0x28u);
+    self->mFlags0x57D0 &= 0xFFFFFFFEu; Holder021633DC* holder = gabi::at<Holder021633DC>(gabi::ea(self) + self->mIndex0x57CC * 0x28u);
     Mid021633DC* mid = holder->mPtr0x38;
     if (mid != nullptr) {
         mid->mByte0xE5 = 0;

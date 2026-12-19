@@ -4,7 +4,7 @@
 static u32 callIfMatches_0222D014(Class_100282C8* self)
 {
     PAINTSPLASH_FUNC(0x0222D014, u32, self);
-    u32 inner = self->field_0xF8.get();
+    u32 inner = self->mLinkedObject0xF8.get();
     if (inner == 0) {
         return gabi::ea(self);
     }

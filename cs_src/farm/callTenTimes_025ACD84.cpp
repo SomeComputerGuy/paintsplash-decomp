@@ -5,7 +5,7 @@
 static void callTenTimes025ACD84(Class_025ACD84* self)
 {
     PAINTSPLASH_FUNC(0x025ACD84, void, self);
-    if ((self->field_0x0.get() | self->field_0x4.get()) == 0u) {
+    if ((self->mFirst.get() | self->mSecond.get()) == 0u) {
         return;
     }
     if (gabi::call<u32>(0x02414A40, self) == 0u) {

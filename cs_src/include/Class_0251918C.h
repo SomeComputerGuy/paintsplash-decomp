@@ -2,13 +2,13 @@
 #include "paintsplash.h"
 
 struct Class_0251918C {
-    be<u32> field_0x0;
-    be<u32> field_0x4;
-    be<u32> field_0x8;
-    be<u32> field_0xC;
+    be<u32> mX;
+    be<u32> mY;
+    be<u32> mZ;
+    be<u32> mW;
 };
 
-PAINTSPLASH_OFFSET(Class_0251918C, field_0x0, 0x0);
-PAINTSPLASH_OFFSET(Class_0251918C, field_0x4, 0x4);
-PAINTSPLASH_OFFSET(Class_0251918C, field_0x8, 0x8);
-PAINTSPLASH_OFFSET(Class_0251918C, field_0xC, 0xC);
+PAINTSPLASH_OFFSET(Class_0251918C, mX, 0x0);
+PAINTSPLASH_OFFSET(Class_0251918C, mY, 0x4);
+PAINTSPLASH_OFFSET(Class_0251918C, mZ, 0x8);
+PAINTSPLASH_OFFSET(Class_0251918C, mW, 0xC);

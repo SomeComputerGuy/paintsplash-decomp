@@ -26,7 +26,7 @@ static s32 executePendingCommand_026DF328(Class_026D3178* self)
     } while (!gabi::store_conditional(pendingCountAddr, pendingCount - 1));
     DriverCommand026DF328* command = gabi::at<DriverCommand026DF328>((u32)message->mWord0x0);
     if (command->mId0x4 != -1) {
-        gabi::call_ptr<void>(self->field_0x4, command, command);
+        gabi::call_ptr<void>(self->mDispatch0x4, command, command);
         gabi::call<void>(0xC0004710);
     }
     (void)gabi::call<s32>(0x0274F630, gabi::at<u8>(gabi::ea(self) + 0x248u), gabi::at<DriverCommand026DF328>((u32)message->mWord0x0), 1);

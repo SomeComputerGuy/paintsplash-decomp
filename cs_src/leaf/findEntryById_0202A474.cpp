@@ -12,10 +12,10 @@ static u32 findEntryById0202A474(Class_0202A474* self, u32 argument, u32 id)
 {
     PAINTSPLASH_FUNC(0x0202A474, u32, self, argument, id);
     u32 index = 0;
-    while (index < self->field_0xE8) {
-        u32 entryAddress = gabi::load<u32>(self->field_0xE4 + index * 4u);
+    while (index < self->mCount0xE8) {
+        u32 entryAddress = gabi::load<u32>(self->mEntries0xE4 + index * 4u);
         if ((s32)gabi::call<s32>(0x020FB518, entryAddress + 8u, argument) != 0) {
-            u32 entry = gabi::load<u32>(self->field_0xE4 + index * 4u);
+            u32 entry = gabi::load<u32>(self->mEntries0xE4 + index * 4u);
             if (gabi::at<Entry0202A474>(entry)->mId0x18 == id) {
                 return entry;
             }

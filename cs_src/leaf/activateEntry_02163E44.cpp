@@ -24,7 +24,7 @@ static u32 activateEntry02163E44(Class_02163ED0* self, u32 argument, s32 index)
         return 0;
     }
     if (index < 0) {
-        index = (s32)self->field_0x57CC;
+        index = (s32)self->mDefaultIndex0x57CC;
     }
     u32 entryAddress = gabi::load<u32>(gabi::ea(self) + (u32)index * 0x28u + 0x38u);
     if (entryAddress == 0) {

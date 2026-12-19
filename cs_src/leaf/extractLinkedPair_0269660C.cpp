@@ -27,7 +27,7 @@ static LinkedFirst0269660C* extractLinkedPair_0269660C(Class_0269660C* self, Lin
     PAINTSPLASH_FUNC(0x0269660C, LinkedFirst0269660C*, self, pair);
     LinkedFirst0269660C* first = pair->mFirst0x0.get(); LinkedSecond0269660C* second = pair->mSecond0x4.get();
     first->mNext0x4 = second; second->mPrev0x0 = first;
-    self->field_0x0 -= 1u; pair->mSecond0x4 = nullptr; pair->mFirst0x0 = nullptr;
+    self->mCount0x0 -= 1u; pair->mSecond0x4 = nullptr; pair->mFirst0x0 = nullptr;
     return first;
 }
 

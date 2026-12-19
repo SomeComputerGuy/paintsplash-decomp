@@ -3,7 +3,7 @@
 
 struct Class_02715640 {
     u8 _pad0x0[0x30];
-    be<u32> field_0x30;
+    be<u32> destAddr;
 };
 
-PAINTSPLASH_OFFSET(Class_02715640, field_0x30, 0x30);
+PAINTSPLASH_OFFSET(Class_02715640, destAddr, 0x30);

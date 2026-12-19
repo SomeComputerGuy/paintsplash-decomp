@@ -11,7 +11,7 @@ PAINTSPLASH_OFFSET(FlagHolder_02561884, flags, 0x84);
 static void updateFlagBit_02561884(Class_02561884* self, u32 flag)
 {
     PAINTSPLASH_FUNC(0x02561884, void, self, flag);
-    u32 holderAddr = self->field_0x4;
+    u32 holderAddr = self->holderAddr;
     if (holderAddr == 0) {
         return;
     }

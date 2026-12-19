@@ -17,7 +17,7 @@ static Pair32 findTableEntry02345FC0(Class_023454B4* self)
         if ((s32)count < 0) break;
         s32 found = gabi::call<s32>(0x02345F80u, self, count);
         if (found < 0) {
-            Entry02345FC0* entry = gabi::at<Entry02345FC0>(self->field_0xC + offset);
+            Entry02345FC0* entry = gabi::at<Entry02345FC0>(self->mTable0x0C + offset);
             return Pair32{entry->mFirst0x0, entry->mSecond0x4};
         }
     }

@@ -6,7 +6,7 @@ struct Class_100AF5A4 {
     be<u32> field_0x18;
     be<u32> field_0x1C;
     u8 _pad0x20[0x8];
-    be<u32> field_0x28;
+    be<u32> mVtable0x28;
     u8 _pad0x2C[0x8];
     be<u32> field_0x34;
     u8 _pad0x38[0x10];
@@ -112,7 +112,7 @@ struct Class_100AF5A4 {
 
 PAINTSPLASH_OFFSET(Class_100AF5A4, field_0x18, 0x18);
 PAINTSPLASH_OFFSET(Class_100AF5A4, field_0x1C, 0x1C);
-PAINTSPLASH_OFFSET(Class_100AF5A4, field_0x28, 0x28);
+PAINTSPLASH_OFFSET(Class_100AF5A4, mVtable0x28, 0x28);
 PAINTSPLASH_OFFSET(Class_100AF5A4, field_0x34, 0x34);
 PAINTSPLASH_OFFSET(Class_100AF5A4, field_0x48, 0x48);
 PAINTSPLASH_OFFSET(Class_100AF5A4, field_0x48_u16, 0x48);

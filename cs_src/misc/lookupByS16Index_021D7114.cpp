@@ -17,7 +17,7 @@ PAINTSPLASH_OFFSET(IndexTable021D7114, mTable0x1F4, 0x1F4);
 static u32* lookupByS16Index_021D7114(Class_021D7114* self, IndexTable021D7114* table)
 {
     PAINTSPLASH_FUNC(0x021D7114, u32*, self, table);
-    s32 index = self->field_0x0;
+    s32 index = self->mIndex;
     if (index == -1)
         return gabi::at<u32>(gabi::ea(table) + 0x78u);
     if (index < 0)

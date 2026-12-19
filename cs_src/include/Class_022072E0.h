@@ -3,9 +3,9 @@
 
 struct Class_022072E0 {
     u8 _pad0x0[0x4];
-    be<u32> field_0x4;
+    be<u32> mTable;
     be<u32> field_0x8;
 };
 
-PAINTSPLASH_OFFSET(Class_022072E0, field_0x4, 0x4);
+PAINTSPLASH_OFFSET(Class_022072E0, mTable, 0x4);
 PAINTSPLASH_OFFSET(Class_022072E0, field_0x8, 0x8);

@@ -16,7 +16,7 @@ static void scanEntries_022DD580(Class_022DD0F4* self, u32 flag)
     PAINTSPLASH_FUNC(0x022DD580, void, self, flag);
     if ((s32)flag != 0) {
         for (u32 i = 0; i < 0x200u; ++i) {
-            u32 entry = gabi::load<u32>(self->field_0xC + i * 4u);
+            u32 entry = gabi::load<u32>(self->mArray0xC + i * 4u);
             u32 inner = gabi::load<u32>(entry + 4u);
             if (inner != 0) {
                 u32 value = gabi::load<u32>(inner + 0x9A4u);

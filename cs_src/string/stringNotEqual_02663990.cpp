@@ -5,7 +5,7 @@ static u32 stringNotEqual_02663990(Class_02663990* self)
 {
     PAINTSPLASH_FUNC(0x02663990, u32, self);
     for (u32 i = 0;; i++) {
-        u8 firstByte = gabi::load<u8>(self->field_0x10 + i);
+        u8 firstByte = gabi::load<u8>(self->mString + i);
         if (firstByte != gabi::load<u8>(0x1009520Cu + i)) {
             return 1;
         }

@@ -11,13 +11,13 @@ static void copyFieldsToOutputs_020AAD48(Class_020AAD48* source, OutputSlot020AA
 {
     PAINTSPLASH_FUNC(0x020AAD48, void, source, firstOutput, secondOutput, thirdOutput, fourthOutput, fifthOutput);
     if (firstOutput != nullptr)
-        firstOutput->mValue = source->field_0x8.get() + source->field_0x1C.get();
+        firstOutput->mValue = source->mFirst0x8.get() + source->mSecond0x1C.get();
     if (secondOutput != nullptr)
         secondOutput->mValue = source->field_0x74;
     if (thirdOutput != nullptr)
         thirdOutput->mValue = source->field_0x84;
     if (fourthOutput != nullptr)
-        fourthOutput->mValue = source->field_0x8;
+        fourthOutput->mValue = source->mFirst0x8;
     if (fifthOutput != nullptr)
         fifthOutput->mValue = source->field_0x78;
 }

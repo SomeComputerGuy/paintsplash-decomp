@@ -13,7 +13,7 @@ static f32 loadIndexedFloatUnderMutex_025DAD34(Class_025DAD34* self, u32 index)
     gabi::call<void>(0xC0004708u, lockBase + 0x928u);
     gabi::Local<Local025DAD34> local;
     gabi::call<u32>(0x026F574C, local.get(), gabi::ea(self) + 0x30u);
-    u32 entry = self->field_0x14 + ((index << 2) & 0xFFFFFFFCu);
+    u32 entry = self->mBase0x14 + ((index << 2) & 0xFFFFFFFCu);
     f32 result = gabi::load<f32>(entry + 0xE4u);
     gabi::call<void>(0x026F5868, local.get());
     u32 lockBaseAgain = gabi::call<u32>(0x026D5C78);

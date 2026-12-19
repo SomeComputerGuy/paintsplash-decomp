@@ -3,11 +3,11 @@
 
 struct Class_0230C63C {
     u8 _pad0x0[0x6C];
-    be<u8> field_0x6C;
-    be<u8> field_0x6D;
-    be<u8> field_0x6E;
+    be<u8> mFlag0x6C;
+    be<u8> mFlag0x6D;
+    be<u8> mFlag0x6E;
 };
 
-PAINTSPLASH_OFFSET(Class_0230C63C, field_0x6C, 0x6C);
-PAINTSPLASH_OFFSET(Class_0230C63C, field_0x6D, 0x6D);
-PAINTSPLASH_OFFSET(Class_0230C63C, field_0x6E, 0x6E);
+PAINTSPLASH_OFFSET(Class_0230C63C, mFlag0x6C, 0x6C);
+PAINTSPLASH_OFFSET(Class_0230C63C, mFlag0x6D, 0x6D);
+PAINTSPLASH_OFFSET(Class_0230C63C, mFlag0x6E, 0x6E);

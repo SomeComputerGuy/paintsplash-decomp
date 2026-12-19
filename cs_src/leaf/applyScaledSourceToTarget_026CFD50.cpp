@@ -55,7 +55,7 @@ PAINTSPLASH_SIZE(Matrix026CFD50, 0x2C);
 static u32 applyScaledSourceToTarget_026CFD50(Class_026CFD50* self, TargetObject026CFD50* target, SourceObject026CFD50* source, f32 input)
 {
     PAINTSPLASH_FUNC(0x026CFD50, u32, self, target, source, input);
-    u32 firstTable = self->field_0x274;
+    u32 firstTable = self->mTable0x274;
     f32 secondComponent;
     f32 thirdComponent;
     f32 fourthComponent;
@@ -63,7 +63,7 @@ static u32 applyScaledSourceToTarget_026CFD50(Class_026CFD50* self, TargetObject
         f32 targetField = target->mField0x10;
         thirdComponent = gabi::fmuls_ppc(source->mField0x4, targetField); fourthComponent = gabi::fmuls_ppc(source->mField0x8, targetField); secondComponent = gabi::fmuls_ppc(source->mField0x0, targetField);
     } else {
-        u32 secondTable = self->field_0x278; u32 thirdTable = self->field_0x27C;
+        u32 secondTable = self->mTable0x278; u32 thirdTable = self->mTable0x27C;
         f32 baseValue = gabi::call<f32>(0x026BE05C, self, target, 0x23u);
         s32 index = gabi::call<s32>(0x026CDAD0, firstTable, baseValue);
         secondComponent = gabi::call<f32>(0x026CDB20, firstTable, index, baseValue);

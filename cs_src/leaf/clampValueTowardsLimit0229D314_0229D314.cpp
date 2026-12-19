@@ -5,7 +5,7 @@
 static void clampValueTowardsLimit0229D314(Class_0229D314* self, u32 argument, f32 delta)
 {
     PAINTSPLASH_FUNC(0x0229D314, void, self, argument, delta);
-    if (self->field_0x0.get() == 0u) return;
+    if (self->mFlag0x0.get() == 0u) return;
     if (self->field_0x4.get() > g_1002BD20.get()) {
         f32 reduced = gabi::fsubs_ppc(self->field_0x4.get(), delta);
         self->field_0x4 = reduced;

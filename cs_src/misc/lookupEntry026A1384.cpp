@@ -21,7 +21,7 @@ static void lookupEntry026A1384(Class_026A1384* dst, Src026A1384* src)
     }
     u32 off4C = src->mField0x4C.get();
     u32 table = off4C != 0 ? gabi::ea(src) + 0x4Cu + off4C : 0u;
-    u32 entry = table + ((u32)index << 4 & 0xFFFFFFF0u); u32 count = dst->field_0x12.get();
+    u32 entry = table + ((u32)index << 4 & 0xFFFFFFF0u); u32 count = dst->mCount0x12.get();
     u16 value = gabi::load<u16>(entry + 2u + (count & 0u));
     dst->field_0x18 = value;
     if (count == 0) return;

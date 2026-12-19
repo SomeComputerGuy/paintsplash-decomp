@@ -7,7 +7,7 @@ static void clearSlot_022DB404(Class_022DB404* self)
     PAINTSPLASH_FUNC(0x022DB404, void, self);
     self->field_0x534 = 0;
     gabi::call<void>(0x022DA880u, self, (u32)self->field_0x99C);
-    u32 inner = self->field_0x974, fn = gabi::load<u32>(inner + 0x1FCu), argValue = gabi::load<u32>((u32)self->field_0x99C);
+    u32 inner = self->mInner0x974, fn = gabi::load<u32>(inner + 0x1FCu), argValue = gabi::load<u32>((u32)self->field_0x99C);
     gabi::call_ptr<void>(fn, self, argValue, 2u);
     u32 global;
     s32 result;

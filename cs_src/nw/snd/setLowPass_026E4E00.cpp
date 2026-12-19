@@ -30,20 +30,20 @@ static void setLowPass026E4E00(Class_026E6084* self, VoiceParameters026E4E00* pa
 {
     PAINTSPLASH_FUNC(0x026E4E00, void, self, parameters, initialize);
     u16 enabled = parameters->mLowPassEnabled0x14C;
-    if (initialize != 0 || enabled != self->field_0x13E) {
+    if (initialize != 0 || enabled != self->mLowPassEnabled0x13E) {
         gabi::FrameLocal<AxLpf026E4E00> filter(12);
         filter->mEnabled = enabled;
         if (enabled == 1) {
             filter->mHistory = 0;
             gabi::call<void>(0xC0004B20, (u16)parameters->mLowPassCutoff0x15A, &filter->mCoefficient0, &filter->mCoefficient1);
         }
-        gabi::call<void>(0xC0004C40, (u32)self->field_0x8, filter.get());
-        self->field_0x13E = enabled;
+        gabi::call<void>(0xC0004C40, (u32)self->mAxVoice, filter.get());
+        self->mLowPassEnabled0x13E = enabled;
     } else if (enabled == 1) {
         gabi::FrameLocal<Coefficients026E4E00> coefficients(8);
         gabi::call<void>(0xC0004B20, (u16)parameters->mLowPassCutoff0x15A, &coefficients->mFirst, &coefficients->mSecond);
         u16 first = coefficients->mFirst; u16 second = coefficients->mSecond;
-        gabi::call<void>(0xC0004C48, (u32)self->field_0x8, first, second);
+        gabi::call<void>(0xC0004C48, (u32)self->mAxVoice, first, second);
     }
 }
 

@@ -3,7 +3,7 @@
 
 struct Class_023240EC {
     u8 _pad0x0[0xC];
-    be<u32> field_0xC;
+    be<u32> mInner0xC;
 };
 
-PAINTSPLASH_OFFSET(Class_023240EC, field_0xC, 0xC);
+PAINTSPLASH_OFFSET(Class_023240EC, mInner0xC, 0xC);

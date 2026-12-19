@@ -29,11 +29,11 @@ static void copyVec3_023AE914(Class_023AE914* output, Vec3Source023AE914* source
     PAINTSPLASH_FUNC(0x023AE914, void, output, source);
     if (source->mField0x132 != 0) {
         f32 x = source->mX; f32 y = source->mY; f32 z = source->mZ;
-        output->field_0x0 = x; output->field_0x4 = y; output->field_0x8 = z;
+        output->mX = x; output->mY = y; output->mZ = z;
         return;
     }
     LinkedVec3023AE914* linked = source->mLinked.get(); f32 x = linked->mX; f32 y = linked->mY; f32 z = linked->mZ;
-    output->field_0x0 = x; output->field_0x4 = y; output->field_0x8 = z;
+    output->mX = x; output->mY = y; output->mZ = z;
 }
 
 VERIFY(0x023AE914, copyVec3_023AE914);

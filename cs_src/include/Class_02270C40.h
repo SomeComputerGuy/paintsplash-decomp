@@ -11,7 +11,7 @@ struct Class_02270C40 {
     be<u32> field_0xF8;
     be<u32> field_0xFC;
     u8 _pad0x100[0x4];
-    be<u32> field_0x104;
+    be<u32> mTable0x104;
     be<u32> field_0x108;
     be<u32> field_0x10C;
     be<u32> field_0x110;
@@ -27,7 +27,7 @@ PAINTSPLASH_OFFSET(Class_02270C40, field_0xEC, 0xEC);
 PAINTSPLASH_OFFSET(Class_02270C40, field_0xF0, 0xF0);
 PAINTSPLASH_OFFSET(Class_02270C40, field_0xF8, 0xF8);
 PAINTSPLASH_OFFSET(Class_02270C40, field_0xFC, 0xFC);
-PAINTSPLASH_OFFSET(Class_02270C40, field_0x104, 0x104);
+PAINTSPLASH_OFFSET(Class_02270C40, mTable0x104, 0x104);
 PAINTSPLASH_OFFSET(Class_02270C40, field_0x108, 0x108);
 PAINTSPLASH_OFFSET(Class_02270C40, field_0x10C, 0x10C);
 PAINTSPLASH_OFFSET(Class_02270C40, field_0x110, 0x110);

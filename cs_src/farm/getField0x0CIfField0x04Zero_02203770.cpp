@@ -4,7 +4,7 @@
 static u32 getField0x0CIfField0x04Zero_02203770(Class_022037FC* self)
 {
     PAINTSPLASH_FUNC(0x02203770, u32, self);
-    if (self->field_0x4 != 0u) {
+    if (self->mType0x4 != 0u) {
         return 0;
     }
     return self->field_0xC;

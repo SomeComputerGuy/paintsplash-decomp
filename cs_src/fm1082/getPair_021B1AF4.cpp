@@ -13,7 +13,7 @@ PAINTSPLASH_OFFSET(Held021B1AF4, mField0x2C, 0x2C);
 static Pair32 getPair_021B1AF4(Class_021B1AF4* self)
 {
     PAINTSPLASH_FUNC(0x021B1AF4, Pair32, self);
-    if (self->field_0x3B1.get() == 0)
+    if (self->mFlag0x3B1.get() == 0)
         return Pair32{0, 0};
     u32 heldEA = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x3450u);
     Held021B1AF4* held = gabi::at<Held021B1AF4>(heldEA);

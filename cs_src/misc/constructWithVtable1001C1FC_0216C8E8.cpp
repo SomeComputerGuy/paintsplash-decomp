@@ -7,7 +7,7 @@ static u32 constructWithVtable1001C1FC_0216C8E8(Class_0216C8E8* self, u32 flag)
     if (self == nullptr) {
         return 0;
     }
-    self->field_0x4 = 0x1001C1FCu;
+    self->mVtable0x4 = 0x1001C1FCu;
     gabi::call<void>(0x0216C8D8, self);
     u32 result = gabi::call<u32>(0x021302B0, self, 0u);
     if ((flag & 1u) != 0) {

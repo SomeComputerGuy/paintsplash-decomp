@@ -3,7 +3,7 @@
 
 struct Class_0225A580 {
     u8 _pad0x0[0x940];
-    be<u32> field_0x940;
+    be<u32> mChild0x940;
 };
 
-PAINTSPLASH_OFFSET(Class_0225A580, field_0x940, 0x940);
+PAINTSPLASH_OFFSET(Class_0225A580, mChild0x940, 0x940);

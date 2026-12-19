@@ -4,7 +4,7 @@
 static void encodeBytesBackward_027473C4(Class_02746844* self, u32 value, u32 dest)
 {
     PAINTSPLASH_FUNC(0x027473C4, void, self, value, dest);
-    u32 flag = self->field_0x1D, mask = 0xFu, shift = 4u, highBit = flag & 0x20u;
+    u32 flag = self->mFlag0x1D, mask = 0xFu, shift = 4u, highBit = flag & 0x20u;
     if ((s32)flag == 111) {
         shift = 3u, mask = 7u;
     }

@@ -16,7 +16,7 @@ static u32 searchTable_022707D8(Class_02270C40* self, u32 key, u32 flag)
     if (flag != 0u && self->field_0xFC.get() == key) {
         return gabi::ea(self);
     }
-    SearchTable022707D8* table = gabi::at<SearchTable022707D8>(self->field_0x104.get());
+    SearchTable022707D8* table = gabi::at<SearchTable022707D8>(self->mTable0x104.get());
     u32 count = table->mCount0x8.get() + (gabi::ea(table) + 1u) - (gabi::ea(table) + 1u);
     if (count == 0u) {
         return gabi::ea(self);

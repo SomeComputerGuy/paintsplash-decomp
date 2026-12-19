@@ -7,7 +7,7 @@ static void callTargetIfObjectAndOddFlag_025A08B0(Class_025A08B0* self, u32 flag
     if (!self) return;
     u32 field = self->field_0x20;
     (void)field;
-    self->field_0xC = 0x10087248u;
+    self->mGlobalAddress0xC = 0x10087248u;
     if ((flags & 1u) == 0u) return;
     gabi::call<void>(0x0241406C, self);
 }

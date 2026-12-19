@@ -8,7 +8,7 @@ static f32 convertSelectedGlobal_0240CD70(Class_0240CD70* self)
     u32 firstAddr = 0x100B5694u;
     u32 secondAddr = firstAddr + 4u;
     u32 flagDelta = secondAddr - 0x100B5698u;
-    u8 flag = self->field_0x2CB + (u8)flagDelta;
+    u8 flag = self->mFlag0x2CB + (u8)flagDelta;
     bool selected = flag != 0;
     u32 mask = 0u - (u32)selected;
     u32 bits = (gabi::load<u32>(firstAddr) & ~mask) | (gabi::load<u32>(secondAddr) & mask), delta = (firstAddr - 0x100B5694u) | (secondAddr - 0x100B5698u) | flagDelta;

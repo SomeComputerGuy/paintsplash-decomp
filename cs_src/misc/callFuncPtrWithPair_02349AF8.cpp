@@ -15,7 +15,7 @@ struct Frame02349AF8 {
 static u32 callFuncPtrWithPair_02349AF8(Class_02349AF8* self, u32 unusedArgR4, u32 first, u32 second)
 {
     PAINTSPLASH_FUNC(0x02349AF8, u32, self, unusedArgR4, first, second);
-    u32 function = self->field_0xC;
+    u32 function = self->mFunc0xC;
     gabi::FrameLocal<Pair02349AF8> pair(offsetof(Frame02349AF8, mPair));
     pair.get()->mFirst = first, pair.get()->mSecond = second;
     return gabi::call_ptr<u32>(function, self, pair.get(), 0);

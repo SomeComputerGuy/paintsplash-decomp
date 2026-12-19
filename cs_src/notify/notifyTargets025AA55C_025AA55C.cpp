@@ -17,9 +17,9 @@ PAINTSPLASH_OFFSET(DispatchHolder025AA55C, mFn0x54, 0x54);
 static void notifyTargets025AA55C_025AA55C(Class_025AA55C* self, f32 value)
 {
     PAINTSPLASH_FUNC(0x025AA55C, void, self, value);
-    if ((u32)self->field_0xD0 != 0)
+    if ((u32)self->mFlag0xD0 != 0)
         return;
-    if ((u32)self->field_0xD1 != 0)
+    if ((u32)self->mFlag0xD1 != 0)
         return;
     DispatchTarget025AA55C* first = gabi::call<DispatchTarget025AA55C*>(0x02414A40, reinterpret_cast<u8*>(self) + 0x20);
     DispatchTarget025AA55C* second = gabi::call<DispatchTarget025AA55C*>(0x02414A40, reinterpret_cast<u8*>(self) + 0x28);

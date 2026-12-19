@@ -23,7 +23,7 @@ static u32 initializeBufferForMissingField_020B4798(Class_1000E0B0* self)
     if (self->field_0x1C == 0xFFFFFFFFu) {
         gabi::Local<Buffer020B4798> local;
         gabi::call<void>(0x020A6BE4, local.get(), self, 0u);
-        gabi::call<void>(0x020D99C0, self->field_0x12C.get(), local.get());
+        gabi::call<void>(0x020D99C0, self->mContext.get(), local.get());
         gabi::call<void>(0x020A66F8, local.get(), 2u);
     }
     return self->field_0x1C;

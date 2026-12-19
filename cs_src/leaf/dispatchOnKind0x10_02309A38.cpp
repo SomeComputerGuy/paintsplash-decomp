@@ -4,7 +4,7 @@
 static void dispatchOnKind0x10_02309A38(Class_02309A38* self)
 {
     PAINTSPLASH_FUNC(0x02309A38, void, self);
-    u32 kind = self->field_0x10;
+    u32 kind = self->mKind0x10;
     if (kind == 0u)
         return gabi::call<void>(0x02309714, self);
     if (kind == 1u)

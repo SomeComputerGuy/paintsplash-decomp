@@ -4,7 +4,7 @@
 static void setFlagByte0x34_022AEA38(Class_022AEA44* self)
 {
     PAINTSPLASH_FUNC(0x022AEA38, void, self);
-    self->field_0x34 = 1;
+    self->mFlagByte0x34 = 1;
 }
 
 VERIFY(0x022AEA38, setFlagByte0x34_022AEA38);

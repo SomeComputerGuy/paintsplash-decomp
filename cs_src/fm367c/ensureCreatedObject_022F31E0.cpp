@@ -18,13 +18,13 @@ static u32 ensureCreatedObject_022F31E0(Class_022F31E0* self, u32 flag)
 {
     PAINTSPLASH_FUNC(0x022F31E0, u32, self, flag);
     if (flag != 0u) {
-        if (self->field_0x0 == 0u) {
+        if (self->mCreated0x0 == 0u) {
             u32 created = gabi::call<u32>(0x022EFD10, 0u, 0x100349E4u, flag);
-            self->field_0x0 = created;
+            self->mCreated0x0 = created;
             if (created != 0u) {
                 Created022F31E0* createdPtr = gabi::at<Created022F31E0>(created);
                 gabi::call_ptr<void>(createdPtr->mInner0x250->mSlot0x1C.get(), created, 0x100349F0u);
-                gabi::call<u32>(0x022F1C18, self->field_0x0.get(), 0x45u);
+                gabi::call<u32>(0x022F1C18, self->mCreated0x0.get(), 0x45u);
             }
         }
         return gabi::call<u32>(0x022F3098, self);

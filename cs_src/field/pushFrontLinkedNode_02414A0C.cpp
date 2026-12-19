@@ -13,18 +13,18 @@ PAINTSPLASH_OFFSET(Node02414A0C, mPrev0x18, 0x18);
 static void pushFrontLinkedNode_02414A0C(Class_02414A0C* self, Node02414A0C* node)
 {
     PAINTSPLASH_FUNC(0x02414A0C, void, self, node);
-    u32 nodeAddr = gabi::ea(node), oldHead = self->field_0x10;
+    u32 nodeAddr = gabi::ea(node), oldHead = self->mHead0x10;
     u32 link = nodeAddr;
     if (oldHead == 0) {
         self->field_0xC = link;
-        self->field_0x10 = self->field_0xC;
+        self->mHead0x10 = self->field_0xC;
         return;
     }
     gabi::at<Node02414A0C>(oldHead)->mPrev0x14 = link;
     link = oldHead;
     node->mPrev0x18 = link;
     link = nodeAddr;
-    self->field_0x10 = link;
+    self->mHead0x10 = link;
 }
 
 VERIFY(0x02414A0C, pushFrontLinkedNode_02414A0C);

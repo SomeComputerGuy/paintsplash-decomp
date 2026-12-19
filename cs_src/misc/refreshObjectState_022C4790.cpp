@@ -5,7 +5,7 @@
 static void refreshObjectState_022C4790(Class_022C4790* self)
 {
     PAINTSPLASH_FUNC(0x022C4790, void, self);
-    u32 linked = self->field_0x9A4;
+    u32 linked = self->mLinked0x9A4;
     u32 linkedField4 = gabi::load<u32>(linked + 4u); u32 argument = 0x100311A0u;
     if (linkedField4 == 0) argument = gabi::load<u32>(gabi::load<u32>(linked + 8u) + 8u);
     gabi::call<void>(0x022683A0u, self, argument);

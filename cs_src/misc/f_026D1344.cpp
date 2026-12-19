@@ -24,7 +24,7 @@ PAINTSPLASH_OFFSET(Dest026D1344, mField0x19, 0x19);
 static u32 update026D1344(Class_026D03F8* self, u32 ignored, Dest026D1344* dest)
 {
     PAINTSPLASH_FUNC(0x026D1344, u32, self, ignored, dest);
-    u32 innerAddr = gabi::call<u32>(0x026D046C, (u32)self->field_0x3C, ignored);
+    u32 innerAddr = gabi::call<u32>(0x026D046C, (u32)self->mInner, ignored);
     if (innerAddr == 0) {
         return 0;
     }

@@ -4,7 +4,7 @@
 static u32 isFlagEnabled02247C64(Class_02247C64* self, u32 argument)
 {
     PAINTSPLASH_FUNC(0x02247C64, u32, self, argument);
-    if (((self->field_0x10 >> 8) & 1u) == 0) {
+    if (((self->mFlags0x10 >> 8) & 1u) == 0) {
         return 0;
     }
     if ((s32)gabi::call<s32>(0x0228552C, argument) == 6) {

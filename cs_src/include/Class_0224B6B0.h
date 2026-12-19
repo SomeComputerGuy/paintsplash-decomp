@@ -3,17 +3,17 @@
 
 struct Class_0224B6B0 {
     be<u32> field_0x0;
-    be<u32> field_0x4;
+    be<u32> mMode;
     be<f32> field_0x8;
     be<f32> field_0xC;
     be<u8> field_0x10;
     u8 _pad0x11[0x1];
-    be<s16> field_0x12;
+    be<s16> mCount0x12;
 };
 
 PAINTSPLASH_OFFSET(Class_0224B6B0, field_0x0, 0x0);
-PAINTSPLASH_OFFSET(Class_0224B6B0, field_0x4, 0x4);
+PAINTSPLASH_OFFSET(Class_0224B6B0, mMode, 0x4);
 PAINTSPLASH_OFFSET(Class_0224B6B0, field_0x8, 0x8);
 PAINTSPLASH_OFFSET(Class_0224B6B0, field_0xC, 0xC);
 PAINTSPLASH_OFFSET(Class_0224B6B0, field_0x10, 0x10);
-PAINTSPLASH_OFFSET(Class_0224B6B0, field_0x12, 0x12);
+PAINTSPLASH_OFFSET(Class_0224B6B0, mCount0x12, 0x12);

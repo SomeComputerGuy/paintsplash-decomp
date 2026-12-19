@@ -21,11 +21,11 @@ static void convertDepthBuffer_0237CB7C(Class_0237CB7C* self, u32 param)
 {
     PAINTSPLASH_FUNC(0x0237CB7C, void, self, param);
     gabi::call<void>(0x0237DA94, STR(0x1003BEE8));
-    DepthTex0237CB7C* tex = gabi::at<DepthTex0237CB7C>(self->field_0x2C);
+    DepthTex0237CB7C* tex = gabi::at<DepthTex0237CB7C>(self->mDepthTex);
     tex->mField0x50 = 0x11u, tex->mField0xC0 = 0u;
     gabi::call<void>(0xC0004F68, (u8*)tex + 0x3C);
     gabi::call<void>(0xC0004E68, param, (u8*)tex + 0x3C, 0u, 0u);
-    ContextHolder0237CB7C* holder = gabi::at<ContextHolder0237CB7C>(self->field_0x8);
+    ContextHolder0237CB7C* holder = gabi::at<ContextHolder0237CB7C>(self->mContextHolder);
     gabi::call<void>(0xC0005000, (u32)holder->mContextState);
     gabi::call<void>(0xC0004E88, 1u, 0u);
 }

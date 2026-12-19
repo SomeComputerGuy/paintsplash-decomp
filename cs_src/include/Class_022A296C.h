@@ -9,11 +9,11 @@ struct Class_022A296C {
     be<u8> field_0x20;
     be<u8> field_0x21;
     u8 _pad0x22[0xE];
-    be<u8> field_0x30;
+    be<u8> mState0x30;
 };
 
 PAINTSPLASH_OFFSET(Class_022A296C, field_0x0, 0x0);
 PAINTSPLASH_OFFSET(Class_022A296C, field_0xC, 0xC);
 PAINTSPLASH_OFFSET(Class_022A296C, field_0x20, 0x20);
 PAINTSPLASH_OFFSET(Class_022A296C, field_0x21, 0x21);
-PAINTSPLASH_OFFSET(Class_022A296C, field_0x30, 0x30);
+PAINTSPLASH_OFFSET(Class_022A296C, mState0x30, 0x30);

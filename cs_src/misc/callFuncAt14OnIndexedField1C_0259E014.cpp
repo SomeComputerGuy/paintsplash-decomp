@@ -17,7 +17,7 @@ PAINTSPLASH_OFFSET(Target0259E014, mVtable0x48, 0x48);
 static u32 callFuncAt14OnIndexedField1C_0259E014(Class_0259E770* self)
 {
     PAINTSPLASH_FUNC(0x0259E014, u32, self);
-    u32 address = gabi::ea(self) + (self->field_0x18.get() << 2) + 0x1Cu;
+    u32 address = gabi::ea(self) + (self->mIndex0x18.get() << 2) + 0x1Cu;
     Target0259E014* target = gabi::at<Target0259E014>(gabi::load<u32>(address));
     return gabi::tail_ptr<u32>(target->mVtable0x48->mFunc0x14.get(), target);
 }

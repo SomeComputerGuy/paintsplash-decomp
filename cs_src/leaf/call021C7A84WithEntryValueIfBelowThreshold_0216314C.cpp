@@ -16,7 +16,7 @@ PAINTSPLASH_SIZE(ThresholdEntry0216314C, 0x28);
 static u32 call021C7A84WithEntryValueIfBelowThreshold_0216314C(Class_0216314C* self, s32 comparedValue, f32 floatValue)
 {
     PAINTSPLASH_FUNC(0x0216314C, u32, self, comparedValue, floatValue);
-    ThresholdEntry0216314C* entry = gabi::at<ThresholdEntry0216314C>(gabi::ea(self) + 0x28 + self->field_0x57CC * 0x28u);
+    ThresholdEntry0216314C* entry = gabi::at<ThresholdEntry0216314C>(gabi::ea(self) + 0x28 + self->mIndex0x57CC * 0x28u);
     if (comparedValue < entry->mThreshold0x18) {
         u32 entryValue = entry->mValue0x10;
         if (entryValue != 0) return gabi::call<u32>(0x021C7A84, entryValue, comparedValue, floatValue);

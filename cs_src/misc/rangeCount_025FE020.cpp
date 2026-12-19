@@ -4,9 +4,9 @@
 static u32 rangeCount025FE020(Class_025FE020* self)
 {
     PAINTSPLASH_FUNC(0x025FE020, u32, self);
-    u32 begin = self->field_0x4;
+    u32 begin = self->mBegin;
     if (begin == 0) return begin;
-    s32 diff = (s32)(self->field_0x8 - begin); return (u32)(diff >> 2);
+    s32 diff = (s32)(self->mEnd - begin); return (u32)(diff >> 2);
 }
 
 VERIFY(0x025FE020, rangeCount025FE020);

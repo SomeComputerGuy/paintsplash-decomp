@@ -7,7 +7,7 @@ struct Class_0240F9AC {
     be<f32> field_0x8;
     be<f32> field_0xC;
     u8 _pad0x10[0x2B5];
-    be<u8> field_0x2C5;
+    be<u8> mFlag0x2C5;
     u8 _pad0x2C6[0x1C];
     be<u8> field_0x2E2;
     u8 _pad0x2E3[0x2D];
@@ -59,7 +59,7 @@ PAINTSPLASH_OFFSET(Class_0240F9AC, field_0x0, 0x0);
 PAINTSPLASH_OFFSET(Class_0240F9AC, field_0x4, 0x4);
 PAINTSPLASH_OFFSET(Class_0240F9AC, field_0x8, 0x8);
 PAINTSPLASH_OFFSET(Class_0240F9AC, field_0xC, 0xC);
-PAINTSPLASH_OFFSET(Class_0240F9AC, field_0x2C5, 0x2C5);
+PAINTSPLASH_OFFSET(Class_0240F9AC, mFlag0x2C5, 0x2C5);
 PAINTSPLASH_OFFSET(Class_0240F9AC, field_0x2E2, 0x2E2);
 PAINTSPLASH_OFFSET(Class_0240F9AC, field_0x310, 0x310);
 PAINTSPLASH_OFFSET(Class_0240F9AC, field_0x314, 0x314);

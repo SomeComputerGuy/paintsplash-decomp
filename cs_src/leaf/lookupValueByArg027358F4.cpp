@@ -8,7 +8,7 @@ static u32 lookupValueByArg027358F4(Class_027358F4* self, u32 arg)
     if (result != 0) {
         return self->field_0x48.get();
     }
-    if ((self->field_0x34.get() & 0x200u) == 0) {
+    if ((self->mFlags0x34.get() & 0x200u) == 0) {
         return self->field_0x48.get();
     }
     u32 entry = self->field_0x54.get() + ((arg << 4) & 0xFFFFFFF0u);

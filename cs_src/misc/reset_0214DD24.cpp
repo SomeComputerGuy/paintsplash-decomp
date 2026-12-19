@@ -4,7 +4,7 @@
 static void reset_0214DD24(Class_0214DD24* self)
 {
     PAINTSPLASH_FUNC(0x0214DD24, void, self);
-    if (self->field_0x1 != 0) {
+    if (self->mFlags0x1 != 0) {
         return;
     }
     self->field_0x120 = (self->field_0x120 | 0x10000u) & 0xFFF3FFFFu; self->field_0x2EC = 0;

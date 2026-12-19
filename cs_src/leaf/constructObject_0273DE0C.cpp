@@ -4,9 +4,9 @@
 static u32 constructObject0273DE0C(Class_100AF5A4* self)
 {
     PAINTSPLASH_FUNC(0x0273DE0C, u32, self);
-    self->field_0x28 = 0x100AF5A4u;
+    self->mVtable0x28 = 0x100AF5A4u;
     gabi::call<void>(0x0270A090, self);
-    self->field_0x28 = 0x100B1CD4u;
+    self->mVtable0x28 = 0x100B1CD4u;
     return gabi::call<u32>(0x0273DDE8, self);
 }
 

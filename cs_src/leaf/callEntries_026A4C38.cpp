@@ -17,7 +17,7 @@ PAINTSPLASH_OFFSET(Sub026A4C38, mField0x4, 4);
 static void callEntries_026A4C38(Class_026A4C38* self)
 {
     PAINTSPLASH_FUNC(0x026A4C38, void, self);
-    u32 count = self->field_0x17.get();
+    u32 count = self->mCount0x17.get();
     if (count != 0) {
         u32 tableBase = gabi::ea(self) + 0x24u;
         u32 offset = 0;

@@ -5,7 +5,7 @@
 static u32 notGreater021B5AF0(Class_02137428* self)
 {
     PAINTSPLASH_FUNC(0x021B5AF0, u32, self);
-    f32 value = self->field_0x1EC, limit = g_10020C04.get();
+    f32 value = self->mProgress, limit = g_10020C04.get();
     return value > limit ? 0u : 1u;
 }
 

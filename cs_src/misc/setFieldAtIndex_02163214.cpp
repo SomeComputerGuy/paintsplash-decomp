@@ -25,7 +25,7 @@ PAINTSPLASH_OFFSET(Holder02163214, mField0x38, 0x38);
 static void setFieldAtIndex_02163214(Class_021618B0* self)
 {
     PAINTSPLASH_FUNC(0x02163214, void, self);
-    Holder02163214* holder = gabi::at<Holder02163214>(gabi::ea(self) + self->field_0x57CC * 0x28);
+    Holder02163214* holder = gabi::at<Holder02163214>(gabi::ea(self) + self->mIndex0x57CC * 0x28);
     Mid02163214* mid = holder->mField0x38;
     if (mid == nullptr) {
         return;

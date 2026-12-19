@@ -3,10 +3,10 @@
 
 struct Class_021E8C2C {
     u8 _pad0x0[0x50];
-    be<u32> field_0x50;
+    be<u32> mEntryCount;
     u8 _pad0x54[0x10];
-    be<u32> field_0x64;
+    be<u32> mTable;
 };
 
-PAINTSPLASH_OFFSET(Class_021E8C2C, field_0x50, 0x50);
-PAINTSPLASH_OFFSET(Class_021E8C2C, field_0x64, 0x64);
+PAINTSPLASH_OFFSET(Class_021E8C2C, mEntryCount, 0x50);
+PAINTSPLASH_OFFSET(Class_021E8C2C, mTable, 0x64);

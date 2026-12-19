@@ -3,10 +3,10 @@
 
 struct Class_025EC42C {
     u8 _pad0x0[0xAC];
-    be<u32> field_0xAC;
+    be<u32> mIndex0xAC;
     u8 _pad0xB0[0x1974];
     be<u32> field_0x1A24;
 };
 
-PAINTSPLASH_OFFSET(Class_025EC42C, field_0xAC, 0xAC);
+PAINTSPLASH_OFFSET(Class_025EC42C, mIndex0xAC, 0xAC);
 PAINTSPLASH_OFFSET(Class_025EC42C, field_0x1A24, 0x1A24);

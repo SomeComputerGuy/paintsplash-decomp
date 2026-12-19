@@ -51,7 +51,7 @@ static void normalizeVector_02517870(Class_02517870* out, Vec4f02517870* input, 
         x = gabi::fmuls_ppc(x, factor), z = gabi::fmuls_ppc(z, factor), y = gabi::fmuls_ppc(y, factor);
     }
     u32 flagAddr = gabi::call<u32>(0x0211CF98, gabi::load<u32>(kFlagSlot02517870));
-    gabi::at<FlagObj02517870>(flagAddr)->mWord0x14 = 1, out->field_0x8 = z, out->field_0x4 = y, out->field_0x0 = x;
+    gabi::at<FlagObj02517870>(flagAddr)->mWord0x14 = 1, out->mZ = z, out->mY = y, out->mX = x;
 }
 
 VERIFY(0x02517870, normalizeVector_02517870);

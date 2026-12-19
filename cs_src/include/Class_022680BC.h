@@ -3,10 +3,10 @@
 
 struct Class_022680BC {
     u8 _pad0x0[0x538];
-    be<u32> field_0x538;
+    be<u32> mFlags;
     u8 _pad0x53C[0x408];
     be<u32> field_0x944;
 };
 
-PAINTSPLASH_OFFSET(Class_022680BC, field_0x538, 0x538);
+PAINTSPLASH_OFFSET(Class_022680BC, mFlags, 0x538);
 PAINTSPLASH_OFFSET(Class_022680BC, field_0x944, 0x944);

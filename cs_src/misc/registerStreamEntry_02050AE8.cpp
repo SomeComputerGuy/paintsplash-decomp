@@ -9,8 +9,8 @@ static u32 registerStreamEntry_02050AE8(Class_02050AE8* self)
         return 0;
     }
     u32 registered = gabi::call<u32>(0x02050A58, entry);
-    if (self->field_0x2C.get() == 0) {
-        return (self->field_0x30 = registered, self->field_0x2C = registered, 0u);
+    if (self->mHead0x2C.get() == 0) {
+        return (self->field_0x30 = registered, self->mHead0x2C = registered, 0u);
     }
     gabi::call<void>(0x02050AC4, self->field_0x30.get(), registered);
     self->field_0x30 = registered;

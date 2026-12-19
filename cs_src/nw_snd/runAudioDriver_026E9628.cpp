@@ -21,7 +21,7 @@ static void runAudioDriver_026E9628(Class_026E9628* self)
         for (;;) {
             u32 kind = word & 0xF0000000u;
             while (kind == 0x10000000u) {
-                self->field_0x924 = word & 0x0FFFFFFFu;
+                self->mSerial = word & 0x0FFFFFFFu;
                 gabi::call<void>(0x026E26D4, gabi::ea(self));
                 gabi::call<u32>(0x0274F694, gabi::ea(self) + 0x6D8u, message.get(), 1u);
                 word = message->mWord.get();

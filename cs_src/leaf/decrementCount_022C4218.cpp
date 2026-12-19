@@ -6,14 +6,14 @@ static const u32 kClearBit16Mask022C4218 = 0xFFFEFFFFu;
 static void decrementCount_022C4218(Class_10031340* self)
 {
     PAINTSPLASH_FUNC(0x022C4218, void, self);
-    if (self->field_0xA48 == 0) {
+    if (self->mCount0xA48 == 0) {
         return;
     }
-    if (self->field_0xA44 != 0) {
+    if (self->mFlag0xA44 != 0) {
         return;
     }
-    u32 decremented = self->field_0xA48 - 1u;
-    self->field_0xA48 = decremented;
+    u32 decremented = self->mCount0xA48 - 1u;
+    self->mCount0xA48 = decremented;
     if (decremented != 0) {
         return;
     }

@@ -4,7 +4,7 @@
 static u32 invertByteField0xB8_02434B40(Class_02434AEC* self)
 {
     PAINTSPLASH_FUNC(0x02434B40, u32, self);
-    u32 value = self->field_0xB8.get();
+    u32 value = self->mFlag0xB8.get();
     return value ^ 1u;
 }
 

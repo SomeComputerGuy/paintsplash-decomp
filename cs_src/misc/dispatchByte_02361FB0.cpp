@@ -4,7 +4,7 @@
 static u32 dispatchByte02361FB0(Class_02361FB0* self)
 {
     PAINTSPLASH_FUNC(0x02361FB0, u32, self);
-    u32 selfAddr = gabi::ea(self); u32 base = self->field_0x4.get();
+    u32 selfAddr = gabi::ea(self); u32 base = self->mBase02361FB0.get();
     if ((s32)base == 0) {
         return selfAddr;
     }

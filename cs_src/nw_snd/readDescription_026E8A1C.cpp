@@ -24,11 +24,11 @@ PAINTSPLASH_OFFSET(WaveDescription026E8A1C, mSamples, 0x1C);
 static u32 readDescription026E8A1C(Class_026E8A1C* self, WaveDescription026E8A1C* output)
 {
     PAINTSPLASH_FUNC(0x026E8A1C, u32, self, output);
-    u32 info = self->field_0x0.get();
+    u32 info = self->mInfo.get();
     u32 sampleRate;
     output->mEncoding = 2, output->mLooping = 0, output->mChannelCount = 1,
         sampleRate = gabi::load<u32>(info + 0x8), output->mLoopStart = 0, output->mSampleRate = sampleRate,
-        output->mLoopEnd = gabi::load<u32>(info + 0x0), output->mSamples = self->field_0x0.get() + 0x60;
+        output->mLoopEnd = gabi::load<u32>(info + 0x0), output->mSamples = self->mInfo.get() + 0x60;
     gabi::call<void>(0xC0004888, gabi::ea(output) + 0x20, info + 0x1C, 32u);
     gabi::call<void>(0xC0004888, gabi::ea(output) + 0x40, info + 0x3E, 6u);
     return 1;

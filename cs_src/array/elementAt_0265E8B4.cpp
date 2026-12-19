@@ -8,7 +8,7 @@ struct Element0265E8B4 {
 static Element0265E8B4* elementAt_0265E8B4(Class_0265E8B4* self, u32 index)
 {
     PAINTSPLASH_FUNC(0x0265E8B4, Element0265E8B4*, self, index);
-    return gabi::at<Element0265E8B4>(self->field_0x4 + index * 12u);
+    return gabi::at<Element0265E8B4>(self->mData + index * 12u);
 }
 
 VERIFY(0x0265E8B4, elementAt_0265E8B4);

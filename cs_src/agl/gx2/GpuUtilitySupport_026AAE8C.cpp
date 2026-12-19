@@ -17,8 +17,8 @@ static f32 frameTimeAt026AAE8C(u32 base, u32 index)
 static void locateFloatInterval026AAE8C(const Class_026AAE8C* self, SampleCursor026AAE8C* cursor, f32 frame)
 {
     PAINTSPLASH_FUNC(0x026AAE8C, void, self, cursor, frame);
-    u32 relative = self->field_0x1C;
-    u32 base = relative != 0 ? gabi::ea(self) + 0x1C + relative : 0, last = (u32)self->field_0x2 - 1;
+    u32 relative = self->mFramesRelative;
+    u32 base = relative != 0 ? gabi::ea(self) + 0x1C + relative : 0, last = (u32)self->mKeyCount - 1;
     f32 lastFrame = frameTimeAt026AAE8C(base, last);
     if (!(frame < lastFrame)) {
         last = (u32)(u16)last;

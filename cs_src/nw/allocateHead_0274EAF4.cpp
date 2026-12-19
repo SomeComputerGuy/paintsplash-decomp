@@ -5,12 +5,12 @@ static void* allocateHead_0274EAF4(Class_0274EAF4* self, u32 size, u32 alignment
 {
     PAINTSPLASH_FUNC(0x0274EAF4, void*, self, size, alignment);
     u32 mask = alignment - 1;
-    u32 result = (self->field_0x28 + mask) & ~mask;
+    u32 result = (self->mHead + mask) & ~mask;
     u32 next = result + size;
-    if (next > self->field_0x2C) return nullptr;
-    u32 old = self->field_0x28;
+    if (next > self->mTail) return nullptr;
+    u32 old = self->mHead;
     gabi::call<void>(0x0274F178, self, gabi::at<void>(old), next - old);
-    self->field_0x28 = next;
+    self->mHead = next;
     return gabi::at<void>(result);
 }
 

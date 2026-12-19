@@ -5,7 +5,7 @@ static u32 registerEntries_026EFCEC(Class_026EFCEC* self)
 {
     PAINTSPLASH_FUNC(0x026EFCEC, u32, self);
     u32 selfAddr = gabi::ea(self);
-    u32 count = self->field_0x4A0;
+    u32 count = self->mCount0x4A0;
     u32 entry = selfAddr + 0x5014u;
     for (u32 i = 0; i < count; i++) {
         entry += 0x110u;
@@ -25,11 +25,11 @@ static u32 registerEntries_026EFCEC(Class_026EFCEC* self)
                     }
                 }
             }
-            count = self->field_0x4A0;
+            count = self->mCount0x4A0;
         }
     }
     u32 result = gabi::call<u32>(0x026EFC3C, self);
-    self->field_0x25 = 1;
+    self->mReady0x25 = 1;
     return result;
 }
 

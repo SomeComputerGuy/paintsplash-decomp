@@ -4,7 +4,7 @@
 static void storeValueAndUpdateSlots_02660FF4(Class_02670DD4* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x02660FF4, void, self, value);
-    u8 flag = self->field_0x8; self->field_0x160 = value;
+    u8 flag = self->mFlag0x8; self->field_0x160 = value;
     if (flag == 0u) return;
     for (u32 i = 0u; i < 16u; ++i) {
         u32 object = gabi::call<u32>(0x02660FEC, self);

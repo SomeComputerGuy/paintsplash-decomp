@@ -33,7 +33,7 @@ static u32 resolveTableValue020E8CB4(Class_10011048* self, u32 value, Source020E
     gabi::Local<u32> resolvedValue;
     gabi::store<u32>(savedValue.a, value);
     u32 raw = source->mNext0x10C.get()->mNext0x4.get()->mField0xA8;
-    u32 entry = gabi::load<u32>((((raw << 2) | (raw >> 30)) & 0xFFFFFFFCu) + self->field_0x4A8);
+    u32 entry = gabi::load<u32>((((raw << 2) | (raw >> 30)) & 0xFFFFFFFCu) + self->mTable0x4A8);
     u32 found = gabi::at<ValueEntry020E8CB4>(entry)->mValue0xCC;
     gabi::store<u32>(resolvedValue.a, found);
     return gabi::call<u32>(0x020E8944, self, savedValue.get(), resolvedValue.get());

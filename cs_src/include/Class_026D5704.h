@@ -3,11 +3,11 @@
 
 struct Class_026D5704 {
     u8 _pad0x0[0x8];
-    be<u32> field_0x8;
-    be<u32> field_0xC;
-    be<u32> field_0x10;
+    be<u32> beginAddr;
+    be<u32> endAddr;
+    be<u32> cursorAddr;
 };
 
-PAINTSPLASH_OFFSET(Class_026D5704, field_0x8, 0x8);
-PAINTSPLASH_OFFSET(Class_026D5704, field_0xC, 0xC);
-PAINTSPLASH_OFFSET(Class_026D5704, field_0x10, 0x10);
+PAINTSPLASH_OFFSET(Class_026D5704, beginAddr, 0x8);
+PAINTSPLASH_OFFSET(Class_026D5704, endAddr, 0xC);
+PAINTSPLASH_OFFSET(Class_026D5704, cursorAddr, 0x10);

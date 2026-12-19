@@ -12,7 +12,7 @@ struct Class_02432E20 {
     be<u32> field_0x2C;
     be<u32> field_0x30;
     u8 _pad0x34[0x30];
-    be<u32> field_0x64;
+    be<u32> mState0x64;
     be<u8> field_0x68;
     u8 _pad0x69[0xAD4];
     be<u8> field_0xB3D;
@@ -31,7 +31,7 @@ PAINTSPLASH_OFFSET(Class_02432E20, field_0x24, 0x24);
 PAINTSPLASH_OFFSET(Class_02432E20, field_0x28, 0x28);
 PAINTSPLASH_OFFSET(Class_02432E20, field_0x2C, 0x2C);
 PAINTSPLASH_OFFSET(Class_02432E20, field_0x30, 0x30);
-PAINTSPLASH_OFFSET(Class_02432E20, field_0x64, 0x64);
+PAINTSPLASH_OFFSET(Class_02432E20, mState0x64, 0x64);
 PAINTSPLASH_OFFSET(Class_02432E20, field_0x68, 0x68);
 PAINTSPLASH_OFFSET(Class_02432E20, field_0xB3D, 0xB3D);
 PAINTSPLASH_OFFSET(Class_02432E20, field_0xB3F, 0xB3F);

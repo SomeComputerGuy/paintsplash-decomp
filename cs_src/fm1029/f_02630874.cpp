@@ -22,10 +22,10 @@ static f32 func_02630874(Class_02630AE4* self, u32 arg4)
 {
     PAINTSPLASH_FUNC(0x02630874, f32, self, arg4);
     f32 constant;
-    u32 start = (constant = *gabi::at<be<f32>>(0x10092784u), (u32)self->field_0x30);
+    u32 start = (constant = *gabi::at<be<f32>>(0x10092784u), (u32)self->mStart0x30);
     if ((s32)start == 0)
         return constant;
-    s32 diff = (s32)((u32)self->field_0x34 - start);
+    s32 diff = (s32)((u32)self->mEnd0x34 - start);
     if ((diff >> 2) == 0)
         return constant;
     ObjRet02630874* objRet = gabi::call<ObjRet02630874*>(0x02414A40u, gabi::at<Opaque02630874>(gabi::ea(self) + 0x10u));

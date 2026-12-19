@@ -18,7 +18,7 @@ PAINTSPLASH_OFFSET(SubObj025AABBC, mVtable0x18, 0x18);
 static f32 getFloatFromSubObject_025AABBC(Class_025AABBC* self)
 {
     PAINTSPLASH_FUNC(0x025AABBC, f32, self);
-    if (self->field_0xD0.get() != 0) {
+    if (self->mFlag0xD0.get() != 0) {
         return gabi::call<f32>(0x025A2C24, self);
     }
     SubObj025AABBC* first = gabi::call<SubObj025AABBC*>(0x02414A40, gabi::ea(self) + 0x20u);

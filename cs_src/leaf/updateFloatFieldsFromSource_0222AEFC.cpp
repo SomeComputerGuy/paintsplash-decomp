@@ -26,7 +26,7 @@ PAINTSPLASH_OFFSET(SourceObject0222AEFC, mThird0x8, 0x8);
 static void updateFloatFieldsFromSource_0222AEFC(Class_0222AEFC* self, SourceObject0222AEFC* source)
 {
     PAINTSPLASH_FUNC(0x0222AEFC, void, self, source);
-    u32 count = self->field_0x18.get(); u32 index = 0u;
+    u32 count = self->mCount0x18.get(); u32 index = 0u;
     if (index >= count) return;
     for (;;) {
         EntryObject0222AEFC* entry = gabi::call<EntryObject0222AEFC*>(0x0222AED8, self, index);
@@ -44,7 +44,7 @@ static void updateFloatFieldsFromSource_0222AEFC(Class_0222AEFC* self, SourceObj
             if (targetThird != third) {
                 u32 marker = target->mMarker0x10.get(); target->mThird0x28 = third; gabi::store<u8>(marker, 1u);
             }
-            count = self->field_0x18.get(); } index = index + 1u;
+            count = self->mCount0x18.get(); } index = index + 1u;
         if (index >= count) break;
     }
 }

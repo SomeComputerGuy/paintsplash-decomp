@@ -13,7 +13,7 @@ PAINTSPLASH_SIZE(TableEntry026E3DAC, 0x2F4);
 static void clearField0x8AtIndexedEntry_026E3DAC(Class_026E3DAC* self)
 {
     PAINTSPLASH_FUNC(0x026E3DAC, void, self);
-    gabi::at<TableEntry026E3DAC>(0x10175CB8u + self->field_0x0 * 0x2F4u)->mField0x8 = 0u;
+    gabi::at<TableEntry026E3DAC>(0x10175CB8u + self->mIndex0x0 * 0x2F4u)->mField0x8 = 0u;
 }
 
 VERIFY(0x026E3DAC, clearField0x8AtIndexedEntry_026E3DAC);

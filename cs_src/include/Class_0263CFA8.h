@@ -67,8 +67,8 @@ struct Class_0263CFA8 {
     };
     be<u32> field_0x48;
     u8 _pad0x4C[0x10];
-    be<u32> field_0x5C;
-    be<u32> field_0x60;
+    be<u32> mSource;
+    be<u32> mCopied;
     be<u32> field_0x64;
     union {
         be<u32> field_0x68;
@@ -163,8 +163,8 @@ PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x40_f32, 0x40);
 PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x44, 0x44);
 PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x44_f32, 0x44);
 PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x48, 0x48);
-PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x5C, 0x5C);
-PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x60, 0x60);
+PAINTSPLASH_OFFSET(Class_0263CFA8, mSource, 0x5C);
+PAINTSPLASH_OFFSET(Class_0263CFA8, mCopied, 0x60);
 PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x64, 0x64);
 PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x68, 0x68);
 PAINTSPLASH_OFFSET(Class_0263CFA8, field_0x68_f32, 0x68);

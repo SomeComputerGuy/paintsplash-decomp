@@ -4,7 +4,7 @@
 static void copyThreeRows_02380CE0(Class_1003C1D8* self)
 {
     PAINTSPLASH_FUNC(0x02380CE0, void, self);
-    u32 source = gabi::ea(self) + 0x1Cu; u32 destination = (u32)self->field_0xC - 4u;
+    u32 source = gabi::ea(self) + 0x1Cu; u32 destination = (u32)self->mDestination - 4u;
     for (u32 row = 0; row < 3u; row++) {
         gabi::store<u32>(destination + 4u, gabi::load<u32>(source + 4u));
         gabi::store<u32>(destination + 8u, gabi::load<u32>(source + 8u));

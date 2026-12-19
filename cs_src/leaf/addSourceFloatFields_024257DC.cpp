@@ -24,7 +24,7 @@ PAINTSPLASH_SIZE(Source024257DC, 0xA8);
 static void addSourceFloatFields_024257DC(Class_024257DC* out, Source024257DC* source)
 {
     PAINTSPLASH_FUNC(0x024257DC, void, out, source);
-    out->field_0x8 = source->mField0x44; out->field_0x0 = source->mField0x14 + source->mField0x8C; out->field_0x4 = source->mField0x2C + source->mField0xA4;
+    out->mZ0x8 = source->mField0x44; out->mX0x0 = source->mField0x14 + source->mField0x8C; out->mY0x4 = source->mField0x2C + source->mField0xA4;
 }
 
 VERIFY(0x024257DC, addSourceFloatFields_024257DC);

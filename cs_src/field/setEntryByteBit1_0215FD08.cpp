@@ -17,11 +17,11 @@ PAINTSPLASH_OFFSET(Entry0215FD08, mTarget0x38, 0x38);
 static void setEntryByteBit1_0215FD08(Class_02161484* self)
 {
     PAINTSPLASH_FUNC(0x0215FD08, void, self);
-    self->field_0x57D0 |= 1u;
-    if (self->field_0x57D0 != 3u) {
+    self->mFlags0x57D0 |= 1u;
+    if (self->mFlags0x57D0 != 3u) {
         return;
     }
-    Entry0215FD08* entry = gabi::at<Entry0215FD08>(gabi::ea(self) + self->field_0x57CC * 0x28u);
+    Entry0215FD08* entry = gabi::at<Entry0215FD08>(gabi::ea(self) + self->mIndex0x57CC * 0x28u);
     Target0215FD08* target = entry->mTarget0x38;
     if (target == nullptr) {
         return;

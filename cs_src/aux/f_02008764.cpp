@@ -11,7 +11,7 @@ static void adjust_02008764(Class_02008764* self, u32 value)
     PAINTSPLASH_FUNC(0x02008764, void, self, value);
     u32 result = gabi::call<u32>(0x020071B0, self, value);
     if (result != 0) {
-        u32 table = self->field_0xC;
+        u32 table = self->mTable;
         u32 threshold = gabi::at<Inner02008764>(table)->mField0x4;
         gabi::call<void>(0x0200840C, self, value - threshold, 0xFFFFFFFFu);
     }

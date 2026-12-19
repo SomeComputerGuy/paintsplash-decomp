@@ -7,7 +7,7 @@ static void constructNamed_022D91E8(Class_022D91E8* self, u32 flags)
 {
     PAINTSPLASH_FUNC(0x022D91E8, void, self, flags);
     if (self == nullptr) return;
-    self->field_0x4 = 0x10032E70u;
+    self->mVtable0x4 = 0x10032E70u;
     gabi::call<void>(0x0228CD18, kManagerSlot022D91E8->get());
     gabi::call<void>(0x022509B8, gabi::at<be<u8>>(gabi::ea(self) + 0xCu));
     gabi::call<void>(0x02250A70, gabi::at<be<u8>>(gabi::ea(self) + 0xCu), 2u);

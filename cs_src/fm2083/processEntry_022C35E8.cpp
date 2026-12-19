@@ -31,7 +31,7 @@ PAINTSPLASH_OFFSET(Inner022C35E8, mActive0x14, 0x14);
 static void processEntry022C35E8(Class_022C35E8* self, s32 mode)
 {
     PAINTSPLASH_FUNC(0x022C35E8, void, self, mode);
-    if (self->field_0xBA8 == 0)
+    if (self->mEnabled0xBA8 == 0)
         return;
     Inner022C35E8* inner = gabi::at<Inner022C35E8>(gabi::ea(self) + 0xB94);
     Entry022C35E8* entry = inner->mEntry0x00;

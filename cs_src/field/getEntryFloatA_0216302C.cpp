@@ -22,7 +22,7 @@ PAINTSPLASH_OFFSET(Entry0216302C, mField0x40, 0x40);
 static f32 getEntryFloatA_0216302C(Class_0216302C* self, s32 argument)
 {
     PAINTSPLASH_FUNC(0x0216302C, f32, self, argument);
-    Entry0216302C* entry = gabi::at<Entry0216302C>(gabi::ea(self) + self->field_0x57CC * 0x28u);
+    Entry0216302C* entry = gabi::at<Entry0216302C>(gabi::ea(self) + self->mIndex0x57CC * 0x28u);
     if (argument >= entry->mField0x40) {
         return gabi::at<GlobalFloat0216302C>(0x1001BA98u)->mValue;
     }

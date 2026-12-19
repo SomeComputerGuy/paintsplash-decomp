@@ -14,7 +14,7 @@ PAINTSPLASH_OFFSET(SlotHolder0214E6A0, mTable0x24, 0x24);
 static void resetSlotArray_0214E6A0(Class_0214E75C* self)
 {
     PAINTSPLASH_FUNC(0x0214E6A0, void, self);
-    if ((u32)self->field_0x9 == 0u) return;
+    if ((u32)self->mFlag0x9 == 0u) return;
     if ((u32)self->field_0x890 != 0u) {
         gabi::call<void>(0x02374598, (u32)self->field_0x890);
         self->field_0x890 = 0u;

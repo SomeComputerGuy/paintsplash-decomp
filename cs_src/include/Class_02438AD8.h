@@ -3,11 +3,11 @@
 
 struct Class_02438AD8 {
     u8 _pad0x0[0x4];
-    be<u32> field_0x4;
-    be<s16> field_0x8;
-    be<s16> field_0xA;
+    be<u32> mObjectBase0x4;
+    be<s16> mObjectOffset0x8;
+    be<s16> mIndex0xA;
     union {
-        be<u32> field_0xC;
+        be<u32> mDirectFn0xC;
         struct {
             u8 _pad0xC_field_0xE[0x2];
             be<s16> field_0xE;
@@ -15,8 +15,8 @@ struct Class_02438AD8 {
     };
 };
 
-PAINTSPLASH_OFFSET(Class_02438AD8, field_0x4, 0x4);
-PAINTSPLASH_OFFSET(Class_02438AD8, field_0x8, 0x8);
-PAINTSPLASH_OFFSET(Class_02438AD8, field_0xA, 0xA);
-PAINTSPLASH_OFFSET(Class_02438AD8, field_0xC, 0xC);
+PAINTSPLASH_OFFSET(Class_02438AD8, mObjectBase0x4, 0x4);
+PAINTSPLASH_OFFSET(Class_02438AD8, mObjectOffset0x8, 0x8);
+PAINTSPLASH_OFFSET(Class_02438AD8, mIndex0xA, 0xA);
+PAINTSPLASH_OFFSET(Class_02438AD8, mDirectFn0xC, 0xC);
 PAINTSPLASH_OFFSET(Class_02438AD8, field_0xE, 0xE);

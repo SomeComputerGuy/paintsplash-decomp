@@ -11,19 +11,19 @@ PAINTSPLASH_OFFSET(ByteAtE40225D498, mByte0xE4, 0xE4);
 static u32 queryDualSlotState_0225D498(Class_0225D498* self)
 {
     PAINTSPLASH_FUNC(0x0225D498, u32, self);
-    u32 first = self->field_0x944;
+    u32 first = self->mFirst0x944;
     if ((s32)first != 0) {
         first = gabi::call<u32>(0x02259BF0, first);
         if ((s32)first != 0) {
-            u32 resolved = gabi::call<u32>(0x02271240, self->field_0x944.get());
+            u32 resolved = gabi::call<u32>(0x02271240, self->mFirst0x944.get());
             return gabi::at<ByteAtE40225D498>(resolved)->mByte0xE4;
         }
     }
-    u32 second = self->field_0x948;
+    u32 second = self->mSecond0x948;
     if ((s32)second != 0) {
         second = gabi::call<u32>(0x022724AC, second);
         if ((s32)second != 0) {
-            u32 resolved = gabi::call<u32>(0x02271240, self->field_0x948.get());
+            u32 resolved = gabi::call<u32>(0x02271240, self->mSecond0x948.get());
             return gabi::at<ByteAtE40225D498>(resolved)->mByte0xE4;
         }
     }

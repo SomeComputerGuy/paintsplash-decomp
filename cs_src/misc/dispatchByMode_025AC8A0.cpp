@@ -4,7 +4,7 @@
 static void dispatchByMode_025AC8A0(Class_025AC8A0* self)
 {
     PAINTSPLASH_FUNC(0x025AC8A0, void, self);
-    u32 mode = self->field_0x73C;
+    u32 mode = self->mFlag0x73C;
     if (mode == 0) {
         gabi::call<void>(0x025ABF20, self);
     } else if (mode == 1) {

@@ -19,7 +19,7 @@ PAINTSPLASH_OFFSET(Dst026D1FC4, mField0x8, 0x8);
 static u32 fetchAndCopyTriple_026D1FC4(Class_026D03F8* src, u32 argument4, Dst026D1FC4* dst)
 {
     PAINTSPLASH_FUNC(0x026D1FC4, u32, src, argument4, dst);
-    u32 innerAddr = gabi::call<u32>(0x026D0544, (u32)src->field_0x3C, argument4);
+    u32 innerAddr = gabi::call<u32>(0x026D0544, (u32)src->mInner, argument4);
     if (innerAddr == 0) {
         return 0;
     }

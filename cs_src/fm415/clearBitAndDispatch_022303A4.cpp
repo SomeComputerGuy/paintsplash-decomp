@@ -15,7 +15,7 @@ static void clearBitAndDispatch_022303A4(Class_0222F04C* self, ClearBitArg022303
     if ((s32)state < 0)
         return;
     u32 offset = ((state << 3) | (state >> 29)) & ~7u; arg->mState0xC = 0xFFFFFFFFu; u32 mask = (state & 0x20) ? 0u : (1u << (state & 31));
-    self->field_0x340 = (u32)self->field_0x340 & ~mask;
+    self->mBits0x340 = (u32)self->mBits0x340 & ~mask;
     gabi::call<void>(0x02414A6C, (u8*)self + 0x348 + offset, 0u);
 }
 

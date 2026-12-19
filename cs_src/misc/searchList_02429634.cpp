@@ -12,7 +12,7 @@ static SearchItem02429634* searchList_02429634(Class_02429824* self, u32 mode, S
 {
     PAINTSPLASH_FUNC(0x02429634, SearchItem02429634*, self, mode, exclude);
     if (mode == 0) {
-        u32 cursor = self->field_0x4, end = self->field_0x8;
+        u32 cursor = self->mBegin0, end = self->mEnd0;
         while (cursor != end) {
             u32 item = *gabi::at<be<u32>>(cursor);
             if (gabi::call<u32>(0x02425C20, item) == 0 && (u32)gabi::at<SearchItem02429634>(item)->mField0x120 == 0 && item != gabi::ea(exclude)) break;
@@ -21,7 +21,7 @@ static SearchItem02429634* searchList_02429634(Class_02429824* self, u32 mode, S
         return cursor == end ? nullptr : gabi::at<SearchItem02429634>(*gabi::at<be<u32>>(cursor));
     }
     if (mode == 1) {
-        u32 cursor = self->field_0x24, end = self->field_0x28;
+        u32 cursor = self->mBegin0x24, end = self->mEnd0x28;
         while (cursor != end) {
             u32 item = *gabi::at<be<u32>>(cursor);
             if (gabi::call<u32>(0x02425C20, item) == 0 && (u32)gabi::at<SearchItem02429634>(item)->mField0x120 == 1 && item != gabi::ea(exclude)) break;

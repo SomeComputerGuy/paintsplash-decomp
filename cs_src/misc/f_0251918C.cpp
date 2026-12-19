@@ -13,7 +13,7 @@ static void update0251918C(Class_0251918C* src, u32 paramA, u32 paramB)
 {
     PAINTSPLASH_FUNC(0x0251918C, void, src, paramA, paramB);
     gabi::FrameLocal<Local0251918C> local(sizeof(Local0251918C));
-    local->mX = src->field_0x0, local->mY = src->field_0x4, local->mZ = src->field_0x8, local->mW = src->field_0xC;
+    local->mX = src->mX, local->mY = src->mY, local->mZ = src->mZ, local->mW = src->mW;
     u32 result = gabi::call<u32>(0x0226DBCC, local.get());
     u32 flagObj = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(flagObj + 0x14, 1);

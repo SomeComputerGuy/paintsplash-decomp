@@ -13,20 +13,20 @@ static u32 allocateFromPool_02339EDC(Class_02339EDC* self)
         entry = gabi::call<u32>(0x02339218, entry, self);
     }
     gabi::call<void>(0xC0004708, reinterpret_cast<u8*>(self) + 0x14);
-    u32 offset = self->field_0x10;
+    u32 offset = self->mCapacity0x10;
     gabi::store<u32>(entry + offset, 0u);
     gabi::store<u32>(entry + offset + 4u, 0u);
-    u32 headFirst = gabi::at<HeadNode02339EDC>(self->field_0x4)->mFirst0x0;
+    u32 headFirst = gabi::at<HeadNode02339EDC>(self->mHead0x4)->mFirst0x0;
     if ((s32)headFirst == 0) {
-        self->field_0x8 = entry, self->field_0xC = entry;
+        self->mTail0x8 = entry, self->mCount0xC = entry;
         gabi::call<void>(0xC00047B0, reinterpret_cast<u8*>(self) + 0x14);
         return entry;
     }
-    u32 tailSlot = self->field_0xC + self->field_0x10;
+    u32 tailSlot = self->mCount0xC + self->mCapacity0x10;
     gabi::store<u32>(tailSlot + 4u, entry);
-    u32 headAgain = gabi::at<HeadNode02339EDC>(self->field_0x4)->mFirst0x0;
-    gabi::store<u32>(entry + self->field_0x10, headAgain);
-    self->field_0xC = entry;
+    u32 headAgain = gabi::at<HeadNode02339EDC>(self->mHead0x4)->mFirst0x0;
+    gabi::store<u32>(entry + self->mCapacity0x10, headAgain);
+    self->mCount0xC = entry;
     gabi::call<void>(0xC00047B0, reinterpret_cast<u8*>(self) + 0x14);
     return entry;
 }

@@ -11,7 +11,7 @@ PAINTSPLASH_OFFSET(Inner025B869C, mFunc0xD4, 0xD4);
 static u32 findEntryMinusOne_025B869C(Class_025B869C* self, u32 index)
 {
     PAINTSPLASH_FUNC(0x025B869C, u32, self, index);
-    u32 offset = self->field_0x738.get() * 0x170u + ((index << 3) & 0xFFFFFFF8u);
+    u32 offset = self->mCount0x738.get() * 0x170u + ((index << 3) & 0xFFFFFFF8u);
     u32 found = gabi::call<u32>(0x02414A40, gabi::ea(self) + 8u + offset);
     u32 result = found;
     if ((s32)found != 0) {

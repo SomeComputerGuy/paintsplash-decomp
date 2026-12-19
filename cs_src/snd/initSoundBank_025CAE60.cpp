@@ -6,7 +6,7 @@
 static void initSoundBank025CAE60(Class_025CAE60* self)
 {
     PAINTSPLASH_FUNC(0x025CAE60, void, self);
-    if (self->field_0x2BC != 0) {
+    if (self->mInitialized0x2BC != 0) {
         return;
     }
     gabi::call<void>(0xC0004650, 0x101663D0u);
@@ -40,7 +40,7 @@ static void initSoundBank025CAE60(Class_025CAE60* self)
     }
     u32 callbackResult = gabi::call<u32>(0xC0004BB8, 0x025CA8C8u);
     gabi::store<u32>(0x101663CCu, callbackResult);
-    self->field_0x2BC = 1;
+    self->mInitialized0x2BC = 1;
     gabi::call<void>(0xC0004658, 0x101663D0u);
 }
 

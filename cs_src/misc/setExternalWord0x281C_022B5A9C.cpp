@@ -13,7 +13,7 @@ PAINTSPLASH_OFFSET(External022B5A9C, mWord0x281C, 0x281C);
 static void setExternalWord0x281C(Class_022B5A9C* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x022B5A9C, void, self, value);
-    gabi::at<External022B5A9C>(self->field_0x18C.get() + 0x30000u)->mWord0x281C = value;
+    gabi::at<External022B5A9C>(self->mExternalBase0x18C.get() + 0x30000u)->mWord0x281C = value;
 }
 
 VERIFY(0x022B5A9C, setExternalWord0x281C);

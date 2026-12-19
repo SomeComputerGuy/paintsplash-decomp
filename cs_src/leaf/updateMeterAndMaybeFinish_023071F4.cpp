@@ -23,10 +23,10 @@ static void updateMeterAndMaybeFinish_023071F4(Class_023075A8* self)
 {
     PAINTSPLASH_FUNC(0x023071F4, void, self);
     u32 holder = gabi::load<u32>(g_100B5EEC.get() + 0x190u);
-    self->field_0x10 = gabi::fadds_ppc(self->field_0x10.get(), gabi::load<f32>(holder + 0x10u));
+    self->mMeter0x10 = gabi::fadds_ppc(self->mMeter0x10.get(), gabi::load<f32>(holder + 0x10u));
     gabi::call<void>(0x02307064, self);
     LinkedObject023071F4* linked = gabi::call<LinkedObject023071F4*>(0x02306A94, self);
-    if (!(self->field_0x10.get() < linked->mField0x1E0.get())) {
+    if (!(self->mMeter0x10.get() < linked->mField0x1E0.get())) {
         linked = gabi::call<LinkedObject023071F4*>(0x02306A94, self);
         u32 rawValue = linked->mField0x1E8.get();
         f32 finishValue;
@@ -35,7 +35,7 @@ static void updateMeterAndMaybeFinish_023071F4(Class_023075A8* self)
         gabi::call<void>(0x02301AD8, target, finishValue);
         target = gabi::call<u32>(0x02306A78, self);
         gabi::call<void>(0x02301AE8, target, finishValue);
-        gabi::store<u8>(gabi::ea(&self->field_0x20), 1u), gabi::store<u32>(gabi::ea(&self->field_0xC), 1u);
+        gabi::store<u8>(gabi::ea(&self->mFinished0x20), 1u), gabi::store<u32>(gabi::ea(&self->field_0xC), 1u);
     }
 }
 

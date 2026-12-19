@@ -7,7 +7,7 @@ static void constructRegistered_0211F5FC(Class_0211F5FC* self, u32 flags)
     if (self == nullptr) {
         return;
     }
-    self->field_0x4 = 0x100163F0u, self->field_0xC = 0x10016430u;
+    self->mVTable0x4 = 0x100163F0u, self->field_0xC = 0x10016430u;
     gabi::call<void>(0x0211F5E8u, self);
     gabi::call<void>(0x021302B0u, gabi::ea(self) + 8u, 0u);
     gabi::call<void>(0x02130E3Cu, self, 0u);

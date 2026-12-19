@@ -4,9 +4,9 @@
 static void syncFloats_0239B69C(Class_0239B684* self, f32 value1, f32 value2, f32 value3, f32 value4)
 {
     PAINTSPLASH_FUNC(0x0239B69C, void, self, value1, value2, value3, value4);
-    f32 fieldD4 = self->field_0xD4;
+    f32 fieldD4 = self->mValue;
     if (fieldD4 != value1) {
-        self->field_0xD4 = value1;
+        self->mValue = value1;
         gabi::call<void>(0x0239B644u, self, 0u, value1);
     }
     f32 fieldD8 = self->field_0xD8;

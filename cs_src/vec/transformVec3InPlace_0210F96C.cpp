@@ -20,10 +20,10 @@ struct Vec3Values0210F96C {
 static void transformVec3InPlace_0210F96C(Class_0210F96C* vec, AffineRow0210F96C* rows)
 {
     PAINTSPLASH_FUNC(0x0210F96C, void, vec, rows);
-    Vec3Values0210F96C v{vec->field_0x0, vec->field_0x4, vec->field_0x8};
-    vec->field_0x0 = (f32)((f64)rows[0].mOffset0x8 * (f64)v.z + (f64)(rows[0].mCoeff0x0 * v.x + rows[0].mCoeff0x4 * v.y)),
-    vec->field_0x4 = (f32)((f64)rows[1].mOffset0x8 * (f64)v.z + (f64)(rows[1].mCoeff0x0 * v.x + rows[1].mCoeff0x4 * v.y)),
-    vec->field_0x8 = (f32)((f64)rows[2].mOffset0x8 * (f64)v.z + (f64)(rows[2].mCoeff0x0 * v.x + rows[2].mCoeff0x4 * v.y));
+    Vec3Values0210F96C v{vec->mX0x0, vec->mY0x4, vec->mZ0x8};
+    vec->mX0x0 = (f32)((f64)rows[0].mOffset0x8 * (f64)v.z + (f64)(rows[0].mCoeff0x0 * v.x + rows[0].mCoeff0x4 * v.y)),
+    vec->mY0x4 = (f32)((f64)rows[1].mOffset0x8 * (f64)v.z + (f64)(rows[1].mCoeff0x0 * v.x + rows[1].mCoeff0x4 * v.y)),
+    vec->mZ0x8 = (f32)((f64)rows[2].mOffset0x8 * (f64)v.z + (f64)(rows[2].mCoeff0x0 * v.x + rows[2].mCoeff0x4 * v.y));
 }
 
 VERIFY(0x0210F96C, transformVec3InPlace_0210F96C);

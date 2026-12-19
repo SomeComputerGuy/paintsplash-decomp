@@ -4,7 +4,7 @@
 static u32 findEntryByNameTable0xC_021EFA38(Class_021EF900* self, u8* name)
 {
     PAINTSPLASH_FUNC(0x021EFA38, u32, self, name);
-    u32 entries = self->field_0xC;
+    u32 entries = self->mEntries0xC;
     u32 nameEa = gabi::ea(name);
     for (u32 entry = gabi::load<u32>(entries); entry != 0; entry = gabi::load<u32>(entries += 4u)) {
         u32 entryNameEa = gabi::load<u32>(entry);

@@ -14,23 +14,23 @@ static void update02437270(Class_02436E84* self)
     if (self->field_0x28 == 0) {
         return;
     }
-    if ((u32)self->field_0x4 != 0) {
+    if ((u32)self->mLow != 0) {
         u64 scaled = scaledTime02437270();
         u32 info = gabi::call<u32>(0xC0004690);
         u64 divisor = gabi::load<u32>(info) >> 2;
         Pair32 quotient = gabi::call<Pair32>(0x0274E044, (u32)(scaled >> 32), (u32)scaled, 0, (u32)divisor);
-        u32 delta = quotient.r4 - (u32)self->field_0x4;
-        self->field_0x0 = (u32)self->field_0x0 + delta, self->field_0x4 = 0;
+        u32 delta = quotient.r4 - (u32)self->mLow;
+        self->mHigh = (u32)self->mHigh + delta, self->mLow = 0;
         return;
     }
-    if ((u32)self->field_0x0 != 0) {
+    if ((u32)self->mHigh != 0) {
         return;
     }
     u64 scaled = scaledTime02437270();
     u32 info = gabi::call<u32>(0xC0004690);
     u64 divisor = gabi::load<u32>(info) >> 2;
     Pair32 quotient = gabi::call<Pair32>(0x0274E044, (u32)(scaled >> 32), (u32)scaled, 0, (u32)divisor);
-    self->field_0x0 = quotient.r4;
+    self->mHigh = quotient.r4;
 }
 
 VERIFY(0x02437270, update02437270);

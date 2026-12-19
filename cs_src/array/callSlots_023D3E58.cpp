@@ -8,9 +8,9 @@ struct Slot023D3E58 {
 static void callSlots_023D3E58(Class_023D3E58* self)
 {
     PAINTSPLASH_FUNC(0x023D3E58, void, self);
-    gabi::call<void>(0x023EB4A0, gabi::at<Slot023D3E58>(gabi::ea(self) + self->field_0x120 * 0x30u));
-    gabi::call<void>(0x023EB4A0, gabi::at<Slot023D3E58>(gabi::ea(self) + 0x60u + self->field_0x120 * 0x30u));
-    gabi::call<void>(0x023EB4A0, gabi::at<Slot023D3E58>(gabi::ea(self) + 0xC0u + self->field_0x120 * 0x30u));
+    gabi::call<void>(0x023EB4A0, gabi::at<Slot023D3E58>(gabi::ea(self) + self->mIndex0x120 * 0x30u));
+    gabi::call<void>(0x023EB4A0, gabi::at<Slot023D3E58>(gabi::ea(self) + 0x60u + self->mIndex0x120 * 0x30u));
+    gabi::call<void>(0x023EB4A0, gabi::at<Slot023D3E58>(gabi::ea(self) + 0xC0u + self->mIndex0x120 * 0x30u));
 }
 
 VERIFY(0x023D3E58, callSlots_023D3E58);

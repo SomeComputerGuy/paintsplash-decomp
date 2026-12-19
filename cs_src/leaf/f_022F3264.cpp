@@ -4,7 +4,7 @@
 static void f_022F3264(Class_022F3264* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x022F3264, void, self, value);
-    u32 mode = self->field_0x0; self->field_0x20 = value; self->field_0x24 = *gabi::at<be<f32>>(0x100349E0u);
+    u32 mode = self->mMode0x00; self->field_0x20 = value; self->mTimer0x24 = *gabi::at<be<f32>>(0x100349E0u);
     if (mode == 0) {
         return;
     }

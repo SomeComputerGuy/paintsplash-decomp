@@ -17,7 +17,7 @@ PAINTSPLASH_OFFSET(LinkedEntry0222C98C, mField0x86, 0x86);
 static void clearLinkedEntries_0222C98C(Class_0222C98C* self)
 {
     PAINTSPLASH_FUNC(0x0222C98C, void, self);
-    u32 count = self->field_0x18; u32 index = 0; u32 byteOffset = 0;
+    u32 count = self->mCount0x18; u32 index = 0; u32 byteOffset = 0;
     if (index < count) {
         do {
             u32 slot = gabi::ea(self) + 0x1Cu + byteOffset; u32 entryAddr = *gabi::at<be<u32>>(slot);
@@ -26,7 +26,7 @@ static void clearLinkedEntries_0222C98C(Class_0222C98C* self)
                 if (value != 0) {
                     gabi::call<void>(0x022307E0, value);
                 }
-                gabi::call<void>(0x0222CBB0, entryAddr); *gabi::at<be<u32>>(slot) = 0; count = self->field_0x18;
+                gabi::call<void>(0x0222CBB0, entryAddr); *gabi::at<be<u32>>(slot) = 0; count = self->mCount0x18;
             }
             ++index; byteOffset += 4u;
         } while (index < count);

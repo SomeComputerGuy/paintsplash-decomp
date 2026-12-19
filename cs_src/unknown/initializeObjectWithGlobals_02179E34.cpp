@@ -11,7 +11,7 @@ static void initializeObjectWithGlobals_02179E34(Class_0217AAA4* self, u32 flags
     if (self == nullptr) {
         return;
     }
-    self->field_0x4 = 0x1001D21Cu, self->field_0x1E0 = 0x1001D27Cu;
+    self->mVtable0x4 = 0x1001D21Cu, self->field_0x1E0 = 0x1001D27Cu;
     gabi::call<void>(0x02179DB0, self);
     gabi::call<void>(0x02130E3C, gabi::at<Opaque02179E34>(gabi::ea(self) + 0x1DCu), 0u);
     gabi::call<void>(0x021331B0, self, 0u);

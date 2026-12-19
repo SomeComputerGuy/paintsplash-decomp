@@ -21,7 +21,7 @@ static_assert(kGlobalSlotAddr021B3704 == (u32)offsetof(GlobalSlot021B3704, mValu
 static u32 checkListAndPairC_021B3704(Class_021B3704* self)
 {
     PAINTSPLASH_FUNC(0x021B3704, u32, self);
-    for (s32 i = 0; i < (s32)self->field_0x3414; ++i) {
+    for (s32 i = 0; i < (s32)self->mCount0x3414; ++i) {
         u32 elem = gabi::load<u32>(gabi::ea(self) + 0x2BB4u + (u32)i * 4u);
         if (elem != 0) {
             u32 checked = gabi::call<u32>(0x021349C0, elem);
@@ -30,7 +30,7 @@ static u32 checkListAndPairC_021B3704(Class_021B3704* self)
         }
     }
     gabi::Local<Pair021B3704> pair;
-    pair->mFirst = self->field_0x3228, pair->mSecond = self->field_0x322C;
+    pair->mFirst = self->mPairFirst0x3228, pair->mSecond = self->mPairSecond0x322C;
     u32 result = gabi::call<u32>(0x02114CE4, gabi::load<u32>(kGlobalSlotAddr021B3704), pair.get());
     return result == 0 ? 0u : 1u;
 }

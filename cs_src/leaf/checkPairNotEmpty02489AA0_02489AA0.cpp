@@ -18,7 +18,7 @@ static u32 checkPairNotEmpty02489AA0(Class_02489AA0* self)
     PAINTSPLASH_FUNC(0x02489AA0, u32, self);
     Obj02489AA0* obj = gabi::at<Obj02489AA0>(gabi::call<u32>(0x0211CF98, loadSingleton02489AA0()));
     obj->mField0x14 = 1u;
-    if ((self->field_0x0 | self->field_0x4) == 0) {
+    if ((self->mFirst0x00 | self->mSecond0x04) == 0) {
         return 0u;
     }
     u32 result = gabi::call<u32>(0x02414A40, self);

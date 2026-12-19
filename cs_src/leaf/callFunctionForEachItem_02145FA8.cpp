@@ -17,14 +17,14 @@ PAINTSPLASH_OFFSET(InnerObject02145FA8, mCount0x18, 0x18);
 static void callFunctionForEachItem_02145FA8(Class_02145FA8* self, f32 value)
 {
     PAINTSPLASH_FUNC(0x02145FA8, void, self, value);
-    InnerObject02145FA8* inner = gabi::at<InnerObject02145FA8>(self->field_0x1EC.get());
-    if ((s32)gabi::ea(inner) == 0) return; if (inner->mField0x8.get() != self->field_0x1F0.get()) return; s32 count = inner->mCount0x18.get();
+    InnerObject02145FA8* inner = gabi::at<InnerObject02145FA8>(self->mInner0x1EC.get());
+    if ((s32)gabi::ea(inner) == 0) return; if (inner->mField0x8.get() != self->mMarker0x1F0.get()) return; s32 count = inner->mCount0x18.get();
     if (count <= 0) return;
     u32 index = 0u;
     for (;;) {
         ResultObject02145FA8* result = gabi::call<ResultObject02145FA8*>(0x0222AC3C, inner, index);
         if (result) gabi::call<void>(0x0222CBDC, result, value);
-        count = count - 1; index = index + 1u; if (count == 0) break; inner = gabi::at<InnerObject02145FA8>(self->field_0x1EC.get());
+        count = count - 1; index = index + 1u; if (count == 0) break; inner = gabi::at<InnerObject02145FA8>(self->mInner0x1EC.get());
     }
 }
 

@@ -20,7 +20,7 @@ PAINTSPLASH_OFFSET(FadeVoice02701E5C, mNext0x23C, 0x23C);
 static void fadeVoices02701E5C(Class_02701E5C* self, u32 silent, u32 duration)
 {
     PAINTSPLASH_FUNC(0x02701E5C, void, self, silent, duration);
-    FadeVoice02701E5C* voice = gabi::at<FadeVoice02701E5C>(self->field_0x218); self->field_0x15F = (u8)silent; u32 frames = (duration + 2) / 3;
+    FadeVoice02701E5C* voice = gabi::at<FadeVoice02701E5C>(self->mFirstVoice0x218); self->mSilenced0x15F = (u8)silent; u32 frames = (duration + 2) / 3;
     if (voice == nullptr) return;
     do {
         u16 oldFrames = voice->mFadeFrames0x20A; u16 counter = voice->mFadeCounter0x20C; u8 target = silent == 0 ? 255 : 0;

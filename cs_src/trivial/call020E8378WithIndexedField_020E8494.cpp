@@ -13,7 +13,7 @@ PAINTSPLASH_OPAQUE(Arg020E8494);
 static void call020E8378WithIndexedField_020E8494(Class_020E8494* self, Arg020E8494* arg, u32 index)
 {
     PAINTSPLASH_FUNC(0x020E8494, void, self, arg, index);
-    u32 table = self->field_0x4A8;
+    u32 table = self->mTable0x4A8;
     u32 entry = gabi::load<u32>(table + (index << 2));
     u32 field = gabi::at<IndexedField020E8494Entry>(entry)->mField0xDC;
     gabi::call<void>(0x020E8378, self, arg, field, entry);

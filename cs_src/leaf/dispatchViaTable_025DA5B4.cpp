@@ -16,7 +16,7 @@ static void dispatchViaTable_025DA5B4(Class_100887E4* self, u32 arg)
     if (state != 0u || field != arg) {
         return;
     }
-    DispatchTable025DA5B4* table = gabi::at<DispatchTable025DA5B4>(self->field_0xC.get());
+    DispatchTable025DA5B4* table = gabi::at<DispatchTable025DA5B4>(self->mTable0xC.get());
     gabi::call<void>(table->mTarget0x54.get(), self);
 }
 

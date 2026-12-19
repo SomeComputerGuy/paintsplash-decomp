@@ -5,7 +5,7 @@
 static void initializeModulator_026F403C(Class_026F403C* self)
 {
     PAINTSPLASH_FUNC(0x026F403C, void, self);
-    self->field_0xC = 1, self->field_0xE = 0, self->field_0x4 = g_100ABF28.get(), self->field_0x8 = 0, self->field_0x0 = g_100ABCEC.get(), self->field_0xD = 0;
+    self->mRange = 1, self->mPhaseOffset = 0, self->mFrequency = g_100ABF28.get(), self->mDelay = 0, self->mDepth = g_100ABCEC.get(), self->mShape = 0;
 }
 
 VERIFY(0x026F403C, initializeModulator_026F403C);

@@ -4,10 +4,10 @@
 static void dispatchModeEntry_025B8D4C(Class_025B8D4C* self, u32 argument, f32 first, f32 second)
 {
     PAINTSPLASH_FUNC(0x025B8D4C, void, self, argument, first, second);
-    if ((s32)self->field_0x73C != 2) {
+    if ((s32)self->mMode0x73C != 2) {
         return;
     }
-    u32 entryAddress = gabi::ea(self) + 8u + (u32)self->field_0x738 * 0x170u;
+    u32 entryAddress = gabi::ea(self) + 8u + (u32)self->mIndex0x738 * 0x170u;
     u32 resolved = gabi::call<u32>(0x02414A40, entryAddress);
     if (resolved == 0u) {
         return;

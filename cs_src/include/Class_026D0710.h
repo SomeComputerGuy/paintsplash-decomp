@@ -3,9 +3,9 @@
 
 struct Class_026D0710 {
     u8 _pad0x0[0xC];
-    be<u32> field_0xC;
+    be<u32> mFlag0xC;
     be<u32> field_0x10;
 };
 
-PAINTSPLASH_OFFSET(Class_026D0710, field_0xC, 0xC);
+PAINTSPLASH_OFFSET(Class_026D0710, mFlag0xC, 0xC);
 PAINTSPLASH_OFFSET(Class_026D0710, field_0x10, 0x10);

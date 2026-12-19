@@ -4,13 +4,13 @@
 static void findMatchingEntry02250F28(Class_02250F28* self, u32 text)
 {
     PAINTSPLASH_FUNC(0x02250F28, void, self, text);
-    u32 count = self->field_0x4.get();
+    u32 count = self->mCount0x04.get();
     if (count == 0u) return;
     u32 offset;
     u32 index;
     offset = 0u, index = 0u;
     for (;;) {
-        u32 entry = gabi::load<u32>(self->field_0x0.get() + offset);
+        u32 entry = gabi::load<u32>(self->mEntries0x00.get() + offset);
         u32 name = gabi::load<u32>(entry + 4u);
         if ((s32)name != 0) {
             u32 converted = gabi::call<u32>(0x0225BB58u, name);
@@ -24,11 +24,11 @@ static void findMatchingEntry02250F28(Class_02250F28* self, u32 text)
                 if (first != second || first == 0u) break;
             }
             if (first == second) {
-                u32 matched = gabi::load<u32>(self->field_0x0.get() + offset);
+                u32 matched = gabi::load<u32>(self->mEntries0x00.get() + offset);
                 gabi::call<void>(0x02250E90u, self, matched);
                 return;
             }
-            offset += 4u, count = self->field_0x4.get(), index += 1u;
+            offset += 4u, count = self->mCount0x04.get(), index += 1u;
         } else {
             index += 1u, offset += 4u;
         }

@@ -14,9 +14,9 @@ static u32 setFlagAndForward_02244EEC(Class_0224512C* self, Source02244EEC* sour
     u32 value = source->mField0x10 & 0x7FFF0000u;
     if (value == 0)
         return gabi::ea(self);
-    if (self->field_0x1808 != 0)
+    if (self->mFlag0x1808 != 0)
         return gabi::ea(self);
-    self->field_0x1808 = 1;
+    self->mFlag0x1808 = 1;
     return gabi::call<u32>(0x025DDE0C, 1u, value >> 16);
 }
 

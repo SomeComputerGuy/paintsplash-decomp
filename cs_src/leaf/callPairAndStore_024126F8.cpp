@@ -5,7 +5,7 @@ static u32 callPairAndStore_024126F8(Class_02412764* self, u32 arg4, u32 arg5, u
 {
     PAINTSPLASH_FUNC(0x024126F8, u32, self, arg4, arg5, arg6);
     Pair32 pair = gabi::call<Pair32>(0x024126ECu, arg4, arg6);
-    self->field_0x0 = pair.r3, self->field_0x4 = pair.r4, self->field_0x8 = arg5;
+    self->mFirst0x0 = pair.r3, self->mSecond0x4 = pair.r4, self->mThird0x8 = arg5;
     return pair.r3;
 }
 

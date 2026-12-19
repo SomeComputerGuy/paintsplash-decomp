@@ -32,7 +32,7 @@ struct Class_026B4C44 {
     u8 _pad0x580[0x300];
     be<u32> field_0x880;
     u8 _pad0x884[0x150];
-    be<u32> field_0x9D4;
+    be<u32> mIndex0x9D4;
 };
 
 PAINTSPLASH_OFFSET(Class_026B4C44, field_0x0, 0x0);
@@ -57,4 +57,4 @@ PAINTSPLASH_OFFSET(Class_026B4C44, field_0x574, 0x574);
 PAINTSPLASH_OFFSET(Class_026B4C44, field_0x578, 0x578);
 PAINTSPLASH_OFFSET(Class_026B4C44, field_0x57C, 0x57C);
 PAINTSPLASH_OFFSET(Class_026B4C44, field_0x880, 0x880);
-PAINTSPLASH_OFFSET(Class_026B4C44, field_0x9D4, 0x9D4);
+PAINTSPLASH_OFFSET(Class_026B4C44, mIndex0x9D4, 0x9D4);

@@ -33,7 +33,7 @@ PAINTSPLASH_OFFSET(ChannelTarget0222E158, mParam0x98, 0x98);
 static u32 applyParamsToChannels_0222E158(Class_0222E158* self, ChannelParams0222E158* params)
 {
     PAINTSPLASH_FUNC(0x0222E158, u32, self, params);
-    u32 current = self->field_0x0;
+    u32 current = self->mHead;
     if ((s32)current == 0)
         return current;
     if (gabi::at<ChannelHead0222E158>(current)->mField0x8 != self->field_0x4)
@@ -54,7 +54,7 @@ static u32 applyParamsToChannels_0222E158(Class_0222E158* self, ChannelParams022
         --remaining;
         if (remaining == 0)
             return current;
-        current = self->field_0x0;
+        current = self->mHead;
     }
 }
 

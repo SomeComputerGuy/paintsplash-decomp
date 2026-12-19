@@ -12,7 +12,7 @@ static void createAndLinkObject_02012400(Class_02012400* self)
 {
     PAINTSPLASH_FUNC(0x02012400, void, self);
     u32 created = gabi::call<u32>(0x020123A8, self);
-    self->field_0x4 = created;
+    self->mCreated0x4 = created;
     gabi::store<u8>(created + 0x2Du, 1u);
     u32 linked = gabi::load<u32>(gabi::ea(self) + 4u);
     gabi::store<u32>(linked + 4u, linked);

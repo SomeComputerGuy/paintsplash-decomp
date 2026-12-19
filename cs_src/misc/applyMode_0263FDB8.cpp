@@ -4,12 +4,12 @@
 static void applyMode_0263FDB8(Class_0263FDB8* self, s32 mode)
 {
     PAINTSPLASH_FUNC(0x0263FDB8, void, self, mode);
-    u32 table = self->field_0x44, prepared;
+    u32 table = self->mTable, prepared;
     if (mode == 0) {
-        prepared = gabi::call<u32>(0x0263F1E0, 0u, (u32)self->field_0x49);
+        prepared = gabi::call<u32>(0x0263F1E0, 0u, (u32)self->mFlag);
     } else {
         {
-            self->field_0x49 = 0u;
+            self->mFlag = 0u;
         }
         prepared = gabi::call<u32>(0x0263F1E0, 0u, 0u);
     }

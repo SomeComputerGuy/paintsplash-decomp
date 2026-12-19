@@ -11,12 +11,12 @@ static void initializeTransform02360458(Class_02360458* self, WordTriple02360458
 {
     PAINTSPLASH_FUNC(0x02360458, void, self, first, second, scale);
     u32 carried = 0;
-    carried += 1; self->field_0x0 = carried ^ 1u ^ (u32)first->mField0x0;
-    carried += 1; self->field_0x4 = carried ^ 2u ^ (u32)first->mField0x4;
-    carried += 1; self->field_0x8 = carried ^ 3u ^ (u32)first->mField0x8;
-    carried += 1; self->field_0xC = carried ^ 4u ^ (u32)second->mField0x0;
-    carried += 1; self->field_0x10 = carried ^ 5u ^ (u32)second->mField0x4; self->field_0x28 = scale;
-    carried += 1; self->field_0x14 = carried ^ 6u ^ (u32)second->mField0x8;
+    carried += 1; self->mFirst0x0 = carried ^ 1u ^ (u32)first->mField0x0;
+    carried += 1; self->mFirst0x4 = carried ^ 2u ^ (u32)first->mField0x4;
+    carried += 1; self->mFirst0x8 = carried ^ 3u ^ (u32)first->mField0x8;
+    carried += 1; self->mSecond0xC = carried ^ 4u ^ (u32)second->mField0x0;
+    carried += 1; self->mSecond0x10 = carried ^ 5u ^ (u32)second->mField0x4; self->mScale0x28 = scale;
+    carried += 1; self->mSecond0x14 = carried ^ 6u ^ (u32)second->mField0x8;
     gabi::call<void>(0x02360440, self, 1u);
 }
 

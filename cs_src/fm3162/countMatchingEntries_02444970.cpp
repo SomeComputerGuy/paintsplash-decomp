@@ -4,7 +4,7 @@
 static u32 countMatchingEntries_02444970(Class_10049384* self)
 {
     PAINTSPLASH_FUNC(0x02444970, u32, self);
-    u32 current = self->field_0xA0, end = self->field_0xA4;
+    u32 current = self->mBegin0xA0, end = self->mEnd0xA4;
     if (current != end) {
         do {
             if (((gabi::call<u32>(0x0233A9A8, gabi::load<u32>(current)) ^ 1u) & 0xFFu) != 0) break;

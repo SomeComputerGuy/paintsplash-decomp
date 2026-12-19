@@ -15,11 +15,11 @@ static void fillDerivedValues_0235DFE8(Class_0235DA00* destination, DerivedSourc
     destination->field_0x54 = gabi::load<u32>(gabi::ea(source)),
     destination->field_0x58 = gabi::load<u32>(gabi::ea(source) + 4u),
     destination->field_0x5C = gabi::load<u32>(gabi::ea(source) + 8u),
-    destination->field_0x40 = source->mFirst0x0,
-    destination->field_0x44 = source->mSecond0x4,
-    destination->field_0x4C = global,
-    destination->field_0x50 = 0,
-    destination->field_0x48 = gabi::fdivs_ppc(global, source->mThird0x8);
+    destination->mFirst0x40 = source->mFirst0x0,
+    destination->mSecond0x44 = source->mSecond0x4,
+    destination->mGlobal0x4C = global,
+    destination->mCleared0x50 = 0,
+    destination->mQuotient0x48 = gabi::fdivs_ppc(global, source->mThird0x8);
 }
 
 VERIFY(0x0235DFE8, fillDerivedValues_0235DFE8);

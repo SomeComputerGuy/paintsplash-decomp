@@ -4,7 +4,7 @@
 static u32 testFlagBit26_02262254(Class_02262254* self)
 {
     PAINTSPLASH_FUNC(0x02262254, u32, self);
-    return (self->field_0x4EC >> 26) & 1;
+    return (self->mFlags0x4EC >> 26) & 1;
 }
 
 VERIFY(0x02262254, testFlagBit26_02262254);

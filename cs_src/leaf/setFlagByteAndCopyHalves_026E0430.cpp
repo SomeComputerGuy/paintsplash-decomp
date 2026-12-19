@@ -18,7 +18,7 @@ PAINTSPLASH_OFFSET(Halfwords026E0430, mField0x8, 0x8);
 static void setFlagByteAndCopyHalves_026E0430(Class_026E0614* self, u32 flag, Halfwords026E0430* source)
 {
     PAINTSPLASH_FUNC(0x026E0430, void, self, flag, source);
-    self->field_0x155 = (u8)flag;
+    self->mFlag0x155 = (u8)flag;
     if ((s32)flag == 0) return;
     self->field_0x158 = source->mField0x0,
     self->field_0x15A = source->mField0x2,

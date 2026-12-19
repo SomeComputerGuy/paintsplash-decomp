@@ -8,16 +8,16 @@ static void setEnabled023878DC(Class_023874C8* self, u32 flag)
         if (self->field_0x96 == 0) {
             gabi::call<void>(0x0238789C, self);
         }
-        self->field_0x94 = 0;
+        self->mEnabled0x94 = 0;
         return;
     }
-    if (self->field_0x94 != 0) {
+    if (self->mEnabled0x94 != 0) {
         return;
     }
     if (self->field_0x96 == 0) {
         gabi::call<void>(0x0238789C, self);
     }
-    self->field_0x94 = 1;
+    self->mEnabled0x94 = 1;
 }
 
 VERIFY(0x023878DC, setEnabled023878DC);

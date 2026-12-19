@@ -11,7 +11,7 @@ PAINTSPLASH_OFFSET(Elem02188654, mField0x74, 0x74);
 static u32 getField0x74OfIndexedElement_02188654(Class_02188654* self)
 {
     PAINTSPLASH_FUNC(0x02188654, u32, self);
-    Elem02188654* element = gabi::at<Elem02188654>(gabi::ea(self) + self->field_0x16C.get() * 0x3Cu);
+    Elem02188654* element = gabi::at<Elem02188654>(gabi::ea(self) + self->mCount0x16C.get() * 0x3Cu);
     return element->mField0x74;
 }
 

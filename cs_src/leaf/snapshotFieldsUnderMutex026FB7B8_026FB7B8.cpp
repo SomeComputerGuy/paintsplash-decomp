@@ -6,7 +6,7 @@ static u32 snapshotFieldsUnderMutex026FB7B8(Class_026FB7B8* self, u32 target)
     PAINTSPLASH_FUNC(0x026FB7B8, u32, self, target);
     u32 audioBase = gabi::call<u32>(0x026D5C78);
     gabi::call<void>(0xC0004708u, audioBase + 0x928u);
-    if (self->field_0x185.get() == 0u) {
+    if (self->mBusy0x185.get() == 0u) {
         u32 audioBaseAgain = gabi::call<u32>(0x026D5C78);
         gabi::call<void>(0xC00047B0u, audioBaseAgain + 0x928u);
         return 0u;

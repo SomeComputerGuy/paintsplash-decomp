@@ -5,7 +5,7 @@ static void storeSixFloats_02104D4C(Class_02104D4C* self, f32 first, f32 second,
 {
     PAINTSPLASH_FUNC(0x02104D4C, void, self, first, second, third, fourth, fifth, sixth);
     if (!self) return;
-    self->field_0x0 = first, self->field_0x4 = second, self->field_0x8 = third, self->field_0xC = fourth, self->field_0x10 = fifth, self->field_0x14 = sixth;
+    self->mFirst = first, self->mSecond = second, self->mThird = third, self->mFourth = fourth, self->mFifth = fifth, self->mSixth = sixth;
 }
 
 VERIFY(0x02104D4C, storeSixFloats_02104D4C);

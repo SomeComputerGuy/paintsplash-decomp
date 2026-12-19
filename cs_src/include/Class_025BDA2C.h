@@ -3,7 +3,7 @@
 
 struct Class_025BDA2C {
     u8 _pad0x0[0x18];
-    be<u32> field_0x18;
+    be<u32> mIndex0x18;
 };
 
-PAINTSPLASH_OFFSET(Class_025BDA2C, field_0x18, 0x18);
+PAINTSPLASH_OFFSET(Class_025BDA2C, mIndex0x18, 0x18);

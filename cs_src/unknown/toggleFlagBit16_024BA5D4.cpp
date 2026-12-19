@@ -16,7 +16,7 @@ PAINTSPLASH_OFFSET(FlaggedObject024BA5D4, mField0x14, 0x14);
 static void toggleFlagBit16_024BA5D4(Class_024BA5D4* self, u32 arg4)
 {
     PAINTSPLASH_FUNC(0x024BA5D4, void, self, arg4);
-    if ((self->field_0x0 | self->field_0x4) == 0u) {
+    if ((self->mPair0x0 | self->mPair0x4) == 0u) {
         return;
     }
     if (gabi::call<u32>(0x02414A40, self) == 0u) {

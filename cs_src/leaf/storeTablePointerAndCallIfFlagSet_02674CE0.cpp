@@ -5,7 +5,7 @@ static void storeTablePointerAndCallIfFlagSet_02674CE0(Class_02674CE0* self, u32
 {
     PAINTSPLASH_FUNC(0x02674CE0, void, self, flags);
     if (!self) return;
-    self->field_0x1E4 = 0x10095950u;
+    self->mTablePointer = 0x10095950u;
     if ((flags & 1u) == 0u) return;
     gabi::call<void>(0x0241406C, self);
 }

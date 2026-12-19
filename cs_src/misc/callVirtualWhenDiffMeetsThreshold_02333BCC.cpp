@@ -11,7 +11,7 @@ static void callVirtualWhenDiffMeetsThreshold_02333BCC(Class_02333BCC* self, u32
     f32 second = gabi::call<f32>(0x02262FB8, self);
     f32 diff = gabi::fsubs_ppc(first, second);
     if (diff < gabi::load<f32>(ctx + 0x14u)) {
-        u32 subObject = self->field_0x974;
+        u32 subObject = self->mSub0x974;
         u32 function = gabi::load<u32>(subObject + 0x10Cu);
         gabi::call_ptr<void>(function, self, arg, 0u, 0u);
     }

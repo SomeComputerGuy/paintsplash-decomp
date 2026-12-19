@@ -9,7 +9,7 @@ struct Class_1003FE48 {
     be<u32> field_0x24;
     be<u32> field_0x28;
     be<u32> field_0x2C;
-    be<u32> field_0x30;
+    be<u32> mBuffer0x30;
     be<u32> field_0x34;
     be<u32> field_0x38;
     be<u32> field_0x3C;
@@ -24,7 +24,7 @@ PAINTSPLASH_OFFSET(Class_1003FE48, field_0xC, 0xC);
 PAINTSPLASH_OFFSET(Class_1003FE48, field_0x24, 0x24);
 PAINTSPLASH_OFFSET(Class_1003FE48, field_0x28, 0x28);
 PAINTSPLASH_OFFSET(Class_1003FE48, field_0x2C, 0x2C);
-PAINTSPLASH_OFFSET(Class_1003FE48, field_0x30, 0x30);
+PAINTSPLASH_OFFSET(Class_1003FE48, mBuffer0x30, 0x30);
 PAINTSPLASH_OFFSET(Class_1003FE48, field_0x34, 0x34);
 PAINTSPLASH_OFFSET(Class_1003FE48, field_0x38, 0x38);
 PAINTSPLASH_OFFSET(Class_1003FE48, field_0x3C, 0x3C);

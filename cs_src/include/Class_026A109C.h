@@ -3,9 +3,9 @@
 
 struct Class_026A109C {
     u8 _pad0x0[0x8];
-    be<u32> field_0x8;
+    be<u32> mFirstKey;
     be<u16> field_0xC;
 };
 
-PAINTSPLASH_OFFSET(Class_026A109C, field_0x8, 0x8);
+PAINTSPLASH_OFFSET(Class_026A109C, mFirstKey, 0x8);
 PAINTSPLASH_OFFSET(Class_026A109C, field_0xC, 0xC);

@@ -7,8 +7,8 @@ static u32 tryRegister10040504_023BE650(Class_023BE650* self)
     if (!self) {
         return 0;
     }
-    u32 offset = self->field_0x40;
-    u32 target = offset != 0 ? gabi::ea(&self->field_0x40) + offset : 0u;
+    u32 offset = self->mOffset0x40;
+    u32 target = offset != 0 ? gabi::ea(&self->mOffset0x40) + offset : 0u;
     return gabi::call<u32>(0x026A11F0, target, 0x10040504u) != 0;
 }
 

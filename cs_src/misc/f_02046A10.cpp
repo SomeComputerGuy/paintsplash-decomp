@@ -24,7 +24,7 @@ static s32 destroy02046A10(Class_02046A10* self, Node02046A10* node)
     gabi::call<s32>(0x02046A10, self, node->mChild0x8.get());
     gabi::call<void>(0x020FBA7C, &node->mField0x10, 2);
     gabi::call_ptr<void>(g_100B3338.get(), node);
-    self->field_0x28 -= 1;
+    self->mCount -= 1;
     return 0;
 }
 

@@ -4,7 +4,7 @@
 static u32 findEntryValue_022ECB5C(Class_022ECB5C* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x022ECB5C, u32, self, value);
-    u32 entry = self->field_0xB0.get() + self->field_0xAC.get() * 0x1A4u + 0x20;
+    u32 entry = self->mBase0xB0.get() + self->mIndex0xAC.get() * 0x1A4u + 0x20;
     if (value == 0) {
         return 0;
     }

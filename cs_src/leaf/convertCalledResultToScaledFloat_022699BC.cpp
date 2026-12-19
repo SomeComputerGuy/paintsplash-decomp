@@ -18,7 +18,7 @@ PAINTSPLASH_OFFSET(Inner022699BC, mVtable0x974, 0x974);
 static f32 convertCalledResultToScaledFloat_022699BC(Class_022699BC* self)
 {
     PAINTSPLASH_FUNC(0x022699BC, f32, self);
-    Inner022699BC* inner = gabi::at<Inner022699BC>(self->field_0x4);
+    Inner022699BC* inner = gabi::at<Inner022699BC>(self->mInner0x4);
     u32 function = inner->mVtable0x974->mSlot0x94.get();
     u32 result = gabi::call_ptr<u32>(function, inner);
     f64 wide = 4503599627370496.0 + (f64)(result ^ 0x80000000u);

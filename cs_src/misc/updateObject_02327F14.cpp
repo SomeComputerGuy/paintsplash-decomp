@@ -25,7 +25,7 @@ static void updateObject_02327F14(Class_02327F14* self)
     tmp1->mField0x0 &= 0xFFFFFFBFu;
     Tmp02327F14* tmp2 = gabi::at<Tmp02327F14>(gabi::call<u32>(0x0231B2BCu, self));
     u32 inner;
-    tmp2->mField0x0 &= 0xFFFFFFFEu, inner = self->field_0xC78;
+    tmp2->mField0x0 &= 0xFFFFFFFEu, inner = self->mInner0xC78;
     f32 value = gabi::at<Inner02327F14>(inner)->mFloat0x8;
     u32 callResult = gabi::call<u32>(0x023206ACu, self, value);
     Vec02327F14* vec1 = gabi::at<Vec02327F14>(gabi::call<u32>(0x02412948u, callResult));

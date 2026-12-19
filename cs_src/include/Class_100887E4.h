@@ -5,7 +5,7 @@ struct Class_100887E4 {
     u8 _pad0x0[0x4];
     be<u32> field_0x4;
     be<u32> field_0x8;
-    be<u32> field_0xC;
+    be<u32> mTable0xC;
     u8 _pad0x10[0x4];
     be<u32> field_0x14;
     be<u32> field_0x18;
@@ -26,14 +26,14 @@ struct Class_100887E4 {
     be<u8> field_0x77;
     be<u8> field_0x78;
     u8 _pad0x79[0xF];
-    be<u8> field_0x88;
+    be<u8> mFlag0x88;
     be<u8> field_0x89;
     be<u8> field_0x8A;
 };
 
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x4, 0x4);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x8, 0x8);
-PAINTSPLASH_OFFSET(Class_100887E4, field_0xC, 0xC);
+PAINTSPLASH_OFFSET(Class_100887E4, mTable0xC, 0xC);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x14, 0x14);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x18, 0x18);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x2C, 0x2C);
@@ -47,6 +47,6 @@ PAINTSPLASH_OFFSET(Class_100887E4, field_0x71, 0x71);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x72, 0x72);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x77, 0x77);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x78, 0x78);
-PAINTSPLASH_OFFSET(Class_100887E4, field_0x88, 0x88);
+PAINTSPLASH_OFFSET(Class_100887E4, mFlag0x88, 0x88);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x89, 0x89);
 PAINTSPLASH_OFFSET(Class_100887E4, field_0x8A, 0x8A);

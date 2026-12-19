@@ -20,12 +20,12 @@ static void restartObject0217AA04(Class_0217AAA4* self)
     if (self->field_0x1 == 0) {
         return;
     }
-    if ((self->field_0x260 | self->field_0x264) != 0
+    if ((self->mPairField0x0 | self->mPairField0x4) != 0
         && gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x260u) != 0) {
         gabi::FrameLocal<QueueState0217AA04> local(8u);
-        local->mField0x0 = self->field_0x260.get(), local->mField0x4 = self->field_0x264.get(), local->mField0x8 = 0, local->mField0xC = 0;
+        local->mField0x0 = self->mPairField0x0.get(), local->mField0x4 = self->mPairField0x4.get(), local->mField0x8 = 0, local->mField0xC = 0;
         gabi::call<void>(0x02165CE0, g_100B5F50.get(), local.get());
-        self->field_0x260 = 0, self->field_0x264 = 0;
+        self->mPairField0x0 = 0, self->mPairField0x4 = 0;
     }
     gabi::call<void>(0x0217A6C8, self);
 }

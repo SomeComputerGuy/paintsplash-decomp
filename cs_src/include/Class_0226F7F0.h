@@ -3,7 +3,7 @@
 
 struct Class_0226F7F0 {
     u8 _pad0x0[0xE4];
-    be<u32> field_0xE4;
+    be<u32> mTotal0xE4;
 };
 
-PAINTSPLASH_OFFSET(Class_0226F7F0, field_0xE4, 0xE4);
+PAINTSPLASH_OFFSET(Class_0226F7F0, mTotal0xE4, 0xE4);

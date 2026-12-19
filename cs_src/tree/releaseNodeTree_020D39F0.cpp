@@ -32,7 +32,7 @@ static u32 releaseNodeTree_020D39F0(Class_020D494C* self, Node020D39F0* node)
         if (field0x24 != 0u) {
             node->mField0x28 = 0u, field0x24 = node->mField0x24.get(), (field0x24 != gabi::ea(node) + 0x30u ? (gabi::call_ptr<void>(g_100B3338.get(), field0x24), 0) : 0);
         }
-        node->mField0x24 = 0u, node->mField0x2C = 0u, gabi::call<void>(0x020FBA7C, gabi::at<Inner020D39F0>(gabi::ea(node) + 0x14u), 2u), gabi::call_ptr<void>(g_100B3338.get(), node), self->field_0x3C -= 1u;
+        node->mField0x24 = 0u, node->mField0x2C = 0u, gabi::call<void>(0x020FBA7C, gabi::at<Inner020D39F0>(gabi::ea(node) + 0x14u), 2u), gabi::call_ptr<void>(g_100B3338.get(), node), self->mCount0x3C -= 1u;
         return 0u;
     }
     return 0xFFFFFFFFu;

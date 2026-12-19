@@ -4,7 +4,7 @@
 static u32 getField0x89IfField0x72Zero_025D081C(Class_10088290* self)
 {
     PAINTSPLASH_FUNC(0x025D081C, u32, self);
-    if (self->field_0x72 == 0) return gabi::call<u32>(0x025DAC50, self);
+    if (self->mFlag0x72 == 0) return gabi::call<u32>(0x025DAC50, self);
     return self->field_0x89;
 }
 

@@ -20,7 +20,7 @@ static u32 dispatchHandler_026D13F4(Class_026D0370* self, u32 second, u32 third)
 {
     PAINTSPLASH_FUNC(0x026D13F4, u32, self, second, third);
     u32 result = gabi::call<u32>(0x026D1344, (u32)self->field_0x0, second, third);
-    u32 handlerAddress = self->field_0x4;
+    u32 handlerAddress = self->mHandler0x4;
     if (handlerAddress == 0u) {
         return result;
     }

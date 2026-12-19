@@ -21,9 +21,9 @@ struct ByteGlobal025C8434 {
 static void clearVoicesAndCallback_025C8434(Class_025C8434* self)
 {
     PAINTSPLASH_FUNC(0x025C8434, void, self);
-    if (self->field_0x2BC == 0u) return;
+    if (self->mFlag0x2BC == 0u) return;
     gabi::call<void>(0xC0004650u, 0x101663D0u);
-    gabi::call<void>(0xC0004BB8u, gabi::at<CallbackGlobal025C8434>(0x101663CCu)->mValue0x0.get()); gabi::at<CallbackGlobal025C8434>(0x101663CCu)->mValue0x0 = 0u; gabi::at<ByteGlobal025C8434>(0x10166408u)->mValue0x0 = 0u; self->field_0x2BC = 0u;
+    gabi::call<void>(0xC0004BB8u, gabi::at<CallbackGlobal025C8434>(0x101663CCu)->mValue0x0.get()); gabi::at<CallbackGlobal025C8434>(0x101663CCu)->mValue0x0 = 0u; gabi::at<ByteGlobal025C8434>(0x10166408u)->mValue0x0 = 0u; self->mFlag0x2BC = 0u;
     for (u32 count = 2u; count != 0u; count--) {
         u32 offset = (2u - count) * 0x13Cu;
         Voice025C8434* voice = gabi::at<Voice025C8434>(gabi::ea(self) + 0x40u + offset);

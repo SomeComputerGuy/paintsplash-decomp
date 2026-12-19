@@ -15,11 +15,11 @@ static void initSlot022C6460(be<u32>& slot, u32 value)
 static void initSlots022C6460(Class_022C6460* self)
 {
     PAINTSPLASH_FUNC(0x022C6460, void, self);
-    initSlot022C6460(self->field_0x64, 0x100315A8u);
-    initSlot022C6460(self->field_0x68, 0x10031640u);
-    initSlot022C6460(self->field_0x6C, 0x100316D8u);
-    initSlot022C6460(self->field_0x74, 0x10031778u);
-    initSlot022C6460(self->field_0x78, 0x10031810u);
+    initSlot022C6460(self->mSlot0x64, 0x100315A8u);
+    initSlot022C6460(self->mSlot0x68, 0x10031640u);
+    initSlot022C6460(self->mSlot0x6C, 0x100316D8u);
+    initSlot022C6460(self->mSlot0x74, 0x10031778u);
+    initSlot022C6460(self->mSlot0x78, 0x10031810u);
 }
 
 VERIFY(0x022C6460, initSlots022C6460);

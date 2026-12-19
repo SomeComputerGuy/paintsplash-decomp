@@ -8,7 +8,7 @@ static void updateFlagsIfInnerByteSet_0215C3F8(Class_0215C3F8* self, u32 value)
     u32 result = gabi::call<u32>(0x02134AD0, inner);
     if (gabi::load<u8>(result + 1u) != 0u) {
         gabi::call<void>(0x021645C4, result, value);
-        self->field_0x120 &= 0xFFFFFFFBu;
+        self->mFlags0x120 &= 0xFFFFFFFBu;
     }
 }
 

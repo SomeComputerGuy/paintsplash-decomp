@@ -8,7 +8,7 @@ struct Class_022AEA44 {
     u8 _pad0xC[0x20];
     be<u32> field_0x2C;
     be<u32> field_0x30;
-    be<u8> field_0x34;
+    be<u8> mFlagByte0x34;
     u8 _pad0x35[0x3];
     union {
         be<u32> field_0x38;
@@ -41,7 +41,7 @@ PAINTSPLASH_OFFSET(Class_022AEA44, field_0x4, 0x4);
 PAINTSPLASH_OFFSET(Class_022AEA44, field_0x8, 0x8);
 PAINTSPLASH_OFFSET(Class_022AEA44, field_0x2C, 0x2C);
 PAINTSPLASH_OFFSET(Class_022AEA44, field_0x30, 0x30);
-PAINTSPLASH_OFFSET(Class_022AEA44, field_0x34, 0x34);
+PAINTSPLASH_OFFSET(Class_022AEA44, mFlagByte0x34, 0x34);
 PAINTSPLASH_OFFSET(Class_022AEA44, field_0x38, 0x38);
 PAINTSPLASH_OFFSET(Class_022AEA44, field_0x38_f32, 0x38);
 PAINTSPLASH_OFFSET(Class_022AEA44, field_0x3C, 0x3C);

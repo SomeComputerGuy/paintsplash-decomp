@@ -17,7 +17,7 @@ PAINTSPLASH_OFFSET(NotifyTarget02385700, mFunction, 0x2C);
 static u32 replaceAndNotify_02385700(Class_02385700* self, NotifyMiddle02385700* replacement)
 {
     PAINTSPLASH_FUNC(0x02385700, u32, self, replacement);
-    u32 previous = self->field_0x108; self->field_0x108 = gabi::ea(replacement); u32 fn = replacement->mTarget->mFunction; gabi::call_ptr<void>(fn, gabi::ea(replacement), previous);
+    u32 previous = self->mCurrent; self->mCurrent = gabi::ea(replacement); u32 fn = replacement->mTarget->mFunction; gabi::call_ptr<void>(fn, gabi::ea(replacement), previous);
     return previous;
 }
 

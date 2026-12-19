@@ -13,11 +13,11 @@ static void updateList_0225C268(Class_0225C268* self)
     }
     u32 i = 0;
     for (;;) {
-        u32 base = self->field_0x248;
+        u32 base = self->mBase0x248;
         if (base == 0u) {
             break;
         }
-        s32 count = (s32)(self->field_0x24C - base);
+        s32 count = (s32)(self->mEnd0x24C - base);
         count >>= 2;
         if (!(i < (u32)count)) {
             break;

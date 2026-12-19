@@ -11,16 +11,16 @@ static u32 sumTableEntries02733308_02733308(Class_02732D94* holder, OutPair02733
     PAINTSPLASH_FUNC(0x02733308, u32, holder, out);
     if (out == nullptr) return 0xFF676984u;
     u64 sum = 0u; u32 found = 0u;
-        for (u32 index = 0u; (s32)index < (s32)holder->field_0xA4.get(); index++) {
-        u32 entry = gabi::load<u32>(holder->field_0xA0.get() + index * 4u);
+        for (u32 index = 0u; (s32)index < (s32)holder->mCount0xA4.get(); index++) {
+        u32 entry = gabi::load<u32>(holder->mBase0xA0.get() + index * 4u);
         if (entry == 0u) continue;
         if (gabi::call<s32>(0x027359F8, entry) <= 0) continue;
-        u32 transformed; transformed = gabi::call<u32>(0x02735AF8, gabi::load<u32>(holder->field_0xA0.get() + index * 4u)), found = 1u;
+        u32 transformed; transformed = gabi::call<u32>(0x02735AF8, gabi::load<u32>(holder->mBase0xA0.get() + index * 4u)), found = 1u;
         for (s32 j = (s32)index - 1; j >= 0; j--) {
-            u32 previous = gabi::load<u32>(holder->field_0xA0.get() + (u32)j * 4u);
+            u32 previous = gabi::load<u32>(holder->mBase0xA0.get() + (u32)j * 4u);
             sum += gabi::call<u32>(0x0273546C, previous, 0xFFFFFFFFu);
         }
-        sum += gabi::call<u32>(0x0273546C, gabi::load<u32>(holder->field_0xA0.get() + index * 4u), transformed);
+        sum += gabi::call<u32>(0x0273546C, gabi::load<u32>(holder->mBase0xA0.get() + index * 4u), transformed);
         break;
     }
     out->mHigh0x0.set((u32)(sum >> 32)), out->mLow0x4.set((u32)sum);

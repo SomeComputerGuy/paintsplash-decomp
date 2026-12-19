@@ -5,8 +5,8 @@
 static s32 quantizeFieldC_0243BDF4(Class_0243BCE4* self)
 {
     PAINTSPLASH_FUNC(0x0243BDF4, s32, self);
-    if (self->field_0x39.get() == 0u) {
-        f32 scaled = gabi::fmuls_ppc(self->field_0xC.get(), g_100475E8.get());
+    if (self->mScaleEnabled.get() == 0u) {
+        f32 scaled = gabi::fmuls_ppc(self->mValue.get(), g_100475E8.get());
         return (s32)(s8)gabi::ftoi(scaled);
     }
     return 0;

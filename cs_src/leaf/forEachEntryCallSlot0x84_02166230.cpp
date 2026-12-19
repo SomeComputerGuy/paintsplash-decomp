@@ -17,7 +17,7 @@ PAINTSPLASH_OFFSET(Resolved02166230, mVtable0x4, 4);
 static void forEachEntryCallSlot0x84_02166230(Class_02166230* self)
 {
     PAINTSPLASH_FUNC(0x02166230, void, self);
-    if (self->field_0x1 == 0u) return;
+    if (self->mFlag0x1 == 0u) return;
     for (u32 index = 0; index < 10u; index++) {
         u32 entry = gabi::load<u32>(gabi::ea(self) + 0x18u + index * 4u);
         if (entry == 0u) continue;

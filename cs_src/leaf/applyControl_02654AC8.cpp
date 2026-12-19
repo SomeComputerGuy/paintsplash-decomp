@@ -18,8 +18,8 @@ static void applyControl02654AC8(Class_02654AC8* self, u32 unused, Source02654AC
     PAINTSPLASH_FUNC(0x02654AC8, void, self, unused, source);
     gabi::Local<ControlReg02654AC8> control;
     control->mValue0x0 = source->mControl0x94;
-    gabi::call<void>(0x026A3C54, control.get(), (u32)self->field_0x4);
-    if ((u32)self->field_0x4 != 0u) {
+    gabi::call<void>(0x026A3C54, control.get(), (u32)self->mMode0x4);
+    if ((u32)self->mMode0x4 != 0u) {
         gabi::call<void>(0x026A3C64, control.get(), 1u);
         gabi::call<void>(0x026A3C74, control.get(), 0u);
         gabi::call<void>(0x026A3C90, control.get(), 7u);

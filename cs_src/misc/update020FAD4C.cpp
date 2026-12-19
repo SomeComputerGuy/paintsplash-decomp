@@ -4,9 +4,9 @@
 static s32 update020FAD4C(Class_10012F58* self)
 {
     PAINTSPLASH_FUNC(0x020FAD4C, s32, self);
-    u32 base = (self->field_0xC = self->field_0xC & 0x7FFFFFFFu, gabi::ea(self));
+    u32 base = (self->mFlags0xC = self->mFlags0xC & 0x7FFFFFFFu, gabi::ea(self));
     if (gabi::call<s32>(0x02027504, base + 8u) == 1) {
-        u32 inner = self->field_0x10;
+        u32 inner = self->mInner0x10;
         if (inner != 0) {
             u32 value = gabi::at<be<u32>>(inner)->get();
             if (value != 0) {
@@ -22,8 +22,8 @@ static s32 update020FAD4C(Class_10012F58* self)
     if (result != 0) {
         return result;
     }
-    if ((self->field_0xC & 0x40000000u) == 0) {
-        self->field_0xC = self->field_0xC | 0x40000000u;
+    if ((self->mFlags0xC & 0x40000000u) == 0) {
+        self->mFlags0xC = self->mFlags0xC | 0x40000000u;
         gabi::call<void>(0x020FACFC, self);
     }
     return 0;

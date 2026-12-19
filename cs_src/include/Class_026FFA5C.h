@@ -3,7 +3,7 @@
 
 struct Class_026FFA5C {
     u8 _pad0x0[0x4A0];
-    be<u32> field_0x4A0;
+    be<u32> mTrackCount;
 };
 
-PAINTSPLASH_OFFSET(Class_026FFA5C, field_0x4A0, 0x4A0);
+PAINTSPLASH_OFFSET(Class_026FFA5C, mTrackCount, 0x4A0);

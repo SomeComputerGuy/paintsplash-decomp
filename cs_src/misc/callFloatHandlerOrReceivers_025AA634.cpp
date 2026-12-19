@@ -22,7 +22,7 @@ static void callReceiverFunc_025AA634(Receiver025AA634* receiver, f32 floatValue
 static void callFloatHandlerOrReceivers_025AA634(Class_025AA634* self, f32 floatValue)
 {
     PAINTSPLASH_FUNC(0x025AA634, void, self, floatValue);
-    if (self->field_0xD0.get() != 0 || self->field_0xD1.get() != 0) {
+    if (self->mFlag0xD0.get() != 0 || self->mFlag0xD1.get() != 0) {
         gabi::call<void>(0x025A2BD0, floatValue);
         return;
     }

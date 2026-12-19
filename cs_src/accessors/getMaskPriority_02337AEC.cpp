@@ -4,10 +4,10 @@
 static u32 getMaskPriority_02337AEC(Class_02337A7C* self)
 {
     PAINTSPLASH_FUNC(0x02337AEC, u32, self);
-    if ((self->field_0x8 & 4u) == 0) {
+    if ((self->mFlags0x8 & 4u) == 0) {
         return 0;
     }
-    if ((self->field_0x24 & 4u) == 0) {
+    if ((self->mFlags0x24 & 4u) == 0) {
         return 1;
     }
     return 2;

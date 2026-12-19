@@ -10,7 +10,7 @@ static void initFromData0227C5BC(Class_0228CE5C* self, u8* data)
     }
     u32 dataEa = gabi::ea(data);
     self->field_0x8 = dataEa, self->field_0x0 = dataEa + 0x4u, self->field_0x4 = dataEa + 0x218u,
-    self->field_0xC = 1u;
+    self->mActive = 1u;
 }
 
 VERIFY(0x0227C5BC, initFromData0227C5BC);

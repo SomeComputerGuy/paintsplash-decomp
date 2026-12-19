@@ -5,7 +5,7 @@ static void storeAllOnesIfNonNull_02460CF0(Class_02460CF0* value)
 {
     PAINTSPLASH_FUNC(0x02460CF0, void, value);
     if (value != nullptr) {
-        value->field_0x0 = 0xFFFFFFFFu;
+        value->mValue = 0xFFFFFFFFu;
     }
 }
 

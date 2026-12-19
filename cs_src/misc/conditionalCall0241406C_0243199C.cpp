@@ -7,7 +7,7 @@ static void conditionalCall0241406C_0243199C(Class_0243199C* self, u32 flag)
     if (self == nullptr) {
         return;
     }
-    gabi::call<void>(0x02377FC0, (u32)self->field_0x0);
+    gabi::call<void>(0x02377FC0, (u32)self->mHeld0x0);
     if ((flag & 1u) == 0) {
         return;
     }

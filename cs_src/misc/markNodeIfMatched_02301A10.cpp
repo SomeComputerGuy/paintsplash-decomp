@@ -17,8 +17,8 @@ static void markNodeIfMatched_02301A10(Class_02301A10* self)
     if (self->field_0x44 != 0) {
         gabi::call<void>(0x023055F8, (u32)self->field_0x44);
     }
-    if (self->field_0x48 != 0) {
-        Node02301A10* node = gabi::at<Node02301A10>((u32)self->field_0x48);
+    if (self->mNode0x48 != 0) {
+        Node02301A10* node = gabi::at<Node02301A10>((u32)self->mNode0x48);
         if (node->mField0x8 == self->field_0x4C) {
             node->mField0x16 = 1;
         }

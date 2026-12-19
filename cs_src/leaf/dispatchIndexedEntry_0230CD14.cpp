@@ -4,7 +4,7 @@
 static void dispatchIndexedEntry_0230CD14(Class_0230CD14* self)
 {
     PAINTSPLASH_FUNC(0x0230CD14, void, self);
-    u32 entry = gabi::load<u32>(gabi::ea(self) + ((self->field_0x4C << 2) & 0xFFFFFFFCu) + 4u);
+    u32 entry = gabi::load<u32>(gabi::ea(self) + ((self->mIndex0x4C << 2) & 0xFFFFFFFCu) + 4u);
     gabi::call<void>(0x02306ADC, entry);
 }
 

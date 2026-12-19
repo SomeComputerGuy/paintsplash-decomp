@@ -17,8 +17,8 @@ static u32 copyTwoFields_0272A534(Class_0272A534* dest, PairSource_0272A534* src
     if (src == nullptr) {
         return 0xFF676984u;
     }
-    dest->field_0x0 = src->first;
-    dest->field_0x4 = src->second;
+    dest->first = src->first;
+    dest->second = src->second;
     return 0;
 }
 

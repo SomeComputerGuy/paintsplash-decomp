@@ -20,8 +20,8 @@ static void insertNode_0204E3C0(Class_0204E3C0* owner, LinkNode0204E3C0* node, L
     inserted->mNext0x4 = next;
     node->mNext0x4 = gabi::ea(inserted);
     inserted->mPrev0x0 = gabi::ea(node);
-    if (owner->field_0x2C == gabi::ea(node)) {
-        owner->field_0x2C = gabi::ea(inserted);
+    if (owner->mHead0x2C == gabi::ea(node)) {
+        owner->mHead0x2C = gabi::ea(inserted);
     }
 }
 

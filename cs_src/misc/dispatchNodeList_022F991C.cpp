@@ -23,7 +23,7 @@ static void dispatchNodeList_022F991C(Class_022F991C* self, u32 argR4, f64 value
 {
     PAINTSPLASH_FUNC(0x022F991C, void, self, argR4, value);
     u32 headAddr = gabi::ea(self) + 0x1C;
-    Node022F991C* node = (self->field_0xC == 0 && argR4 == 0) ? nullptr : gabi::at<HeadHolder022F991C>(gabi::load<u32>(headAddr))->mNode0x0.get();
+    Node022F991C* node = (self->mFlag0xC == 0 && argR4 == 0) ? nullptr : gabi::at<HeadHolder022F991C>(gabi::load<u32>(headAddr))->mNode0x0.get();
     if (!node) return;
     for (;;) {
         gabi::call_ptr<void>(node->mFuncHolder0x18->mFunc0x74.get(), node, argR4, value);

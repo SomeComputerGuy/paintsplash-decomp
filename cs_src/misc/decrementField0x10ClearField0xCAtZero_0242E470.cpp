@@ -4,11 +4,11 @@
 static void decrementField0x10ClearField0xCAtZero_0242E470(Class_0242E494* self)
 {
     PAINTSPLASH_FUNC(0x0242E470, void, self);
-    if (self->field_0x10 == 0) {
+    if (self->mCount0x10 == 0) {
         return;
     }
-    self->field_0x10 -= 1;
-    if ((u32)self->field_0x10 != 0) {
+    self->mCount0x10 -= 1;
+    if ((u32)self->mCount0x10 != 0) {
         return;
     }
     self->field_0xC = 0;

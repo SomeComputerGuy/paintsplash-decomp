@@ -19,7 +19,7 @@ PAINTSPLASH_OFFSET(DerefInput02561A4C, mField0x1C, 0x1C);
 static void compareLinked02561A4C(Class_02561A4C* self, DerefInput02561A4C* other)
 {
     PAINTSPLASH_FUNC(0x02561A4C, void, self, other);
-    u32 linked = self->field_0x4.get();
+    u32 linked = self->mLinked0x4.get();
     if (linked != 0) {
         Opaque02561A4C* derefed = gabi::call<Opaque02561A4C*>(0x0211E564, other);
         Opaque02561A4C* compared = gabi::call<Opaque02561A4C*>(0x023855E0, gabi::at<u8>(g_100B5EC8.get()), derefed);

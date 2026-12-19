@@ -12,7 +12,7 @@ static u32 writeSoundChannelValues_027152FC(Class_027152FC* self, U16Out027152FC
     u32 first = gabi::call<u32>(0x0271209C, subObject);
     u32 second = gabi::call<u32>(0x02712124, subObject);
     if (firstOut == nullptr || secondOut == nullptr) return 0xFF676984u;
-    if (self->field_0x180 == 0x74783367u) {
+    if (self->mMagic0x180 == 0x74783367u) {
         firstOut->mValue = (u16)firstLow;
         secondOut->mValue = (u16)secondLow;
     } else {

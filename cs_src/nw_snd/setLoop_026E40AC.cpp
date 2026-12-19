@@ -27,13 +27,13 @@ static void setLoop026E40AC(Class_026E6084* self, WaveLoop026E40AC* wave)
         gabi::Local<AdpcmLoop026E40AC> parameters;
         parameters->mPredictor = source->mPredictor, parameters->mHistory[0] = source->mHistory[0],
             parameters->mHistory[1] = source->mHistory[1];
-        gabi::call<void>(0xC0004CA8, (u32)self->field_0x8, 0u);
-        gabi::call<void>(0xC0004BF8, (u32)self->field_0x8, parameters.get());
+        gabi::call<void>(0xC0004CA8, (u32)self->mAxVoice, 0u);
+        gabi::call<void>(0xC0004BF8, (u32)self->mAxVoice, parameters.get());
     } else {
         gabi::Local<AdpcmLoop026E40AC> parameters;
         parameters->mPredictor = (s16)wave->mData->mFirst.get();
-        gabi::call<void>(0xC0004CA8, (u32)self->field_0x8, 1u);
-        gabi::call<void>(0xC0004BF8, (u32)self->field_0x8, parameters.get());
+        gabi::call<void>(0xC0004CA8, (u32)self->mAxVoice, 1u);
+        gabi::call<void>(0xC0004BF8, (u32)self->mAxVoice, parameters.get());
     }
 }
 

@@ -17,8 +17,8 @@ PAINTSPLASH_OFFSET(Holder0235CF14, mSink0x164, 0x164);
 static void multiplyFirstTwoFieldsAndStoreThrough0x164Plus0x5C_0235CF14(Class_0235CF14* self, Holder0235CF14* holder)
 {
     PAINTSPLASH_FUNC(0x0235CF14, void, self, holder);
-    f32 product = gabi::fmuls_ppc(self->field_0x0, self->field_0x4);
-    self->field_0x8 = product; holder->mSink0x164->mValue0x5C = product;
+    f32 product = gabi::fmuls_ppc(self->mFirst0x0, self->mSecond0x4);
+    self->mThird0x8 = product; holder->mSink0x164->mValue0x5C = product;
 }
 
 VERIFY(0x0235CF14, multiplyFirstTwoFieldsAndStoreThrough0x164Plus0x5C_0235CF14);

@@ -16,10 +16,10 @@ PAINTSPLASH_OFFSET(HeapChildren0274F088, mRoot0x4, 0x4);
 static void initializeFrameHeap_0274F088(Class_0274F088* self, u32 tag, u32 first, u32 last, u32 flags)
 {
     PAINTSPLASH_FUNC(0x0274F088, void, self, tag, first, last, flags);
-    self->field_0x14 = tag;
-    self->field_0xC = first + (self->field_0x14.get() + 1u) - (tag + 1u);
-    self->field_0x10 = last + (self->field_0xC.get() + 1u) - (first + 1u);
-    self->field_0x24 = self->field_0x10.get() - last;
+    self->mSignature0x14 = tag;
+    self->mBegin0xC = first + (self->mSignature0x14.get() + 1u) - (tag + 1u);
+    self->mEnd0x10 = last + (self->mBegin0xC.get() + 1u) - (first + 1u);
+    self->mOptions0x24 = self->mEnd0x10.get() - last;
     gabi::call<void>(0x0274F024u, gabi::ea(self), flags);
     gabi::call<void>(0x0274F040u, gabi::ea(self), first, last - first);
     u32 parent = gabi::call<u32>(0x0274EFDCu, gabi::ea(self));

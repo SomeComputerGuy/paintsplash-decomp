@@ -17,7 +17,7 @@ PAINTSPLASH_OFFSET(Entry021BA1DC, mInner0x4, 4);
 static void dispatchArrayEntries_021BA1DC(Class_021BA1DC* self)
 {
     PAINTSPLASH_FUNC(0x021BA1DC, void, self);
-    if (self->field_0x9 == 0u) return;
+    if (self->mActive0x9 == 0u) return;
     gabi::call<u32>(0x021B7DD8, self);
     u32 array = gabi::ea(self) + 0xF0u;
     for (u32 i = 0; i < 0x1Bu; i++) {

@@ -19,7 +19,7 @@ static void storeSlot_0226F3DC(Class_0226F7F0* self, SlotArg0226F3DC* arg, u32 i
     PAINTSPLASH_FUNC(0x0226F3DC, void, self, arg, index);
     Slot0226F3DC* slot = gabi::at<Slot0226F3DC>(gabi::ea(self) + index * 12u + 0x80u);
     u32 total;
-    total = self->field_0xE4, slot->mArg0x00 = arg, slot->mTotal0x04 = total, total = total + arg->mAmount0x34, self->field_0xE4 = total, slot->mRemaining0x08 = total - 1u;
+    total = self->mTotal0xE4, slot->mArg0x00 = arg, slot->mTotal0x04 = total, total = total + arg->mAmount0x34, self->mTotal0xE4 = total, slot->mRemaining0x08 = total - 1u;
 }
 
 VERIFY(0x0226F3DC, storeSlot_0226F3DC);

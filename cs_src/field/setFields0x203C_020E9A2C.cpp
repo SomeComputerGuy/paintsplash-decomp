@@ -7,7 +7,7 @@ static s32 setFields0x203C_020E9A2C(Class_10011048* self, u32 first, u32 second,
     if ((first == 0 && second != 0) || (first != 0 && second == 0)) {
         return -5;
     }
-    self->field_0x203C = first, self->field_0x2040 = second, self->field_0x2044 = third;
+    self->mCallback0x203C = first, self->mFunc0x2040 = second, self->mArgument0x2044 = third;
     return 0;
 }
 

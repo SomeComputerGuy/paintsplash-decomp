@@ -6,7 +6,7 @@ static void destroyInstance021793D4(Class_021793D4* self, u32 flags)
     PAINTSPLASH_FUNC(0x021793D4, void, self, flags);
     if (self == nullptr)
         return;
-    self->field_0x4 = 0x1001D148u;
+    self->mVtable0x4 = 0x1001D148u;
     gabi::call<void>(0x02179378, self);
     gabi::call<void>(0x0216C8E8, self, 0u);
     if ((flags & 1u) != 0u)

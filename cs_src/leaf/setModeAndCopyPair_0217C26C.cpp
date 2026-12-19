@@ -13,7 +13,7 @@ static void setModeAndCopyPair_0217C26C(Class_0217C26C* self, Pair0217C26C* src)
     PAINTSPLASH_FUNC(0x0217C26C, void, self, src);
     u32 first;
     u32 second;
-    { self->field_0x4E0 = 2u; }
+    { self->mMode0x4E0 = 2u; }
     { first = src->mField0x0; }
     { second = src->mField0x4; }
     { self->field_0x4D0 = first; }

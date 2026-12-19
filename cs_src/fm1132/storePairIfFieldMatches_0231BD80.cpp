@@ -6,7 +6,7 @@ static u32 storePairIfFieldMatches_0231BD80(Class_0231D158* self, u32 expectedKe
     PAINTSPLASH_FUNC(0x0231BD80, u32, self, expectedKey, valueAtCB8, valueAtCBC);
     u32 result = gabi::call<u32>(0x0231BCC0, self);
     if (result == 0u) return result;
-    if (self->field_0xCA8.get() == expectedKey) {
+    if (self->mKey0xCA8.get() == expectedKey) {
         self->field_0xCBC = valueAtCBC, self->field_0xCB8 = valueAtCB8;
     }
     return result;

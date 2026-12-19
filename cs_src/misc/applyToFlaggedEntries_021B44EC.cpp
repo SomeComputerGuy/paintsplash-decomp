@@ -22,7 +22,7 @@ static void applyToFlaggedEntries_021B44EC(Class_021B44EC* self, FlaggedParam021
         return;
     }
     u32 index = 0;
-    if ((s32)index >= (s32)self->field_0x3414.get())
+    if ((s32)index >= (s32)self->mCount0x3414.get())
         return;
     u32 selfAddr = gabi::ea(self);
     do {
@@ -34,7 +34,7 @@ static void applyToFlaggedEntries_021B44EC(Class_021B44EC* self, FlaggedParam021
                 gabi::call<void>(0x021BC970, objectAddr, scale);
         }
         ++index;
-    } while ((s32)index < (s32)self->field_0x3414.get());
+    } while ((s32)index < (s32)self->mCount0x3414.get());
 }
 
 VERIFY(0x021B44EC, applyToFlaggedEntries_021B44EC);

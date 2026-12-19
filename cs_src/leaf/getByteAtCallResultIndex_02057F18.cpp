@@ -6,7 +6,7 @@ static u32 getByteAtCallResultIndex_02057F18(Class_02057F18* self, u32 otherArgu
     PAINTSPLASH_FUNC(0x02057F18, u32, self, otherArgument);
     u32 index = gabi::call<u32>(0x02056934, self, otherArgument);
     if ((s32)index < 0) return 1u;
-    u32 table = self->field_0xCC;
+    u32 table = self->mTable0xCC;
     return gabi::load<u8>(table + index);
 }
 

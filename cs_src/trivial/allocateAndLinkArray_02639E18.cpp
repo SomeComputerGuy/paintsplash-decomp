@@ -13,7 +13,7 @@ static void allocateAndLinkArray_02639E18(Class_02639E18* self, u32 count, u32 e
     u32 alignedCount = (count + 3u) >> 2;
     u32 stride = alignedCount * 4u;
     u32 base = gabi::call<u32>(0x02414110, stride * elementSize, alignment);
-    self->field_0x0 = base;
+    self->mFirst0x0 = base;
     if (elementSize != 1u) {
         u32 slot = base, next = base + stride;
         for (u32 remaining = elementSize - 1u; remaining != 0u; --remaining) {
@@ -23,7 +23,7 @@ static void allocateAndLinkArray_02639E18(Class_02639E18* self, u32 count, u32 e
     }
     u32 tailIndex = alignedCount * (elementSize - 1u);
     u32 tailOffset = tailIndex * 4u;
-    gabi::at<LinkedSlot02639E18>(base + tailOffset)->mNext0x0 = 0u, self->field_0x4 = base;
+    gabi::at<LinkedSlot02639E18>(base + tailOffset)->mNext0x0 = 0u, self->mSecond0x4 = base;
 }
 
 VERIFY(0x02639E18, allocateAndLinkArray_02639E18);

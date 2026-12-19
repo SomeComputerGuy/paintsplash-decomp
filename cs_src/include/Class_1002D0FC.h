@@ -3,7 +3,7 @@
 
 struct Class_1002D0FC {
     u8 _pad0x0[0x8];
-    be<u32> field_0x8;
+    be<u32> mTable0x8;
     be<u8> field_0xC;
     be<u8> field_0xD;
     be<u8> field_0xE;
@@ -21,7 +21,7 @@ struct Class_1002D0FC {
     be<u32> field_0x30;
 };
 
-PAINTSPLASH_OFFSET(Class_1002D0FC, field_0x8, 0x8);
+PAINTSPLASH_OFFSET(Class_1002D0FC, mTable0x8, 0x8);
 PAINTSPLASH_OFFSET(Class_1002D0FC, field_0xC, 0xC);
 PAINTSPLASH_OFFSET(Class_1002D0FC, field_0xD, 0xD);
 PAINTSPLASH_OFFSET(Class_1002D0FC, field_0xE, 0xE);

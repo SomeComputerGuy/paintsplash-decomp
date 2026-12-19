@@ -21,7 +21,7 @@ static void dispatchSlot025B7340(Class_025B7340* self, u32 index, f32 value)
 {
     PAINTSPLASH_FUNC(0x025B7340, void, self, index, value);
     u32 rotated = ((index << 3) | (index >> 29)) & 0xFFFFFFF8u;
-    u32 slotAddress = gabi::ea(self) + 8u + (u32)self->field_0x738 * 0x170u + rotated;
+    u32 slotAddress = gabi::ea(self) + 8u + (u32)self->mGrid0x738 * 0x170u + rotated;
     u32 fetched = gabi::call<u32>(0x02414A40, slotAddress);
     if (fetched == 0u) {
         return;

@@ -12,7 +12,7 @@ static void copyEntryAndDispatch_02232D88(Class_02232D88* self, u32 index, u32 c
 {
     PAINTSPLASH_FUNC(0x02232D88, void, self, index, context);
     EntryPair02232D88* entry = gabi::at<EntryPair02232D88>(gabi::ea(self) + 8u + (index << 3));
-    self->field_0x0 = entry->mFirst0x0; self->field_0x4 = entry->mSecond0x4;
+    self->mFirst0x0 = entry->mFirst0x0; self->mSecond0x4 = entry->mSecond0x4;
     gabi::call<void>(0x02414A6C, gabi::ea(self) + 0xB0u, context);
 }
 

@@ -2,7 +2,7 @@
 #include "paintsplash.h"
 
 struct Class_0224FC7C {
-    be<u8> field_0x0;
+    be<u8> mActive;
     be<u8> field_0x1;
     u8 _pad0x2[0x2];
     union {
@@ -25,7 +25,7 @@ struct Class_0224FC7C {
     be<u32> field_0x18;
 };
 
-PAINTSPLASH_OFFSET(Class_0224FC7C, field_0x0, 0x0);
+PAINTSPLASH_OFFSET(Class_0224FC7C, mActive, 0x0);
 PAINTSPLASH_OFFSET(Class_0224FC7C, field_0x1, 0x1);
 PAINTSPLASH_OFFSET(Class_0224FC7C, field_0x4, 0x4);
 PAINTSPLASH_OFFSET(Class_0224FC7C, field_0x4_f32, 0x4);

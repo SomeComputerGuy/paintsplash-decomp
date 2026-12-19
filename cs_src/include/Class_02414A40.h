@@ -3,8 +3,8 @@
 
 struct Class_02414A40 {
     be<u32> field_0x0;
-    be<u32> field_0x4;
+    be<u32> mIndex0x4;
 };
 
 PAINTSPLASH_OFFSET(Class_02414A40, field_0x0, 0x0);
-PAINTSPLASH_OFFSET(Class_02414A40, field_0x4, 0x4);
+PAINTSPLASH_OFFSET(Class_02414A40, mIndex0x4, 0x4);

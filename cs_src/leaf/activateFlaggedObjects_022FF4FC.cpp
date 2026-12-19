@@ -12,12 +12,12 @@ PAINTSPLASH_OFFSET(Flagged022FF4FC, mFlag0x1D, 0x1D);
 static void activateFlaggedObjects022FF4FC(Class_022FF4FC* self)
 {
     PAINTSPLASH_FUNC(0x022FF4FC, void, self);
-    if (self->field_0x14 != 0) {
-        u32 activated = gabi::call<u32>(0x02379F54, self->field_0x14.get(), 0u);
+    if (self->mFirst0x14 != 0) {
+        u32 activated = gabi::call<u32>(0x02379F54, self->mFirst0x14.get(), 0u);
         gabi::at<Flagged022FF4FC>(gabi::load<u32>(activated + 0x178u))->mFlag0x1D = 1;
     }
-    if (self->field_0x18 != 0) {
-        u32 activated = gabi::call<u32>(0x02379F54, self->field_0x18.get(), 0u);
+    if (self->mSecond0x18 != 0) {
+        u32 activated = gabi::call<u32>(0x02379F54, self->mSecond0x18.get(), 0u);
         gabi::at<Flagged022FF4FC>(gabi::load<u32>(activated + 0x178u))->mFlag0x1D = 1;
     }
     u32 global = g_100B5F28.get();

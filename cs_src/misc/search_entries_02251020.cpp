@@ -14,11 +14,11 @@ static void searchEntries_02251020(Class_02251020* self, u32 targetId)
     if (targetId == 0) {
         return;
     }
-    if (self->field_0x4 == 0) {
+    if (self->mCount0x4 == 0) {
         return;
     }
-    be<u32>* entryPtr = gabi::at<be<u32>>(self->field_0x0);
-    be<u32>* endPtr = entryPtr + self->field_0x4;
+    be<u32>* entryPtr = gabi::at<be<u32>>(self->mEntries0x0);
+    be<u32>* endPtr = entryPtr + self->mCount0x4;
     for (; entryPtr < endPtr; entryPtr++) {
         SearchEntry02251020* entry = gabi::at<SearchEntry02251020>(*entryPtr);
         s32 key = entry->mKey0x4;

@@ -11,7 +11,7 @@ PAINTSPLASH_OFFSET(LockedByte025A22B8, mField0x7C, 0x7C);
 static void initializePairObject_025A22B8(Class_025A22B8* self)
 {
     PAINTSPLASH_FUNC(0x025A22B8, void, self);
-    if (((u32)self->field_0x0 | (u32)self->field_0x4) == 0) return;
+    if (((u32)self->mFirst | (u32)self->mSecond) == 0) return;
     u32 first = gabi::call<u32>(0x02414A40, gabi::ea(self));
     if (first == 0) return;
     u32 second = gabi::call<u32>(0x02414A40, gabi::ea(self));

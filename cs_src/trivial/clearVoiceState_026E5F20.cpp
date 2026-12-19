@@ -5,7 +5,7 @@ static void clearVoiceState_026E5F20(Class_026E6084* self, u32 unusedArgR4, u32 
 {
     PAINTSPLASH_FUNC(0x026E5F20, void, self, unusedArgR4, voiceArgument);
     if ((s32)voiceArgument != 0) {
-        gabi::call<void>(0xC0004CA0u, self->field_0x8.get(), 0u), self->field_0x2E6 = 0;
+        gabi::call<void>(0xC0004CA0u, self->mAxVoice.get(), 0u), self->resumePending = 0;
     }
 }
 

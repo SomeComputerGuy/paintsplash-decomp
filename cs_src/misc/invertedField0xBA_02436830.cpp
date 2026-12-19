@@ -4,7 +4,7 @@
 static u32 invertedField0xBA_02436830(Class_024367DC* self)
 {
     PAINTSPLASH_FUNC(0x02436830, u32, self);
-    u32 value = self->field_0xBA;
+    u32 value = self->mFlag0xBA;
     return value ^ 1u;
 }
 

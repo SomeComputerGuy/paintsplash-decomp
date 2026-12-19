@@ -4,7 +4,7 @@
 static void dispatchKind02311DD8(Class_02311DD8* self)
 {
     PAINTSPLASH_FUNC(0x02311DD8, void, self);
-    u32 kind = self->field_0xC;
+    u32 kind = self->mKind0x0C;
     if (kind > 6u) return;
     switch (kind) {
     case 0:

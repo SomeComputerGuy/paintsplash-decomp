@@ -14,13 +14,13 @@ static u32 decomp023883B4(Class_02388480* self, u32 arg4)
         result = gabi::call<u32>(0x02386C1C, result, self, arg4);
     u32 off = (u32)self->field_0x10;
     gabi::store<u32>(result + off, 0), gabi::store<u32>(result + off + 4, 0);
-    if (gabi::load<u32>((u32)self->field_0x4) == 0) {
+    if (gabi::load<u32>((u32)self->mPtr0x4) == 0) {
         self->field_0xC = result, self->field_0x8 = result;
         return result;
     }
     u32 head = (u32)self->field_0xC;
     gabi::store<u32>(head + (u32)self->field_0x10 + 4, result);
-    gabi::store<u32>(result + (u32)self->field_0x10, gabi::load<u32>((u32)self->field_0x4));
+    gabi::store<u32>(result + (u32)self->field_0x10, gabi::load<u32>((u32)self->mPtr0x4));
     self->field_0xC = result;
     return result;
 }

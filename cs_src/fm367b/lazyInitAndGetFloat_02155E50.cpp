@@ -5,7 +5,7 @@
 static f32 lazyInitAndGetFloat_02155E50(Class_02154A00* self, u32 arg4)
 {
     PAINTSPLASH_FUNC(0x02155E50, f32, self, arg4);
-    if ((self->field_0x1F8.get() | self->field_0x1FC.get()) == 0u) return g_1001B040.get();
+    if ((self->mFirst0x1F8.get() | self->mSecond0x1FC.get()) == 0u) return g_1001B040.get();
     u32 resolved = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x1F8u);
     if (resolved == 0u) return g_1001B040.get();
     resolved = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x1F8u);

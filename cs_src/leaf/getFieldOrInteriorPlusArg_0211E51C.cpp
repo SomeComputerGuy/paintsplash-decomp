@@ -4,7 +4,7 @@
 static u32 getFieldOrInteriorPlusArg_0211E51C(Class_0211E51C* self, u32 arg)
 {
     PAINTSPLASH_FUNC(0x0211E51C, u32, self, arg);
-    if (self->field_0x1C < 0x10u) {
+    if (self->mCount0x1C < 0x10u) {
         return gabi::ea(self) + 4u + arg;
     }
     return self->field_0x14 + arg;

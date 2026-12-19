@@ -13,7 +13,7 @@ static u32 setCurrentValue_021C75F8(Class_021C74B4* self, u32 value)
     u32 entry = gabi::load<u32>(gabi::ea(self) + byteOffset + 0xA4u);
     self->field_0x98 = entry;
     u32 applied = gabi::call<u32>(0x021C8B70, entry);
-    self->field_0x9C = applied;
+    self->mState0x9C = applied;
     return applied;
 }
 

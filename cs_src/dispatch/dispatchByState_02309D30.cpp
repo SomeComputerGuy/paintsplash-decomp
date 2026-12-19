@@ -4,7 +4,7 @@
 static void dispatchByState02309D30(Class_02309D30* self)
 {
     PAINTSPLASH_FUNC(0x02309D30, void, self);
-    u32 state = self->field_0xC;
+    u32 state = self->mState0xC;
     if (state == 0) {
         gabi::call<void>(0x02309C0C, self);
     } else if (state == 1) {

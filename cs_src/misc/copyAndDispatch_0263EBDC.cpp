@@ -4,8 +4,8 @@
 static void copyAndDispatch_0263EBDC(Class_0263CFA8* self, u32 arg)
 {
     PAINTSPLASH_FUNC(0x0263EBDC, void, self, arg);
-    u32 value = self->field_0x5C;
-    self->field_0x60 = value;
+    u32 value = self->mSource;
+    self->mCopied = value;
     if (value == 0) return;
     gabi::call<void>(0x0263E780, self, 0u, arg, 1u);
 }

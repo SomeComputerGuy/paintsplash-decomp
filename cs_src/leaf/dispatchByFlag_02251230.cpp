@@ -17,7 +17,7 @@ static u32 dispatchByFlag_02251230(Class_02251378* self, Arg02251230* argument)
     if ((flags & 0x20000000u) == 0u) {
         u32 result = gabi::call<u32>(0x022690E0, (u32)argument->mField0x4);
         if (argument->mField0x0 != 0u) {
-            self->field_0x8 = self->field_0x8 + 1u;
+            self->mCount0x8 = self->mCount0x8 + 1u;
         }
         return result;
     }

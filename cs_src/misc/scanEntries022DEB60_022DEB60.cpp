@@ -18,7 +18,7 @@ static u32 scanEntries022DEB60(Class_022DEA28* self)
 {
     PAINTSPLASH_FUNC(0x022DEB60, u32, self);
     for (u32 index = 0; index < 0x2u; index++) {
-        u32 entry = gabi::load<u32>(self->field_0xC + (index << 2));
+        u32 entry = gabi::load<u32>(self->mEntries0x0C + (index << 2));
         u32 objAddr = gabi::load<u32>(entry + 0x04u);
         if (objAddr == 0) {
             continue;

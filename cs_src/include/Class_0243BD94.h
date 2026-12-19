@@ -5,8 +5,8 @@ struct Class_0243BD94 {
     u8 _pad0x0[0x18];
     be<f32> field_0x18;
     u8 _pad0x1C[0x1D];
-    be<u8> field_0x39;
+    be<u8> mFlag0x39;
 };
 
 PAINTSPLASH_OFFSET(Class_0243BD94, field_0x18, 0x18);
-PAINTSPLASH_OFFSET(Class_0243BD94, field_0x39, 0x39);
+PAINTSPLASH_OFFSET(Class_0243BD94, mFlag0x39, 0x39);

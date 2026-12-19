@@ -10,7 +10,7 @@ static f32 attenuationGain026DF6D4(const Class_026DF6D4* self, f64 attenuation)
     u32 index = (u32)lowIndex;
     u32 clampMask = (u32)((s32)(256u - index) >> 31);
     u32 curve;
-    index = (index & ~clampMask) | (256u & clampMask), curve = gabi::load<u32>(0x100CE58Cu + (self->field_0x0 << 2));
+    index = (index & ~clampMask) | (256u & clampMask), curve = gabi::load<u32>(0x100CE58Cu + (self->mCurve << 2));
     f32 gain = gabi::load<f32>(curve + (index << 2));
     return gain >= 0x1.000002p+1f ? 2.0f : (gain >= 0.0f ? gain : 0.0f);
 }

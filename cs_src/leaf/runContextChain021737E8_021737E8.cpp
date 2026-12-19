@@ -4,26 +4,26 @@
 static void runContextChain021737E8(Class_02174158* self)
 {
     PAINTSPLASH_FUNC(0x021737E8, void, self);
-    u32 counter = self->field_0x14.get();
+    u32 counter = self->mCounter0x14.get();
     if (counter == 0u) {
-        u32 owner = self->field_0xC.get();
+        u32 owner = self->mOwner0xC.get();
         u32 inner = gabi::load<u32>(owner + 0x80u);
         u32 queried = gabi::call<u32>(0x02159148, inner, 0u);
         u32 leaf = gabi::load<u32>(queried + 0xBA4u);
         gabi::call<void>(0x02134F88, leaf);
         gabi::call<void>(0x0215CF28);
-        gabi::store<u32>(gabi::ea(self) + 0x14u, self->field_0x14.get() + 1u);
+        gabi::store<u32>(gabi::ea(self) + 0x14u, self->mCounter0x14.get() + 1u);
     } else if (counter > 1u) {
         return;
     }
-    u32 ownerAgain = self->field_0xC.get();
+    u32 ownerAgain = self->mOwner0xC.get();
     u32 innerAgain = gabi::load<u32>(ownerAgain + 0x80u);
     u32 queriedAgain = gabi::call<u32>(0x02159148, innerAgain, 0u);
     u32 leafAgain = gabi::load<u32>(queriedAgain + 0xBA4u);
     gabi::call<void>(0x02134F88, leafAgain);
     u32 result = gabi::call<u32>(0x0215CF48);
     if (result == 0u) {
-        u32 checked = gabi::call<u32>(0x0212F0E8, self->field_0xC.get());
+        u32 checked = gabi::call<u32>(0x0212F0E8, self->mOwner0xC.get());
         if (checked == 0u) {
             gabi::store<u32>(gabi::ea(self) + 0x10u, 4u);
             gabi::store<u32>(gabi::ea(self) + 0x14u, 0u);

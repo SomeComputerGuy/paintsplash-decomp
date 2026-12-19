@@ -33,12 +33,12 @@ PAINTSPLASH_SIZE(Mat3x40210FFA0, 0x30);
 static void transformVec4ByMat3x4InPlace_0210FFA0(Class_0210FFA0* vector, Mat3x40210FFA0* matrix)
 {
     PAINTSPLASH_FUNC(0x0210FFA0, void, vector, matrix);
-    f32 mRow0Col0 = matrix->mRow0Col0, mRow0Col1 = matrix->mRow0Col1, mRow0Col2 = matrix->mRow0Col2, mRow0Col3 = matrix->mRow0Col3, mRow1Col0 = matrix->mRow1Col0, mRow1Col1 = matrix->mRow1Col1, mRow1Col2 = matrix->mRow1Col2, mRow1Col3 = matrix->mRow1Col3, mRow2Col0 = matrix->mRow2Col0, mRow2Col1 = matrix->mRow2Col1, mRow2Col2 = matrix->mRow2Col2, mRow2Col3 = matrix->mRow2Col3, vectorX = vector->field_0x0, vectorY = vector->field_0x4, vectorZ = vector->field_0x8, vectorW = vector->field_0xC;
+    f32 mRow0Col0 = matrix->mRow0Col0, mRow0Col1 = matrix->mRow0Col1, mRow0Col2 = matrix->mRow0Col2, mRow0Col3 = matrix->mRow0Col3, mRow1Col0 = matrix->mRow1Col0, mRow1Col1 = matrix->mRow1Col1, mRow1Col2 = matrix->mRow1Col2, mRow1Col3 = matrix->mRow1Col3, mRow2Col0 = matrix->mRow2Col0, mRow2Col1 = matrix->mRow2Col1, mRow2Col2 = matrix->mRow2Col2, mRow2Col3 = matrix->mRow2Col3, vectorX = vector->mX, vectorY = vector->mY, vectorZ = vector->mZ, vectorW = vector->mW;
     f32 resultX = gabi::fadds_ppc(gabi::fmadds(mRow0Col2, vectorZ, gabi::fmuls_ppc(mRow0Col0, vectorX)), gabi::fmadds(mRow0Col3, vectorW, gabi::fmuls_ppc(mRow0Col1, vectorY))), resultY = gabi::fadds_ppc(gabi::fmadds(mRow1Col2, vectorZ, gabi::fmuls_ppc(mRow1Col0, vectorX)), gabi::fmadds(mRow1Col3, vectorW, gabi::fmuls_ppc(mRow1Col1, vectorY))), resultZ = gabi::fadds_ppc(gabi::fmadds(mRow2Col2, vectorZ, gabi::fmuls_ppc(mRow2Col0, vectorX)), gabi::fmadds(mRow2Col3, vectorW, gabi::fmuls_ppc(mRow2Col1, vectorY)));
-    vector->field_0x0 = resultX,
-    vector->field_0x4 = resultY,
-    vector->field_0x8 = resultZ,
-    vector->field_0xC = vectorW;
+    vector->mX = resultX,
+    vector->mY = resultY,
+    vector->mZ = resultZ,
+    vector->mW = vectorW;
 }
 
 VERIFY(0x0210FFA0, transformVec4ByMat3x4InPlace_0210FFA0);

@@ -14,7 +14,7 @@ PAINTSPLASH_OFFSET(Output026D2270, mField0x8, 0x8);
 static s32 queryLinkedObject_026D2270(Class_026D03F8* self, u32 argument, Output026D2270* output)
 {
     PAINTSPLASH_FUNC(0x026D2270, s32, self, argument, output);
-    u32 object = gabi::call<u32>(0x026D2178, self->field_0x3C.get(), argument);
+    u32 object = gabi::call<u32>(0x026D2178, self->mInner.get(), argument);
     if ((s32)object == 0) {
         return 0;
     }

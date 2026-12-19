@@ -6,7 +6,7 @@ static u32 allFloatFieldsEqualConstant_0210FB28(Class_0210FB28* self)
 {
     PAINTSPLASH_FUNC(0x0210FB28, u32, self);
     f32 constant = g_100154C4.get();
-    if (self->field_0x0 != constant || self->field_0x4 != constant || self->field_0x8 != constant) return 0;
+    if (self->mFirst != constant || self->mSecond != constant || self->mThird != constant) return 0;
     return 1;
 }
 

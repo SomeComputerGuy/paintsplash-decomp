@@ -3,7 +3,7 @@
 
 struct Class_026CFFF8 {
     u8 _pad0x0[0x218];
-    be<u32> field_0x218;
+    be<u32> tableAddr;
 };
 
-PAINTSPLASH_OFFSET(Class_026CFFF8, field_0x218, 0x218);
+PAINTSPLASH_OFFSET(Class_026CFFF8, tableAddr, 0x218);

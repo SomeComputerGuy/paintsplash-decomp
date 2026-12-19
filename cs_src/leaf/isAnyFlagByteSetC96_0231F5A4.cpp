@@ -4,8 +4,8 @@
 static bool isAnyFlagByteSetC96_0231F5A4(Class_0231F5A4* self)
 {
     PAINTSPLASH_FUNC(0x0231F5A4, bool, self);
-    if (self->field_0xC96 != 0) return true;
-    return self->field_0xC97 != 0;
+    if (self->mFirst0xC96 != 0) return true;
+    return self->mSecond0xC97 != 0;
 }
 
 VERIFY(0x0231F5A4, isAnyFlagByteSetC96_0231F5A4);

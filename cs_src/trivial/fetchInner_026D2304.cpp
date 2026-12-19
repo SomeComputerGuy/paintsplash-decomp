@@ -26,7 +26,7 @@ PAINTSPLASH_OFFSET(Output026D2304, mField0x4, 0x4);
 static u32 fetchInner_026D2304(Class_026D03F8* self, u32 argument, Output026D2304* output)
 {
     PAINTSPLASH_FUNC(0x026D2304, u32, self, argument, output);
-    u32 innerObject = gabi::call<u32>(0x026D061C, self->field_0x3C.get(), argument);
+    u32 innerObject = gabi::call<u32>(0x026D061C, self->mInner.get(), argument);
     if (innerObject == 0)
         return 0;
     u32 innerValue = gabi::at<Inner026D2304>(innerObject)->mField0x0.get();

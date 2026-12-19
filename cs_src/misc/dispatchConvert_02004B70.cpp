@@ -17,9 +17,9 @@ PAINTSPLASH_OFFSET(Vtable02004B70, mField0xCC, 0xCC);
 static void dispatchConvert_02004B70(Class_02004B70* self)
 {
     PAINTSPLASH_FUNC(0x02004B70, void, self);
-    u32 first = gabi::call_ptr<u32>(gabi::at<Vtable02004B70>(self->field_0x0)->mField0x6C.get(), self, 0);
-    u32 second = gabi::call_ptr<u32>(gabi::at<Vtable02004B70>(self->field_0x0)->mField0x1C.get(), self);
-    u32 third = gabi::call_ptr<u32>(gabi::at<Vtable02004B70>(self->field_0x0)->mField0xCC.get(), self);
+    u32 first = gabi::call_ptr<u32>(gabi::at<Vtable02004B70>(self->vtable)->mField0x6C.get(), self, 0);
+    u32 second = gabi::call_ptr<u32>(gabi::at<Vtable02004B70>(self->vtable)->mField0x1C.get(), self);
+    u32 third = gabi::call_ptr<u32>(gabi::at<Vtable02004B70>(self->vtable)->mField0xCC.get(), self);
     u32 converted = gabi::call<u32>(0x02004B68, second, first);
     gabi::store<u8>(third, (u8)converted);
 }

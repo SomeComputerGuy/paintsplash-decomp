@@ -4,7 +4,7 @@
 static void apply0269E8FC(Class_0269E6C4* self, u32 dest, u32 src, f32 param)
 {
     PAINTSPLASH_FUNC(0x0269E8FC, void, self, dest, src, param);
-    u32 count = self->field_0xC;
+    u32 count = self->mCount;
     if (count == 0) {
         return;
     }

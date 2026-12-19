@@ -29,7 +29,7 @@ PAINTSPLASH_OFFSET(Element021D707C, mFuncs0x138, 0x138);
 static u32 dispatch021D707C(Class_0228C230* entry, Holder021D707C* holder)
 {
     PAINTSPLASH_FUNC(0x021D707C, u32, entry, holder);
-    s32 index = entry->field_0x0;
+    s32 index = entry->mIndex0x0;
     if (index == -1) {
         return gabi::call<u32>(0x021E8CF8, holder, (u32)entry->field_0x4);
     }

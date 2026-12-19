@@ -13,9 +13,9 @@ static void setHardwareVoiceStreamMix_026E5978(Class_026E6084* self, u32 paramet
     PAINTSPLASH_FUNC(0x026E5978, void, self, parameters, mode);
     u32 selfAddress = gabi::ea(self);
     if (gabi::call<u32>(0x026E5640, selfAddress, selfAddress + 0x78u, selfAddress + 0xB8u, parameters + 0x68u, channelMask026E5978(mode), gabi::load<u8>(parameters + 0x14Fu)) == 0) return;
-    gabi::call<void>(0xC0004C10, self->field_0x8.get(), 1u, 0u, selfAddress + 0x78u);
+    gabi::call<void>(0xC0004C10, self->mAxVoice.get(), 1u, 0u, selfAddress + 0x78u);
     if (mode == 2u && gabi::load<u8>(parameters + 0x14Fu) != 0) {
-        gabi::call<void>(0xC0004C10, self->field_0x8.get(), 1u, 1u, selfAddress + 0xB8u);
+        gabi::call<void>(0xC0004C10, self->mAxVoice.get(), 1u, 1u, selfAddress + 0xB8u);
     }
 }
 

@@ -10,7 +10,7 @@ static u32 isReady_020A6734(Class_020A6798* self)
     if (self->field_0x4 != 0) {
         return 0;
     }
-    if ((self->field_0xC & 0x20000000u) == 0) {
+    if ((self->mFlags0xC & 0x20000000u) == 0) {
         return 0;
     }
     return 1;

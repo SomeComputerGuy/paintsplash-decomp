@@ -13,7 +13,7 @@ static u32 checkFlag0231F5DC(Class_0231F5DC* self)
 {
     PAINTSPLASH_FUNC(0x0231F5DC, u32, self);
     u32 result = 1u;
-    if (self->field_0xB71.get() == 0u) {
+    if (self->mFlag0xB71.get() == 0u) {
         Inner0231F5DC* inner = gabi::at<Inner0231F5DC>(gabi::call<u32>(0x0231F5D4u, g_100B5EF0.get()));
         result = inner->mFlag0x10.get() != 0u ? 1u : 0u;
     }

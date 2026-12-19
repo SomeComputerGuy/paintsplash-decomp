@@ -7,7 +7,7 @@ static void releaseObjectFields_022A5770(Class_1002D0FC* self, u32 argument)
     if (self == nullptr) {
         return;
     }
-    self->field_0x8 = 0x1002D0FCu;
+    self->mTable0x8 = 0x1002D0FCu;
     if (self->field_0x28 != 0u) {
         gabi::call<void>(0x022A9200, (u32)self->field_0x28, 3u);
         self->field_0x28 = 0u;

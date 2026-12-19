@@ -28,8 +28,8 @@ static u32 loadSingleton0248986C()
 static void copyPairToSingleton0248986C(Class_0248986C* self)
 {
     PAINTSPLASH_FUNC(0x0248986C, void, self);
-    u32 first = self->field_0x0;
-    u32 second = self->field_0x4 + (first & 0u);
+    u32 first = self->mFirst0x00;
+    u32 second = self->mSecond0x04 + (first & 0u);
     Mid0248986C* mid = gabi::at<Mid0248986C>(gabi::call<u32>(0x0211CF98, loadSingleton0248986C() + (second & 0u)));
     Target0248986C* target = mid->mTarget0x6C.get();
     target->mValues0x10 = ((u64)first << 32) | (u64)second;

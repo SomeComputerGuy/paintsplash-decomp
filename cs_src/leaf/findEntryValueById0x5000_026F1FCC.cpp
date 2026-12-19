@@ -15,7 +15,7 @@ static u32 findEntryValueById0x5000_026F1FCC(Class_026F1FCC* self)
 {
     PAINTSPLASH_FUNC(0x026F1FCC, u32, self);
     u32 selfAddress = gabi::ea(self);
-    u32 count = self->field_0x10;
+    u32 count = self->mCount0x10;
     for (u32 index = 0u; index < count; ++index) {
         Entry026F1FCC* entry = gabi::at<Entry026F1FCC>(selfAddress + 0x14u + index * 0xCu);
         if (entry->mId == 0x5000) {

@@ -42,7 +42,7 @@ static void applyToMatchingNodes_022F7C54(Class_022F7928* self, u32 nameAddr, u3
     PAINTSPLASH_FUNC(0x022F7C54, void, self, nameAddr, arg, value);
     if (nameAddr == 0)
         return;
-    u32 headAddr = self->field_0x0;
+    u32 headAddr = self->mHeadAddr0x0;
     Node022F7C54* node = gabi::at<Node022F7C54>(gabi::load<u32>(headAddr));
     if (node == nullptr)
         return;

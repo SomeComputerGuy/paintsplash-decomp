@@ -4,7 +4,7 @@
 static u32 resolveKindSlot_022D0ADC(Class_022D0ADC* self, u32 arg4)
 {
     PAINTSPLASH_FUNC(0x022D0ADC, u32, self, arg4);
-    u32 kind = self->field_0x4;
+    u32 kind = self->mKind0x4;
     if (kind == 1u || kind == 4u || kind == 5u) {
         if ((s32)arg4 != 0) {
             return 0;

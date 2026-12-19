@@ -4,7 +4,7 @@
 static u32 getClzFromPair_021C0EA0(Class_021C0EA0* self)
 {
     PAINTSPLASH_FUNC(0x021C0EA0, u32, self);
-    if ((self->field_0x2BB8 | self->field_0x2BBC) == 0u) return 1u;
+    if ((self->mFirst0x2BB8 | self->mSecond0x2BBC) == 0u) return 1u;
     u32 resolved = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x2BB8u);
     if (resolved == 0u) return 1u;
     resolved = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x2BB8u);

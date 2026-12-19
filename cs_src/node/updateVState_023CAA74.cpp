@@ -8,7 +8,7 @@ static void updateVState_023CAA74(Class_023CAA74* self, f32 delta)
         self->field_0xA8 = 1;
         return;
     }
-    self->field_0x4 = gabi::fadds_ppc(self->field_0x4, delta); u32 objectAddress = self->field_0x8;
+    self->field_0x4 = gabi::fadds_ppc(self->field_0x4, delta); u32 objectAddress = self->mObject0x08;
     u32 vtable = *gabi::at<be<u32>>(objectAddress);
     u32 kind = gabi::call_ptr<u32>(*gabi::at<be<u32>>(vtable + 0x64u), objectAddress);
     bool scaledPath = !(kind < 5u);
@@ -19,19 +19,19 @@ static void updateVState_023CAA74(Class_023CAA74* self, f32 delta)
     } else {
         converted = gabi::call<f32>(0x0274C708, self->field_0x4.get());
     }
-    self->field_0x0 = (u32)gabi::ftoi(converted), objectAddress = self->field_0x8;
+    self->field_0x0 = (u32)gabi::ftoi(converted), objectAddress = self->mObject0x08;
     vtable = *gabi::at<be<u32>>(objectAddress);
     u32 middleResult = gabi::call_ptr<u32>(*gabi::at<be<u32>>(vtable + 0x3Cu), objectAddress);
     if (middleResult != 0) {
         return;
     }
-    objectAddress = self->field_0x8;
+    objectAddress = self->mObject0x08;
     vtable = *gabi::at<be<u32>>(objectAddress);
     u32 nextResult = gabi::call_ptr<u32>(*gabi::at<be<u32>>(vtable + 0x2Cu), objectAddress);
     if (nextResult == 0) {
         return;
     }
-    objectAddress = self->field_0x8;
+    objectAddress = self->mObject0x08;
     vtable = *gabi::at<be<u32>>(objectAddress);
     gabi::call_ptr<u32>(*gabi::at<be<u32>>(vtable + 0x1Cu), objectAddress);
 }

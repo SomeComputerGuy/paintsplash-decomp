@@ -4,7 +4,7 @@
 static void storeInvertedFlagByte0x0D_022AE528(Class_022AE3E0* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x022AE528, void, self, value);
-    self->field_0xD = (u8)(value ^ 1u);
+    self->mFlagByte0x0D = (u8)(value ^ 1u);
 }
 
 VERIFY(0x022AE528, storeInvertedFlagByte0x0D_022AE528);

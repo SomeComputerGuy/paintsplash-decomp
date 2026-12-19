@@ -13,7 +13,7 @@ PAINTSPLASH_OFFSET(Entry020E828C, mPtr0xDC, 0xDC);
 static void call020E81E8WithTableEntry_020E828C(Class_10011048* self, u32 index, u32 arg3)
 {
     PAINTSPLASH_FUNC(0x020E828C, void, self, index, arg3);
-    Entry020E828C* entry = gabi::at<Entry020E828C>(gabi::load<u32>(self->field_0x4A8 + (index << 2)));
+    Entry020E828C* entry = gabi::at<Entry020E828C>(gabi::load<u32>(self->mTable0x4A8 + (index << 2)));
     gabi::call<void>(0x020E81E8, self, entry->mPtr0xDC.get(), entry, arg3);
 }
 

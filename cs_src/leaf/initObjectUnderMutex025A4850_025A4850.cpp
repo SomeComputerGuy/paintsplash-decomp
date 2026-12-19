@@ -9,7 +9,7 @@ static u32 initObjectUnderMutex025A4850(Class_10087438* self, u32 argument)
     gabi::store<u32>(gabi::ea(self) + 0x18u, 0x10087480u);
     u32 audioBase = gabi::call<u32>(0x026D5C78);
     gabi::call<void>(0xC0004708u, audioBase + 0x928u);
-    u32 inner = self->field_0x28.get();
+    u32 inner = self->mInner0x28.get();
     if (inner != 0u) {
         u32 vtable = gabi::load<u32>(inner);
         u32 function = gabi::load<u32>(vtable + 0xCu);

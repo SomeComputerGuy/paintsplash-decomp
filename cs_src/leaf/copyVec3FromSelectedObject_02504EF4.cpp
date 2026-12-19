@@ -34,7 +34,7 @@ static void copyVec3FromSelectedObject_02504EF4(Class_02504EF4* out)
         source = gabi::at<Vec3Source02504EF4>(gabi::load<u32>(entry + 0x164u));
     }
     f32 first = source->mValues[0], second = source->mValues[1], third = source->mValues[2];
-    out->field_0x4 = second, out->field_0x0 = first, out->field_0x8 = third;
+    out->mY = second, out->mX = first, out->mZ = third;
 }
 
 VERIFY(0x02504EF4, copyVec3FromSelectedObject_02504EF4);

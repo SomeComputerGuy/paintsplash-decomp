@@ -21,7 +21,7 @@ static u32 findFirstFlaggedEntry_021B4720(Class_021B4720* self, FlaggedParam021B
         return gabi::call<u32>(0x021C086C, object);
     }
     u32 index = 0;
-    if ((s32)index >= (s32)self->field_0x3414.get())
+    if ((s32)index >= (s32)self->mCount0x3414.get())
         return 0;
     u32 selfAddr = gabi::ea(self);
     do {
@@ -33,7 +33,7 @@ static u32 findFirstFlaggedEntry_021B4720(Class_021B4720* self, FlaggedParam021B
                 return gabi::call<u32>(0x021C086C, objectAddr);
         }
         ++index;
-    } while ((s32)index < (s32)self->field_0x3414.get());
+    } while ((s32)index < (s32)self->mCount0x3414.get());
     return 0;
 }
 

@@ -12,7 +12,7 @@ static void storeLinkedField_022F1C18(Class_022F1C18* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x022F1C18, void, self, value);
     Inner022F1C18* inner;
-    (inner = gabi::at<Inner022F1C18>((u32)self->field_0x114), self->field_0x24C = value);
+    (inner = gabi::at<Inner022F1C18>((u32)self->mInner0x114), self->field_0x24C = value);
     if (inner)
         inner->mField0x10 = value;
 }

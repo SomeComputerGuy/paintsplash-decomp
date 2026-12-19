@@ -12,7 +12,7 @@ static void fillArrayAndMark_022F50CC(Class_021C74B4* self, u32 arg)
     do {
         u32 result = gabi::call<u32>(0x02745FEC, kZeroArg022F50CC, arg, kCallSize022F50CC, kCallback022F50CC); cursor += 4u;
         gabi::store<u32>(cursor, result); remaining--;
-    } while (remaining != 0u); self->field_0x38 = arg; self->field_0x3C = 1u;
+    } while (remaining != 0u); self->mArg0x38 = arg; self->mFlag0x3C = 1u;
 }
 
 VERIFY(0x022F50CC, fillArrayAndMark_022F50CC);

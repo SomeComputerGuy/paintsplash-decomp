@@ -23,10 +23,10 @@ PAINTSPLASH_OFFSET(SlotHolder02121F20, mTarget0x18, 0x18);
 static void dispatchThroughSlotTable_02121F20(Class_02121F20* self)
 {
     PAINTSPLASH_FUNC(0x02121F20, void, self);
-    if (self->field_0x9 == 0) {
+    if (self->mFlag0x9 == 0) {
         return;
     }
-    u32 slotOffset = (self->field_0x3C << 2) & 0xFFFFFFFCu;
+    u32 slotOffset = (self->mSlotIndex0x3C << 2) & 0xFFFFFFFCu;
     DispatchTarget02121F20* target = gabi::at<SlotHolder02121F20>(gabi::ea(self) + slotOffset)->mTarget0x18;
     u32 function = target->mOwner0x4->mFunction0x2C;
     gabi::tail_ptr<void>(function, target);

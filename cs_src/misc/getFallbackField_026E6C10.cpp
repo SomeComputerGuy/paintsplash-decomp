@@ -14,11 +14,11 @@ struct FallbackInnerB_026E6C10 {
 static u32 getFallbackField_026E6C10(Class_026E9E30* self)
 {
     PAINTSPLASH_FUNC(0x026E6C10, u32, self);
-    u32 firstAddr = self->field_0x1AC;
+    u32 firstAddr = self->firstAddr;
     if (firstAddr != 0) {
         return gabi::at<FallbackInnerA_026E6C10>(firstAddr)->value;
     }
-    u32 secondAddr = self->field_0x1B0;
+    u32 secondAddr = self->secondAddr;
     if (secondAddr != 0) {
         return gabi::at<FallbackInnerB_026E6C10>(secondAddr)->value;
     }

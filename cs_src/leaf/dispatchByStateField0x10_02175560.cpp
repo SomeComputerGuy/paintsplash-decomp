@@ -4,7 +4,7 @@
 static void dispatchByStateField0x10_02175560(Class_02175560* self)
 {
     PAINTSPLASH_FUNC(0x02175560, void, self);
-    switch (self->field_0x10) {
+    switch (self->mState0x10) {
     case 1:
         gabi::call<void>(0x021750EC, self);
         return;

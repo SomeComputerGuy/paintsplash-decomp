@@ -18,7 +18,7 @@ static void setViewportAndScissor_0237D904(Class_0237CF98* self, u32 mode, f32 i
     if ((s32)mode == 0) {
         gabi::call<void>(0xC00050F0, gabi::load<u32>(gabi::ea(slot1C.get())), gabi::load<u32>(gabi::ea(slot20.get())), gabi::load<u32>(gabi::ea(slot24.get())), gabi::load<u32>(gabi::ea(slot28.get())));
     } else {
-        u32 linked = self->field_0xC;
+        u32 linked = self->mColorBuffer0;
         gabi::call<void>(0xC00050F0, 0u, 0u, gabi::load<u32>(gabi::load<u32>(linked + 0xD8)), gabi::load<u32>(gabi::load<u32>(linked + 0xDC)));
     }
     gabi::call<void>(0xC0004E88, 1u, 0u);

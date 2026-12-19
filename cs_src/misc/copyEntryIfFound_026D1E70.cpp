@@ -11,7 +11,7 @@ struct Entry026D1E70 {
 static u32 copyEntryIfFound_026D1E70(Class_026D03F8* self, u32 param, Entry026D1E70* out)
 {
     PAINTSPLASH_FUNC(0x026D1E70, u32, self, param, out);
-    u32 found = gabi::call<u32>(0x026D046C, self->field_0x3C.get(), param, out);
+    u32 found = gabi::call<u32>(0x026D046C, self->mInner.get(), param, out);
     if (found == 0) {
         return 0;
     }

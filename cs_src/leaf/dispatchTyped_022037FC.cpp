@@ -4,7 +4,7 @@
 static u32 dispatchTyped_022037FC(Class_022037FC* self)
 {
     PAINTSPLASH_FUNC(0x022037FC, u32, self);
-    u32 type = self->field_0x4;
+    u32 type = self->mType0x4;
     if (type < 3u) {
         if (type == 0u)
             return gabi::call<u32>(0x02203770, self);

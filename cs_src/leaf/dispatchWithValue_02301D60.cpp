@@ -7,7 +7,7 @@ static void dispatchWithValue_02301D60(Class_02301D60* self, u32 secondArg)
     if (secondArg == 0u) {
         return;
     }
-    u32 target = self->field_0x28;
+    u32 target = self->mTarget0x28;
     if (target == 0u) {
         return;
     }

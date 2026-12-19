@@ -6,7 +6,7 @@ static void destroy0236E400(Class_1003A828* self, u32 flags)
     PAINTSPLASH_FUNC(0x0236E400, void, self, flags);
     if (!self)
         return;
-    self->field_0x1C = 0x1003A828u;
+    self->mVtable0x1C = 0x1003A828u;
     gabi::call<void>(0x0241413C, self->field_0x20.get());
     if ((flags & 1u) != 0)
         gabi::call<void>(0x0241406C, self);

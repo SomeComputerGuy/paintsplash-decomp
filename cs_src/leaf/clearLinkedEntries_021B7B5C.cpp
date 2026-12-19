@@ -16,7 +16,7 @@ PAINTSPLASH_OFFSET(Inner021B7B5C, mFunc0x24, 0x24);
 static void clearLinkedEntries021B7B5C(Class_021B7BF8* self)
 {
     PAINTSPLASH_FUNC(0x021B7B5C, void, self);
-    if (self->field_0x9 == 0u) return; u32 offset = 0u, remaining = 0x1Bu;
+    if (self->mFlag0x9 == 0u) return; u32 offset = 0u, remaining = 0x1Bu;
     do {
         u32 entryPtr = gabi::load<u32>(gabi::ea(self) + 0x18u + offset);
         if (entryPtr != 0u) {

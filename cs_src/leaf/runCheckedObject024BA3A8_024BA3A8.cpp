@@ -5,7 +5,7 @@
 static void runCheckedObject024BA3A8(Class_024BA3A8* self, u32 argument0, u32 argument1, u32 argument2)
 {
     PAINTSPLASH_FUNC(0x024BA3A8, void, self, argument0, argument1, argument2);
-    if ((self->field_0x0.get() | self->field_0x4.get()) == 0u) return;
+    if ((self->mFirst0x0.get() | self->mSecond0x4.get()) == 0u) return;
     u32 queried = gabi::call<u32>(0x02414A40, self);
     if (queried == 0u) return;
     u32 queriedAgain = gabi::call<u32>(0x02414A40, self);

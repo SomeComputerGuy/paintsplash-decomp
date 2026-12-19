@@ -21,7 +21,7 @@ PAINTSPLASH_OFFSET(FinalizeMethod023540E0, mSubTableOffset, 0x6);
 static void finalizeBlend023540E0(Class_023540E0* self)
 {
     PAINTSPLASH_FUNC(0x023540E0, void, self);
-    u32 state = self->field_0x8.get();
+    u32 state = self->mState.get();
     u32 index = (state & 3u) | ((state >> 2) & 1u);
     FinalizeMethod023540E0* entry = gabi::at<FinalizeMethod023540E0>(0x10039540 + index * 8);
     s32 kind = entry->mKind.get();
@@ -33,7 +33,7 @@ static void finalizeBlend023540E0(Class_023540E0* self)
         u32 function = gabi::load<u32>(subTable + (u32)kind * 8 + 4);
         gabi::call_ptr<void>(function, target);
     }
-    self->field_0x8 = self->field_0x8.get() | 4u;
+    self->mState = self->mState.get() | 4u;
 }
 
 VERIFY(0x023540E0, finalizeBlend023540E0);

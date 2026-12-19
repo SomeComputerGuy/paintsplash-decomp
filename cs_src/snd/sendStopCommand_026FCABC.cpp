@@ -18,7 +18,7 @@ static void sendStopCommand_026FCABC(Class_026FCABC* self)
     u32 commandAddress = gabi::call<u32>(0x026D3178, manager, 0x14u);
     DriverCommand026FCABC* command = gabi::at<DriverCommand026FCABC>(commandAddress);
     command->mId0x4 = 0x38u;
-    command->mTarget0x10 = self->field_0x10;
+    command->mTarget0x10 = self->mPlayer0x10;
     gabi::call<void>(0x026D2EC4, manager, commandAddress);
     gabi::call<void>(0x026D2F00, manager, 1u);
 }

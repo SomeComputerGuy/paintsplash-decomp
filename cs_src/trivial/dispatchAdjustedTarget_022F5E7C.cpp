@@ -4,10 +4,10 @@
 static void dispatchAdjustedTarget_022F5E7C(Class_022F5E7C* self)
 {
     PAINTSPLASH_FUNC(0x022F5E7C, void, self);
-    u32 target = self->field_0x4; s16 slot = self->field_0xA; if (target == 0u) return;
-    u32 adjusted = target + (u32)(s32)self->field_0x8;
+    u32 target = self->mTarget0x4; s16 slot = self->mSlot0xA; if (target == 0u) return;
+    u32 adjusted = target + (u32)(s32)self->mThisOffset0x8;
     if (slot < 0) {
-        gabi::tail_ptr<void>((u32)self->field_0xC, adjusted);
+        gabi::tail_ptr<void>((u32)self->mDirectFunction0xC, adjusted);
         return;
     }
     if (slot > 0) {

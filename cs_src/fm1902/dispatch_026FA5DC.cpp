@@ -22,13 +22,13 @@ PAINTSPLASH_OFFSET(FrameLayout026FA5DC, mSlot, 0x08);
 static u32 dispatch_026FA5DC(Class_026FA5DC* self)
 {
     PAINTSPLASH_FUNC(0x026FA5DC, u32, self);
-    if (self->field_0x2A4 == 0)
+    if (self->mFlag0x2A4 == 0)
         return gabi::ea(self);
-    self->field_0x2A6 = 0u; self->field_0x2A4 = 0u;
+    self->field_0x2A6 = 0u; self->mFlag0x2A4 = 0u;
     gabi::call<u32>(0x026F8A60, self);
-    u32 inner = self->field_0x2A0;
+    u32 inner = self->mInner0x2A0;
     gabi::call<u32>(0x0269660C, inner + 8u, gabi::at<u8>(gabi::ea(self) + 0x278u));
-    Target026FA5DC* target = gabi::at<Target026FA5DC>(self->field_0x298);
+    Target026FA5DC* target = gabi::at<Target026FA5DC>(self->mObject0x298);
     gabi::call_ptr<u32>(target->mFunc0x24, self);
     gabi::FrameLocal<Slot026FA5DC> slot((u32)offsetof(FrameLayout026FA5DC, mSlot));
     slot->mValue = inner + 0x18u;

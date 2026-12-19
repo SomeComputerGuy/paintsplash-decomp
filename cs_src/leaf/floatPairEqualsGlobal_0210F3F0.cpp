@@ -5,7 +5,7 @@
 static u32 floatPairEqualsGlobal_0210F3F0(Class_0210F3F0* first)
 {
     PAINTSPLASH_FUNC(0x0210F3F0, u32, first);
-    f32 firstX = first->field_0x0, globalValue = g_100154C4.get(), firstY = first->field_0x4;
+    f32 firstX = first->mX, globalValue = g_100154C4.get(), firstY = first->mY;
     return firstX == globalValue && firstY == globalValue ? 1u : 0u;
 }
 

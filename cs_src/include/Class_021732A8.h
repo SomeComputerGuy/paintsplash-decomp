@@ -5,8 +5,8 @@ struct Class_021732A8 {
     u8 _pad0x0[0x1];
     be<u8> field_0x1;
     u8 _pad0x2[0x2];
-    be<u32> field_0x4;
+    be<u32> mVtable;
 };
 
 PAINTSPLASH_OFFSET(Class_021732A8, field_0x1, 0x1);
-PAINTSPLASH_OFFSET(Class_021732A8, field_0x4, 0x4);
+PAINTSPLASH_OFFSET(Class_021732A8, mVtable, 0x4);

@@ -5,7 +5,7 @@ static void storeMinusTwoIfNonNull_02468AF0(Class_02468AF0* value)
 {
     PAINTSPLASH_FUNC(0x02468AF0, void, value);
     if (value != nullptr) {
-        value->field_0x0 = 0xFFFFFFFEu;
+        value->mValue = 0xFFFFFFFEu;
     }
 }
 

@@ -23,7 +23,7 @@ PAINTSPLASH_OFFSET(LinkedState023A3DB8, mField0x110, 0x110);
 static void initializeLinkedState_023A3DB8(Class_023A5974* self)
 {
     PAINTSPLASH_FUNC(0x023A3DB8, void, self);
-    gabi::at<LinkedState023A3DB8>(self->field_0xE0)->mField0x108 = g_1003F1A0.get(); gabi::at<LinkedState023A3DB8>(self->field_0xE0)->mField0x10C = g_100B525C.get(); gabi::at<LinkedState023A3DB8>(self->field_0xE0)->mField0x110 = 0; gabi::at<LinkedState023A3DB8>(self->field_0xE0)->mField0x103 = 1;
+    gabi::at<LinkedState023A3DB8>(self->mLinked)->mField0x108 = g_1003F1A0.get(); gabi::at<LinkedState023A3DB8>(self->mLinked)->mField0x10C = g_100B525C.get(); gabi::at<LinkedState023A3DB8>(self->mLinked)->mField0x110 = 0; gabi::at<LinkedState023A3DB8>(self->mLinked)->mField0x103 = 1;
     gabi::call<void>(0x023A3D98, self);
 }
 

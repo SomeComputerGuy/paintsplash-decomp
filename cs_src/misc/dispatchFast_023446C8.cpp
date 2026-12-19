@@ -4,7 +4,7 @@
 static u32 dispatchFast023446C8(Class_023446C8* self)
 {
     PAINTSPLASH_FUNC(0x023446C8, u32, self);
-    u32 selfAddr = gabi::ea(self); u32 base = self->field_0x4.get();
+    u32 selfAddr = gabi::ea(self); u32 base = self->mBase023446C8.get();
     if ((s32)base == 0) {
         return selfAddr;
     }

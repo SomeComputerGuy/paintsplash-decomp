@@ -4,7 +4,7 @@
 static void resetNode_02114F80(Class_02115570* self)
 {
     PAINTSPLASH_FUNC(0x02114F80, void, self);
-    if (self->field_0x8.get() != 4u) {
+    if (self->mState0x8.get() != 4u) {
         gabi::call<void>(0x02114EB8, self);
         u32 value = gabi::call<u32>(0x0211E43C, 0u);
         self->field_0x0 = value;

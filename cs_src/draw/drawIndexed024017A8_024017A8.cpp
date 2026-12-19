@@ -10,7 +10,7 @@ static void drawIndexed024017A8_024017A8(Class_024017A8* self, s32 slot)
     u32 result = gabi::call<u32>(0x0240162C, self);
     if (result != 0)
         return;
-    u32 base = gabi::ea(self) + (u32)self->field_0x474 * 12u + 0x48u;
+    u32 base = gabi::ea(self) + (u32)self->mIndex0x474 * 12u + 0x48u;
     u32 entries = *gabi::at<be<u32>>(base);
     if (*gabi::at<be<u32>>(base + 0x8u) == 0)
         return;

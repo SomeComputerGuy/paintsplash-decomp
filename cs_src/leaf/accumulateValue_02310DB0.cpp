@@ -26,10 +26,10 @@ static void accumulateValue_02310DB0(Class_02310DB0* self)
     PAINTSPLASH_FUNC(0x02310DB0, void, self);
     u32 first = g_100B5EEC.get();
     Chain02310DB0* chain = gabi::at<Chain02310DB0>(gabi::load<u32>(first + 0x190));
-    self->field_0x10 = gabi::fadds_ppc(self->field_0x10, chain->mValue0x10);
+    self->mAccumulated0x10 = gabi::fadds_ppc(self->mAccumulated0x10, chain->mValue0x10);
     u32 counterBase = gabi::call<u32>(0x02306A94, self);
     f32 converted = (f32)(double)(s32)gabi::load<u32>(counterBase + 0x38);
-    if (self->field_0x10 < converted) {
+    if (self->mAccumulated0x10 < converted) {
         return;
     }
     Holder02310DB0* holder = gabi::at<Holder02310DB0>(gabi::call<u32>(0x02306A78, self));
@@ -45,7 +45,7 @@ static void accumulateValue_02310DB0(Class_02310DB0* self)
         gabi::call<void>(0x023778A8, self->field_0x14.get());
     }
     gabi::call<void>(0x02300AB4, gabi::call<u32>(0x02306A78, self));
-    self->field_0xC = 8, self->field_0x10 = g_1003689C.get();
+    self->field_0xC = 8, self->mAccumulated0x10 = g_1003689C.get();
 }
 
 VERIFY(0x02310DB0, accumulateValue_02310DB0);

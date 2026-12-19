@@ -9,7 +9,7 @@ struct EntryTable_026CFFF8 {
 static u32 getTableEntry_026CFFF8(Class_026CFFF8* self, u32 index)
 {
     PAINTSPLASH_FUNC(0x026CFFF8, u32, self, index);
-    u32 tableAddr = self->field_0x218;
+    u32 tableAddr = self->tableAddr;
     if (tableAddr == 0) {
         return 0;
     }

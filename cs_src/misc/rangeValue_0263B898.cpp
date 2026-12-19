@@ -4,7 +4,7 @@
 static void rangeValue_0263B898(Class_0263B898* self, u32 value, u32 byteValue)
 {
     PAINTSPLASH_FUNC(0x0263B898, void, self, value, byteValue);
-    u32 limit = self->field_0x8;
+    u32 limit = self->mLimit0x8;
     if ((s32)limit != 2 && limit == value) {
         self->field_0x10 = 0xFFFFFFFFu, self->field_0x14 = 0;
         return;

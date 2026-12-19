@@ -4,7 +4,7 @@
 static u32 getSampleRateForCodec_0271225C(Class_0271225C* self)
 {
     PAINTSPLASH_FUNC(0x0271225C, u32, self);
-    u32 codec = self->field_0x58, result = 0;
+    u32 codec = self->mCodec0x58, result = 0;
     if (codec == 0x6D703461u) {
         result = gabi::call<u32>(0x0272C550, self->field_0x68.get());
     } else if (codec == 0x73616D72u) {

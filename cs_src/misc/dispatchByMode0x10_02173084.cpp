@@ -4,10 +4,10 @@
 static void dispatchByMode0x10_02173084(Class_02173084* self)
 {
     PAINTSPLASH_FUNC(0x02173084, void, self);
-    if (self->field_0x1.get() == 0) {
+    if (self->mEnabled0x1.get() == 0) {
         return;
     }
-    switch (self->field_0x10.get()) {
+    switch (self->mMode0x10.get()) {
     case 1:
         return gabi::call<void>(0x02170C84, self);
     case 2:

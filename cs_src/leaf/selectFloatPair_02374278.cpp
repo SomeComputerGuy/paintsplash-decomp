@@ -12,16 +12,16 @@ static void selectFloatPair_02374278(Class_02374278* destination, f32 first, f32
     if ((firstDiffBits << shiftAmt) != 0u && (firstDiffBits & signMask) != 0u && ((firstDiffBits << shiftAmt) & expShiftMask) != expShiftMask) {
         u32 otherDiffBits = gabi::f32_bits(gabi::fsubs_ppc(other, first));
         f32 selectedFirst = ((otherDiffBits << shiftAmt) == 0u || ((otherDiffBits & signMask) == 0u && ((otherDiffBits << shiftAmt) & expShiftMask) != expShiftMask)) ? other : first;
-        destination->field_0x4C = gabi::f32_from_bits(gabi::f32_bits(selectedFirst) ^ pertur);
+        destination->mFirst0x4C = gabi::f32_from_bits(gabi::f32_bits(selectedFirst) ^ pertur);
     } else {
-        destination->field_0x4C = gabi::f32_from_bits(gabi::f32_bits(threshold) ^ pertur);
+        destination->mFirst0x4C = gabi::f32_from_bits(gabi::f32_bits(threshold) ^ pertur);
     }
     u32 secondDiffBits = gabi::f32_bits(gabi::fsubs_ppc(second, threshold));
     if ((secondDiffBits << shiftAmt) != 0u && (secondDiffBits & signMask) != 0u && ((secondDiffBits << shiftAmt) & expShiftMask) != expShiftMask) {
         u32 otherSecondDiffBits = gabi::f32_bits(gabi::fsubs_ppc(other, second));
         selectedSecond = ((otherSecondDiffBits << shiftAmt) == 0u || ((otherSecondDiffBits & signMask) == 0u && ((otherSecondDiffBits << shiftAmt) & expShiftMask) != expShiftMask)) ? other : second;
     }
-    destination->field_0x50 = gabi::f32_from_bits(gabi::f32_bits(selectedSecond) ^ pertur);
+    destination->mSecond0x50 = gabi::f32_from_bits(gabi::f32_bits(selectedSecond) ^ pertur);
 }
 
 VERIFY(0x02374278, selectFloatPair_02374278);
