@@ -23,7 +23,7 @@ static void func_02579190(s32 arg0)
         pcVar2 = pcVar4 + 1;
     } while (gabi::load<s8>(pcVar2) != '\0');
     uVar3 = gabi::call<u32>(0x02012994, iVar1, 0, gabi::load<s32>((u32)(iVar1 + 0x18)), 0x1007f284, (s32)(pcVar4 + -0x1007f283));
-    uVar3 = (u32)((uVar3 ? __builtin_clz(uVar3) : 32));
+    uVar3 = (u32)((gabi::cntlzw(uVar3)));
     gabi::call<void>(0x02011918, (s32)gabi::ea(frame.get()->sp8), 1, 0);
     if (((uVar3 >> 5 ^ 1) & 0xff) == 0) {
         iVar1 = gabi::call<s32>(0x0226DBCC, arg0);
