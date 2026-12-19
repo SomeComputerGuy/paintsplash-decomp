@@ -1,0 +1,11 @@
+src cs_src/nvauto/func_021E7B88.cpp
+field 021E7B88 r3+0x64 u32 0x0,0x1,0x2,0xFFFFFFFE,0xFFFFFFFF
+field 021E7B88 r4+0x4 u32 0x0,0x1,0x2,0xFFFFFFFE,0xFFFFFFFF
+field 021E7B88 10021F30 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+field 021E7B88 10021F44 f32 2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,3.0,1.0,2.5,-4.0,1e+30,nan,6.0
+ret 021E5DDC 0x0,0x1,0xFFFFFFFF
+callee 021E5DE4 r5=inout124
+callee 021E6834 r5=inout124
+observearg 021E5DDC r3+0x64 8
+observearg 021E5DE4 r3+0x64 8
+observearg 021E6834 r3+0x64 8
