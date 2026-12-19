@@ -57,7 +57,7 @@ static u32 func_02567D90(s32 arg0)
     }
     if (uVar2 != 0) {
         uVar3 = gabi::call<u32>(0x022ED5D8, (s32)g_100B5F00.get());
-        uVar3 = (u32)((uVar2 ^ uVar3 ? __builtin_clz(uVar2 ^ uVar3) : 32));
+        uVar3 = (u32)((gabi::cntlzw(uVar2 ^ uVar3)));
         uVar3 = uVar3 >> 5;
     }
     iVar1 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
