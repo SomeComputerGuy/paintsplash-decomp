@@ -16,7 +16,7 @@ static u32 compareStringsMetric0227166C(Class_0227166C* self, u32 otherAddress)
         ++otherAddress;
     } while (firstByte == secondByte && firstByte != 0);
     u32 difference = firstByte - secondByte;
-    u32 leadingZeros = difference != 0 ? (u32)__builtin_clz(difference) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(difference);
     result = ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x7FFFFFFu;
     return result;
 }
