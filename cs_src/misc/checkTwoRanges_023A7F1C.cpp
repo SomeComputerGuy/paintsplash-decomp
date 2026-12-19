@@ -34,7 +34,7 @@ static u32 checkTwoRanges_023A7F1C(RangeSelf023A7F1C* self)
     f32 subField = (f32)sub->mField0x1AC;
     if (subField < *gabi::at<be<f32>>(0x1003F1A0u)) {
         u32 word = (u32)sub->mField0x1B0 | (u32)sub->mField0x1B4;
-        u32 clz = word ? (u32)__builtin_clz(word) : 32;
+        u32 clz = (u32)gabi::cntlzw(word);
         u32 rotated = (clz << 27) | (clz >> 5);
         rotated &= 0x07FFFFFFu;
         if (rotated == 0) {
@@ -47,7 +47,7 @@ static u32 checkTwoRanges_023A7F1C(RangeSelf023A7F1C* self)
             sub = self->mSub;
         }
         u32 word2 = (u32)sub->mField0x1C0 | (u32)sub->mField0x1C4;
-        u32 clz2 = word2 ? (u32)__builtin_clz(word2) : 32;
+        u32 clz2 = (u32)gabi::cntlzw(word2);
         u32 rotated2 = (clz2 << 27) | (clz2 >> 5);
         rotated2 &= 0x07FFFFFFu;
         if (rotated2 == 0) {
