@@ -21,7 +21,7 @@ static u32 callAndRotateClz_0263CD4C()
     u32 globalValue = chainSeq_0263CD4C(seq, pickAddr_0263CD4C(seq, 1u, gabi::load<u32>(globalAddr), 0u));
     u32 result = chainSeq_0263CD4C(seq, pickAddr_0263CD4C(seq, 2u, gabi::call<u32>(0x0212EA5C, pickAddr_0263CD4C(seq, 2u, globalValue, 0u), pickAddr_0263CD4C(seq, 2u, 0u, globalValue)), 0u));
     u32 combined = chainSeq_0263CD4C(seq, pickAddr_0263CD4C(seq, 3u, result ^ 3u, result));
-    u32 clzValue = chainSeq_0263CD4C(seq, pickAddr_0263CD4C(seq, 4u, combined != 0 ? (u32)__builtin_clz(combined) : 32u, combined));
+    u32 clzValue = chainSeq_0263CD4C(seq, pickAddr_0263CD4C(seq, 4u, (u32)gabi::cntlzw(combined), combined));
     u32 rotated = chainSeq_0263CD4C(seq, pickAddr_0263CD4C(seq, 5u, ((clzValue << 27) | (clzValue >> 5)) & 0x07FFFFFFu, clzValue));
     return rotated;
 }
