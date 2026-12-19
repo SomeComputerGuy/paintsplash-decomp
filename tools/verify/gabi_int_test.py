@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """gabi_int_test.py: gabi::divw/divwu/modw/modwu give what the recompiled reference's divw/divwu (ppc.h ppc_divw,
 ppc_divwu) and its divw/divwu, mullw, subf remainder give, for a 0 divisor and 0x80000000 / -1 too, without a host
-trap (x86-64 idiv traps on both). Built with the flags verify.py uses and run; exit 0 = pass."""
+trap (x86-64 idiv traps on both); gabi::cntlzw gives the reference's cntlzw, 32 for 0 (a host __builtin_clz(0) is
+undefined). Built with the flags verify.py uses and run; exit 0 = pass."""
 import os
 import subprocess
 import sys
@@ -40,6 +41,9 @@ int main(int argc, char**) {
     eq("modw(0x80000000, -1)", gabi::modw(mn, m1), 0x7FFFFFFFu);
     eq("modwu(7, 3)", gabi::modwu(u7, u3), 1);
     eq("modwu(7, 0)", gabi::modwu(u7, uz), 7);
+    eq("cntlzw(0)", gabi::cntlzw(uz), 32);
+    eq("cntlzw(1)", gabi::cntlzw(uz + 1), 31);
+    eq("cntlzw(0xFFFFFFFF)", gabi::cntlzw(umax), 0);
     return bad;
 }
 """

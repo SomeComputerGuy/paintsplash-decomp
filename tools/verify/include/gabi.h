@@ -2398,6 +2398,8 @@ inline s32 divw(s32 a, s32 b) { return (s32)ppc_divw((u32)a, (u32)b); }
 inline u32 divwu(u32 a, u32 b) { return ppc_divwu(a, b); }
 inline s32 modw(s32 a, s32 b) { return (s32)((u32)a - ppc_divw((u32)a, (u32)b) * (u32)b); }
 inline u32 modwu(u32 a, u32 b) { return a - ppc_divwu(a, b) * b; }
+/* cntlzw as the reference computes it: 32 for 0, where a host __builtin_clz(0) is undefined */
+inline s32 cntlzw(u32 x) { return x ? (s32)__builtin_clz(x) : 32; }
 /* paired-single and sqrt estimates */
 inline f64 fres(f64 x) { return ppc_fres(x); }
 inline f64 frsqrte(f64 x) { return ppc_frsqrte(x); }
