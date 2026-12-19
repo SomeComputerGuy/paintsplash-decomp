@@ -22,7 +22,7 @@ static void resolveEntry0251EA74(Out0251EA74* out, In0251EA74* in)
     u32 sing = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(sing + 0x14u, 1u);
     u32 either = in->mWords[0].get() | in->mWords[1].get();
-    u32 clz = either != 0 ? (u32)__builtin_clz(either) : 32u;
+    u32 clz = (u32)gabi::cntlzw(either);
     u32 shifted = ((clz << 27) | (clz >> 5)) & 0x07FFFFFFu;
     if (shifted == 0) {
         u32 node = gabi::call<u32>(0x02414A40, in);
