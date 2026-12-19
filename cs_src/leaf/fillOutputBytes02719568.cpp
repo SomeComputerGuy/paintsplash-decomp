@@ -3,7 +3,7 @@
 static u32 clzRotatedValue02719568(u32 value)
 {
     u32 xored = value ^ 0u;
-    u32 leadingZeros = xored != 0u ? (u32)__builtin_clz(xored) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(xored);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
