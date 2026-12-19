@@ -1,0 +1,2 @@
+src cs_src/nvauto/func_026AB470.cpp
+field 026AB470 r3+0x20 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
