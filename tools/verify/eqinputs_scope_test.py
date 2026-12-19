@@ -1,0 +1,1 @@
+../wdt/verify/eqinputs_scope_test.py

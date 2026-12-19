@@ -52,7 +52,11 @@ console. We do not condone piracy, and we will not help anyone obtain the game.
 - `cs_src/`: decompiled functions, one per file, named after the function's address.
 - `tools/verify/`: the verification harness from the
   [Wind Waker HD decompilation](https://github.com/ZeldaWWHDDecomp/wwhd), retargeted to Color Splash.
-  `tools/verify/units/` has one test spec per function.
+  `tools/verify/units/` has one test spec per function; the harness files are links into `tools/wdt/`.
+- `tools/wdt/`: [wiiu-decomp-tools](https://github.com/SomeComputerGuy/wiiu-decomp-tools) as a
+  submodule (harness and m2c pipeline). Clone with
+  `git clone --recurse-submodules https://github.com/SomeComputerGuy/paintsplash-decomp`, or run
+  `git submodule update --init` in an existing clone.
 
 Checking needs a reference build made from your own decrypted game by Paint Splash; instructions
 follow once that tool is in the Paint Splash repository.

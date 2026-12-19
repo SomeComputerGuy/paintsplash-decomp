@@ -1,0 +1,3 @@
+[submodule "tools/wdt"]
+	path = tools/wdt
+	url = https://github.com/SomeComputerGuy/wiiu-decomp-tools
