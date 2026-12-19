@@ -4,7 +4,7 @@
 static u32 sentinelCheck02643834(u32 value, u32 sentinel)
 {
     u32 diff = value ^ sentinel;
-    u32 leading = diff != 0 ? (u32)__builtin_clz(diff) : 32u;
+    u32 leading = (u32)gabi::cntlzw(diff);
     u32 rotated = (leading << 27) | (leading >> 5);
     return ((rotated & 0x07FFFFFFu) ^ 1u) & 0xFFu;
 }
