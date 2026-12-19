@@ -1,0 +1,7 @@
+src cs_src/nvauto/func_02156A38.cpp
+field 02156A38 r3+0x498 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 02156A38 r3+0x49C u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 02156A38 r3+0x4A9 u8 0x0,0x1,0xFF
+ret 021D4D98 0x0,0x1,0xFFFFFFFF
+callee 02136BD0 r3=inout4 r4=inout4 r5=inout4
+callee 021D4D98 r3=inout12 r4=inout12 r5=inout56
