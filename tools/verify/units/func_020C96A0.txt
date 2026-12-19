@@ -1,0 +1,14 @@
+src cs_src/nvauto/func_020C96A0.cpp
+ret 020C55C4 0x0,0x1,0xFFFFFFFF
+callee 020A6630 r3=inout16
+callee 020A66F8 r3=inout16
+callee 020B373C r4=inout12 r5=inout16
+callee 020C228C r4=inout16
+callee 020C37E0 r4=inout16
+callee 020C55C4 r4=inout4
+callee 020D57B4 r4=inout16
+callee 020FBA7C r3=inout16
+callee 020FBCCC r3=inout16
+mockfield 020C228C r4+0 u32 0x0,0xA,0xB,0xC,0xFF000000
+mockfield 020FBA7C r3+0 u32 0x0,0xA,0xB,0xC,0xFF000000
+mockfield 020FBCCC r3+0 u32 0x0,0xA,0xB,0xC,0xFF000000
