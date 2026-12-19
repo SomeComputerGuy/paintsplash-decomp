@@ -28,7 +28,7 @@ static u32 validateLinkedField0225A624(Class_0225A624* self)
     }
     Linked0225A624* linked = gabi::at<Linked0225A624>(self->mLinked0x8A4);
     u32 combined = linked->mFirst0x0 | linked->mSecond0x4;
-    u32 leadingZeros = combined != 0 ? (u32)__builtin_clz(combined) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(combined);
     u32 rotated = (leadingZeros << 27) | (leadingZeros >> 5);
     if ((rotated & 0x7FFFFFFu) != 0) {
         return result;
