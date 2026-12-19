@@ -12,7 +12,7 @@ static void updateSlotWithClzAndMaybeCall_0253FDB0(f32 first, f32 second)
     u32 helperAgain = gabi::call<u32>(0x025FDCD0);
     u32 field = gabi::load<u32>(helperAgain + 0x38u);
     u32 xored = field ^ 0xAu;
-    u32 count = xored ? static_cast<u32>(__builtin_clz(xored)) : 32u;
+    u32 count = (u32)gabi::cntlzw(xored);
     gabi::store<u32>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()) + 0x14u, ((count << 27) | (count >> 5)) & 0x07FFFFFFu);
 }
 
