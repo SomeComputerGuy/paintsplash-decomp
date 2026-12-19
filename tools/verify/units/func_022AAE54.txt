@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_022AAE54.cpp
+field 022AAE54 100B5F24 u32 0 0xFFFFFFFF
+ret 022A4B5C 0x0,0x1,0xFFFFFFFF
+ret 022AF7E4 0x0,0x1,0xFFFFFFFF
+callee 022AEA44 r6=inout12 r7=inout12 r8=inout16
