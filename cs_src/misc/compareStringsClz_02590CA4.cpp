@@ -16,7 +16,7 @@ static u32 compareStringsClz_02590CA4(Class_02590CA4* owner, u32 firstText, u32 
         firstByte = gabi::load<u8>(first + index), secondByte = gabi::load<u8>(second + index), index += 1;
     } while (firstByte == secondByte && firstByte != 0);
     u32 diff = firstByte - secondByte;
-    u32 count = diff != 0 ? (u32)__builtin_clz(diff) : 32u;
+    u32 count = (u32)gabi::cntlzw(diff);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
