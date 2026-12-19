@@ -15,7 +15,7 @@ static void guardFlag025EC1D4_025EC1D4(Class_025EC1D4* self, Argument025EC1D4* a
     PAINTSPLASH_FUNC(0x025EC1D4, void, self, argument);
     gabi::call<void>(0x0226DCAC, reinterpret_cast<u8*>(self) + 0x10, argument);
     u32 combined = argument->mField0x0 | argument->mField0x4;
-    u32 count = combined ? static_cast<u32>(__builtin_clz(combined)) : 32u;
+    u32 count = (u32)gabi::cntlzw(combined);
     u32 masked = ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
     if (masked == 0u) {
         u32 result = gabi::call<u32>(0x02414A40, argument);
