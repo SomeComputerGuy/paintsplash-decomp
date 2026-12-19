@@ -3,7 +3,7 @@
 static u32 scaledLeadingZeros_02651F84(u32 value)
 {
     PAINTSPLASH_FUNC(0x02651F84, u32, value);
-    u32 leadingZeros = value ? (u32)__builtin_clz(value) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(value);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
