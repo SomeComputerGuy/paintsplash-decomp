@@ -2,7 +2,8 @@
 """gabi_int_test.py: gabi::divw/divwu/modw/modwu give what the recompiled reference's divw/divwu (ppc.h ppc_divw,
 ppc_divwu) and its divw/divwu, mullw, subf remainder give, for a 0 divisor and 0x80000000 / -1 too, without a host
 trap (x86-64 idiv traps on both); gabi::cntlzw gives the reference's cntlzw, 32 for 0 (a host __builtin_clz(0) is
-undefined). Built with the flags verify.py uses and run; exit 0 = pass."""
+undefined). A random loop (fixed seed, edge values mixed in) checks ppc_divw/ppc_divwu against 64-bit host division
+and divw/divwu/modw/modwu against them. Built with the flags verify.py uses and run; exit 0 = pass."""
 import os
 import subprocess
 import sys
@@ -44,6 +45,32 @@ int main(int argc, char**) {
     eq("cntlzw(0)", gabi::cntlzw(uz), 32);
     eq("cntlzw(1)", gabi::cntlzw(uz + 1), 31);
     eq("cntlzw(0xFFFFFFFF)", gabi::cntlzw(umax), 0);
+    static const u32 edge[] = {0, 1, 2, 3, 7, 0x7FFFFFFFu, 0x80000000u, 0x80000001u, 0xFFFFFFFEu, 0xFFFFFFFFu, 0x10000u};
+    u64 st = 0x9E3779B97F4A7C15ull + (u64)z;
+    for (int n = 0; n < 2000000 && !bad; n++) {
+        u32 r[2];
+        for (u32& v : r) {
+            st ^= st << 13, st ^= st >> 7, st ^= st << 17;
+            v = (st & 3) == 0 ? edge[(st >> 8) % (sizeof(edge) / sizeof(edge[0]))] : (st & 3) == 1 ? (u32)(st >> 32) & 0xFF : (u32)(st >> 32);
+        }
+        u32 x = r[0], y = r[1];
+        u32 q = ppc_divw(x, y), qu = ppc_divwu(x, y);
+        u32 wq = y == 0 || (x == 0x80000000u && y == 0xFFFFFFFFu) ? ((s32)x < 0 ? 0xFFFFFFFFu : 0) : (u32)(s32)((s64)(s32)x / (s32)y);
+        u32 wqu = y ? x / y : 0;
+        char what[64];
+        std::snprintf(what, sizeof what, "ppc_divw(0x%08X, 0x%08X)", x, y);
+        eq(what, q, wq);
+        std::snprintf(what, sizeof what, "ppc_divwu(0x%08X, 0x%08X)", x, y);
+        eq(what, qu, wqu);
+        std::snprintf(what, sizeof what, "divw(0x%08X, 0x%08X)", x, y);
+        eq(what, (u32)gabi::divw((s32)x, (s32)y), q);
+        std::snprintf(what, sizeof what, "divwu(0x%08X, 0x%08X)", x, y);
+        eq(what, gabi::divwu(x, y), qu);
+        std::snprintf(what, sizeof what, "modw(0x%08X, 0x%08X)", x, y);
+        eq(what, (u32)gabi::modw((s32)x, (s32)y), x - q * y);
+        std::snprintf(what, sizeof what, "modwu(0x%08X, 0x%08X)", x, y);
+        eq(what, gabi::modwu(x, y), x - qu * y);
+    }
     return bad;
 }
 """
