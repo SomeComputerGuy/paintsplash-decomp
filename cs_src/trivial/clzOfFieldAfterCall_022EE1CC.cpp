@@ -13,7 +13,7 @@ static u32 clzOfFieldAfterCall022EE1CC(Class_022EE1CC* self)
     PAINTSPLASH_FUNC(0x022EE1CC, u32, self);
     Mid022EE1CC* mid = gabi::call<Mid022EE1CC*>(0x02260974, (u32)self->mMid0x00);
     u32 raw = (u32)mid->mField0x20 ^ 7u;
-    u32 leading = raw != 0 ? (u32)__builtin_clz(raw) : 32u;
+    u32 leading = (u32)gabi::cntlzw(raw);
     return ((leading << 27) | (leading >> 5)) & 0x07FFFFFFu;
 }
 
