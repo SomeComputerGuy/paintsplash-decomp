@@ -31,7 +31,7 @@ static u32 find022A83D0(Object022A83D0* self, u32 arg2)
     u32 next = gabi::call<u32>(0x0228C8A4u, 0u, arg2, value);
     if ((s32)next == 0) return 0;
     u32 found = gabi::call<u32>(0x0228552Cu, next);
-    u32 count = found != 0u ? (u32)__builtin_clz(found) : 32u;
+    u32 count = (u32)gabi::cntlzw(found);
     return rotl32(count, 27) & 0x07FFFFFFu;
 }
 
