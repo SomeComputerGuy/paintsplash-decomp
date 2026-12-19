@@ -25,7 +25,7 @@ static u32 getClzCount_024C80E8(u32 argument)
     u32 result = gabi::call<u32>(0x021348B0, linked);
     markSingleton024C80E8();
     u32 value = gabi::at<CountedObject024C80E8>(result)->mField0x3408 ^ 0x1u;
-    u32 count = value != 0u ? (u32)__builtin_clz(value) : 32u;
+    u32 count = (u32)gabi::cntlzw(value);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
