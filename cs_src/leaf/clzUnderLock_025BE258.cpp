@@ -9,7 +9,7 @@ static u32 clzUnderLock_025BE258(Class_025BE258* self)
     }
     gabi::call<void>(0xC0004650u, gabi::ea(self) + 0x238u);
     u32 value = (u32)self->field_0x230;
-    u32 leading = value != 0u ? (u32)__builtin_clz(value) : 32u;
+    u32 leading = (u32)gabi::cntlzw(value);
     gabi::call<void>(0xC0004658u, gabi::ea(self) + 0x238u);
     return ((leading << 27) | (leading >> 5)) & 0x07FFFFFFu;
 }
