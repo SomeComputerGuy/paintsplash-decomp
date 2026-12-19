@@ -1,0 +1,8 @@
+src cs_src/nvauto/func_023E01BC.cpp
+field 023E01BC 100B59F8 u32 0 0xFFFFFFFF
+field 023E01BC 100412E0 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+callee 023DEDCC r4=inout12
+callee 023FE3E8 r5=inout16
+callee 024039B8 r4=inout16
+callee 02403B18 r4=inout12
+mockfield 023DEDCC r4+0 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
