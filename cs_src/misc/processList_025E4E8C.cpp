@@ -41,7 +41,7 @@ PAINTSPLASH_OFFSET(Frame025E4E8C, mTail, 0x20);
 
 static u32 clzRotatedByte_025E4E8C(u32 value)
 {
-    u32 clz = value != 0 ? (u32)__builtin_clz(value) : 32u;
+    u32 clz = (u32)gabi::cntlzw(value);
     return ((clz << 27) | (clz >> 5)) & 0x7FFFFFFu ^ 1u;
 }
 
