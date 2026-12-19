@@ -1,0 +1,10 @@
+src cs_src/nvauto/func_021BFB44.cpp
+arg 021BFB44 r7 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFF000000,0xFFFFFFFE,0xFFFFFFFF
+field 021BFB44 r3+0x2C60 u32 0x0,0x1,0x2,0xFF000000
+field 021BFB44 r3+0x2C68 u32 0x0,0xFF000000,0xFFFFFFFE,0xFFFFFFFF
+field 021BFB44 10021374 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+field 021BFB44 10021384 f32 0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,1.5,-0.5,1.0,-2.5,1e+30,nan,6.0
+callee 021369C4 r4=inout4 r5=inout8
+observearg 021BD12C r5+0 4
+observearg 021BD12C r6+0 4
+observearg 021BD12C r7+0 4
