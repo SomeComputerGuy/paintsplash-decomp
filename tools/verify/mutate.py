@@ -1619,6 +1619,8 @@ def main():
     if a.receipts:
         os.makedirs(a.receipts, exist_ok=True)
 
+    init_tl = threading.local()  # .flags: the zero-init rerun's MUT_INIT_RERUN in place of MUT_INIT; .held: its receipts
+
     def receipt(i, src, addr, desc, mt, cls, **kw):
         """per-mutant record (--receipts): enough to re-run the case and to tell a difference from an abort"""
         if not a.receipts:
@@ -1643,6 +1645,9 @@ def main():
         if src in hdr_info:
             rec["header_mutant"] = hdr_info[src]
         rec.update(kw)
+        if getattr(init_tl, "held", None) is not None:  # a zero-init rerun: written by one() only when it kills
+            init_tl.held.append(rec)
+            return
         json.dump(rec, open(os.path.join(a.receipts, "mutant%d.json" % i), "w"), indent=1)
 
     scratch = Scratch(a.unit, out, a.scratch, exe)
@@ -1656,7 +1661,7 @@ def main():
 
     def compile_schema(src):
         def cc0(cpp, obj):
-            r = run_clang(["clang++", "-std=c++20", "-O1", "-Werror=vla", "-ferror-limit=0"] + verify.FP + inc +
+            r = run_clang(["clang++", "-std=c++20", "-O1", "-Werror=vla", "-ferror-limit=0"] + verify.FP + verify.MUT_INIT + inc +
                                ["-I" + os.path.dirname(os.path.join(ROOT, src)), "-include", "tools/verify/src/mutschema.h",
                                 "-c", cpp, "-o", obj], cwd=ROOT, capture_output=True, text=True)
             return r.returncode, r.stderr
@@ -1929,6 +1934,9 @@ def main():
     base_o1 = {}
     base_lock = threading.Lock()
 
+    def mut_init():
+        return getattr(init_tl, "flags", None) or verify.MUT_INIT
+
     def base_object(src):
         """the unmutated source compiled exactly like a mutant (-O1, once per source, in the run directory, under the
         source's own file name like every mutant: the file name reaches the object as the static-initialiser symbol
@@ -1938,19 +1946,20 @@ def main():
     def base_build(src):
         """(object or None, source, sha256 of the object or None)"""
         with base_lock:
-            if src not in base_o1:
+            key = (src, tuple(mut_init()))
+            if key not in base_o1:
                 text = open(os.path.join(ROOT, src)).read()
-                bdir = os.path.join(run_dir(), "base.tu")
+                bdir = os.path.join(run_dir(), "base.tu" if key[1] == tuple(verify.MUT_INIT) else "base-rerun.tu")
                 os.makedirs(bdir, exist_ok=True)
                 bpath = os.path.join(bdir, os.path.basename(src))
                 with open(bpath, "w") as fh:
                     fh.write(compiled_text(src)(text))
                 r = run_clang(mutant_flags(src) + ["-c", bpath, "-o", bpath + ".o"], cwd=ROOT, capture_output=True, text=True)
-                base_o1[src] = (bpath + ".o", bpath, mutcode.object_digest(bpath + ".o")) if r.returncode == 0 else (None, bpath, None)
-            return base_o1[src]
+                base_o1[key] = (bpath + ".o", bpath, mutcode.object_digest(bpath + ".o")) if r.returncode == 0 else (None, bpath, None)
+            return base_o1[key]
 
     def mutant_flags(src):
-        return ["clang++", "-std=c++20", "-O1", "-w"] + verify.FP + inc + ["-I" + os.path.dirname(os.path.join(ROOT, src))]
+        return ["clang++", "-std=c++20", "-O1", "-w"] + verify.FP + mut_init() + inc + ["-I" + os.path.dirname(os.path.join(ROOT, src))]
 
     descs = {e[0]: e[3][0] for e in allm}
 
@@ -2264,6 +2273,21 @@ def main():
             # from the mutant's own build, so a schema survivor is confirmed by a plain per-mutant build and run; that
             # run's receipt replaces the schema run's (kills count, a survivor stays survived)
             return one(i, src, addr, m, recorded, force_plain=True)
+        if env is None and res[0] == "survived" and getattr(init_tl, "flags", None) is None:
+            # (2026-12-19) a survivor runs again with its locals starting at 0 (verify.MUT_INIT_RERUN); a kill there
+            # replaces the survival: a mutant that reads a local it no longer sets is caught whether that read sees
+            # 0 or not, on every host
+            init_tl.flags, init_tl.held = verify.MUT_INIT_RERUN, []
+            try:
+                res2 = one(i, src, addr, m, recorded, force_plain=True)
+                held = init_tl.held
+            finally:
+                init_tl.flags = init_tl.held = None
+            if res2[0] not in ("survived", "survived-unreached", "timeout", "broken", mutcode.EQ_CLASS):
+                for rec in held[-1:]:
+                    rec["zero_init_rerun"] = True
+                    json.dump(rec, open(os.path.join(a.receipts, "mutant%d.json" % i), "w"), indent=1)
+                return res2
         return res
 
     def run_one(i, src, addr, desc, mt, env, mexe, cmd, runlist, extra, gkey, digest):

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Identical-code check of mutate.py (trivial compiler equivalence, 2026-10-28).
 
-A mutant is compiled exactly like mutate.py's per-mutant build (clang++ -std=c++20 -O1 -w, the verify FP flags, the
-include paths, the autoglue/#line text) into an object under the unit source's own file name, and the WHOLE object
+A mutant is compiled exactly like mutate.py's per-mutant build (clang++ -std=c++20 -O1 -w, the verify FP and MUT_INIT
+flags, the include paths, the autoglue/#line text) into an object under the unit source's own file name, and the WHOLE object
 file is compared byte for byte with the unmutated source's object built the same way. clang's Mach-O objects carry no
 time stamp and, without -g, no path: two compiles of the same text under the same file name give the same bytes from
 any directory; the file name itself reaches the object only as the static-initialiser symbol __GLOBAL__sub_I_<name>,

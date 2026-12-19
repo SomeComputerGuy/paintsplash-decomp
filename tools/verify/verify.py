@@ -55,6 +55,14 @@ RESULT_LINE = re.compile(r"^([0-9A-F]{8})  (.{40})\s+(\d+)/(\d+)\s+(\d+)/(\d+)(?
 # Loops that terminate run exactly as before. clang >= 12; C and C++. Self-test finiteloops_test.py.
 FP = ["-ffp-contract=off", "-fno-fast-math", "-ffp-exception-behavior=maytrap", "-fno-strict-aliasing", "-fwrapv", "-DGABI_GUEST_GUARD=1",
       "-fno-finite-loops"]
+# Mutant builds only (mutate.py, triage.py; 2026-12-19): every local starts as a non-zero pattern. A mutant that drops an
+# initialisation (`x = 0;`) otherwise reads an undefined value that clang -O1 passes on from whatever register or stack
+# slot is at hand, which is 0 on one host and not on the other, so the same mutant survived on x86-64 and was killed on
+# arm64. With the pattern the dropped value differs from 0 on every host. Self-test mutate_uninit_test.py.
+MUT_INIT = ["-ftrivial-auto-var-init=pattern"]
+# A mutant that survives with MUT_INIT runs again built with MUT_INIT_RERUN (mutate.py): a read that only shows when the
+# local is 0 (e.g. a swap that copies a local before its first set) is caught there.
+MUT_INIT_RERUN = ["-ftrivial-auto-var-init=zero"]
 # -guardstrict: the host-index wrap diagnostic build (gabi.h GABI_GUEST_GUARD=2,
 # harness gmem_host_wrap): every be<>/gptr<> access that reaches its guest address only through ea()'s 32-bit wrap is
 # reported on stderr (`guardstrict: ...`); rows are unchanged. Its objects and executable live in <unit dir>/guardstrict,

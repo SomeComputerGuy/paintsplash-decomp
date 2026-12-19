@@ -3,7 +3,7 @@
 
 Generalises AGL#2's archived scripts: 77% of AGL#2's EQ/RI rows fell into four families that can be checked mechanically. Every check
 works on the COMPILED candidate (the unmutated source and the mutant, both compiled exactly like mutate.py's
-per-mutant build: clang++ -std=c++20 -O1 -w, verify.FP, autoglue), source lines are
+per-mutant build: clang++ -std=c++20 -O1 -w, verify.FP, verify.MUT_INIT, autoglue), source lines are
 context only. The output is a CANDIDATE reason with evidence, never a final class: helpers and the decide.
 
 Checks (column `check`):
@@ -1382,7 +1382,7 @@ FPCONV = re.compile(r"%[-+ #0']*(\d+|\*)?(\.(\d+|\*))?(hh|h|ll|l|L|z|j|t|q)?[eEf
 
 # --------------------------------------------------------------------------------------------- compile / disasm
 class Builder:
-    """compile a source text exactly like mutate.py's per-mutant build (autoglue, -O1, verify.FP), disassemble"""
+    """compile a source text exactly like mutate.py's per-mutant build (autoglue, -O1, verify.FP, verify.MUT_INIT), disassemble"""
 
     def __init__(self, root, tree, scratch):
         self.root, self.tree, self.scratch = root, tree, scratch
@@ -1392,7 +1392,7 @@ class Builder:
         import autoglue  # noqa: E402  (the tree's own version)
         import verify  # noqa: E402
         autoglue.ROOT = tree
-        self.autoglue, self.FP = autoglue, verify.FP
+        self.autoglue, self.FP = autoglue, verify.FP + getattr(verify, "MUT_INIT", [])
         self.inc = ["-I" + os.path.join(RUNTIME_DIR, "include"), "-Itools/verify/include", "-Itools/verify/src", "-Ics_src/include"]
         self.cache = {}
 
