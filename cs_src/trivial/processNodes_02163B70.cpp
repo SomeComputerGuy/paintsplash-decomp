@@ -22,7 +22,7 @@ static void processNodes_02163B70(u8* self, u32 argument)
         current += 0x28;
         Node02163B70* node = reinterpret_cast<Node02163B70*>(current);
         u32 combined = word0 | node->mField0x4.get();
-        u32 lead = combined ? static_cast<u32>(__builtin_clz(combined)) : 32u;
+        u32 lead = (u32)gabi::cntlzw(combined);
         u32 mask = ((lead << 27) | (lead >> 5)) & 0xFFu;
         if (((mask ^ 1u) & 0xFFu) == 0)
             continue;
