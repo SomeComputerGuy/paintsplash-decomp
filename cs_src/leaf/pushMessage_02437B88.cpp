@@ -11,7 +11,7 @@ struct MessagePayload02437B88 {
 
 static u32 transformedClzCount_02437B88(u32 value)
 {
-    u32 count = value != 0 ? (u32)__builtin_clz(value) : 32u;
+    u32 count = (u32)gabi::cntlzw(value);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
