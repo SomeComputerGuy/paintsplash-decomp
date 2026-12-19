@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_021B6074.cpp
+field 021B6074 r3+0x2ECC u8 0x0,0x1,0xFF
+field 021B6074 r3+0x2F4C u8 0x0,0x1,0xFF
+ret 021EC750 0x0,0x1,0xFFFFFFFF
+callee 021EC750 r3=inout132
+callee 02747AE0 r3=inout132
