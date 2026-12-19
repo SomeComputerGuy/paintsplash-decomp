@@ -1,0 +1,8 @@
+src cs_src/nvauto/func_02410164.cpp
+arg 02410164 r5 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFF000000,0xFFFFFFFE,0xFFFFFFFF
+field 02410164 r3+0x2E2 u8 0x0,0x1,0xFF
+field 02410164 1004395C f32 0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,1.5,-0.5,1.0,-2.5,1e+30,nan,3.75
+ret 0240A584 0x0,0x1,0xFFFFFFFF
+ret 0240FA48 0x0,0x1,0xFFFFFFFF
+callee 021E141C r3=inout12 r4=inout108 r5=inout12
+callee 021E31C8 r3=inout12 r4=inout4 r5=inout12 r6=inout12
