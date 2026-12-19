@@ -25,7 +25,7 @@ static u32 callVtableFunc0x84OrMaskFromArg_022A85D8(Owner022A85D8* self, Arg022A
     if (gabi::call_ptr<u32>(self->mField0xC->mFunc0x84, self, argument) != 0)
         return 0;
     u32 value = gabi::call<Arg022A85D8*>(0x02260964, argument)->mField0x20.get() ^ 3u;
-    u32 count = value ? static_cast<u32>(__builtin_clz(value)) : 32u;
+    u32 count = (u32)gabi::cntlzw(value);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
