@@ -4,7 +4,7 @@
 static u32 channelMask026E5978(u32 mode)
 {
     u32 value = mode ^ 2u;
-    u32 leadingZeros = value != 0 ? (u32)__builtin_clz(value) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(value);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
