@@ -12,7 +12,7 @@ static u32 compareNestedStrings_02661F48(u32 selfEa, u8* other)
         if (firstByte != otherByte || firstByte == 0u) break;
     }
     u32 diff = firstByte - otherByte;
-    u32 leadingZeros = diff != 0u ? (u32)__builtin_clz(diff) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(diff);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
