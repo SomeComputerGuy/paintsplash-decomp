@@ -24,7 +24,7 @@ static u32 getBitIndex_024C9278(u32 argument)
     u32 linked = gabi::call<u32>(0x02414A40, argument);
     u32 result = gabi::call<u32>(0x021348B0, linked);
     u32 value = gabi::at<BitHolder024C9278>(result)->mField0x204 & 0x80u;
-    u32 count = value != 0u ? (u32)__builtin_clz(value) : 32u;
+    u32 count = (u32)gabi::cntlzw(value);
     u32 index = ((count << 27) | (count >> 5)) & 0xFFu;
     markSingleton024C9278();
     return index;
