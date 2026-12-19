@@ -1,0 +1,13 @@
+src cs_src/nvauto/func_022BBF48.cpp
+field 022BBF48 r3+0x7849 u8 0x0,0x1,0xFF
+ret 022150C8 0x0,0x1,0xFFFFFFFF
+ret 022BAA5C 0x0,0x1,0xFFFFFFFF
+callee 02011918 r3=inout36
+callee 02011D3C r3=inout32 r4=inout32
+callee 02011E5C r3=inout32 r4=inout32
+callee 02011F80 r3=inout32
+callee 02012844 r3=inout32
+callee 0211E278 r3=inout32 r4=inout32
+callee 0211E314 r3=inout36 r4=inout32
+callee 0211E564 r3=inout32
+callee 02746684 r3=inout32
