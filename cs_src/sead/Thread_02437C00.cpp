@@ -23,7 +23,7 @@ static u32 pushFront02437C00(MessageQueue02437C00* self, u32 message, u32 nonBlo
     PAINTSPLASH_FUNC(0x02437C00, u32, self, message, nonBlocking);
     gabi::FrameLocal<PushFrontFrame02437C00> frame(offsetof(PushFrontFrame02437C00, mPayload));
     frame->mPayload.mValue = message;
-    u32 leadingZeros = nonBlocking != 0 ? (u32)__builtin_clz(nonBlocking) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(nonBlocking);
     u32 rotated = (leadingZeros << 27) | (leadingZeros >> 5);
     u32 result = gabi::call<u32>(0xC0004768, gabi::ea(self) + 4u, &frame->mPayload, (rotated & 0x07FFFFFFu) | 2u);
     return result != 0;
