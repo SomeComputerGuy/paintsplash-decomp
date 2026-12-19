@@ -18,7 +18,7 @@ static u32 checkVoiceOffsets_026E3C04(u32 first, u32 second)
     local->mKind0x0 = 0x00190000u, local->mZeroSecond0x4 = second, local->mZeroFirst0xC = first;
     u32 result = gabi::call<u32>(0xc0004b18, local.get());
     u32 xored = result ^ 1u;
-    u32 count = xored != 0u ? (u32)__builtin_clz(xored) : 32u;
+    u32 count = (u32)gabi::cntlzw(xored);
     return rotl32(count, 27) & 0x07FFFFFFu;
 }
 
