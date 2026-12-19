@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_022AD7F4.cpp
+field 022AD7F4 100B5F24 u32 0 0xFFFFFFFF
+field 022AD7F4 r3+0x28 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 022AD7F4 r3+0x24 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0
+ret 022A4B9C 0x0,0x1,0xFFFFFFFF
+callee 02263C60 r3=inout12
