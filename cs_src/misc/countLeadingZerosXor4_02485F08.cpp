@@ -13,7 +13,7 @@ static u32 countLeadingZerosXor4_02485F08()
     PAINTSPLASH_FUNC(0x02485F08, u32);
     u32 flags = gabi::call<u32>(0x025E1B88);
     u32 mixed = flags ^ 0x4u;
-    u32 leadingZeros = mixed != 0u ? static_cast<u32>(__builtin_clz(mixed)) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(mixed);
     u32 rotated = (leadingZeros << 27) | (leadingZeros >> 5);
     {
         u32 holder = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
