@@ -9,7 +9,7 @@ static u32 getClzFromPair_021C0EA0(Class_021C0EA0* self)
     if (resolved == 0u) return 1u;
     resolved = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x2BB8u);
     u32 result = gabi::call<u32>(0x02166D30, gabi::call<u32>(0x02134BE0, resolved));
-    u32 leadingZeros = result != 0u ? (u32)__builtin_clz(result) : 32u; u32 rotated = ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
+    u32 leadingZeros = (u32)gabi::cntlzw(result); u32 rotated = ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
     return rotated;
 }
 
