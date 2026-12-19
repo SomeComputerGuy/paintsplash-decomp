@@ -1,0 +1,7 @@
+src cs_src/nvauto/func_02451B24.cpp
+field 02451B24 r3+0xA4 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 02451B24 r3+0xA8 u32 0x0,0x1,0xFF000000,0xFFFFFFFF
+field 02451B24 r3+0x98 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0
+callee 0263DC98 r4=inout16
+observearg 02451298 r3+0x98 4
+poke 02451B24 100B5F30 u32 0x100B6000
