@@ -17,7 +17,7 @@ static void processFlaggedNodes_02163C74(u32 base, u32 first, u32 second, u32 th
         cursor += 0x28u;
         FlaggedNode02163C74* node = gabi::at<FlaggedNode02163C74>(cursor);
         u32 combined = (u32)node->mField0x0 | (u32)node->mField0x4;
-        u32 leadingZeros = combined != 0u ? (u32)__builtin_clz(combined) : 32u;
+        u32 leadingZeros = (u32)gabi::cntlzw(combined);
         u32 rotated = ((leadingZeros << 27) | (leadingZeros >> 5)) & 0xFFu;
         u32 gate = (rotated ^ 1u) & 0xFFu;
         if (gate == 0u) {
