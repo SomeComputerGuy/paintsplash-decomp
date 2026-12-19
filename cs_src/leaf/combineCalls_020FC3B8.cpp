@@ -8,7 +8,7 @@ static u32 combineCalls_020FC3B8(u32 first, u32 second)
     u32 c = gabi::call<u32>(0x020FC39C, second);
     u32 d = gabi::call<u32>(0x020FC36C, first);
     u32 result = gabi::call<u32>(0x020FC464, d, a, b, c);
-    u32 count = result != 0u ? (u32)__builtin_clz(result) : 32u;
+    u32 count = (u32)gabi::cntlzw(result);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
