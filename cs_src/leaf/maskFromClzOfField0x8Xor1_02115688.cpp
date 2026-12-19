@@ -6,7 +6,7 @@ static u32 maskFromClzOfField0x8Xor1_02115688(Class_024534A4* self)
     PAINTSPLASH_FUNC(0x02115688, u32, self);
     u32 value = self->field_0x8;
     u32 xored = value ^ 1u;
-    u32 count = xored ? static_cast<u32>(__builtin_clz(xored)) : 32u;
+    u32 count = (u32)gabi::cntlzw(xored);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
