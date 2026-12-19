@@ -17,7 +17,7 @@ static u32 checkFlag_0231C038(Self0231C038* self)
         return 0u;
     }
     u32 inner = gabi::call<u32>(0x0231C030, self);
-    u32 value = gabi::load<u32>(inner) ^ 1u; u32 count = value != 0u ? (u32)__builtin_clz(value) : 32u;
+    u32 value = gabi::load<u32>(inner) ^ 1u; u32 count = (u32)gabi::cntlzw(value);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
