@@ -21,7 +21,7 @@ static void updateSingleton_025730FC(Class_025730FC* self)
 {
     PAINTSPLASH_FUNC(0x025730FC, void, self);
     u32 combined = self->field_0x0 | self->field_0x4;
-    u32 leadingZeros = combined != 0 ? (u32)__builtin_clz(combined) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(combined);
     u32 rotated = ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
     if (rotated == 0) {
         u32 handler = gabi::call<u32>(0x02414A40, self);
