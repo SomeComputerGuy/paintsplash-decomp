@@ -14,7 +14,7 @@ static u32 maskedClz025F3BC0_025F3BC0(u32 self)
     gabi::Local<Pair025F3BC0> pair;
             gabi::call<void>(0x025EEC7Cu, self, pair.a, gabi::ea(&pair->mSecond));
     u32 xored = pair->mFirst.get() ^ pair->mSecond.get();
-    u32 count = xored ? (u32)__builtin_clz(xored) : 32u;
+    u32 count = (u32)gabi::cntlzw(xored);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
