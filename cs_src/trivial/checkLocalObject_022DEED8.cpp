@@ -17,7 +17,7 @@ static u32 checkLocalObject_022DEED8(u32 base, u32 index)
     u32 globalElement = gabi::load<u32>(0x100B5054u + ((index << 2) & 0xFFFFFFFCu));
     gabi::call<void>(0x02250B0C, local.get(), base + 0xCu, globalElement);
     u32 combined = local->mField0x0.get() | local->mField0x4.get();
-    u32 lead = combined ? static_cast<u32>(__builtin_clz(combined)) : 32u;
+    u32 lead = (u32)gabi::cntlzw(combined);
     u32 mask = ((lead << 27) | (lead >> 5)) & 0x07FFFFFFu;
     if (mask != 0)
         return 0;
