@@ -5,7 +5,7 @@ static u32 releaseByBucket0226D248(Class_0226BF4C* self)
 {
     PAINTSPLASH_FUNC(0x0226D248, u32, self);
     u32 combined = (u32)self->field_0x0 | (u32)self->field_0x4;
-    u32 count = combined != 0 ? (u32)__builtin_clz(combined) : 32u;
+    u32 count = (u32)gabi::cntlzw(combined);
     u32 bucket = ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
     if (bucket == 0) {
         u32 queried = gabi::call<u32>(0x02414A40, self);
