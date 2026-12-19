@@ -36,7 +36,7 @@ static void checkAndUpdate02310CA8(Class_02310CA8* self)
     u32 global2 = *gabi::at<be<u32>>(0x100B5F04u);
     gabi::call<void>(0x022DEE38, local.get(), global2, 0u);
     u32 combined = (u32)local->mField0x0 | (u32)local->mField0x4;
-    u32 clz = combined ? (u32)__builtin_clz(combined) : 32u;
+    u32 clz = (u32)gabi::cntlzw(combined);
     u32 shifted = ((clz << 27) | (clz >> 5)) & 0x07FFFFFFu;
     if (!shifted) {
         u32 found = gabi::call<u32>(0x02414A40, local.get());
