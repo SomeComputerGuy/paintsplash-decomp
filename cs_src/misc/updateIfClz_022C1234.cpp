@@ -38,7 +38,7 @@ static void updateIfClz_022C1234(u32 unusedR3, Arg022C1234* arg)
     gabi::Local<Local022C1234> local;
     gabi::call<void>(0x022C55C0, local.get(), arg);
     u32 combined = (u32)local->mField0x0 | (u32)local->mField0x4;
-    u32 clz = combined ? (u32)__builtin_clz(combined) : 32u;
+    u32 clz = (u32)gabi::cntlzw(combined);
     u32 rotated = ((clz << 27) | (clz >> 5)) & 0x07FFFFFFu;
     if (rotated == 0) {
         Src022C1234* src = gabi::call<Src022C1234*>(0x02414A40, local.get());
