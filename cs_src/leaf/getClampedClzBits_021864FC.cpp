@@ -8,7 +8,7 @@ static u32 getClampedClzBits_021864FC()
     level = gabi::load<u32>(level + 0x10u);
     level = gabi::load<u32>(level);
     u32 value = gabi::load<u32>(level + 8u) ^ 2u;
-    u32 leadingZeros = value ? (u32)__builtin_clz(value) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(value);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
