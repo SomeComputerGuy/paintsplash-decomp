@@ -1,0 +1,6 @@
+src cs_src/nvauto/func_0217AB74.cpp
+field 0217AB74 r3+0x1 u8 0x0,0x1,0xFF
+field 0217AB74 r3+0x134 u8 0x0,0x1,0xFF
+observearg 02133910 r3+0xA0 40
+observearg 02162640 r4+0xA0 40
+observearg 0217A9E4 r3+0xA0 40
