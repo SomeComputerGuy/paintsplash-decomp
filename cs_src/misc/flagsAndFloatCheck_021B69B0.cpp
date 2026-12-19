@@ -13,7 +13,7 @@ static u32 checkFlags_021B69B0(Class_021B69B0* self)
         return 0;
     }
     u32 masked = flags & 0x30u;
-    u32 count = masked != 0 ? (u32)__builtin_clz(masked) : 32u;
+    u32 count = (u32)gabi::cntlzw(masked);
     return ((count << 27) | (count >> 5)) & 0xFFu;
 }
 
