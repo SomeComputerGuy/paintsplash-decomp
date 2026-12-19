@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 matchesSharedStringA_0243EDF4()
 {
     PAINTSPLASH_FUNC(0x0243EDF4, u32);
-    u32 holder = gabi::load<u32>(gabi::load<u32>(0x100B5ED0u) + 0x48u);
+    u32 holder = gabi::load<u32>(g_100B5ED0.get() + 0x48u);
     u32 current = gabi::load<u32>(holder), expected = 0x10047CC4u;
     u8 currentByte;
     u8 expectedByte;

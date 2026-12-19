@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatTriple021DF6C8 {
     be<f32> mFirst0x0;
@@ -22,7 +23,7 @@ static SelfObject021DF6C8* constructObjectWithFloatTriplesAndTag_021DF6C8(SelfOb
         self = gabi::call<SelfObject021DF6C8*>(0x02413DAC, 0x28u);
         if (!self) return self;
     }
-    u32 selfAddress = gabi::ea(self); f32 constant = gabi::load<f32>(0x10021EB4u);
+    u32 selfAddress = gabi::ea(self); f32 constant = g_10021EB4.get();
     if (selfAddress + 0x10u != 0) {
         storeConstantToTriple021DF6C8(gabi::at<FloatTriple021DF6C8>(selfAddress + 0x10u), constant);
     } else {

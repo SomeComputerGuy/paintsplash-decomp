@@ -1,16 +1,12 @@
 #include "paintsplash.h"
+#include "Class_0210FB28.h"
+#include "g_globals.h"
 
-struct FloatTriple0210FB28 {
-    be<f32> mFirst;
-    be<f32> mSecond;
-    be<f32> mThird;
-};
-
-static u32 allFloatFieldsEqualConstant_0210FB28(FloatTriple0210FB28* self)
+static u32 allFloatFieldsEqualConstant_0210FB28(Class_0210FB28* self)
 {
     PAINTSPLASH_FUNC(0x0210FB28, u32, self);
-    f32 constant = gabi::load<f32>(0x100154C4u);
-    if (self->mFirst != constant || self->mSecond != constant || self->mThird != constant) return 0;
+    f32 constant = g_100154C4.get();
+    if (self->field_0x0 != constant || self->field_0x4 != constant || self->field_0x8 != constant) return 0;
     return 1;
 }
 

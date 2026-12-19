@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct GlobalNode024B41C0 {
     u8 _pad0x8[0x8];
@@ -33,10 +34,10 @@ PAINTSPLASH_OFFSET(MutexInstance024B41C0, mField0x14, 0x14);
 static u32 getGlobalNodeByte_024B41C0()
 {
     PAINTSPLASH_FUNC(0x024B41C0, u32);
-    GlobalNodeList024B41C0* list = gabi::at<GlobalNodeList024B41C0>(gabi::at<GlobalNodeContext024B41C0>(gabi::load<u32>(0x100B5F40u))->mField0x7C->mList0x24);
+    GlobalNodeList024B41C0* list = gabi::at<GlobalNodeList024B41C0>(gabi::at<GlobalNodeContext024B41C0>(g_100B5F40.get())->mField0x7C->mList0x24);
     GlobalNode024B41C0* node = gabi::call<GlobalNode024B41C0*>(0x02375E90, list, 0x10058B60u);
     u32 result = node != nullptr ? (u32)node->mField0x8 : 0u;
-    u32 instance = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 instance = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<MutexInstance024B41C0>(instance)->mField0x14 = 1;
     return result;
 }

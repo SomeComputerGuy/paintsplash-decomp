@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Holder024D50D4 {
     u8 _pad0x14[0x14];
@@ -28,7 +29,7 @@ static Holder024D50D4* callChainedVirtual_024D50D4(u32 arg0x3)
     Object024D50D4* object = gabi::at<Object024D50D4>(second);
     u32 func = object->mField0x4->mField0x64;
     gabi::call_ptr<void>(func, object);
-    Holder024D50D4* holder = gabi::at<Holder024D50D4>(gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu)));
+    Holder024D50D4* holder = gabi::at<Holder024D50D4>(gabi::call<u32>(0x0211CF98u, g_100B5F3C.get()));
     holder->mField0x14 = 1u;
     return holder;
 }

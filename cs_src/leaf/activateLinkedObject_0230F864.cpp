@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0230F864.h"
 
 struct Vec3f0230F864 {
     be<f32> mX;
@@ -6,12 +7,6 @@ struct Vec3f0230F864 {
     be<f32> mZ;
 };
 
-struct Object0230F864 {
-    u8 _pad0xC[0xC];
-    be<u32> mField0xC;
-};
-
-PAINTSPLASH_OFFSET(Object0230F864, mField0xC, 0xC);
 PAINTSPLASH_OFFSET(Vec3f0230F864, mY, 4);
 
 static u32 loadTarget0230F864()
@@ -28,7 +23,7 @@ static Vec3f0230F864* copyVector0230F864(Vec3f0230F864* vector, u32 base)
     return vector;
 }
 
-static void activateLinkedObject_0230F864(Object0230F864* self)
+static void activateLinkedObject_0230F864(Class_0230F864* self)
 {
     PAINTSPLASH_FUNC(0x0230F864, void, self);
     u32 step = gabi::call<u32>(0x02306A78, self);
@@ -45,7 +40,7 @@ static void activateLinkedObject_0230F864(Object0230F864* self)
         function = gabi::load<u32>(gabi::load<u32>(target + 0x974u) + 0x10Cu);
         gabi::call_ptr<void>(function, target, 0x10036674u, 0u, 0u);
     }
-    self->mField0xC = 1u;
+    self->field_0xC = 1u;
 }
 
 VERIFY(0x0230F864, activateLinkedObject_0230F864);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatValue02136BD0 {
     be<f32> mValue;
@@ -30,10 +31,10 @@ PAINTSPLASH_OFFSET(FloatCoef02136BD0, mField0x6C, 0x6C);
 static void applyFloatTransform02136BD0_02136BD0(FloatValue02136BD0* first, FloatValue02136BD0* second, FloatValue02136BD0* third)
 {
     PAINTSPLASH_FUNC(0x02136BD0, void, first, second, third);
-    FloatHolder02136BD0* holder = gabi::at<FloatHolder02136BD0>(gabi::load<u32>(0x100B5F40u));
-    f32 controlConstant = gabi::load<f32>(0x10017CFCu), field60 = holder->mField0x60, scale58 = holder->mScale0x58, control = gabi::fsubs_ppc(controlConstant, field60), scale50 = holder->mScale0x50, scale54 = holder->mScale0x54;
+    FloatHolder02136BD0* holder = gabi::at<FloatHolder02136BD0>(g_100B5F40.get());
+    f32 controlConstant = g_10017CFC.get(), field60 = holder->mField0x60, scale58 = holder->mScale0x58, control = gabi::fsubs_ppc(controlConstant, field60), scale50 = holder->mScale0x50, scale54 = holder->mScale0x54;
     gabi::call<void>(0x0241396C, first, third, control);
-    u32 coefAddr = (holder = gabi::at<FloatHolder02136BD0>(gabi::load<u32>(0x100B5F40u)), gabi::call<u32>(0x02159148, (u32)holder->mField0x80, 0u));
+    u32 coefAddr = (holder = gabi::at<FloatHolder02136BD0>(g_100B5F40.get()), gabi::call<u32>(0x02159148, (u32)holder->mField0x80, 0u));
     FloatCoef02136BD0* coef = gabi::at<FloatCoef02136BD0>(coefAddr);
     f32 coef6C = coef->mField0x6C, coef70 = coef->mField0x70, coef74 = coef->mField0x74;
     first->mValue = gabi::fmadds(scale50, coef6C, first->mValue), second->mValue = gabi::fmadds(scale54, coef70, second->mValue), third->mValue = gabi::fmadds(scale58, coef74, third->mValue);

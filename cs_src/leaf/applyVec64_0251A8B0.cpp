@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec0251A8B0 {
     be<f32> mX0x0;
@@ -51,7 +52,7 @@ static void applyVec64_0251A8B0(u32 arg1, u32 arg2, Vec0251A8B0* vec)
             (inner->mY0x24 != y && ((inner->mY0x24 = y), (inner->mFlag0x10->mValue0x0 = flagValue), true)),
             (inner->mZ0x28 != z && ((inner->mZ0x28 = z), (inner->mFlag0x10->mValue0x0 = flagValue), true));
     }
-    Flagged0251A8B0* flagged = gabi::at<Flagged0251A8B0>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    Flagged0251A8B0* flagged = gabi::at<Flagged0251A8B0>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     flagged->mField0x14 = 1;
 }
 

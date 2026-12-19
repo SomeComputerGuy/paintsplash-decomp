@@ -1,18 +1,10 @@
 #include "paintsplash.h"
+#include "Class_022C54F0.h"
 
-struct Object022C6FCC {
-    u8 _pad0x7C[0x7C];
-    be<u8> mField0x7C;
-    be<u8> mField0x7D;
-};
-
-PAINTSPLASH_OFFSET(Object022C6FCC, mField0x7C, 0x7C);
-PAINTSPLASH_OFFSET(Object022C6FCC, mField0x7D, 0x7D);
-
-static bool areFields0x7CAnd0x7DSet_022C6FCC(Object022C6FCC* self)
+static bool areFields0x7CAnd0x7DSet_022C6FCC(Class_022C54F0* self)
 {
     PAINTSPLASH_FUNC(0x022C6FCC, bool, self);
-    return self->mField0x7C != 0 && self->mField0x7D == 0;
+    return self->field_0x7C != 0 && self->field_0x7D == 0;
 }
 
 VERIFY(0x022C6FCC, areFields0x7CAnd0x7DSet_022C6FCC);

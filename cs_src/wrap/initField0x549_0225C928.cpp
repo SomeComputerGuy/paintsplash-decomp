@@ -1,20 +1,12 @@
 #include "paintsplash.h"
+#include "Class_0225C928.h"
 
-struct Self0225C928 {
-    u8 _pad0x548[0x548];
-    be<u8> mField0x548;
-    be<u8> mField0x549;
-};
-
-PAINTSPLASH_OFFSET(Self0225C928, mField0x548, 0x548);
-PAINTSPLASH_OFFSET(Self0225C928, mField0x549, 0x549);
-
-static void initField0x549_0225C928(Self0225C928* self)
+static void initField0x549_0225C928(Class_0225C928* self)
 {
     PAINTSPLASH_FUNC(0x0225C928, void, self);
-    if (self->mField0x548 != 0) {
+    if (self->field_0x548 != 0) {
         gabi::call<void>(0x021C7BCC, gabi::call<u32>(0x0225A598, self));
-        self->mField0x549 = 1;
+        self->field_0x549 = 1;
     }
 }
 

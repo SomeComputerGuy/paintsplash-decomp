@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Sub02552748 {
     u8 _pad0x18[0x18];
@@ -38,7 +39,7 @@ PAINTSPLASH_OFFSET(Node02552748, mField0x14, 0x14);
 static f32 joinSingletonFlag_02552748(Arg02552748* arg)
 {
     PAINTSPLASH_FUNC(0x02552748, f32, arg);
-    Singleton02552748* singleton = gabi::call<Singleton02552748*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Singleton02552748* singleton = gabi::call<Singleton02552748*>(0x0211CF98, g_100B5F3C.get());
     Sub02552748* sub = singleton->mSub0x6C.get();
     gabi::Local<Local02552748> local;
     local->mPair0x00 = ((u64)sub->mWord0x18.get() << 32) | sub->mWord0x1C.get();
@@ -50,9 +51,9 @@ static f32 joinSingletonFlag_02552748(Arg02552748* arg)
     }
     local->mTail0x08 = (u64)third << 32;
     u32 result = gabi::call<u32>(0x0226DBCC, local.get());
-    u32 joined = result != 0 ? result : gabi::call<u32>(0x022D9420, gabi::load<u32>(0x100B5EF4u));
+    u32 joined = result != 0 ? result : gabi::call<u32>(0x022D9420, g_100B5EF4.get());
     f32 value = gabi::call<f32>(0x02264614, joined, arg);
-    Singleton02552748* again = gabi::call<Singleton02552748*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Singleton02552748* again = gabi::call<Singleton02552748*>(0x0211CF98, g_100B5F3C.get());
     again->mField0x14 = 1u;
     return value;
 }

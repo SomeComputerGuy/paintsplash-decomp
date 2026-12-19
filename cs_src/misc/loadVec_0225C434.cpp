@@ -1,10 +1,5 @@
 #include "paintsplash.h"
-
-struct Out0225C434 {
-    be<f32> mField0x0;
-    be<f32> mField0x4;
-    be<f32> mField0x8;
-};
+#include "Class_0225C434.h"
 
 struct Mid0225C434 {
     u8 _pad0x8[0x8];
@@ -16,11 +11,10 @@ struct Mid20225C434 {
     be<u32> mField0x164;
 };
 
-PAINTSPLASH_OFFSET(Out0225C434, mField0x0, 0x0);
 PAINTSPLASH_OFFSET(Mid0225C434, mField0x8, 0x8);
 PAINTSPLASH_OFFSET(Mid20225C434, mField0x164, 0x164);
 
-static void loadVec_0225C434(Out0225C434* out, u32 src)
+static void loadVec_0225C434(Class_0225C434* out, u32 src)
 {
     PAINTSPLASH_FUNC(0x0225C434, void, out, src);
     f32 fallback = *gabi::at<be<f32>>(0x1002A628u);
@@ -34,7 +28,7 @@ static void loadVec_0225C434(Out0225C434* out, u32 src)
             (v0 = gabi::load<f32>(q), v8 = gabi::load<f32>(q + 8u), v4 = gabi::load<f32>(q + 4u));
         }
     }
-    (out->mField0x4 = v4, out->mField0x8 = v8, out->mField0x0 = v0);
+    (out->field_0x4 = v4, out->field_0x8 = v8, out->field_0x0 = v0);
 }
 
 VERIFY(0x0225C434, loadVec_0225C434);

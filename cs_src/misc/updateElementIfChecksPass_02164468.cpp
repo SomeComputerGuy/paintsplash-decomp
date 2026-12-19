@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0216450C.h"
 
 struct Element02164468 {
     u8 _pad0x110[0x110];
@@ -14,17 +15,11 @@ struct Source02164468 {
     be<u32> mField0x4;
 };
 
-struct Self02164468 {
-    u8 _pad0x5840[0x5840];
-    be<u32> mField0x5840;
-};
-
 PAINTSPLASH_OFFSET(Element02164468, mField0x110, 0x110);
 PAINTSPLASH_OFFSET(Element02164468, mField0x120, 0x120);
 PAINTSPLASH_OFFSET(Element02164468, mField0x124, 0x124);
-PAINTSPLASH_OFFSET(Self02164468, mField0x5840, 0x5840);
 
-static void updateElementIfChecksPass_02164468(Self02164468* self, s32 index, Source02164468* source, s32 value, u32 byte)
+static void updateElementIfChecksPass_02164468(Class_0216450C* self, s32 index, Source02164468* source, s32 value, u32 byte)
 {
     PAINTSPLASH_FUNC(0x02164468, void, self, index, source, value, byte);
     if (index == -1)
@@ -39,7 +34,7 @@ static void updateElementIfChecksPass_02164468(Self02164468* self, s32 index, So
     if (value == -1)
         return;
     element->mField0x110 = source->mField0x0.get(), element->mField0x114 = source->mField0x4.get(),
-    element->mField0x120 = (u32)value, element->mField0x124 = (u8)byte, self->mField0x5840 += 1;
+    element->mField0x120 = (u32)value, element->mField0x124 = (u8)byte, self->field_0x5840 += 1;
 }
 
 VERIFY(0x02164468, updateElementIfChecksPass_02164468);

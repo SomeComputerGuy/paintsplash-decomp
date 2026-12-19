@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct RegisteredSingleton025732F4 {
     u8 _pad0x14[0x14];
@@ -24,7 +25,7 @@ static RegisteredSingleton025732F4* registerSingleton025732F4(u32 value)
 static RegisteredSingleton025732F4* setByteAt0x8920AndRegisterSingleton_025732F4()
 {
     PAINTSPLASH_FUNC(0x025732F4, RegisteredSingleton025732F4*);
-    gabi::at<Global025732F4>(gabi::load<u32>(0x100B5F20u))->mField0x8920 = static_cast<u8>(1u);
+    gabi::at<Global025732F4>(g_100B5F20.get())->mField0x8920 = static_cast<u8>(1u);
     return registerSingleton025732F4(1u);
 }
 

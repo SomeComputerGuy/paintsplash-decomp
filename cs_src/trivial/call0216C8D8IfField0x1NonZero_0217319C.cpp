@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_021731AC.h"
 
-struct Obj0217319C {
-    u8 _pad0x1[0x1];
-    be<u8> mField0x1;
-};
-
-PAINTSPLASH_OFFSET(Obj0217319C, mField0x1, 0x1);
-
-static void call0216C8D8IfField0x1NonZero_0217319C(Obj0217319C* self)
+static void call0216C8D8IfField0x1NonZero_0217319C(Class_021731AC* self)
 {
     PAINTSPLASH_FUNC(0x0217319C, void, self);
-    if (self->mField0x1 != 0) {
+    if (self->field_0x1 != 0) {
         gabi::call<void>(0x0216C8D8, self);
     }
 }

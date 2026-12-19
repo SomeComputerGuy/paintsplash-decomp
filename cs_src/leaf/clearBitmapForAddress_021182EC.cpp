@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct MutexHolder021182EC {
     u8 _pad0x1B8[0x1B8];
@@ -53,11 +54,11 @@ static bool clearRange021182EC(u32 address, u32 base, u32 size, u32 bitmapSlot, 
 static void clearBitmapForAddress021182EC(u32 address)
 {
     PAINTSPLASH_FUNC(0x021182EC, void, address);
-    if (gabi::load<u8>(0x100B3398u) == 0u) {
+    if (g_100B3398.get() == 0u) {
         gabi::call<void>(0x0274A108u, address);
         return;
     }
-    if (gabi::load<u32>(0x100B3380u) == 0u || gabi::load<u32>(0x100B336Cu) == 0u) {
+    if (g_100B3380.get() == 0u || g_100B336C.get() == 0u) {
         lockMutex021182EC();
         {
         decrement021182EC(0x100B33CCu);
@@ -70,27 +71,27 @@ static void clearBitmapForAddress021182EC(u32 address)
     {
     decrement021182EC(0x100D579Cu);
     }
-    if (clearRange021182EC(address, gabi::load<u32>(0x100B3390u), 0x300000u, 0x100B3394u, 9u, 0x100D5798u, 0x100D5794u)) {
+    if (clearRange021182EC(address, g_100B3390.get(), 0x300000u, 0x100B3394u, 9u, 0x100D5798u, 0x100D5794u)) {
         unlockMutex021182EC();
         return;
     }
-    if (clearRange021182EC(address, gabi::load<u32>(0x100B3388u), 0xB00000u, 0x100B338Cu, 8u, 0x100D578Cu, 0x100D5788u)) {
+    if (clearRange021182EC(address, g_100B3388.get(), 0xB00000u, 0x100B338Cu, 8u, 0x100D578Cu, 0x100D5788u)) {
         unlockMutex021182EC();
         return;
     }
-    if (clearRange021182EC(address, gabi::load<u32>(0x100B3380u), 0x300000u, 0x100B3384u, 7u, 0x100D5780u, 0x100D577Cu)) {
+    if (clearRange021182EC(address, g_100B3380.get(), 0x300000u, 0x100B3384u, 7u, 0x100D5780u, 0x100D577Cu)) {
         unlockMutex021182EC();
         return;
     }
-    if (clearRange021182EC(address, gabi::load<u32>(0x100B3378u), 0x300000u, 0x100B337Cu, 6u, 0x100D5774u, 0x100D5770u)) {
+    if (clearRange021182EC(address, g_100B3378.get(), 0x300000u, 0x100B337Cu, 6u, 0x100D5774u, 0x100D5770u)) {
         unlockMutex021182EC();
         return;
     }
-    if (clearRange021182EC(address, gabi::load<u32>(0x100B3370u), 0x800000u, 0x100B3374u, 5u, 0x100D5768u, 0x100D5764u)) {
+    if (clearRange021182EC(address, g_100B3370.get(), 0x800000u, 0x100B3374u, 5u, 0x100D5768u, 0x100D5764u)) {
         unlockMutex021182EC();
         return;
     }
-    u32 owner = gabi::load<u32>(0x100B336Cu);
+    u32 owner = g_100B336C.get();
     u32 result = gabi::call<u32>(0x0241482Cu, owner, address);
     if ((s32)result == 0) {
         {

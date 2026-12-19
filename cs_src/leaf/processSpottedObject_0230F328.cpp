@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner0230F328 {
     u8 _pad0xC[0xC];
@@ -17,7 +18,7 @@ PAINTSPLASH_OFFSET(FloatPair0230F328, mSecond0x4, 0x4);
 static u32 processSpottedObject_0230F328(u8* self)
 {
     PAINTSPLASH_FUNC(0x0230F328, u32, self);
-    u32 state = gabi::call<u32>(0x02323844, gabi::load<u32>(0x100B5EF0u));
+    u32 state = gabi::call<u32>(0x02323844, g_100B5EF0.get());
     if ((s32)state == 0) return state;
     gabi::call<void>(0x0230F158, self);
     Inner0230F328* inner = gabi::call<Inner0230F328*>(0x02306A78, self);

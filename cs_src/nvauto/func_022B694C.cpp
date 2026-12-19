@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_022B694C(s32 arg0)
 {
     PAINTSPLASH_FUNC(0x022B694C, void, arg0);
-    if (gabi::load<s8>((u32)(gabi::load<s32>(0x100B5F40u) + 0x45)) == '\0' || gabi::load<s8>((u32)(gabi::load<s32>(0x100B5F40u) + 0x36)) != '\0') {
+    if (gabi::load<s8>((u32)((s32)g_100B5F40.get() + 0x45)) == '\0' || gabi::load<s8>((u32)((s32)g_100B5F40.get() + 0x36)) != '\0') {
         if (gabi::load<s8>((u32)(gabi::load<s32>((u32)(arg0 + 0x74)) + 1)) == '\0') {
             gabi::call<void>(0x023236F8, gabi::load<s32>((u32)(arg0 + 0x74)));
         }

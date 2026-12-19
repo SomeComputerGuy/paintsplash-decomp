@@ -1,21 +1,12 @@
 #include "paintsplash.h"
+#include "Class_022526F8.h"
+#include "g_globals.h"
 
-struct ModeObject_022526F8 {
-    be<u32> mMode;
-    be<u32> mField0x4;
-    u8 _pad0x8[0x30];
-    be<f32> mField0x38;
-};
-
-PAINTSPLASH_OFFSET(ModeObject_022526F8, mMode, 0x0);
-PAINTSPLASH_OFFSET(ModeObject_022526F8, mField0x4, 0x4);
-PAINTSPLASH_OFFSET(ModeObject_022526F8, mField0x38, 0x38);
-
-static void updateModeObject_022526F8(ModeObject_022526F8* self)
+static void updateModeObject_022526F8(Class_022526F8* self)
 {
     PAINTSPLASH_FUNC(0x022526F8, void, self);
-    u32 mode = self->mMode;
-    self->mField0x38 = gabi::load<f32>(0x10029F64u), mode == 3 ? gabi::call<void>(0x02251E68u, self, (u32)self->mField0x4) : (void)0;
+    u32 mode = self->field_0x0;
+    self->field_0x38 = g_10029F64.get(), mode == 3 ? gabi::call<void>(0x02251E68u, self, (u32)self->field_0x4) : (void)0;
 }
 
 VERIFY(0x022526F8, updateModeObject_022526F8);

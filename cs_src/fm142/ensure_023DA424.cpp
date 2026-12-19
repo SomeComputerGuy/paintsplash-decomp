@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 ensure023DA424(u32 self)
 {
@@ -9,8 +10,8 @@ static u32 ensure023DA424(u32 self)
         if (result == 0)
             return result;
     }
-    if (gabi::load<u32>(0x100D2994) == 0) {
-        gabi::store<u32>(0x100D2994, 1u);
+    if (g_100D2994.get() == 0) {
+        g_100D2994 = 1u;
         gabi::call<void>(0x023DA134, 0x100D2998u);
         gabi::call<void>(0x0274626C, 0x100B54A4u);
     }

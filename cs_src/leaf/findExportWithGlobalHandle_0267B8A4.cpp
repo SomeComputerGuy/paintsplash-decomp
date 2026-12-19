@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 findExportWithGlobalHandle_0267B8A4(u32 self, u32 arg)
 {
     PAINTSPLASH_FUNC(0x0267B8A4, u32, self, arg);
-    return gabi::call<u32>(0xC0004620u, gabi::load<u32>(0x10166C5Cu), 0u, arg, self);
+    return gabi::call<u32>(0xC0004620u, g_10166C5C.get(), 0u, arg, self);
 }
 
 VERIFY(0x0267B8A4, findExportWithGlobalHandle_0267B8A4);

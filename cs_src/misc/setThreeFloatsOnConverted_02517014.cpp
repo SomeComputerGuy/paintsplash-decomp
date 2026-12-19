@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SourceWords02517014 {
     be<u32> mField0x0;
@@ -31,7 +32,7 @@ static void setThreeFloatsOnConverted_02517014(SourceWords02517014* source, Floa
     gabi::call<void>(0x022633C4, converted, values->mField0x0.get());
     gabi::call<void>(0x022633CC, converted, values->mField0x4.get());
     gabi::call<void>(0x022633D4, converted, values->mField0x8.get());
-    u32 globalObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 globalObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(globalObject + 0x14u, 1u);
 }
 

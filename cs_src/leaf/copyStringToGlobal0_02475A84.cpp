@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LockedObject02475A84 {
     u8 _pad0x14[0x14];
@@ -12,7 +13,7 @@ PAINTSPLASH_OPAQUE(DestObject02475A84);
 static void copyStringToGlobal02475A84_func(StringObject02475A84* self)
 {
     PAINTSPLASH_FUNC(0x02475A84, void, self);
-    u32 destAddress = gabi::load<u32>(0x100B5F54u) + 0x0u, sourceAddress = gabi::ea(gabi::call<u8*>(0x0211E564, self)), limit = 0x10u;
+    u32 destAddress = g_100B5F54.get() + 0x0u, sourceAddress = gabi::ea(gabi::call<u8*>(0x0211E564, self)), limit = 0x10u;
     for (u32 i = 0;; i++) {
         u8 byte = gabi::load<u8>(sourceAddress + i);
         gabi::store<u8>(destAddress + i, byte);
@@ -22,7 +23,7 @@ static void copyStringToGlobal02475A84_func(StringObject02475A84* self)
         }
         if (i + 1u == limit) break;
     }
-    LockedObject02475A84* locked = gabi::call<LockedObject02475A84*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    LockedObject02475A84* locked = gabi::call<LockedObject02475A84*>(0x0211CF98, g_100B5F3C.get());
     locked->mField0x14 = 1u;
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_02302334 {
     u8 sp8[0x4];
@@ -24,12 +25,12 @@ static void func_02302334(s32 arg0)
         if (var_r3 != 0) {
             var_r3 = gabi::call<s32>(0x0242F838, var_r3);
         }
-        temp_f13 = gabi::load<f32>(0x100354D8u);
+        temp_f13 = g_100354D8.get();
         gabi::store<s32>(temp_r30 + 8, var_r3);
         gabi::store<f32>(gabi::ea(frame.get()->spC), temp_f13); gabi::store<f32>(gabi::ea(frame.get()->sp14), temp_f13); gabi::store<f32>(gabi::ea(frame.get()->sp10), temp_f13); gabi::store<f32>(gabi::ea(frame.get()->sp8), temp_f13);
         gabi::call<void>(0x02301214, arg0, (s32)gabi::ea(frame.get()->sp8));
         gabi::call<void>(0x022FE608, arg0, (s32)gabi::ea(frame.get()->sp18), (s32)gabi::ea(frame.get()->sp1C));
-        temp_f0 = gabi::load<f32>(0x1003580Cu);
+        temp_f0 = g_1003580C.get();
         gabi::call<void>(0x024314E8, gabi::load<s32>(temp_r30 + 8), gabi::fmuls_ppc(gabi::fsubs_ppc(gabi::fadds_ppc(gabi::load<f32>(gabi::ea(frame.get()->sp8)), gabi::load<f32>(gabi::ea(frame.get()->sp10))), gabi::load<f32>(gabi::ea(frame.get()->sp18))), temp_f0), -gabi::fmuls_ppc(gabi::fsubs_ppc(gabi::fadds_ppc(gabi::load<f32>(gabi::ea(frame.get()->spC)), gabi::load<f32>(gabi::ea(frame.get()->sp14))), gabi::load<f32>(gabi::ea(frame.get()->sp1C))), temp_f0));
         gabi::store<s32>(arg0 + 0x891C, 0);
     }

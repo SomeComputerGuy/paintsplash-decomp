@@ -1,11 +1,5 @@
 #include "paintsplash.h"
-
-struct Self02310984 {
-    u8 _pad0xC[0xC];
-    be<u32> mField0xC;
-    be<f32> mField0x10;
-    be<u32> mField0x14;
-};
+#include "Class_02310984.h"
 
 struct Inner02310984 {
     u8 _pad0x70[0x70];
@@ -20,14 +14,11 @@ struct Local02310984 {
     be<u32> mField0x14;
 };
 
-PAINTSPLASH_OFFSET(Self02310984, mField0xC, 0xC);
-PAINTSPLASH_OFFSET(Self02310984, mField0x10, 0x10);
-PAINTSPLASH_OFFSET(Self02310984, mField0x14, 0x14);
 PAINTSPLASH_OFFSET(Inner02310984, mField0x70, 0x70);
 PAINTSPLASH_OFFSET(Local02310984, mField0x8, 0x8);
 PAINTSPLASH_OFFSET(Local02310984, mField0x14, 0x14);
 
-static void checkAndUpdate02310984(Self02310984* self)
+static void checkAndUpdate02310984(Class_02310984* self)
 {
     PAINTSPLASH_FUNC(0x02310984, void, self);
     u32 firstResult = gabi::call<u32>(0x02306A78, self);
@@ -35,12 +26,12 @@ static void checkAndUpdate02310984(Self02310984* self)
     if (result) {
         return;
     }
-    if (self->mField0x14) {
+    if (self->field_0x14) {
         u32 found = gabi::call<u32>(0x02306A78, self);
         Inner02310984* inner = gabi::at<Inner02310984>(found);
         u32 value = *gabi::at<be<u32>>(gabi::ea(inner->mField0x70.get()));
-        gabi::call<void>(0x022F574C, (u32)self->mField0x14, value + 0x3Cu);
-        gabi::call<void>(0x022F506C, (u32)self->mField0x14);
+        gabi::call<void>(0x022F574C, (u32)self->field_0x14, value + 0x3Cu);
+        gabi::call<void>(0x022F506C, (u32)self->field_0x14);
     }
     u32 global = *gabi::at<be<u32>>(0x100B5EF0u);
     u32 checked = gabi::call<u32>(0x02323844, global);
@@ -66,7 +57,7 @@ static void checkAndUpdate02310984(Self02310984* self)
             }
         }
     }
-    f32 floatValue = *gabi::at<be<f32>>(0x1003689Cu); self->mField0xC = 1; self->mField0x10 = floatValue;
+    f32 floatValue = *gabi::at<be<f32>>(0x1003689Cu); self->field_0xC = 1; self->field_0x10 = floatValue;
 }
 
 VERIFY(0x02310984, checkAndUpdate02310984);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Flags0245B4F4 {
     u8 _pad0x18[0x18];
@@ -30,7 +31,7 @@ static void func_0245B4F4(void* arg3, Flags0245B4F4* arg4, u32 arg5, u32 arg6)
     void* t = gabi::call<void*>(0x0211E564, arg3);
     s32 res = gabi::call<s32>(0x0245B1F4, t, arg5, arg6);
     if (res < 0) {
-        Global0245B4F4* p = gabi::call<Global0245B4F4*>(0x0211CF98, gabi::at<Global0245B4F4>(gabi::load<u32>(0x100B5F3Cu)));
+        Global0245B4F4* p = gabi::call<Global0245B4F4*>(0x0211CF98, gabi::at<Global0245B4F4>(g_100B5F3C.get()));
         p->field0x14 = 1u;
         return;
     }
@@ -42,16 +43,16 @@ static void func_0245B4F4(void* arg3, Flags0245B4F4* arg4, u32 arg5, u32 arg6)
         if ((flags2 & 0x1C000000u) == 0u) {
             u32 flags3 = (slot8->value = gabi::ea(slotC.get()), gabi::call<u32>(0x02006A48, arg4));
             gabi::call<void>(0x02006870, arg4, slotC.get(), flags3);
-            gabi::call<void>(0x022232F4, gabi::load<u32>(0x100B5F58u), res, (u32)slot8->value, arg5);
-            Global0245B4F4* p2 = gabi::call<Global0245B4F4*>(0x0211CF98, gabi::at<Global0245B4F4>(gabi::load<u32>(0x100B5F3Cu)));
+            gabi::call<void>(0x022232F4, g_100B5F58.get(), res, (u32)slot8->value, arg5);
+            Global0245B4F4* p2 = gabi::call<Global0245B4F4*>(0x0211CF98, gabi::at<Global0245B4F4>(g_100B5F3C.get()));
             p2->field0x14 = 1u;
             return;
         }
     }
     u32 flags4 = gabi::call<u32>(0x02006A48, arg4);
     gabi::call<void>(0x02006870, arg4, slot8.get(), flags4);
-    gabi::call<void>(0x022232F4, gabi::load<u32>(0x100B5F58u), res, (slot8->value = (u32)slot8->value + 0x14u, (u32)slot8->value), arg5);
-    Global0245B4F4* p3 = gabi::call<Global0245B4F4*>(0x0211CF98, gabi::at<Global0245B4F4>(gabi::load<u32>(0x100B5F3Cu)));
+    gabi::call<void>(0x022232F4, g_100B5F58.get(), res, (slot8->value = (u32)slot8->value + 0x14u, (u32)slot8->value), arg5);
+    Global0245B4F4* p3 = gabi::call<Global0245B4F4*>(0x0211CF98, gabi::at<Global0245B4F4>(g_100B5F3C.get()));
     p3->field0x14 = 1u;
 }
 

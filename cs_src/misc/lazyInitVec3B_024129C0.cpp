@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LazyVec3Guard024129C0 {
     be<u32> mInitialized;
@@ -13,7 +14,7 @@ static void lazyInitVec3B_024129C0()
     PAINTSPLASH_FUNC(0x024129C0, void);
     LazyVec3Guard024129C0* guard = gabi::at<LazyVec3Guard024129C0>(0x10130704u); be<f32>* value = guard->mValues;
     if (guard->mInitialized.get() != 0u) return;
-    guard->mInitialized = 1u, *value++ = gabi::load<f32>(0x10043A08u), *value++ = gabi::load<f32>(0x10043A0Cu), *value = gabi::load<f32>(0x10043A08u);
+    guard->mInitialized = 1u, *value++ = g_10043A08.get(), *value++ = g_10043A0C.get(), *value = g_10043A08.get();
 }
 
 VERIFY(0x024129C0, lazyInitVec3B_024129C0);

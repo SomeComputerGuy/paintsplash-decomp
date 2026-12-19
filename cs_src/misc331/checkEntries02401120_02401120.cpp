@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Entry02401120 {
     u8 _pad0x10[0x10];
@@ -26,7 +27,7 @@ PAINTSPLASH_OFFSET(Self02401120, mField0x481, 0x481);
 static void checkEntries02401120(Self02401120* self)
 {
     PAINTSPLASH_FUNC(0x02401120, void, self);
-    f32 limit = gabi::load<f32>(0x10043614u); f32 middle = gabi::call<f32>(0x024006C0, &self->mField0x49C);
+    f32 limit = g_10043614.get(); f32 middle = gabi::call<f32>(0x024006C0, &self->mField0x49C);
     if (middle == limit) {
         u32 base = gabi::load<u32>(gabi::ea(self) + (u32)self->mIndex0x474 * 12u + 0x48u); s32 count = (s32)gabi::load<u32>(gabi::ea(self) + (u32)self->mIndex0x474 * 12u + 0x50u);
         if (count > 0) {

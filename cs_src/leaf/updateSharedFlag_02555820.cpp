@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Local16_02555820 {
     be<u32> mWord0x0;
@@ -17,7 +18,7 @@ static u32 setSharedFlag02555820(u32 value)
 static u32 updateSharedFlag_02555820(u32 self)
 {
     PAINTSPLASH_FUNC(0x02555820, u32, self);
-    u32 resolved = gabi::call<u32>(0x022D9420, gabi::load<u32>(0x100B5EF4u));
+    u32 resolved = gabi::call<u32>(0x022D9420, g_100B5EF4.get());
     gabi::Local<Local16_02555820> firstLocal;
     gabi::call<u32>(0x022D90C8, firstLocal.get(), resolved);
     u32 firstResult = gabi::call<u32>(0x0226DBCC, firstLocal.get());

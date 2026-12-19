@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_022AEE58(s32 arg0)
 {
@@ -6,8 +7,8 @@ static void func_022AEE58(s32 arg0)
     f32 callRet0;
 
     callRet0 = gabi::call<f32>(0x022AD8F8, arg0);
-    if (callRet0 == gabi::load<f32>(0x1002DFD8u)) {
-        gabi::call<void>(0x022AEA30, arg0, gabi::load<f32>(0x1002DFDCu));
+    if (callRet0 == g_1002DFD8.get()) {
+        gabi::call<void>(0x022AEA30, arg0, g_1002DFDC.get());
     }
 }
 

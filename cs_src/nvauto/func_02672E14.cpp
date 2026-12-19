@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_02672E14(s32 arg0, s32 arg1)
 {
@@ -29,11 +30,11 @@ static void func_02672E14(s32 arg0, s32 arg1)
         }
         pfVar2 = (u32)gabi::call<s32>(0x026618A4, gabi::load<s32>((u32)arg0));
         if (gabi::load<s8>((u32)(arg0 + 5)) != '\0') {
-            gabi::call<void>(0x025A1BC0, 0x10095724, 0x10095724, 0, 0x21, gabi::load<f32>(pfVar2), gabi::load<f32>(pfVar2 + 1 * 4), gabi::load<f32>(pfVar2 + 2 * 4), gabi::load<f32>(0x100956FCu), gabi::load<f32>(0x100956FCu), gabi::load<f32>(0x10095700u));
+            gabi::call<void>(0x025A1BC0, 0x10095724, 0x10095724, 0, 0x21, gabi::load<f32>(pfVar2), gabi::load<f32>(pfVar2 + 1 * 4), gabi::load<f32>(pfVar2 + 2 * 4), g_100956FC.get(), g_100956FC.get(), g_10095700.get());
             gabi::store<u32>((u32)(arg0 + 8), 1u);
             return;
         }
-        gabi::call<void>(0x025A1BC0, 0x10095710, 0x10095710, 0, 0x21, gabi::load<f32>(pfVar2), gabi::load<f32>(pfVar2 + 1 * 4), gabi::load<f32>(pfVar2 + 2 * 4), gabi::load<f32>(0x100956FCu), gabi::load<f32>(0x100956FCu), gabi::load<f32>(0x10095700u));
+        gabi::call<void>(0x025A1BC0, 0x10095710, 0x10095710, 0, 0x21, gabi::load<f32>(pfVar2), gabi::load<f32>(pfVar2 + 1 * 4), gabi::load<f32>(pfVar2 + 2 * 4), g_100956FC.get(), g_100956FC.get(), g_10095700.get());
     }
     gabi::store<s32>((u32)(arg0 + 8), arg1);
     return;

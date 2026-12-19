@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void scale0263243C(u32 arg3, u32 arg4, u32 arg5, f32 value)
 {
@@ -8,7 +9,7 @@ static void scale0263243C(u32 arg3, u32 arg4, u32 arg5, f32 value)
         return;
     }
     u32 table = gabi::load<u32>(object + 0x78u);
-    u32 base = gabi::load<u32>(table); f32 scaled = gabi::fmuls_ppc(value, gabi::load<f32>(0x100B6084u));
+    u32 base = gabi::load<u32>(table); f32 scaled = gabi::fmuls_ppc(value, g_100B6084.get());
     gabi::store<f32>(base + ((arg5 << 8) & 0xFFFFFF00u) + 0x68u, scaled);
 }
 

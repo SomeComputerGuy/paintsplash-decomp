@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Pair024BBF84 {
     be<u32> mFirst;
@@ -31,7 +32,7 @@ static void prepareQuadCall024BBF84(Pair024BBF84* self, Pair024BBF84* second, Va
         quad->mValues[i] = i < 2u ? gabi::load<u32>(gabi::ea(second) + i * 4u) : 0u;
     }
     gabi::call<void>(0x0215C4B8, transformed, quad.get(), third, fourth);
-    u32 locked = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 locked = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(locked + 0x14u, 1u);
 }
 

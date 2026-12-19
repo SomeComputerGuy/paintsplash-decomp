@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_022ED5E4(s32 arg0, s32 arg1, s32 arg2)
 {
@@ -29,7 +30,7 @@ static void func_022ED5E4(s32 arg0, s32 arg1, s32 arg2)
 joined_r0x022ed678:
     if (arg0_01 != 0 && arg2 == 1) {
         pfVar1 = (u32)gabi::call<s32>(0x022613F0, arg0_00);
-        gabi::call_ptr<s32>(gabi::load<u32>((u32)(gabi::load<s32>((u32)(arg0_01 + 0x974)) + 0xb4)), (f64)gabi::fadds_ppc(gabi::load<f32>(pfVar1), gabi::load<f32>(0x100342C4u)), (f64)gabi::load<f32>(pfVar1 + 1 * 4), (f64)gabi::fsubs_ppc(gabi::load<f32>(pfVar1 + 2 * 4), gabi::load<f32>(0x100342C4u)), arg0_01);
+        gabi::call_ptr<s32>(gabi::load<u32>((u32)(gabi::load<s32>((u32)(arg0_01 + 0x974)) + 0xb4)), (f64)gabi::fadds_ppc(gabi::load<f32>(pfVar1), g_100342C4.get()), (f64)gabi::load<f32>(pfVar1 + 1 * 4), (f64)gabi::fsubs_ppc(gabi::load<f32>(pfVar1 + 2 * 4), g_100342C4.get()), arg0_01);
         gabi::call<void>(0x022EB0E4, arg0_01, 1);
     }
     return;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner022F27B0 {
     u8 _pad0xD4[0xD4];
@@ -68,9 +69,9 @@ static void interpolatePoints_022F27B0(Self022F27B0* self, u32 rawIndex, Out022F
     f64 scaledDouble;
     __builtin_memcpy(&scaledDouble, &scaledBits, 8);
     f32 scaledIndex;
-    scaledIndex = (f32)gabi::fsub_ppc(scaledDouble, gabi::load<f64>(0x100348B0u));
+    scaledIndex = (f32)gabi::fsub_ppc(scaledDouble, g_100348B0.get());
     f32 globalScale;
-    globalScale = gabi::load<f32>(0x1003488Cu);
+    globalScale = g_1003488C.get();
     f32 scaledX;
     scaledX = gabi::fmuls_ppc(globalScale, normalizedX);
     f32 scaledY;

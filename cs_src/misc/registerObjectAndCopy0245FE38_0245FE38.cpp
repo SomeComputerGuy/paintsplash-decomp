@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self0245FE38 {
     u8 _opaque;
@@ -26,7 +27,7 @@ static void registerObjectAndCopy0245FE38(Self0245FE38* self)
     gabi::FrameLocal<Local0245FE38> local(offsetof(Local0245FE38, mField0x8));
     u32 global = gabi::call<u32>(0x021FDF70);
     gabi::call<void>(0x021F0D5C, local.a, global);
-    Singleton0245FE38* singleton = gabi::call<Singleton0245FE38*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Singleton0245FE38* singleton = gabi::call<Singleton0245FE38*>(0x0211CF98, g_100B5F3C.get());
     singleton->mField0x14 = 1u;
     gabi::call<void>(0x021F0DF8, self, local.a);
 }

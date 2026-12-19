@@ -1,17 +1,11 @@
 #include "paintsplash.h"
+#include "Class_0214569C.h"
 
-struct FlaggedObject0214569C {
-    u8 _pad0x120[0x120];
-    be<u32> mFlags;
-};
-
-PAINTSPLASH_OFFSET(FlaggedObject0214569C, mFlags, 0x120);
-
-static void setObjectFlagBits0214569C(FlaggedObject0214569C* self)
+static void setObjectFlagBits0214569C(Class_0214569C* self)
 {
     PAINTSPLASH_FUNC(0x0214569C, void, self);
     gabi::call<void>(0x021302F0, self);
-    self->mFlags = (self->mFlags.get() | 0x10000u) & 0xFFF3FFFFu;
+    self->field_0x120 = (self->field_0x120.get() | 0x10000u) & 0xFFF3FFFFu;
 }
 
 VERIFY(0x0214569C, setObjectFlagBits0214569C);

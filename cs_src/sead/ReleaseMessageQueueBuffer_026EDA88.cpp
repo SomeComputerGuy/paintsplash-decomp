@@ -1,15 +1,12 @@
 #include "paintsplash.h"
+#include "Class_026EDA88.h"
 
-struct MessageQueueState_026EDA88 {
-    be<u32> mMessages;
-};
-
-static void releaseMessageQueueBuffer_026EDA88(MessageQueueState_026EDA88* self)
+static void releaseMessageQueueBuffer_026EDA88(Class_026EDA88* self)
 {
     PAINTSPLASH_FUNC(0x026EDA88, void, self);
-    if ((u32)self->mMessages != 0) {
-        gabi::call<void>(0xC0004550, (u32)self->mMessages);
-        self->mMessages = 0;
+    if ((u32)self->field_0x0 != 0) {
+        gabi::call<void>(0xC0004550, (u32)self->field_0x0);
+        self->field_0x0 = 0;
     }
 }
 

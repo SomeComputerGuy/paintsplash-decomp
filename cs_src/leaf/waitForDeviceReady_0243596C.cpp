@@ -1,11 +1,6 @@
 #include "paintsplash.h"
+#include "Class_02434C18.h"
 
-struct SelfObject0243596C {
-    u8 _pad0x40[0x40];
-    be<u8> mField0x40;
-};
-
-PAINTSPLASH_OFFSET(SelfObject0243596C, mField0x40, 0x40);
 PAINTSPLASH_OPAQUE(SystemInfoObject0243596C);
 
 static void sleepSequence0243596C()
@@ -16,11 +11,11 @@ static void sleepSequence0243596C()
     gabi::call<void>(0xC0004798u, sleepTicks);
 }
 
-static void waitForDeviceReady_0243596C(SelfObject0243596C* self)
+static void waitForDeviceReady_0243596C(Class_02434C18* self)
 {
     PAINTSPLASH_FUNC(0x0243596C, void, self);
     while (gabi::call<s32>(0x024358DC, self) == 0) sleepSequence0243596C();
-    while (self->mField0x40.get() != 4) sleepSequence0243596C();
+    while (self->field_0x40.get() != 4) sleepSequence0243596C();
     gabi::call<void>(0xC0004B30u, 0x02435C98u);
 }
 

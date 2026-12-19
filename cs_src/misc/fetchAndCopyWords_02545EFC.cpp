@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SourceWords02545EFC {
     be<u32> mWord0x00;
@@ -19,7 +20,7 @@ static void fetchAndCopyWords_02545EFC(u32 first, SourceWords02545EFC* source)
         gabi::store<u32>(result + 0xB0u, source->mWord0x04);
         gabi::store<u32>(result + 0xB4u, source->mWord0x08);
     }
-    u32 manager = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    u32 manager = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
     gabi::store<u32>(manager + 0x14u, 1u);
 }
 

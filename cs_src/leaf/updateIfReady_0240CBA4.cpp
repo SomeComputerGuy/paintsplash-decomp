@@ -1,18 +1,12 @@
 #include "paintsplash.h"
+#include "Class_0240F9AC.h"
 
-struct Ready0240CBA4 {
-    u8 _pad0x375[0x375];
-    be<u8> mField0x375;
-};
-
-PAINTSPLASH_OFFSET(Ready0240CBA4, mField0x375, 0x375);
-
-static void updateIfReady_0240CBA4(Ready0240CBA4* self)
+static void updateIfReady_0240CBA4(Class_0240F9AC* self)
 {
     PAINTSPLASH_FUNC(0x0240CBA4, void, self);
     if (gabi::call<u32>(0x0240A584u, self) != 0u)
         return;
-    if ((u32)self->mField0x375 == 0u)
+    if ((u32)self->field_0x375 == 0u)
         return;
     gabi::call<void>(0x0240A610u, self);
 }

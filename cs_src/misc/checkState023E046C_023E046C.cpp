@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 checkState023E046C(u32 self, u32 argument)
 {
@@ -12,7 +13,7 @@ static u32 checkState023E046C(u32 self, u32 argument)
     s32 second = gabi::call<s32>(0x024087C0, self + 0x48A920u);
     if (second != 0)
         return 1;
-    if (gabi::load<u8>(0x100B59DF) == 0)
+    if (g_100B59DF.get() == 0)
         return 0;
     return 1;
 }

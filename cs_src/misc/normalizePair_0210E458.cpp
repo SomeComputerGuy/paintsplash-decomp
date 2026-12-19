@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Pair0210E458 {
     be<f32> mX;
@@ -24,7 +25,7 @@ static Value0210E458* normalizePair_0210E458(Value0210E458* output, Value0210E45
     value = input->mFirst.mY;
     f32 vectorY = value;
     f32 sumX = gabi::fmadds(vectorX, vectorX, gabi::fmuls_ppc(pairX, pairX)), sumY = gabi::fmadds(vectorY, vectorY, gabi::fmuls_ppc(pairY, pairY));
-    f32 divisor = gabi::fadds_ppc(sumX, sumY), global = gabi::load<f32>(0x1001395Cu);
+    f32 divisor = gabi::fadds_ppc(sumX, sumY), global = g_1001395C.get();
     if (divisor == zero) {
         divisor = global;
     }

@@ -1,10 +1,5 @@
 #include "paintsplash.h"
-
-struct Self02310CA8 {
-    u8 _pad0xC[0xC];
-    be<u32> mField0xC;
-    be<f32> mField0x10;
-};
+#include "Class_02310CA8.h"
 
 struct Local02310CA8 {
     be<u32> mField0x0;
@@ -14,12 +9,10 @@ struct Local02310CA8 {
     be<u32> mField0x14;
 };
 
-PAINTSPLASH_OFFSET(Self02310CA8, mField0xC, 0xC);
-PAINTSPLASH_OFFSET(Self02310CA8, mField0x10, 0x10);
 PAINTSPLASH_OFFSET(Local02310CA8, mField0x8, 0x8);
 PAINTSPLASH_OFFSET(Local02310CA8, mField0x14, 0x14);
 
-static void checkAndUpdate02310CA8(Self02310CA8* self)
+static void checkAndUpdate02310CA8(Class_02310CA8* self)
 {
     PAINTSPLASH_FUNC(0x02310CA8, void, self);
     u32 firstResult = gabi::call<u32>(0x02306A78, self);
@@ -52,7 +45,7 @@ static void checkAndUpdate02310CA8(Self02310CA8* self)
             gabi::call<void>(0x0225D57C, updated, 1u, 1u, 1u);
         }
     }
-    f32 floatValue = *gabi::at<be<f32>>(0x1003689Cu); self->mField0xC = 7; self->mField0x10 = floatValue;
+    f32 floatValue = *gabi::at<be<f32>>(0x1003689Cu); self->field_0xC = 7; self->field_0x10 = floatValue;
 }
 
 VERIFY(0x02310CA8, checkAndUpdate02310CA8);

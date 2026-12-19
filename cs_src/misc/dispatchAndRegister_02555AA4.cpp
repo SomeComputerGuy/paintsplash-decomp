@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Table02555AA4 {
     u8 _pad0xB4[0xB4];
@@ -46,7 +47,7 @@ PAINTSPLASH_OFFSET(FnResult02555AA4, mSecond0x9C, 0x9C);
 static void dispatchAndRegister02555AA4(Self02555AA4* self)
 {
     PAINTSPLASH_FUNC(0x02555AA4, void, self);
-    u32 produced = gabi::call<u32>(0x022D9420, gabi::load<u32>(0x100B5EF4u));
+    u32 produced = gabi::call<u32>(0x022D9420, g_100B5EF4.get());
     Obj02555AA4* obj = gabi::call<Obj02555AA4*>(0x0225A598, produced);
     u32 fn = obj->mTable0x24->mFunc0xB4.get();
     u32 fnResult = gabi::call_ptr<u32>(fn, obj); gabi::FrameLocal<Pair02555AA4> local(sizeof(Pair02555AA4));
@@ -54,7 +55,7 @@ static void dispatchAndRegister02555AA4(Self02555AA4* self)
     local->mFirst0x00 = fnObj->mFirst0x98.get(); local->mSecond0x04 = fnObj->mSecond0x9C.get();
     u32 result = gabi::call<u32>(0x02414A40, local.get());
     gabi::call<void>(0x025A5524, result, self, 1u);
-    Singleton02555AA4* singleton = gabi::call<Singleton02555AA4*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Singleton02555AA4* singleton = gabi::call<Singleton02555AA4*>(0x0211CF98, g_100B5F3C.get());
     singleton->mRegistered0x14 = 1u;
 }
 

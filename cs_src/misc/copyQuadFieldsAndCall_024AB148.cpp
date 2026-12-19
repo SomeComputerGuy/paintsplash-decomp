@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct QuadSource024AB148 {
     u8 _pad0x3418[0x3418];
@@ -39,8 +40,8 @@ static void copyQuadFieldsAndCall_024AB148(u32 self, u32 argument)
     gabi::Local<Quad024AB148> firstLocal;
     gabi::Local<Quad024AB148> secondLocal;
     firstLocal->mValue0x0.set(source->mValue0x3418.get()), firstLocal->mValue0x4.set(source->mValue0x341C.get()), firstLocal->mValue0x8.set(source->mValue0x3420.get()), firstLocal->mValue0xC.set(source->mValue0x3424.get()), secondLocal->mValue0x0.set(source->mValue0x3418.get()), secondLocal->mValue0x4.set(source->mValue0x341C.get()), secondLocal->mValue0x8.set(source->mValue0x3420.get()), secondLocal->mValue0xC.set(source->mValue0x3424.get());
-    gabi::call<void>(0x025E5684, gabi::load<u32>(0x100B5F7Cu), secondLocal.get(), gabi::call<u32>(0x0211E564, argument));
-    RegisteredSingleton024AB148* singleton = gabi::call<RegisteredSingleton024AB148*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    gabi::call<void>(0x025E5684, g_100B5F7C.get(), secondLocal.get(), gabi::call<u32>(0x0211E564, argument));
+    RegisteredSingleton024AB148* singleton = gabi::call<RegisteredSingleton024AB148*>(0x0211CF98, g_100B5F3C.get());
     singleton->mRegistered0x14 = 1u;
 }
 

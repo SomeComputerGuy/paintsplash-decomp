@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Entry0235E07C {
     be<u32> mField0x0;
@@ -31,12 +32,12 @@ static Self0235E07C* initEntryArray0235E07C(Self0235E07C* self)
     }
     for (u32 index = 0; index < 4; index++) {
         Entry0235E07C* entry = gabi::at<Entry0235E07C>(gabi::ea(self) + 4u + index * sizeof(Entry0235E07C));
-        (entry->mField0x0 = 0, entry->mField0x4 = gabi::load<f32>(0x10039BFC),
-         entry->mField0x8 = gabi::load<f32>(0x10039C00), entry->mField0xC = gabi::load<f32>(0x10039C00),
-         entry->mField0x10 = gabi::load<f32>(0x10039C00));
+        (entry->mField0x0 = 0, entry->mField0x4 = g_10039BFC.get(),
+         entry->mField0x8 = g_10039C00.get(), entry->mField0xC = g_10039C00.get(),
+         entry->mField0x10 = g_10039C00.get());
     }
-    (self->mField0x0 = 0, self->mField0x54 = gabi::load<f32>(0x10039C00), self->mField0x58 = gabi::load<f32>(0x10039C00),
-     self->mField0x5C = gabi::load<f32>(0x10039C00));
+    (self->mField0x0 = 0, self->mField0x54 = g_10039C00.get(), self->mField0x58 = g_10039C00.get(),
+     self->mField0x5C = g_10039C00.get());
     return self;
 }
 

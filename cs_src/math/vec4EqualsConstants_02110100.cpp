@@ -1,22 +1,12 @@
 #include "paintsplash.h"
+#include "Class_02110100.h"
+#include "g_globals.h"
 
-struct Vec402110100 {
-    be<f32> mX;
-    be<f32> mY;
-    be<f32> mZ;
-    be<f32> mW;
-};
-
-PAINTSPLASH_OFFSET(Vec402110100, mX, 0x0);
-PAINTSPLASH_OFFSET(Vec402110100, mY, 0x4);
-PAINTSPLASH_OFFSET(Vec402110100, mZ, 0x8);
-PAINTSPLASH_OFFSET(Vec402110100, mW, 0xc);
-
-static bool vec4EqualsConstants_02110100(Vec402110100* vector)
+static bool vec4EqualsConstants_02110100(Class_02110100* vector)
 {
     PAINTSPLASH_FUNC(0x02110100, bool, vector);
-    f32 firstLimit = gabi::load<f32>(0x100154C4u), secondLimit = gabi::load<f32>(0x1001395Cu);
-    return vector->mX == firstLimit && vector->mY == firstLimit && vector->mZ == firstLimit && vector->mW == secondLimit;
+    f32 firstLimit = g_100154C4.get(), secondLimit = g_1001395C.get();
+    return vector->field_0x0 == firstLimit && vector->field_0x4 == firstLimit && vector->field_0x8 == firstLimit && vector->field_0xC == secondLimit;
 }
 
 VERIFY(0x02110100, vec4EqualsConstants_02110100);

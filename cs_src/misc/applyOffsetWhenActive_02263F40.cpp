@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ApplyOffsetWhenActive02263F40 {
     be<u32> mField0x0;
@@ -10,10 +11,10 @@ static void applyOffsetWhenActive_02263F40(ApplyOffsetWhenActive02263F40* self, 
     f32 scaled;
     if (gabi::call<u32>(0x0225C55Cu, self) == 0) {
         f32 base = gabi::call<f32>(0x0225C4FCu, self);
-        scaled = gabi::fadds_ppc(base, gabi::load<f32>(0x1002A72Cu));
+        scaled = gabi::fadds_ppc(base, g_1002A72C.get());
     } else {
         f32 base = gabi::call<f32>(0x0225C4FCu, self);
-        scaled = gabi::fadds_ppc(base, gabi::load<f32>(0x1002A728u));
+        scaled = gabi::fadds_ppc(base, g_1002A728.get());
     }
     gabi::call<void>(0x022634A0u, self, argument, scaled);
 }

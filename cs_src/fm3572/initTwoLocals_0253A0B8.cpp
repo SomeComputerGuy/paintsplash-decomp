@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LocalA0253A0B8 {
     u8 _pad0x00[0x10];
@@ -20,7 +21,7 @@ static void initTwoLocals_0253A0B8()
     u32 convertedSecond = gabi::call<u32>(0x0226DBCC, second.get());
     u32 forwarded = gabi::call<u32>(0x022AB0D4, convertedSecond);
     gabi::call<void>(0x022AB598, forwarded);
-    u32 holder = gabi::load<u32>(0x100B5F3Cu);
+    u32 holder = g_100B5F3C.get();
     u32 unlocked = gabi::call<u32>(0x0211CF98, holder);
     gabi::store<u32>(unlocked + 0x14u, 1u);
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Node02673C64 {
     be<u32> mField0x0;
@@ -47,7 +48,7 @@ static Object02673C64* initObject02673C64(Object02673C64* self)
     } else {
         node = gabi::at<Node02673C64>(gabi::ea(object) + 4u);
     }
-    node->mField0x8 = 0u, node->mField0x0 = 0x28u, node->mField0x10 = 0xFFFFFFFFu, node->mField0x14 = gabi::load<f32>(0x100958A4u), node->mField0x4 = 0xFFFFFFFFu, node->mField0xC = 0xFFFFFFFFu, object->mFlag0x1D = 0u, object->mFlag0x1C = 0u;
+    node->mField0x8 = 0u, node->mField0x0 = 0x28u, node->mField0x10 = 0xFFFFFFFFu, node->mField0x14 = g_100958A4.get(), node->mField0x4 = 0xFFFFFFFFu, node->mField0xC = 0xFFFFFFFFu, object->mFlag0x1D = 0u, object->mFlag0x1C = 0u;
     return object;
 }
 

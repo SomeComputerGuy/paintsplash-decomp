@@ -1,13 +1,14 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_02126D90(s32 arg0, s32 arg1)
 {
     PAINTSPLASH_FUNC(0x02126D90, void, arg0, arg1);
     f32 temp_f0;
 
-    gabi::store<f32>(arg1 + 0x10C, gabi::load<f32>(0x10016C2Cu));
+    gabi::store<f32>(arg1 + 0x10C, g_10016C2C.get());
     if ((s32)gabi::load<u8>(arg1 + 0xFC) != 0) {
-        temp_f0 = gabi::load<f32>(0x10016B70u);
+        temp_f0 = g_10016B70.get();
         gabi::store<f32>(arg1 + 0x68, gabi::load<f32>(arg1 + 0x150));
         gabi::store<f32>(arg1 + 0x168, temp_f0);
         gabi::store<f32>(arg1 + 0x74, temp_f0);

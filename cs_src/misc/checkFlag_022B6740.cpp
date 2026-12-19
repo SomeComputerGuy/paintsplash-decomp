@@ -1,4 +1,6 @@
 #include "paintsplash.h"
+#include "Class_022B6740.h"
+#include "g_globals.h"
 
 struct FlagDeep022B6740 {
     u8 _pad0x160[0x160];
@@ -17,22 +19,16 @@ struct FlagMid022B6740 {
     be<u32> table;
 };
 
-struct FlagOwner022B6740 {
-    u8 _pad0x188[0x188];
-    be<u32> first;
-};
-
-PAINTSPLASH_OFFSET(FlagOwner022B6740, first, 0x188);
 PAINTSPLASH_OFFSET(FlagMid022B6740, base, 0x180);
 PAINTSPLASH_OFFSET(FlagMid022B6740, table, 0x19C);
 PAINTSPLASH_OFFSET(FlagEntry022B6740, flag, 0x28);
 
-static u32 checkFlag_022B6740(FlagOwner022B6740* self)
+static u32 checkFlag_022B6740(Class_022B6740* self)
 {
     PAINTSPLASH_FUNC(0x022B6740, u32, self);
-    if (self->first == 0) return 0;
-    if (gabi::call<u32>(0x022A48BC, gabi::at<void>(gabi::load<u32>(0x100B5F24))) != 0) {
-        u32 first = (u32)self->first;
+    if (self->field_0x188 == 0) return 0;
+    if (gabi::call<u32>(0x022A48BC, gabi::at<void>(g_100B5F24.get())) != 0) {
+        u32 first = (u32)self->field_0x188;
         u32 second = gabi::load<u32>(first + 0x4);
         u32 third = gabi::load<u32>(second + 0x1BC);
         FlagMid022B6740* mid = gabi::at<FlagMid022B6740>(gabi::load<u32>(third));

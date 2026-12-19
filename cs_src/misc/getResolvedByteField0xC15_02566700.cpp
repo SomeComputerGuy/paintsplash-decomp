@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self02566700 {
     u8 _pad0x18[0x18];
@@ -21,7 +22,7 @@ PAINTSPLASH_OFFSET(Resolved02566700, mField0xC15, 0xC15);
 static u32 getResolvedByteField0xC15_02566700(Self02566700* self)
 {
     PAINTSPLASH_FUNC(0x02566700, u32, self);
-    auto* activeObject02566700 = gabi::at<ActiveObject02566700>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    auto* activeObject02566700 = gabi::at<ActiveObject02566700>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     activeObject02566700->mField0x14 = 1;
     auto* resolved02566700 = gabi::at<Resolved02566700>(gabi::call<u32>(0x0226DBCC, self));
     return resolved02566700->mField0xC15;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj0232C920 {
     be<u32> mField0x0;
@@ -22,7 +23,7 @@ static void updateObject_0232C920(u32 self)
     if (field0 >= 3 && bit2 == 0u) {
         return;
     }
-    f32 value1C = obj->mFloat0x1C, globalValue = gabi::load<f32>(0x10038010u);
+    f32 value1C = obj->mFloat0x1C, globalValue = g_10038010.get();
     if (value1C < globalValue) {
         return;
     }

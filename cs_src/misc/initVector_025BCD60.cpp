@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self025BCD60 {
     be<u32> mField0x0;
@@ -35,7 +36,7 @@ static Self025BCD60* initVector_025BCD60(Self025BCD60* selfIn)
         gabi::store<u32>(field8Addr, 0u);
         gabi::store<u32>(field8Addr + 4u, 0u);
     }
-    f32 value = gabi::load<f32>(0x10087B0Cu); u32 field10Addr = selfAddr + 0x10u;
+    f32 value = g_10087B0C.get(); u32 field10Addr = selfAddr + 0x10u;
     if (field10Addr == 0) {
         field10Addr = gabi::call<u32>(0x02413DAC, 0xCu);
     }

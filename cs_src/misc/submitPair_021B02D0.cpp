@@ -1,13 +1,5 @@
 #include "paintsplash.h"
-
-struct Obj021B02D0 {
-    u8 _pad0x0[0x3210];
-    be<u32> mField0x3210;
-    be<u32> mField0x3214;
-};
-PAINTSPLASH_OFFSET(Obj021B02D0, mField0x3210, 0x3210);
-PAINTSPLASH_OFFSET(Obj021B02D0, mField0x3214, 0x3214);
-PAINTSPLASH_SIZE(Obj021B02D0, 0x3218);
+#include "Class_021B030C.h"
 
 struct PairWords021B02D0 {
     be<u32> mFirstWord;
@@ -17,11 +9,11 @@ struct PairWords021B02D0 {
 PAINTSPLASH_OFFSET(PairWords021B02D0, mSecondWord, 0x4);
 PAINTSPLASH_SIZE(PairWords021B02D0, 0x8);
 
-static u32 submitPair_021B02D0(Obj021B02D0* self)
+static u32 submitPair_021B02D0(Class_021B030C* self)
 {
     PAINTSPLASH_FUNC(0x021B02D0, u32, self);
     gabi::Local<PairWords021B02D0> pair;
-    pair->mSecondWord = self->mField0x3214, pair->mFirstWord = self->mField0x3210;
+    pair->mSecondWord = self->field_0x3214, pair->mFirstWord = self->field_0x3210;
     return (gabi::cpu->r[4] = gabi::ea(pair.get()), gabi::call<u32>(0x02114CE4));
 }
 

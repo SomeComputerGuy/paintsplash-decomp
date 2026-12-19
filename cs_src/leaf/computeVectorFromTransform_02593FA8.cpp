@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct VectorOut02593FA8 {
     be<f32> mValues[3];
@@ -19,7 +20,7 @@ static void computeVectorFromTransform_02593FA8(Object02593FA8* self, u32 firstA
     u32 global = gabi::call<u32>(0x0265E8E0);
     u32 result = gabi::call<u32>(0x02658F0C, global, transformed);
     if ((s32)result == 0) {
-        f32 constant = gabi::load<f32>(0x10083AECu);
+        f32 constant = g_10083AEC.get();
         for (u32 i = 0u; i < 3u; ++i) {
             self->mVector.mValues[i] = constant;
         }

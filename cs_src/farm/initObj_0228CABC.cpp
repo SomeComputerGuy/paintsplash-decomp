@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj_0228CABC {
     u8 _opaque[0xB4];
@@ -12,7 +13,7 @@ static Obj_0228CABC* initObj_0228CABC(Obj_0228CABC* self)
         if (self == nullptr)
             return self;
     }
-    u32 selfAddr = gabi::ea(self); f32 constFloat = gabi::load<f32>(0x1002B310u);
+    u32 selfAddr = gabi::ea(self); f32 constFloat = g_1002B310.get();
     u32 subAddr = selfAddr + 0xB4u;
     if (subAddr == 0) {
         subAddr = gabi::call<u32>(0x02413DAC, 0x1Cu);
@@ -94,9 +95,9 @@ selfInit_0228CABC:
     gabi::store<f32>(selfAddr + 0x88, constFloat);
     gabi::store<u8>(selfAddr + 0x6B, 1);
     {
-        f32 loaded9C = gabi::load<f32>(0x1002B31Cu);
+        f32 loaded9C = g_1002B31C.get();
         gabi::store<u32>(selfAddr + 0x78, 0);
-        f32 loaded98 = gabi::load<f32>(0x1002B318u);
+        f32 loaded98 = g_1002B318.get();
         gabi::store<f32>(selfAddr + 0x9C, loaded9C);
         gabi::store<f32>(selfAddr + 0x98, loaded98);
     }
@@ -107,7 +108,7 @@ selfInit_0228CABC:
     gabi::store<u32>(selfAddr + 0x58, 0);
     gabi::store<u8>(selfAddr + 0x66, 0);
     {
-        f32 loadedA0 = gabi::load<f32>(0x1002B320u);
+        f32 loadedA0 = g_1002B320.get();
         gabi::store<u8>(selfAddr + 0x6E, 1);
         gabi::store<f32>(selfAddr + 0xA0, loadedA0);
     }
@@ -126,7 +127,7 @@ selfInit_0228CABC:
     gabi::store<u8>(selfAddr + 0x84, 1);
     gabi::store<u8>(selfAddr + 0x64, 0);
     {
-        f32 loaded94 = gabi::load<f32>(0x1002B314u);
+        f32 loaded94 = g_1002B314.get();
         gabi::store<u8>(selfAddr + 0x6F, 1);
         gabi::store<f32>(selfAddr + 0xB0, constFloat);
         gabi::store<u8>(selfAddr + 0x68, 1);

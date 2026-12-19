@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_0239B1B0 {
     u8 sp38[0x4];
@@ -31,9 +32,9 @@ static s32 func_0239B1B0(s32 arg0, s32 arg1, s32 arg2)
     var_r30 = arg0;
     if (var_r30 != 0 || ((var_r30 = gabi::call<s32>(0x02413DAC, 0xC)), var_r30 == 0 == 0)) {
         gabi::store<s32>(var_r30 + 8, 0x1003F0C0);
-        temp_f31 = gabi::load<f32>(0x1003ED58u);
+        temp_f31 = g_1003ED58.get();
         if (arg2 == 0) {
-            temp_r3 = gabi::call<s32>(0x02384F44, gabi::load<s32>(0x100B5EC8u), 0x1003ECB4);
+            temp_r3 = gabi::call<s32>(0x02384F44, (s32)g_100B5EC8.get(), 0x1003ECB4);
             gabi::store<s32>(var_r30, temp_r3);
             gabi::store<s32>(gabi::ea(frame.get()->sp44), 0); gabi::store<s32>(gabi::ea(frame.get()->sp4C), 0); gabi::store<s32>(gabi::ea(frame.get()->sp38), temp_r3); gabi::store<s32>(gabi::ea(frame.get()->sp3C), 0); gabi::store<s32>(gabi::ea(frame.get()->sp40), 0); gabi::store<s32>(gabi::ea(frame.get()->sp48), 1);
             temp_r3_2 = gabi::call<s32>(0x02413E40, 0xA8, 4, 0x6C697665);
@@ -48,7 +49,7 @@ static s32 func_0239B1B0(s32 arg0, s32 arg1, s32 arg2)
             gabi::call<void>(0x0235846C, gabi::load<s32>(gabi::load<s32>(var_r30 + 4) + 0x78), gabi::load<s32>(var_r30), 0x1003ED70, 0);
             gabi::call<void>(0x02358538, gabi::load<s32>(gabi::load<s32>(var_r30 + 4) + 0x78), 0, temp_f31);
         } else if (arg2 == 1) {
-            temp_r3_3 = gabi::call<s32>(0x02384F44, gabi::load<s32>(0x100B5EC8u), 0x1003ECF4);
+            temp_r3_3 = gabi::call<s32>(0x02384F44, (s32)g_100B5EC8.get(), 0x1003ECF4);
             gabi::store<s32>(var_r30, temp_r3_3);
             gabi::store<s32>(gabi::ea(frame.get()->sp5C), 0); gabi::store<s32>(gabi::ea(frame.get()->sp64), 0); gabi::store<s32>(gabi::ea(frame.get()->sp50), temp_r3_3); gabi::store<s32>(gabi::ea(frame.get()->sp54), 0); gabi::store<s32>(gabi::ea(frame.get()->sp58), 0); gabi::store<s32>(gabi::ea(frame.get()->sp60), 3);
             temp_r3_4 = gabi::call<s32>(0x02413E40, 0xA8, 4, 0x6C697665);

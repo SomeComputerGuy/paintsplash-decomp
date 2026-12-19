@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_023E084C(s32 arg0)
 {
     PAINTSPLASH_FUNC(0x023E084C, void, arg0);
     u32 temp_r31;
 
-    if ((s32)gabi::load<u8>(0x100B59C2u) == 0 || (s32)gabi::load<u8>(0x100B59B3u) == 0) {
+    if ((s32)g_100B59C2.get() == 0 || (s32)g_100B59B3.get() == 0) {
         gabi::call<s32>(0x023CA314, gabi::load<s32>(arg0 + 0x48A920 + 0xFA4), 0, 0);
         return;
     }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FlaggedObject_024C3444 {
     u8 _pad0x14[0x14];
@@ -17,8 +18,8 @@ static u32 setFlagOnGlobal_024C3444()
 static u32 refreshGlobal44Pair_024C3444()
 {
     PAINTSPLASH_FUNC(0x024C3444, u32);
-    gabi::call<void>(0x02181AD4, gabi::load<u32>(gabi::load<u32>(0x100B5F44u) + 0x28u));
-    gabi::call<void>(0x02181AD4, gabi::load<u32>(gabi::load<u32>(0x100B5F44u) + 0x24u));
+    gabi::call<void>(0x02181AD4, gabi::load<u32>(g_100B5F44.get() + 0x28u));
+    gabi::call<void>(0x02181AD4, gabi::load<u32>(g_100B5F44.get() + 0x24u));
     return setFlagOnGlobal_024C3444();
 }
 

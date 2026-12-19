@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_020A6798.h"
 
-struct Object020A6768 {
-    u8 _pad0x4[0x4];
-    be<u32> mField0x4;
-};
-
-PAINTSPLASH_OFFSET(Object020A6768, mField0x4, 0x4);
-
-static u32 resolveAndCall_020A6768(Object020A6768* self)
+static u32 resolveAndCall_020A6768(Class_020A6798* self)
 {
     PAINTSPLASH_FUNC(0x020A6768, u32, self);
-    u32 inner = self->mField0x4.get();
+    u32 inner = self->field_0x4.get();
     if (inner == 0) {
         return 0;
     }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void activateIfReady0232B1A8(u8* self)
 {
@@ -16,7 +17,7 @@ static void activateIfReady0232B1A8(u8* self)
     u32 result = gabi::call_ptr<u32>(handler, self, 0x10038194u, 0u, 0u);
     if ((s32)result == 0)
         return;
-    f32 value = gabi::load<f32>(0x10038010u);
+    f32 value = g_10038010.get();
     gabi::call<void>(0x022642EC, self, 0u, value);
 }
 

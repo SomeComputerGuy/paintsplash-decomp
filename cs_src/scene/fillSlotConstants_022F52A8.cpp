@@ -1,11 +1,6 @@
 #include "paintsplash.h"
-
-struct PaintOwner022F52A8 {
-    u8 _pad0x50[0x50];
-    be<u32> mSlotIndex0x50;
-    u8 _pad0x10[0x10];
-    be<u32> mField0x64;
-};
+#include "Class_021C74B4.h"
+#include "g_globals.h"
 
 struct PaintSlot022F52A8 {
     be<f32> mField0x0;
@@ -37,8 +32,6 @@ struct PaintSlot022F52A8 {
     be<f32> mField0x74;
 };
 
-PAINTSPLASH_OFFSET(PaintOwner022F52A8, mSlotIndex0x50, 0x50);
-PAINTSPLASH_OFFSET(PaintOwner022F52A8, mField0x64, 0x64);
 PAINTSPLASH_OFFSET(PaintSlot022F52A8, mField0x10, 0x10);
 PAINTSPLASH_OFFSET(PaintSlot022F52A8, mField0x14, 0x14);
 PAINTSPLASH_OFFSET(PaintSlot022F52A8, mField0x20, 0x20);
@@ -46,12 +39,12 @@ PAINTSPLASH_OFFSET(PaintSlot022F52A8, mField0x40, 0x40);
 PAINTSPLASH_OFFSET(PaintSlot022F52A8, mField0x60, 0x60);
 PAINTSPLASH_OFFSET(PaintSlot022F52A8, mField0x74, 0x74);
 
-static void fillSlotConstants_022F52A8(PaintOwner022F52A8* self, f32 value)
+static void fillSlotConstants_022F52A8(Class_021C74B4* self, f32 value)
 {
     PAINTSPLASH_FUNC(0x022F52A8, void, self, value);
     gabi::call<void>(0x022F51D0u, self, 4u);
     gabi::call<void>(0x022F50CCu, self, 4u);
-    u32 rawIndex = self->mSlotIndex0x50; u32 rotatedIndex = (((rawIndex << 2) | (rawIndex >> 30)) & 0xFFFFFFFCu); u32 slotAddress = gabi::load<u32>(gabi::ea(self) + rotatedIndex + 0x30u); PaintSlot022F52A8* slot = gabi::at<PaintSlot022F52A8>(slotAddress); f32 firstConstant = gabi::load<f32>(0x10034AB8u); f32 secondConstant = gabi::load<f32>(0x10034ABCu); slot->mField0x0 = secondConstant; slot->mField0x4 = secondConstant; slot->mField0x8 = value; slot->mField0x10 = secondConstant; slot->mField0x14 = secondConstant; slot->mField0x20 = secondConstant; slot->mField0x24 = firstConstant; slot->mField0x28 = value; slot->mField0x30 = secondConstant; slot->mField0x34 = firstConstant; slot->mField0x40 = firstConstant; slot->mField0x44 = secondConstant; slot->mField0x48 = value; slot->mField0x50 = firstConstant; slot->mField0x54 = secondConstant; slot->mField0x60 = firstConstant; slot->mField0x64 = firstConstant; slot->mField0x68 = value; slot->mField0x70 = firstConstant; slot->mField0x74 = firstConstant; self->mField0x64 = 6u;
+    u32 rawIndex = self->field_0x50; u32 rotatedIndex = (((rawIndex << 2) | (rawIndex >> 30)) & 0xFFFFFFFCu); u32 slotAddress = gabi::load<u32>(gabi::ea(self) + rotatedIndex + 0x30u); PaintSlot022F52A8* slot = gabi::at<PaintSlot022F52A8>(slotAddress); f32 firstConstant = g_10034AB8.get(); f32 secondConstant = g_10034ABC.get(); slot->mField0x0 = secondConstant; slot->mField0x4 = secondConstant; slot->mField0x8 = value; slot->mField0x10 = secondConstant; slot->mField0x14 = secondConstant; slot->mField0x20 = secondConstant; slot->mField0x24 = firstConstant; slot->mField0x28 = value; slot->mField0x30 = secondConstant; slot->mField0x34 = firstConstant; slot->mField0x40 = firstConstant; slot->mField0x44 = secondConstant; slot->mField0x48 = value; slot->mField0x50 = firstConstant; slot->mField0x54 = secondConstant; slot->mField0x60 = firstConstant; slot->mField0x64 = firstConstant; slot->mField0x68 = value; slot->mField0x70 = firstConstant; slot->mField0x74 = firstConstant; self->field_0x64 = 6u;
 }
 
 VERIFY(0x022F52A8, fillSlotConstants_022F52A8);

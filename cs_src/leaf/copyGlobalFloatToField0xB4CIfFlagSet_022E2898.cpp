@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct InnerObject022E2898 {
     u8 _pad0x52C[0x52C];
@@ -21,7 +22,7 @@ static void copyGlobalFloatToField0xB4CIfFlagSet_022E2898(Object022E2898* self)
     PAINTSPLASH_FUNC(0x022E2898, void, self);
     InnerObject022E2898* object = self->mObject0x0;
     if ((object->mFlags0x52C & 0x00010000u) == 0) return;
-    object->mField0xB4C = gabi::load<f32>(0x10033B7Cu);
+    object->mField0xB4C = g_10033B7C.get();
 }
 
 VERIFY(0x022E2898, copyGlobalFloatToField0xB4CIfFlagSet_022E2898);

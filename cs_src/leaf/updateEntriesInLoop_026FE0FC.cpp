@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct HandlerSlot026FE0FC {
     u8 _pad0x94[0x94];
@@ -77,7 +78,7 @@ static void updateEntriesInLoop_026FE0FC(Object026FE0FC* self)
             u32 handler = ownerAgain->mHandler0xC.get()->mSecond0xBC.get();
             self->mResult0x2EC = gabi::call_ptr<u32>(handler, ownerAgain);
         }
-        Globals026FE0FC* globals = gabi::at<Globals026FE0FC>(gabi::load<u32>(0x100CE5B4u));
+        Globals026FE0FC* globals = gabi::at<Globals026FE0FC>(g_100CE5B4.get());
         u32 globalHandler = globals->mEntry0x0.get()->mHandler0x2C.get();
         gabi::call_ptr<void>(globalHandler, globals, self->mHandlerOwner0x14.get());
         index++;

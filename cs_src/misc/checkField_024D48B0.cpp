@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Opaque024D48B0 {
     u8 _opaque;
@@ -16,7 +17,7 @@ static u32 checkField_024D48B0(Opaque024D48B0* self)
     PAINTSPLASH_FUNC(0x024D48B0, u32, self);
     u32 target = gabi::call<u32>(0x021348B0, gabi::call<u32>(0x02414A40, self));
     u32 matched = gabi::call<u32>(0x021B35F0, target);
-    Flagged024D48B0* flagged = gabi::call<Flagged024D48B0*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Flagged024D48B0* flagged = gabi::call<Flagged024D48B0*>(0x0211CF98, g_100B5F3C.get());
     flagged->mField0x14 = 1;
     return matched != 0;
 }

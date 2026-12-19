@@ -1,15 +1,10 @@
 #include "paintsplash.h"
+#include "Class_026EF58C.h"
 
 struct Inner026EF58C {
     u8 _pad0x0[0x14];
     be<u32> mField0x14;
     be<u32> mField0x18;
-};
-
-struct Self026EF58C {
-    u8 _pad0x0[0x198];
-    be<u32> mInner0x198;
-    be<u32> mField0x19C;
 };
 
 struct Slot026EF58C {
@@ -18,16 +13,14 @@ struct Slot026EF58C {
 
 PAINTSPLASH_OFFSET(Inner026EF58C, mField0x14, 0x14);
 PAINTSPLASH_OFFSET(Inner026EF58C, mField0x18, 0x18);
-PAINTSPLASH_OFFSET(Self026EF58C, mInner0x198, 0x198);
-PAINTSPLASH_OFFSET(Self026EF58C, mField0x19C, 0x19C);
 
-static u32 cacheValue_026EF58C(Self026EF58C* self)
+static u32 cacheValue_026EF58C(Class_026EF58C* self)
 {
     PAINTSPLASH_FUNC(0x026EF58C, u32, self);
-    if ((u32)self->mField0x19C != 0u) {
+    if ((u32)self->field_0x19C != 0u) {
         return 1;
     }
-    u32 inner = self->mInner0x198;
+    u32 inner = self->field_0x198;
     if (inner == 0u) {
         return 0;
     }
@@ -43,7 +36,7 @@ static u32 cacheValue_026EF58C(Self026EF58C* self)
     if (computed == 0u) {
         return 0;
     }
-    self->mField0x19C = computed;
+    self->field_0x19C = computed;
     return 1;
 }
 

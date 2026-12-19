@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct VecOut02232360 {
     be<f32> mVec0x00;
@@ -67,8 +68,8 @@ static void copyNamedVec_02232360(VecOut02232360* out, Obj02232360* obj, Name022
     PAINTSPLASH_FUNC(0x02232360, void, out, obj, name);
     if (!obj) {
         VecOut02232360* global = gabi::at<VecOut02232360>(0x100D2618u);
-        if (gabi::load<u32>(0x100D228Cu) == 0u) {
-            f32 v0 = gabi::load<f32>(0x10028470u);
+        if (g_100D228C.get() == 0u) {
+            f32 v0 = g_10028470.get();
             gabi::store<u32>(0x100D228Cu, 1u);
             global->mVec0x08 = v0; global->mVec0x00 = v0; global->mVec0x04 = v0; out->mVec0x00 = v0; out->mVec0x08 = v0; out->mVec0x04 = v0;
         } else {

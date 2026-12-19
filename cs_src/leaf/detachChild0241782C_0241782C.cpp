@@ -1,19 +1,13 @@
 #include "paintsplash.h"
+#include "Class_02416920.h"
 
-struct DetachObject0241782C {
-    u8 _pad0x0[0x20];
-    be<u32> mChild0x20;
-};
-
-PAINTSPLASH_OFFSET(DetachObject0241782C, mChild0x20, 0x20);
-
-static void detachChild0241782C(DetachObject0241782C* self)
+static void detachChild0241782C(Class_02416920* self)
 {
     PAINTSPLASH_FUNC(0x0241782C, void, self);
-    u32 child = self->mChild0x20;
+    u32 child = self->field_0x20;
     if (child != 0) {
         gabi::call<void>(0x0241644C, child);
-        gabi::call<void>(0x02416264, (u32)self->mChild0x20);
+        gabi::call<void>(0x02416264, (u32)self->field_0x20);
     }
 }
 

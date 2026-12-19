@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_100497D0.h"
 
-struct Self02452584 {
-    u8 _pad0x44[0x44];
-    be<u32> mField0x44;
-};
-
-PAINTSPLASH_OFFSET(Self02452584, mField0x44, 0x44);
-
-static void findStringEntry_02452584(Self02452584* self, u32 text)
+static void findStringEntry_02452584(Class_100497D0* self, u32 text)
 {
     PAINTSPLASH_FUNC(0x02452584, void, self, text);
-    u32 table = self->mField0x44;
+    u32 table = self->field_0x44;
     if (table == 0) {
         gabi::call<void>(0x02452370, self, 0x100497B0u, 0u);
         return;

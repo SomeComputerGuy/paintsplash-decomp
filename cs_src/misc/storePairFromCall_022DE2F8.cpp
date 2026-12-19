@@ -1,19 +1,12 @@
 #include "paintsplash.h"
+#include "Class_022DE354.h"
+#include "g_globals.h"
 
-struct Object022DE2F8 {
-    u8 _pad0x978[0x978];
-    be<u32> mField0x978;
-    be<u32> mField0x97C;
-};
-
-PAINTSPLASH_OFFSET(Object022DE2F8, mField0x978, 0x978);
-PAINTSPLASH_OFFSET(Object022DE2F8, mField0x97C, 0x97C);
-
-static void storePairFromCall_022DE2F8(Object022DE2F8* self)
+static void storePairFromCall_022DE2F8(Class_022DE354* self)
 {
     PAINTSPLASH_FUNC(0x022DE2F8, void, self);
-    Pair32 pair = gabi::call<Pair32>(0x0211B258, gabi::load<u32>(0x100B5F3Cu), 0x100335CCu, 0u, 1u);
-    self->mField0x978 = pair.r3; self->mField0x97C = pair.r4;
+    Pair32 pair = gabi::call<Pair32>(0x0211B258, g_100B5F3C.get(), 0x100335CCu, 0u, 1u);
+    self->field_0x978 = pair.r3; self->field_0x97C = pair.r4;
 }
 
 VERIFY(0x022DE2F8, storePairFromCall_022DE2F8);

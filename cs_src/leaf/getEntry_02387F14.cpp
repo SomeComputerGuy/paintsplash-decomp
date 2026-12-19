@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02387FA8.h"
 
-struct EntryObj02387F14 {
-    u8 _pad0x18[0x18];
-    be<u32> mField0x18;
-};
-
-PAINTSPLASH_OFFSET(EntryObj02387F14, mField0x18, 0x18);
-
-static u32 getEntry_02387F14(EntryObj02387F14* self, u32 index)
+static u32 getEntry_02387F14(Class_02387FA8* self, u32 index)
 {
     PAINTSPLASH_FUNC(0x02387F14, u32, self, index);
-    u32 holder = self->mField0x18;
+    u32 holder = self->field_0x18;
     u32 limit = gabi::load<u16>(holder + 0x2Cu);
     if (!(index < limit)) {
         return 0;

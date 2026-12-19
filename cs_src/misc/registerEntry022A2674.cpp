@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Entry022A2674 {
     u8 _pad0x168[0x168];
@@ -34,7 +35,7 @@ static u32 registerEntry022A2674(Object022A2674* self)
     if (self->mField0x00 == 0u)
         return gabi::ea(self);
     self->mField0x00 = 0u;
-    Obj022A2674* ignored = gabi::call<Obj022A2674*>(0x0229D114, self); f32 second = gabi::load<f32>(0x1002BD24u); f32 first = gabi::load<f32>(0x1002BD30u);
+    Obj022A2674* ignored = gabi::call<Obj022A2674*>(0x0229D114, self); f32 second = g_1002BD24.get(); f32 first = g_1002BD30.get();
     Obj022A2674* cur = gabi::call<Obj022A2674*>(0x0223E36C, ignored, 0xBu, first, second);
     cur = gabi::call<Obj022A2674*>(0x0229D114, cur);
     Obj022A2674* obj = cur;
@@ -45,7 +46,7 @@ static u32 registerEntry022A2674(Object022A2674* self)
         Obj022A2674* callResult = gabi::call_ptr<Obj022A2674*>(gabi::load<u32>(parent + 0x1Cu), entry, 0xFFFFFFFFu);
         cur = gabi::call<Obj022A2674*>(0x0229D114, callResult);
     }
-    u32 result = gabi::call_ptr<u32>(gabi::load<u32>(gabi::load<u32>(gabi::ea(cur) + 0x168u) + 0x1Cu), cur, 0xFFFFFFFFu); f32 value = gabi::load<f32>(0x1002BD20u);
+    u32 result = gabi::call_ptr<u32>(gabi::load<u32>(gabi::load<u32>(gabi::ea(cur) + 0x168u) + 0x1Cu), cur, 0xFFFFFFFFu); f32 value = g_1002BD20.get();
     self->mField0x10 = value; self->mField0xC = value;
     return result;
 }

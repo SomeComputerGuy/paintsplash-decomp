@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec023DEDCC {
     be<u32> mX0x0;
@@ -12,7 +13,7 @@ PAINTSPLASH_OFFSET(Vec023DEDCC, mZ0x8, 0x8);
 static void copyGlobalVec023DEDCC(u32 unused, Vec023DEDCC* out)
 {
     PAINTSPLASH_FUNC(0x023DEDCC, void, unused, out);
-    u32 global = gabi::load<u32>(0x100B5F54u);
+    u32 global = g_100B5F54.get();
     if (global != 0) {
         if (out == nullptr) {
             out = gabi::call<Vec023DEDCC*>(0x02413DAC, 0xCu);

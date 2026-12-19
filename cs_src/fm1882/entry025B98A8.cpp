@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Out025B98A8 {
     be<u32> mWord0;
@@ -16,7 +17,7 @@ struct Bits025B98A8 {
 static void decomp025B98A8(void* self)
 {
     PAINTSPLASH_FUNC(0x025B98A8, void, self);
-    f32 scale = gabi::load<f32>(0x10087A60);
+    f32 scale = g_10087A60.get();
     u32 scaleBits = 0;
     __builtin_memcpy(&scaleBits, &scale, sizeof(scaleBits));
     f64 bias = gabi::load<f64>(0x10087A68 + (scaleBits & 0u));

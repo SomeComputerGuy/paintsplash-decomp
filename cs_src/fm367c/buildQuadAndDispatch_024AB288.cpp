@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Quad024AB288 {
     be<u32> mField0x0;
@@ -50,7 +51,7 @@ static u32 buildQuadAndDispatch_024AB288(Source024AB288* self)
     u32 result = gabi::call<u32>(0x025E4604, quad.get());
     Result024AB288* resultPtr = gabi::at<Result024AB288>(result);
     u32 dispatched = gabi::call_ptr<u32>(resultPtr->mInner0xA0->mSlot0x4C.get(), result);
-    u32 manager = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 manager = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<FlagTarget024AB288>(manager)->mField0x14 = 1u;
     return dispatched;
 }

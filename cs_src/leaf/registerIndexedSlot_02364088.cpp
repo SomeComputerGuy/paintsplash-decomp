@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Context02364088);
 
@@ -29,11 +30,11 @@ static Slot02364088* registerIndexedSlot_02364088(Slot02364088* slot, u32 index,
         slot->mField0x04 = 0u;
     }
     u32 result;
-    slot->mField0x08 = gabi::call<u32>(0x02413FA0, ((index << 1) | (index >> 31)) & 0xFFFFFFFEu, 4u, context), result = gabi::call<u32>(0x02413FA0, gabi::load<u32>(0x1018D514u) + index * 0x78u, 4u, context);
+    slot->mField0x08 = gabi::call<u32>(0x02413FA0, ((index << 1) | (index >> 31)) & 0xFFFFFFFEu, 4u, context), result = gabi::call<u32>(0x02413FA0, g_1018D514.get() + index * 0x78u, 4u, context);
     if ((s32)result == 0) {
         slot->mField0x0C = 0u;
     } else {
-        slot->mField0x0C = gabi::call<u32>(0x02745FAC, result + gabi::load<u32>(0x1018D514u), index, 0x78u, 0x02364260u, 0u);
+        slot->mField0x0C = gabi::call<u32>(0x02745FAC, result + g_1018D514.get(), index, 0x78u, 0x02364260u, 0u);
     }
     return slot;
 }

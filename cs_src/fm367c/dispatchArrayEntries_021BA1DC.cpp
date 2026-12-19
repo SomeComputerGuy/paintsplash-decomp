@@ -1,9 +1,5 @@
 #include "paintsplash.h"
-
-struct Owner021BA1DC {
-    u8 _pad0x9[9];
-    be<u8> mActive0x9;
-};
+#include "Class_021BA1DC.h"
 
 struct Inner021BA1DC {
     u8 _pad0x4C[0x4C];
@@ -15,14 +11,13 @@ struct Entry021BA1DC {
     gptr<Inner021BA1DC> mInner0x4;
 };
 
-PAINTSPLASH_OFFSET(Owner021BA1DC, mActive0x9, 9);
 PAINTSPLASH_OFFSET(Inner021BA1DC, mSlot0x4C, 0x4C);
 PAINTSPLASH_OFFSET(Entry021BA1DC, mInner0x4, 4);
 
-static void dispatchArrayEntries_021BA1DC(Owner021BA1DC* self)
+static void dispatchArrayEntries_021BA1DC(Class_021BA1DC* self)
 {
     PAINTSPLASH_FUNC(0x021BA1DC, void, self);
-    if (self->mActive0x9 == 0u) return;
+    if (self->field_0x9 == 0u) return;
     gabi::call<u32>(0x021B7DD8, self);
     u32 array = gabi::ea(self) + 0xF0u;
     for (u32 i = 0; i < 0x1Bu; i++) {

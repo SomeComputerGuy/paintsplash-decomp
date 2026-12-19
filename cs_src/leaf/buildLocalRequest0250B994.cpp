@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame0250B994 {
     be<u32> mField0x00;
@@ -31,7 +32,7 @@ static u32 buildLocalRequest0250B994(u32 arg1, u32 arg2, u32 arg3, u32 arg4, u32
     u32 global;
     u32 request;
     u32 scratch;
-    global = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu)), frame->mField0x00 = 0u, frame->mField0x08 = 0u, frame->mField0x0C = ~frame->mField0x00.get(), frame->mField0x10 = 0u, frame->mField0x14 = 0u, frame->mField0x18 = 0u, frame->mField0x1C = 0u, frame->mField0x20 = 0u, frame->mField0x28 = 0u, frame->mField0x2C = 0u, frame->mField0x30 = 1u, frame->mField0x34 = 0u, frame->mField0x38 = 0u, frame->mField0x3C = 0u, request = gabi::ea(&frame->mField0x08);
+    global = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get()), frame->mField0x00 = 0u, frame->mField0x08 = 0u, frame->mField0x0C = ~frame->mField0x00.get(), frame->mField0x10 = 0u, frame->mField0x14 = 0u, frame->mField0x18 = 0u, frame->mField0x1C = 0u, frame->mField0x20 = 0u, frame->mField0x28 = 0u, frame->mField0x2C = 0u, frame->mField0x30 = 1u, frame->mField0x34 = 0u, frame->mField0x38 = 0u, frame->mField0x3C = 0u, request = gabi::ea(&frame->mField0x08);
     gabi::call<void>(0x0250B810u, global, gabi::at<void>(request), arg2, arg3, arg4, arg6, 4u, 0u), scratch = gabi::ea(&frame->mField0x40), gabi::call<void>(0x0274DF3Cu, gabi::at<void>(scratch), 0x0Cu), frame->mField0x40 = arg5, frame->mField0x38 = scratch, gabi::store<u32>(global + 0x14u, 1u);
     return gabi::call<u32>(0x0224B440u, arg1, gabi::at<void>(request));
 }

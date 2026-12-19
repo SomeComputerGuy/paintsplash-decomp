@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0248986C.h"
 
 struct Target0248986C {
     u8 _pad0x10[0x10];
@@ -15,11 +16,6 @@ struct Obj0248986C {
     be<u32> mField0x14;
 };
 
-struct Self0248986C {
-    be<u32> mFirst0x00;
-    be<u32> mSecond0x04;
-};
-
 PAINTSPLASH_OFFSET(Target0248986C, mValues0x10, 0x10);
 PAINTSPLASH_OFFSET(Mid0248986C, mTarget0x6C, 0x6C);
 PAINTSPLASH_OFFSET(Obj0248986C, mField0x14, 0x14);
@@ -29,11 +25,11 @@ static u32 loadSingleton0248986C()
     return gabi::load<u32>(0x100B5F3Cu);
 }
 
-static void copyPairToSingleton0248986C(Self0248986C* self)
+static void copyPairToSingleton0248986C(Class_0248986C* self)
 {
     PAINTSPLASH_FUNC(0x0248986C, void, self);
-    u32 first = self->mFirst0x00;
-    u32 second = self->mSecond0x04 + (first & 0u);
+    u32 first = self->field_0x0;
+    u32 second = self->field_0x4 + (first & 0u);
     Mid0248986C* mid = gabi::at<Mid0248986C>(gabi::call<u32>(0x0211CF98, loadSingleton0248986C() + (second & 0u)));
     Target0248986C* target = mid->mTarget0x6C.get();
     target->mValues0x10 = ((u64)first << 32) | (u64)second;

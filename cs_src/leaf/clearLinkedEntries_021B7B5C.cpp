@@ -1,9 +1,5 @@
 #include "paintsplash.h"
-
-struct Self021B7B5C {
-    u8 _pad0x9[0x9];
-    be<u8> mFlag0x9;
-};
+#include "Class_021B7BF8.h"
 
 struct Inner021B7B5C {
     be<u32> mField0x0;
@@ -14,14 +10,13 @@ struct Inner021B7B5C {
     be<u32> mFunc0x24;
 };
 
-PAINTSPLASH_OFFSET(Self021B7B5C, mFlag0x9, 0x9);
 PAINTSPLASH_OFFSET(Inner021B7B5C, mFunc0xC, 0xC);
 PAINTSPLASH_OFFSET(Inner021B7B5C, mFunc0x24, 0x24);
 
-static void clearLinkedEntries021B7B5C(Self021B7B5C* self)
+static void clearLinkedEntries021B7B5C(Class_021B7BF8* self)
 {
     PAINTSPLASH_FUNC(0x021B7B5C, void, self);
-    if (self->mFlag0x9 == 0u) return; u32 offset = 0u, remaining = 0x1Bu;
+    if (self->field_0x9 == 0u) return; u32 offset = 0u, remaining = 0x1Bu;
     do {
         u32 entryPtr = gabi::load<u32>(gabi::ea(self) + 0x18u + offset);
         if (entryPtr != 0u) {

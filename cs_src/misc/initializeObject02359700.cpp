@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec402359700 {
     be<f32> mX;
@@ -53,7 +54,7 @@ static Obj02359700* initializeObject02359700(Obj02359700* self)
             return nullptr;
         }
     }
-    f32 first = gabi::load<f32>(0x10039614); f32 second = gabi::load<f32>(0x10039618);
+    f32 first = g_10039614.get(); f32 second = g_10039618.get();
     obj->mField0x0 = first, obj->mField0x10 = second, obj->mField0x14 = first, obj->mField0x1C = first, obj->mField0xC = first, obj->mField0x4 = first, obj->mField0x8 = first, obj->mField0x18 = first;
     initVec402359700(gabi::ea(obj) + 0x20u, first, second);
     initVec402359700(gabi::ea(obj) + 0x30u, first, first);

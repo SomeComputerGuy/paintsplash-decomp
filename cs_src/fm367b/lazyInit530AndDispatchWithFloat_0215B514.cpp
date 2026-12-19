@@ -1,18 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0215B514.h"
 
-struct Owner0215B514 {
-    u8 _pad0x530[0x530];
-    be<u32> mField0x530;
-    be<u32> mField0x534;
-};
-
-PAINTSPLASH_OFFSET(Owner0215B514, mField0x530, 0x530);
-PAINTSPLASH_OFFSET(Owner0215B514, mField0x534, 0x534);
-
-static void lazyInit530AndDispatchWithFloat_0215B514(Owner0215B514* self, u32 arg4, f32 value)
+static void lazyInit530AndDispatchWithFloat_0215B514(Class_0215B514* self, u32 arg4, f32 value)
 {
     PAINTSPLASH_FUNC(0x0215B514, void, self, arg4, value);
-    if ((self->mField0x530.get() | self->mField0x534.get()) == 0u) return;
+    if ((self->field_0x530.get() | self->field_0x534.get()) == 0u) return;
     u32 resolved = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x530u);
     if (resolved == 0u) return;
     resolved = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x530u);

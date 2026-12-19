@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_10087438.h"
 
-struct Owner025A4AA0 {
-    u8 _pad0x04[0x04];
-    be<u32> mField0x04;
-};
-
-PAINTSPLASH_OFFSET(Owner025A4AA0, mField0x04, 0x04);
-
-static void call025C0684WithField0x04SelfAndOne_025A4AA0(Owner025A4AA0* self)
+static void call025C0684WithField0x04SelfAndOne_025A4AA0(Class_10087438* self)
 {
     PAINTSPLASH_FUNC(0x025A4AA0, void, self);
-    u32 field = self->mField0x04.get();
+    u32 field = self->field_0x4.get();
     gabi::call<void>(0x025C0684, field, self, 1u);
 }
 

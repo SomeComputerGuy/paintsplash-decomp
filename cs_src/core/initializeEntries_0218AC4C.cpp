@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Entry0218AC4C {
     be<f32> mField0x0;
@@ -23,7 +24,7 @@ PAINTSPLASH_OFFSET(Object0218AC4C, mEntries, 0x1FA8);
 static void initializeEntries_0218AC4C(Object0218AC4C* self)
 {
     PAINTSPLASH_FUNC(0x0218AC4C, void, self);
-    f32 globalA = gabi::load<f32>(0x1001F34Cu), globalB = gabi::load<f32>(0x1001F350u), globalC = gabi::load<f32>(0x1001DCA0u);
+    f32 globalA = g_1001F34C.get(), globalB = g_1001F350.get(), globalC = g_1001DCA0.get();
     for (u32 i = 0; i < 10; ++i) {
         Entry0218AC4C* entry = (self->mIndices[i] = i, &self->mEntries[i]);
         if (static_cast<f32>(entry->mField0xC) != globalB) {

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj02124948 {
     u8 _pad0x00[0xF4];
@@ -24,7 +25,7 @@ static void updateFromArg_02124948(Obj02124948* self, u32 argument)
     gabi::call<void>(0x02746684, gabi::at<Obj02124948>(gabi::ea(self) + 0x228u), argument);
     if ((s32)self->mField0xF4.get() != 3)
         return;
-    f32 current = self->mField0x100.get(), limit = gabi::load<f32>(0x10016B70u); self->mField0xFC = 1;
+    f32 current = self->mField0x100.get(), limit = g_10016B70.get(); self->mField0xFC = 1;
     if (!(current < limit))
         return;
     gabi::call<void>(0x02124884, self, self->mField0x114.get(), -current);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_02538870 {
     u8 sp8[0x4];
@@ -22,8 +23,8 @@ static void func_02538870(s32 arg0, s32 arg1, s32 arg2, f32 arg3)
     s32 iVar1;
     f64 dVar2;
 
-    dVar2 = (f64)gabi::load<f32>(0x100735D0u); gabi::store<f32>(gabi::ea(frame.get()->sp8), gabi::load<f32>(0x100735D0u)); gabi::store<f32>(gabi::ea(frame.get()->spC), gabi::load<f32>(0x100735D0u)); gabi::store<f32>(gabi::ea(frame.get()->sp10), gabi::load<f32>(0x100735D0u));
-    gabi::call<void>(0x02413868, (s32)gabi::ea(frame.get()->sp8), (s32)gabi::ea(frame.get()->sp10), gabi::load<f32>(0x100735D4u), arg3);
+    dVar2 = (f64)g_100735D0.get(); gabi::store<f32>(gabi::ea(frame.get()->sp8), g_100735D0.get()); gabi::store<f32>(gabi::ea(frame.get()->spC), g_100735D0.get()); gabi::store<f32>(gabi::ea(frame.get()->sp10), g_100735D0.get());
+    gabi::call<void>(0x02413868, (s32)gabi::ea(frame.get()->sp8), (s32)gabi::ea(frame.get()->sp10), g_100735D4.get(), arg3);
     gabi::store<u32>(gabi::ea(frame.get()->sp14), gabi::load<u32>((u32)arg1)); gabi::store<u32>(gabi::ea(frame.get()->sp18), gabi::load<u32>((u32)(arg1 + 4))); gabi::store<u32>(gabi::ea(frame.get()->sp1C), gabi::load<u32>((u32)(arg1 + 8)));
     gabi::store<f32>(gabi::ea(frame.get()->sp20), gabi::load<f32>(gabi::ea(frame.get()->sp8)));
     gabi::store<f32>(gabi::ea(frame.get()->sp24), gabi::load<f32>(gabi::ea(frame.get()->spC)));
@@ -31,7 +32,7 @@ static void func_02538870(s32 arg0, s32 arg1, s32 arg2, f32 arg3)
     gabi::store<u32>(gabi::ea(frame.get()->sp2C), gabi::load<u32>((u32)arg2)); gabi::store<u32>(gabi::ea(frame.get()->sp30), gabi::load<u32>((u32)(arg2 + 4))); gabi::store<u32>(gabi::ea(frame.get()->sp34), gabi::load<u32>((u32)(arg2 + 8)));
     iVar1 = gabi::call<s32>(0x0211E564, arg0);
     gabi::call<void>(0x022AAE54, iVar1, 1, (s32)gabi::ea(frame.get()->sp14), (s32)gabi::ea(frame.get()->sp20), (s32)gabi::ea(frame.get()->sp2C), (f32)dVar2);
-    iVar1 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    iVar1 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     gabi::store<u32>((u32)(iVar1 + 0x14), 1u);
     return;
 }

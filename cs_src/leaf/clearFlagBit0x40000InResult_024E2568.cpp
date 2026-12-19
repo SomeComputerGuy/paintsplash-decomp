@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Self024E2568);
 
@@ -31,10 +32,10 @@ static void clearFlagBit0x40000InResult_024E2568(Self024E2568* self, u32 arg)
     gabi::Local<Local024E2568> local;
     u32 firstResult = gabi::call<u32>(0x02414A40, self);
     u32 holder = gabi::call<u32>(0x021348B0, firstResult);
-    gabi::call<void>(0x021AE9C0, holder, local.get(), arg, gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    gabi::call<void>(0x021AE9C0, holder, local.get(), arg, gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     u32 fetched = gabi::call<u32>(0x02414A40, local.get());
     u32 resultPtr = gabi::call<u32>(0x021349C0, fetched);
-    gabi::at<Result024E2568>(resultPtr)->mField0x200 &= 0xFFFFFFFFu, gabi::at<Result024E2568>(resultPtr)->mField0x204 &= 0xFFFBFFFFu, gabi::call<GlobalHolder024E2568*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu))->mField0x14 = 1u;
+    gabi::at<Result024E2568>(resultPtr)->mField0x200 &= 0xFFFFFFFFu, gabi::at<Result024E2568>(resultPtr)->mField0x204 &= 0xFFFBFFFFu, gabi::call<GlobalHolder024E2568*>(0x0211CF98, g_100B5F3C.get())->mField0x14 = 1u;
 }
 
 VERIFY(0x024E2568, clearFlagBit0x40000InResult_024E2568);

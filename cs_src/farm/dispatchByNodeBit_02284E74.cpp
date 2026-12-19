@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Node02284E74 {
     u8 _pad0x00[0x18];
@@ -35,7 +36,7 @@ static void dispatchByNodeBit02284E74(Value02284E74* self, Value02284E74* second
         }
     }
     Value02284E74* lookedUp = gabi::call<Value02284E74*>(0x02265368, third);
-    gabi::call<void>(0x02284CF8, gabi::at<Value02284E74>(gabi::load<u32>(0x100B4974u)), lookedUp, second, third, fourth, fifth);
+    gabi::call<void>(0x02284CF8, gabi::at<Value02284E74>(g_100B4974.get()), lookedUp, second, third, fourth, fifth);
 }
 
 VERIFY(0x02284E74, dispatchByNodeBit02284E74);

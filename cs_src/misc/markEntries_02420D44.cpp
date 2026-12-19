@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object02420D44 {
     u8 _pad0x110[0x110];
@@ -47,7 +48,7 @@ static void markEntries_02420D44(Object02420D44* self)
     u32 linked = self->mField0x110;
     if (linked != 0)
         gabi::call<u32>(0x02181C54, linked);
-    f32 input = self->mField0x130; f32 scale = gabi::load<f32>(0x10130FD8);
+    f32 input = self->mField0x130; f32 scale = g_10130FD8.get();
     u32 scaleBits;
     __builtin_memcpy(&scaleBits, &scale, 4);
     f32 addend = gabi::load<f32>(0x10045E80 + (scaleBits - scaleBits));
@@ -59,7 +60,7 @@ static void markEntries_02420D44(Object02420D44* self)
     u64 magicBits = (0x43300000ull << 32) | (u64)(lowWord ^ 0x80000000u);
     f64 magic;
     __builtin_memcpy(&magic, &magicBits, 8);
-    f64 bias = gabi::load<f64>(0x10045E78);
+    f64 bias = g_10045E78.get();
     f32 truncFloat = gabi::fsubs_fpr(magic, bias);
     f32 scaled = gabi::fmuls_ppc(truncFloat, scale);
     u32 scaledBits;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct TextureState02399E30 {
     u8 _pad0x12[0x12];
@@ -26,7 +27,7 @@ PAINTSPLASH_OFFSET(TextureInner02399E30, mField0x890, 0x890);
 static void setTexturesWhenReady_02399E30(u32 self)
 {
     PAINTSPLASH_FUNC(0x02399E30, void, self);
-    u32 stateAddr = gabi::load<u32>(0x100B5F40u);
+    u32 stateAddr = g_100B5F40.get();
     if (!stateAddr) {
         return;
     }

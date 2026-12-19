@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vtable0210AB14 {
     u8 _pad0x1C[0x1C];
@@ -33,7 +34,7 @@ static void updateMatrixFromObject_0210AB14(Object0210AB14* self)
     gabi::Local<u32> padC;
     u32 scaled = gabi::call_ptr<u32>(secondHandler, self, 0u);
     gabi::Local<u32> padD;
-    f32 scaleNumerator = gabi::load<f32>(0x1001395Cu);
+    f32 scaleNumerator = g_1001395C.get();
     gabi::Local<u32> declPad;
     u32 scaleNumeratorBits = 0;
     gabi::Local<u32> padE;

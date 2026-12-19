@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner023ADB14 {
     be<u32> mObject0x0;
@@ -34,21 +35,21 @@ static void updateFromField023ADB14(Self023ADB14* self, f32 arg)
         return;
     }
     if (self->mFlag0x132.get() == 0) {
-        f32 value = gabi::load<f32>(0x1003F1A4u);
+        f32 value = g_1003F1A4.get();
         gabi::call<void>(0x0225BC58u, object, value, value, value);
         return;
     }
-    f32 diff = gabi::fsubs_ppc(self->mField0x134.get(), gabi::load<f32>(0x1003F340u));
+    f32 diff = gabi::fsubs_ppc(self->mField0x134.get(), g_1003F340.get());
     gabi::call<void>(0x0225BC58u, object,
-                     (gabi::load<f32>(0x1003F1A8u) < diff) ? diff : gabi::load<f32>(0x1003F1A8u),
-                     gabi::load<f32>(0x1003F250u), gabi::load<f32>(0x1003F244u));
+                     (g_1003F1A8.get() < diff) ? diff : g_1003F1A8.get(),
+                     g_1003F250.get(), g_1003F244.get());
     f32 getterResult = gabi::call<f32>(0x0225D490u, object);
     Inner023ADB14* inner = self->mInner0xE0.get();
-    gabi::call<void>(0x0225BD5Cu, object, gabi::load<f32>(0x1003F1A0u),
-                     gabi::fmadds(-getterResult, gabi::load<f32>(0x1003F1A8u),
+    gabi::call<void>(0x0225BD5Cu, object, g_1003F1A0.get(),
+                     gabi::fmadds(-getterResult, g_1003F1A8.get(),
                                   gabi::fsubs_ppc(inner->mField0x3C.get(), inner->mField0x30.get())),
                      gabi::fadds_ppc(gabi::fadds_ppc(gabi::f32_from_bits(gabi::call<u32>(0x0239E658u, self)),
-                                                     gabi::load<f32>(0x1003F290u)),
+                                                     g_1003F290.get()),
                                      arg));
 }
 

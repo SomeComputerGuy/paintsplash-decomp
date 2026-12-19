@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Local025A3484 {
     be<u32> mSaved;
@@ -23,7 +24,7 @@ static Ret025A3484* update025A3484(f32 param1, f32 param2, f32 param3)
 {
     PAINTSPLASH_FUNC(0x025A3484, Ret025A3484*, param1, param2, param3);
     gabi::FrameLocal<Local025A3484> local(sizeof(Local025A3484));
-    Pair32 pair = gabi::call<Pair32>(0x025C5D94, gabi::load<u32>(0x100B5F2C));
+    Pair32 pair = gabi::call<Pair32>(0x025C5D94, g_100B5F2C.get());
     local->mSaved = pair.r3, local->mParam = pair.r4;
     Ret025A3484* ret = gabi::call<Ret025A3484*>(0x02414A40, local.get());
     ret->mField0x5C = param1, ret->mField0x74 = 1, ret->mField0x64 = param3, ret->mField0x60 = param2;

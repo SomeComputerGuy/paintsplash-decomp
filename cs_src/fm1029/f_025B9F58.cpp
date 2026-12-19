@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_025B9F58.h"
 
 struct Mat025B9F58 {
     be<f32> m0;
@@ -28,13 +29,6 @@ PAINTSPLASH_OFFSET(Src025B9F58, m8, 0x8);
 PAINTSPLASH_OFFSET(Src025B9F58, mC, 0xC);
 PAINTSPLASH_OFFSET(Src025B9F58, mMatrix0x14, 0x14);
 
-struct Self025B9F58 {
-    u8 _pad0x10[0x10];
-    be<f32> mField0x10;
-};
-
-PAINTSPLASH_OFFSET(Self025B9F58, mField0x10, 0x10);
-
 struct VTable025B9F58 {
     u8 _pad0x64[0x64];
     be<u32> mFn0x64;
@@ -56,18 +50,18 @@ struct Opaque025B9F58 {
     u8 _opaque;
 };
 
-static void func_025B9F58(Self025B9F58* self, Opaque025B9F58* arg4, Src025B9F58* src)
+static void func_025B9F58(Class_025B9F58* self, Opaque025B9F58* arg4, Src025B9F58* src)
 {
     PAINTSPLASH_FUNC(0x025B9F58, void, self, arg4, src);
     Mat025B9F58* matrix = src->mMatrix0x14;
     gabi::FrameLocal<Mat025B9F58> stack((matrix, offsetof(Mat025B9F58, m8)));
     f32 acc = (stack->m0 = matrix->m0, stack->m4 = matrix->m4, stack->m8 = matrix->m8, stack->mC = matrix->mC, gabi::fmuls_ppc((f32)matrix->m10, (f32)src->m8));
     acc = gabi::fmuls_ppc(acc, (f32)src->m4);
-    Obj025B9F58* obj = (acc = gabi::fmuls_ppc(acc, (f32)self->mField0x10), stack->m10 = acc, gabi::call<Obj025B9F58*>(0x02414A40u, arg4));
+    Obj025B9F58* obj = (acc = gabi::fmuls_ppc(acc, (f32)self->field_0x10), stack->m10 = acc, gabi::call<Obj025B9F58*>(0x02414A40u, arg4));
     Obj025B9F58* ind1 = gabi::call_ptr<Obj025B9F58*>(obj->mVTable0xC->mFn0x64, obj);
     acc = (gabi::call<void>(0x026EDCC0u, ind1, stack.get()), gabi::fmuls_ppc((f32)matrix->m10, (f32)src->mC));
     acc = gabi::fmuls_ppc(acc, (f32)src->m4);
-    Obj025B9F58* ind2 = (acc = gabi::fmuls_ppc(acc, (f32)self->mField0x10), stack->m10 = acc, obj = gabi::call<Obj025B9F58*>(0x02414A40u, arg4), gabi::call_ptr<Obj025B9F58*>(obj->mVTable0xC->mFn0x6C, obj));
+    Obj025B9F58* ind2 = (acc = gabi::fmuls_ppc(acc, (f32)self->field_0x10), stack->m10 = acc, obj = gabi::call<Obj025B9F58*>(0x02414A40u, arg4), gabi::call_ptr<Obj025B9F58*>(obj->mVTable0xC->mFn0x6C, obj));
     gabi::call<void>(0x026EDCC0u, ind2, stack.get());
 }
 

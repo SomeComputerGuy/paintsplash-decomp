@@ -1,17 +1,11 @@
 #include "paintsplash.h"
+#include "Class_022812D4.h"
 
-struct Obj02320140 {
-    u8 _pad0x980[0x980];
-    be<u32> mFlags0x980;
-};
-
-PAINTSPLASH_OFFSET(Obj02320140, mFlags0x980, 0x980);
-
-static u32 loadWithCheck02320140(Obj02320140* self, u32 arg)
+static u32 loadWithCheck02320140(Class_022812D4* self, u32 arg)
 {
     PAINTSPLASH_FUNC(0x02320140, u32, self, arg);
     u32 result = 0;
-    if ((self->mFlags0x980.get() & 1u) != 0) {
+    if ((self->field_0x980.get() & 1u) != 0) {
         if (gabi::call<s32>(0x02337BA0, reinterpret_cast<u8*>(self) + 0xD18) == 1 &&
             gabi::call<s32>(0x02320118, self) != 0 &&
             gabi::call<s32>(0x0231FD88, self, arg) != 0)

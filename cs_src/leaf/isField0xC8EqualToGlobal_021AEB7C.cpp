@@ -1,24 +1,19 @@
 #include "paintsplash.h"
-
-struct Self021AEB7C {
-    u8 _pad0x2BB4[0x2BB4];
-    be<u32> mField0x2BB4;
-};
+#include "Class_021AEB7C.h"
 
 struct Target021AEB7C {
     u8 _pad0xC8[0xC8];
     be<f32> mField0xC8;
 };
 
-PAINTSPLASH_OFFSET(Self021AEB7C, mField0x2BB4, 0x2BB4);
 PAINTSPLASH_OFFSET(Target021AEB7C, mField0xC8, 0xC8);
 
 static constexpr u32 kGlobalFloat021AEB7C = 0x10020C84u;
 
-static u32 isField0xC8EqualToGlobal_021AEB7C(Self021AEB7C* self)
+static u32 isField0xC8EqualToGlobal_021AEB7C(Class_021AEB7C* self)
 {
     PAINTSPLASH_FUNC(0x021AEB7C, u32, self);
-    u32 targetAddress = self->mField0x2BB4;
+    u32 targetAddress = self->field_0x2BB4;
     if (targetAddress == 0) {
         return 0;
     }

@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void callWithGlobalObject_02319058()
 {
     PAINTSPLASH_FUNC(0x02319058, void);
-    u32 object = gabi::load<u32>(0x100B5110u);
+    u32 object = g_100B5110.get();
     if (!object) return;
     gabi::call<void>(0x02318FF0, object, 3u);
 }

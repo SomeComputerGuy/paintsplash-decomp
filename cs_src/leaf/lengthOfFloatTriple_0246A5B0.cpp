@@ -1,20 +1,12 @@
 #include "paintsplash.h"
+#include "Class_0246A5B0.h"
 
-struct FloatTriple0246A5B0 {
-    be<f32> mX;
-    be<f32> mY;
-    be<f32> mZ;
-};
-
-PAINTSPLASH_OFFSET(FloatTriple0246A5B0, mY, 0x4);
-PAINTSPLASH_OFFSET(FloatTriple0246A5B0, mZ, 0x8);
-
-static f32 lengthOfFloatTriple_0246A5B0(FloatTriple0246A5B0* self)
+static f32 lengthOfFloatTriple_0246A5B0(Class_0246A5B0* self)
 {
     PAINTSPLASH_FUNC(0x0246A5B0, f32, self);
-    f32 ySquared = gabi::fmuls_ppc(self->mY, self->mY);
-    f32 xSquaredPlusYSquared = gabi::fmadds(self->mX, self->mX, ySquared);
-    f32 lengthSquared = gabi::fmadds(self->mZ, self->mZ, xSquaredPlusYSquared);
+    f32 ySquared = gabi::fmuls_ppc(self->field_0x4, self->field_0x4);
+    f32 xSquaredPlusYSquared = gabi::fmadds(self->field_0x0, self->field_0x0, ySquared);
+    f32 lengthSquared = gabi::fmadds(self->field_0x8, self->field_0x8, xSquaredPlusYSquared);
     return gabi::call<f32>(0x0274C924, lengthSquared);
 }
 

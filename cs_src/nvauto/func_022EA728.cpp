@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_022EA728 {
     u8 sp8[0x4];
@@ -40,7 +41,7 @@ static void func_022EA728(s32 arg0)
     }
     gabi::call<void>(0x022EA5F0, arg0);
     gabi::call<void>(0x0225FA54, arg0);
-    gabi::call<void>(0x022623D4, arg0, gabi::load<f32>(0x1003428Cu));
+    gabi::call<void>(0x022623D4, arg0, g_1003428C.get());
     gabi::call<void>(0x0225FB58, arg0);
     return;
 }

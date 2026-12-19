@@ -1,11 +1,5 @@
 #include "paintsplash.h"
-
-struct SelfObject026CFD50 {
-    u8 _pad0x274[0x274];
-    be<u32> mTable0x274;
-    be<u32> mTable0x278;
-    be<u32> mTable0x27C;
-};
+#include "Class_026CFD50.h"
 
 struct TargetObject026CFD50 {
     u8 _pad0x10[0x10];
@@ -38,9 +32,6 @@ struct Matrix026CFD50 {
     be<f32> mField0x28;
 };
 
-PAINTSPLASH_OFFSET(SelfObject026CFD50, mTable0x274, 0x274);
-PAINTSPLASH_OFFSET(SelfObject026CFD50, mTable0x278, 0x278);
-PAINTSPLASH_OFFSET(SelfObject026CFD50, mTable0x27C, 0x27C);
 PAINTSPLASH_OFFSET(TargetObject026CFD50, mField0x10, 0x10);
 PAINTSPLASH_OFFSET(TargetObject026CFD50, mField0x14, 0x14);
 PAINTSPLASH_OFFSET(TargetObject026CFD50, mField0x18, 0x18);
@@ -61,10 +52,10 @@ PAINTSPLASH_OFFSET(Matrix026CFD50, mField0x24, 0x24);
 PAINTSPLASH_OFFSET(Matrix026CFD50, mField0x28, 0x28);
 PAINTSPLASH_SIZE(Matrix026CFD50, 0x2C);
 
-static u32 applyScaledSourceToTarget_026CFD50(SelfObject026CFD50* self, TargetObject026CFD50* target, SourceObject026CFD50* source, f32 input)
+static u32 applyScaledSourceToTarget_026CFD50(Class_026CFD50* self, TargetObject026CFD50* target, SourceObject026CFD50* source, f32 input)
 {
     PAINTSPLASH_FUNC(0x026CFD50, u32, self, target, source, input);
-    u32 firstTable = self->mTable0x274;
+    u32 firstTable = self->field_0x274;
     f32 secondComponent;
     f32 thirdComponent;
     f32 fourthComponent;
@@ -72,7 +63,7 @@ static u32 applyScaledSourceToTarget_026CFD50(SelfObject026CFD50* self, TargetOb
         f32 targetField = target->mField0x10;
         thirdComponent = gabi::fmuls_ppc(source->mField0x4, targetField); fourthComponent = gabi::fmuls_ppc(source->mField0x8, targetField); secondComponent = gabi::fmuls_ppc(source->mField0x0, targetField);
     } else {
-        u32 secondTable = self->mTable0x278; u32 thirdTable = self->mTable0x27C;
+        u32 secondTable = self->field_0x278; u32 thirdTable = self->field_0x27C;
         f32 baseValue = gabi::call<f32>(0x026BE05C, self, target, 0x23u);
         s32 index = gabi::call<s32>(0x026CDAD0, firstTable, baseValue);
         secondComponent = gabi::call<f32>(0x026CDB20, firstTable, index, baseValue);

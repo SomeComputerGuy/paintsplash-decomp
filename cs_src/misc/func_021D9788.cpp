@@ -1,14 +1,5 @@
 #include "paintsplash.h"
-
-struct Self021D9788 {
-    be<u32> mSrc0;
-    be<u32> mAccepted4;
-    be<u32> mField8;
-    be<u32> mField0xC;
-    be<u32> mItems0x10;
-    u8 _pad0x14[0x400];
-    be<u8> mFlag0x414;
-};
+#include "Class_021D9788.h"
 
 struct Src021D9788 {
     u8 _pad0x4174[0x4174];
@@ -27,12 +18,6 @@ struct Entry021D9788 {
     be<f32> mFloat0x14;
 };
 
-PAINTSPLASH_OFFSET(Self021D9788, mSrc0, 0x0);
-PAINTSPLASH_OFFSET(Self021D9788, mAccepted4, 0x4);
-PAINTSPLASH_OFFSET(Self021D9788, mField8, 0x8);
-PAINTSPLASH_OFFSET(Self021D9788, mField0xC, 0xC);
-PAINTSPLASH_OFFSET(Self021D9788, mItems0x10, 0x10);
-PAINTSPLASH_OFFSET(Self021D9788, mFlag0x414, 0x414);
 PAINTSPLASH_OFFSET(Src021D9788, mBase0x4174, 0x4174);
 PAINTSPLASH_OFFSET(Src021D9788, mField0x4178, 0x4178);
 PAINTSPLASH_OFFSET(Src021D9788, mCount0x417C, 0x417C);
@@ -42,10 +27,10 @@ PAINTSPLASH_OFFSET(Entry021D9788, mMask8, 0x8);
 PAINTSPLASH_OFFSET(Entry021D9788, mFloat0x10, 0x10);
 PAINTSPLASH_OFFSET(Entry021D9788, mFloat0x14, 0x14);
 
-static void func_021D9788(Self021D9788* self, Src021D9788* src, u32 arg5, u32 arg6, u32 arg7, u32 arg8)
+static void func_021D9788(Class_021D9788* self, Src021D9788* src, u32 arg5, u32 arg6, u32 arg7, u32 arg8)
 {
     PAINTSPLASH_FUNC(0x021D9788, void, self, src, arg5, arg6, arg7, arg8);
-    self->mAccepted4 = 0; self->mFlag0x414 = (u8)self->mAccepted4; self->mSrc0 = gabi::ea(src); self->mField0xC = src->mField0x4178; self->mField8 = src->mBase0x4174; u32 acceptedSlot = 0;
+    self->field_0x4 = 0; self->field_0x414 = (u8)self->field_0x4; self->field_0x0 = gabi::ea(src); self->field_0xC = src->mField0x4178; self->field_0x8 = src->mBase0x4174; u32 acceptedSlot = 0;
     if (src->mCount0x417C == 0) {
         *gabi::at<be<u32>>(gabi::ea(self) + 0x10u + ((acceptedSlot << 2) & 0xFFFFFFFCu)) = 0xFFFFFFFFu;
         return;
@@ -68,9 +53,9 @@ static void func_021D9788(Self021D9788* self, Src021D9788* src, u32 arg5, u32 ar
             }
         }
         if (accepted) {
-            acceptedSlot = self->mAccepted4; self->mAccepted4 = acceptedSlot + 1; *gabi::at<be<u32>>(gabi::ea(self) + 0x10u + (((self->mAccepted4 - 1u) << 2) & 0xFFFFFFFCu)) = i;
+            acceptedSlot = self->field_0x4; self->field_0x4 = acceptedSlot + 1; *gabi::at<be<u32>>(gabi::ea(self) + 0x10u + (((self->field_0x4 - 1u) << 2) & 0xFFFFFFFCu)) = i;
         }
-        u32 count = src->mCount0x417C; i = i + 1; offset = offset + 0x40u; acceptedSlot = self->mAccepted4;
+        u32 count = src->mCount0x417C; i = i + 1; offset = offset + 0x40u; acceptedSlot = self->field_0x4;
         if (!(i < count)) {
             break;
         }

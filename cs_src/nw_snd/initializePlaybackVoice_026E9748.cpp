@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct PlaybackVoice026E9748 {
     u8 _pad[0x4D0];
@@ -11,7 +12,7 @@ static void initializePlaybackVoice_026E9748(PlaybackVoice026E9748* selfObject, 
     PAINTSPLASH_FUNC(0x026E9748, void, selfObject, argument4, argument5);
     u32 self;
     f32 common, other;
-    (self = gabi::ea(selfObject), common = gabi::load<f32>(0x100AA5C4u), other = 0.0f);
+    (self = gabi::ea(selfObject), common = g_100AA5C4.get(), other = 0.0f);
     gabi::store<u32>(self + 0x370u, argument5);
     gabi::store<u32>(self + 0x36Cu, argument4);
     gabi::store<u8>(self + 0x377u, 0);

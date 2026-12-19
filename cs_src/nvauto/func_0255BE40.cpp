@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_0255BE40(s32 arg0, s32 arg1)
 {
@@ -9,7 +10,7 @@ static void func_0255BE40(s32 arg0, s32 arg1)
     s32 iVar4;
     s32 iVar5;
 
-    iVar1 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    iVar1 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     if ((gabi::load<u32>((u32)(iVar1 + 0x68)) & 0x80000000u) != 0) {
         puVar2 = (u32)gabi::call<s32>(0x02114EEC, gabi::load<s32>((u32)(iVar1 + 0x34)));
         gabi::store<u32>(puVar2, 0u);
@@ -18,17 +19,17 @@ static void func_0255BE40(s32 arg0, s32 arg1)
     if (uVar3 == 0) {
         iVar5 = gabi::call<s32>(0x0211E564, arg0);
         iVar4 = gabi::call<s32>(0x0211E564, arg1);
-        gabi::call<void>(0x022C9C08, gabi::load<s32>(0x100B5F10u), iVar5, iVar4);
+        gabi::call<void>(0x022C9C08, (s32)g_100B5F10.get(), iVar5, iVar4);
         puVar2 = (u32)gabi::call<s32>(0x02114EEC, gabi::load<s32>((u32)(iVar1 + 0x34)));
         gabi::store<u32>(puVar2, 1u);
 LAB_0255bee4:
-        iVar5 = gabi::call<s32>(0x022C9C80, gabi::load<s32>(0x100B5F10u));
+        iVar5 = gabi::call<s32>(0x022C9C80, (s32)g_100B5F10.get());
         if (iVar5 == 0) {
             goto LAB_0255bf48;
         }
         iVar5 = gabi::call<s32>(0x0211E564, arg0);
         iVar4 = gabi::call<s32>(0x0211E564, arg1);
-        gabi::call<void>(0x022DD198, gabi::load<s32>(0x100B5F0Cu), iVar5, iVar4);
+        gabi::call<void>(0x022DD198, (s32)g_100B5F0C.get(), iVar5, iVar4);
         puVar2 = (u32)gabi::call<s32>(0x02114EEC, gabi::load<s32>((u32)(iVar1 + 0x34)));
         gabi::store<u32>(puVar2, 2u);
     } else {
@@ -39,7 +40,7 @@ LAB_0255bee4:
             goto LAB_0255bf48;
         }
     }
-    iVar5 = gabi::call<s32>(0x022DD0F4, gabi::load<s32>(0x100B5F0Cu));
+    iVar5 = gabi::call<s32>(0x022DD0F4, (s32)g_100B5F0C.get());
     if (iVar5 != 0) {
         gabi::store<u32>((u32)(iVar1 + 0x14), 1u);
         return;

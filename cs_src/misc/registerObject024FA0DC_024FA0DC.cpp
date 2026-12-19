@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Singleton024FA0DC {
     u8 _pad0x14[0x14];
@@ -15,7 +16,7 @@ static void registerObject024FA0DC(u32 argument0, u32 index)
     u32 third = gabi::call<u32>(0x021B5718, second);
     u32 entry = gabi::call<u32>(0x02134328, third + 0x128u + index * 0x98u);
     u32 value = gabi::call<u32>(0x021B3704, entry);
-    u32 singleton = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 singleton = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<Singleton024FA0DC>(singleton)->mField0x14 = (s32)value == 0 ? 2u : 0u;
 }
 

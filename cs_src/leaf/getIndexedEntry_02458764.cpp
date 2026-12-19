@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct EntryBase02458764 {
     u8 _pad0x30[0x30];
@@ -16,9 +17,9 @@ PAINTSPLASH_OFFSET(EntryBase02458764, mField0x30, 0x30);
 static u32 getIndexedEntry02458764(u32 index)
 {
     PAINTSPLASH_FUNC(0x02458764, u32, index);
-    Singleton02458764* singleton = gabi::at<Singleton02458764>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    Singleton02458764* singleton = gabi::at<Singleton02458764>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     singleton->mField0x14 = 1;
-    EntryBase02458764* entryBase = gabi::at<EntryBase02458764>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    EntryBase02458764* entryBase = gabi::at<EntryBase02458764>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     return entryBase->mField0x30 + (((index << 4) | (index >> 28)) & 0xFFFFFFF0u);
 }
 

@@ -1,11 +1,5 @@
 #include "paintsplash.h"
-
-struct Owner02643834 {
-    u8 _pad0xC[0xC];
-    be<u32> mField0xC;
-};
-
-PAINTSPLASH_OFFSET(Owner02643834, mField0xC, 0xC);
+#include "Class_026437E4.h"
 
 static u32 sentinelCheck02643834(u32 value, u32 sentinel)
 {
@@ -15,11 +9,11 @@ static u32 sentinelCheck02643834(u32 value, u32 sentinel)
     return ((rotated & 0x07FFFFFFu) ^ 1u) & 0xFFu;
 }
 
-static void walkListUntilSentinel_02643834(Owner02643834* self)
+static void walkListUntilSentinel_02643834(Class_026437E4* self)
 {
     PAINTSPLASH_FUNC(0x02643834, void, self);
     u32 sentinel = gabi::ea(self) + 0xCu;
-    u32 node = self->mField0xC;
+    u32 node = self->field_0xC;
     while (sentinelCheck02643834(node, sentinel) != 0) {
         gabi::call<void>(0x02643628, node);
         node = gabi::load<u32>(node);

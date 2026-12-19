@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ValueHolder0239DE50 {
     u8 _pad0x134[0x134];
@@ -21,7 +22,7 @@ static u32 compareFloatRanges_0239DE50(ValueHolder0239DE50* self, u32 other, s32
     if (flag == 0) {
         return 1;
     }
-    f32 product = gabi::fmuls_ppc(self->mValue, gabi::load<f32>(0x1003F1A8)), limitValue = gabi::load<f32>(other + 8);
+    f32 product = gabi::fmuls_ppc(self->mValue, g_1003F1A8.get()), limitValue = gabi::load<f32>(other + 8);
     if (limitValue < -product) {
         return 0;
     }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void registerObject024936E4(u32 arg1, u32 arg2)
 {
@@ -6,9 +7,9 @@ static void registerObject024936E4(u32 arg1, u32 arg2)
     u32 inner = gabi::call<u32>(0x02414A40, arg1);
     u32 linked = gabi::call<u32>(0x021348B0, inner);
     u32 object = gabi::call<u32>(0x021B5718, linked);
-    gabi::call<void>(0x02121A80, gabi::load<u32>(gabi::load<u32>(0x100B5F40u) + 0x88u), 7u);
-    gabi::call<void>(0x0211FC60, gabi::load<u32>(gabi::load<u32>(gabi::load<u32>(0x100B5F40u) + 0x88u) + 0x34u), object);
-    gabi::store<u32>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)) + 0x14u, 1u);
+    gabi::call<void>(0x02121A80, gabi::load<u32>(g_100B5F40.get() + 0x88u), 7u);
+    gabi::call<void>(0x0211FC60, gabi::load<u32>(gabi::load<u32>(g_100B5F40.get() + 0x88u) + 0x34u), object);
+    gabi::store<u32>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()) + 0x14u, 1u);
 }
 
 VERIFY(0x024936E4, registerObject024936E4);

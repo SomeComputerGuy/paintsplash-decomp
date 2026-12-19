@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 checkBothGlobals_024574F0()
 {
@@ -6,7 +7,7 @@ static u32 checkBothGlobals_024574F0()
     if (gabi::call<u32>(0x02228998) != 0u) {
         return 1u;
     }
-    if (gabi::call<u32>(0x022B5A64, gabi::load<u32>(0x100B5EECu)) != 0u) {
+    if (gabi::call<u32>(0x022B5A64, g_100B5EEC.get()) != 0u) {
         return 1u;
     }
     return 0u;

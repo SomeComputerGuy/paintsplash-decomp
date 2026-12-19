@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SweepEntry_02632544 {
     be<u32> mField0x0;
@@ -22,7 +23,7 @@ static void sweepValues_02632544(SweepHead_02632544* self, SweepEntry_02632544* 
     u32 destination, entryAddress;
     f32 value;
     self->mEntryList = entries, destination = gabi::ea(self) + 0x4C, entryAddress = gabi::ea(entries) + 0x20,
-        value = gabi::load<f32>(0x100927C4);
+        value = g_100927C4.get();
     if (entries->mValue0x4 == 0) return;
     for (;;) {
         *gabi::at<be<f32>>(destination) = value;

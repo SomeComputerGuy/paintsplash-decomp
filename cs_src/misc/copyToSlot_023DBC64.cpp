@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Src023DBC64 {
     be<f32> mFloat0x0;
@@ -29,7 +30,7 @@ static u32 copyToSlot_023DBC64(u32 base, u32 index, u32 srcArg, u32 extra)
     gabi::store<u32>(dest + 0x18u, gabi::load<u32>(result));
     gabi::store<u32>(dest + 0x1Cu, gabi::load<u32>(result + 4u));
     gabi::store<u32>(dest + 0x20u, gabi::load<u32>(result + 8u));
-    gabi::store<f32>(dest + 0x24u, gabi::load<f32>(0x100412E0u));
+    gabi::store<f32>(dest + 0x24u, g_100412E0.get());
     return dest;
 }
 

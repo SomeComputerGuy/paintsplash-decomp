@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FlaggedObject0247B9DC {
     u8 _pad0x14[0x14];
@@ -10,7 +11,7 @@ PAINTSPLASH_OFFSET(FlaggedObject0247B9DC, mFlag, 0x14);
 static void setFlagOnLockedGlobal_0247B9DC()
 {
     PAINTSPLASH_FUNC(0x0247B9DC, void);
-    FlaggedObject0247B9DC* object = gabi::at<FlaggedObject0247B9DC>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    FlaggedObject0247B9DC* object = gabi::at<FlaggedObject0247B9DC>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     object->mFlag = 1;
 }
 

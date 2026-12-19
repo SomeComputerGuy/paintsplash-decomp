@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct InnerObject022EF850 {
     u8 _pad0x44[0x44];
@@ -26,7 +27,7 @@ static u32 forwardTo02223360WithField0x44_022EF850(Object022EF850* self)
     MidObject022EF850* midObject = self->mObject0x0;
     InnerObject022EF850* innerObject = midObject->mObject0x97C;
     if (innerObject == nullptr) return gabi::ea(self);
-    return gabi::call<u32>(0x02223360, gabi::load<u32>(0x100B5F58u), (u32)innerObject->mField0x44);
+    return gabi::call<u32>(0x02223360, g_100B5F58.get(), (u32)innerObject->mField0x44);
 }
 
 VERIFY(0x022EF850, forwardTo02223360WithField0x44_022EF850);

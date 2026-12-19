@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct GateObject025DA73C {
     u8 _pad0x1D8[0x1D8];
@@ -26,7 +27,7 @@ static void updateValueUnderMutex025DA73C(GatedObject025DA73C* self, f32 value)
     if (self->mFlag0x88.get() != 0u || self->mGate0x2C.get()->mValue0x1D8.get() != 0u) return;
     u32 audioBase = gabi::call<u32>(0x026D5C78);
     gabi::call<void>(0xC0004708u, audioBase + 0x928u);
-    f32 scaled = gabi::fdivs_ppc(value, gabi::load<f32>(0x100887CCu));
+    f32 scaled = gabi::fdivs_ppc(value, g_100887CC.get());
     if (self->mTarget0x30.get() != nullptr) {
         gabi::call<void>(0x026F8478, self->mTarget0x30.get(), 1u, (u32)gabi::ftoi((f64)scaled));
     }

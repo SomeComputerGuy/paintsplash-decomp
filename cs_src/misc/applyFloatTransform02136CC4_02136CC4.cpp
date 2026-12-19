@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatValue02136CC4 {
     be<f32> mValue;
@@ -30,7 +31,7 @@ PAINTSPLASH_OFFSET(FloatCoef02136CC4, mField0x6C, 0x6C);
 static void applyFloatTransform02136CC4_02136CC4(FloatValue02136CC4* first, FloatValue02136CC4* second, FloatValue02136CC4* third)
 {
     PAINTSPLASH_FUNC(0x02136CC4, void, first, second, third);
-    FloatHolder02136CC4* holder = gabi::at<FloatHolder02136CC4>(gabi::load<u32>(0x100B5F40u));
+    FloatHolder02136CC4* holder = gabi::at<FloatHolder02136CC4>(g_100B5F40.get());
     f32 scale54 = holder->mScale0x54, field60 = holder->mField0x60, scale58 = holder->mScale0x58, scale50;
     u32 coefAddr = (scale50 = holder->mScale0x50, gabi::call<u32>(0x02159148, (u32)holder->mField0x80, 0u));
     FloatCoef02136CC4* coef = gabi::at<FloatCoef02136CC4>(coefAddr);

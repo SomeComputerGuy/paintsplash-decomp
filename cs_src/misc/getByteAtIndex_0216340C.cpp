@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0216340C.h"
 
 struct Mid0216340C {
     u8 _pad0x0[0xE5];
@@ -14,17 +15,10 @@ struct Holder0216340C {
 
 PAINTSPLASH_OFFSET(Holder0216340C, mField0x38, 0x38);
 
-struct Struct0216340C {
-    u8 _pad0x0[0x57CC];
-    be<u32> mIndex0x57CC;
-};
-
-PAINTSPLASH_OFFSET(Struct0216340C, mIndex0x57CC, 0x57CC);
-
-static u8 getByteAtIndex_0216340C(Struct0216340C* self)
+static u8 getByteAtIndex_0216340C(Class_0216340C* self)
 {
     PAINTSPLASH_FUNC(0x0216340C, u8, self);
-    Holder0216340C* holder = gabi::at<Holder0216340C>(gabi::ea(self) + self->mIndex0x57CC * 0x28);
+    Holder0216340C* holder = gabi::at<Holder0216340C>(gabi::ea(self) + self->field_0x57CC * 0x28);
     Mid0216340C* mid = holder->mField0x38;
     if (mid == nullptr) {
         return 0;

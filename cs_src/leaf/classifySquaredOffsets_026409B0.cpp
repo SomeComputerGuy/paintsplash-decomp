@@ -1,17 +1,11 @@
 #include "paintsplash.h"
+#include "Class_026409B0.h"
+#include "g_globals.h"
 
-struct OffsetPair026409B0 {
-    be<f32> mField0x00;
-    u8 _pad0x04[0x04];
-    be<f32> mField0x08;
-};
-
-PAINTSPLASH_OFFSET(OffsetPair026409B0, mField0x08, 0x08);
-
-static u32 classifySquaredOffsets_026409B0(const OffsetPair026409B0* self)
+static u32 classifySquaredOffsets_026409B0(const Class_026409B0* self)
 {
     PAINTSPLASH_FUNC(0x026409B0, u32, self);
-    f32 first = self->mField0x00, second = self->mField0x08, limit = gabi::load<f32>(0x100933F4u);
+    f32 first = self->field_0x0, second = self->field_0x8, limit = g_100933F4.get();
     f32 firstSquared = gabi::fmuls_ppc(first, first), secondSquared = gabi::fmuls_ppc(second, second);
     if (firstSquared > secondSquared)
         return first > limit ? 1 : 3;

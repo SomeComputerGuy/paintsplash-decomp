@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_1002F1F8.h"
 
-struct IndexedField022B1AA0 {
-    u8 _pad0x18C[0x18C];
-    be<u32> mField0x18C;
-};
-
-PAINTSPLASH_OFFSET(IndexedField022B1AA0, mField0x18C, 0x18C);
-
-static u32 getIndexedValueOrDefault_022B1AA0(IndexedField022B1AA0* self)
+static u32 getIndexedValueOrDefault_022B1AA0(Class_1002F1F8* self)
 {
     PAINTSPLASH_FUNC(0x022B1AA0, u32, self);
-    u32 value = gabi::load<u32>(self->mField0x18C + 0x30000u + 0x282Cu);
+    u32 value = gabi::load<u32>(self->field_0x18C + 0x30000u + 0x282Cu);
     if ((s32)value <= 0) {
         return 0xF8u;
     }

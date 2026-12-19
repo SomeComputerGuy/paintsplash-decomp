@@ -1,24 +1,18 @@
 #include "paintsplash.h"
+#include "Class_023BE774.h"
 
 struct Node023BE774 {
     be<u32> mOffset0x0;
     be<u32> mOffset0x4;
 };
 
-struct Obj023BE774 {
-    u8 _pad0x24[0x24];
-    be<u32> mField0x24;
-};
-
-PAINTSPLASH_OFFSET(Obj023BE774, mField0x24, 0x24);
-
-static bool checkLinked023BE774(Obj023BE774* self)
+static bool checkLinked023BE774(Class_023BE774* self)
 {
     PAINTSPLASH_FUNC(0x023BE774, bool, self);
     if (self == nullptr) {
         return false;
     }
-    u32 offset = self->mField0x24; Node023BE774* node = nullptr;
+    u32 offset = self->field_0x24; Node023BE774* node = nullptr;
     if (offset != 0) {
         node = gabi::at<Node023BE774>(gabi::ea(self) + 0x24u + offset);
     }

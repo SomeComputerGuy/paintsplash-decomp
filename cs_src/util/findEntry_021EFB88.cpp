@@ -1,15 +1,10 @@
 #include "paintsplash.h"
+#include "Class_021EFC30.h"
 
 struct Entry021EFB88 {
     gptr<const char> mName0x00;
 };
 
-struct Owner021EFB88 {
-    u8 _pad0x14[0x14];
-    be<u32> mEntries0x14;
-};
-
-PAINTSPLASH_OFFSET(Owner021EFB88, mEntries0x14, 0x14);
 PAINTSPLASH_OFFSET(Entry021EFB88, mName0x00, 0x00);
 
 static bool stringsEqual021EFB88(u32 a, u32 b)
@@ -24,11 +19,11 @@ static bool stringsEqual021EFB88(u32 a, u32 b)
     }
 }
 
-static Entry021EFB88* findEntry021EFB88(Owner021EFB88* self, const char* name)
+static Entry021EFB88* findEntry021EFB88(Class_021EFC30* self, const char* name)
 {
     PAINTSPLASH_FUNC(0x021EFB88, Entry021EFB88*, self, name);
     u32 nameAddr;
-    be<u32>* entries = (nameAddr = gabi::ea(name), gabi::at<be<u32>>(self->mEntries0x14.get()));
+    be<u32>* entries = (nameAddr = gabi::ea(name), gabi::at<be<u32>>(self->field_0x14.get()));
     if (gabi::at<Entry021EFB88>(entries[0].get()) == nullptr) return nullptr;
     for (u32 i = 0; ; i += 1u) {
         Entry021EFB88* current = gabi::at<Entry021EFB88>(entries[i].get());

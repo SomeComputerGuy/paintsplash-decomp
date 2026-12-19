@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 
 struct Global02530960 {
@@ -12,7 +13,7 @@ static Global02530960* markGlobal_02530960(u32 argR3)
 {
     PAINTSPLASH_FUNC(0x02530960, Global02530960*, argR3);
     gabi::call<void>(0x0226DBCC, argR3);
-    Global02530960* global = gabi::call<Global02530960*>(0x0211CF98, gabi::at<Global02530960>(gabi::load<u32>(0x100B5F3Cu)));
+    Global02530960* global = gabi::call<Global02530960*>(0x0211CF98, gabi::at<Global02530960>(g_100B5F3C.get()));
     global->mField0x14 = 1u;
     return global;
 }

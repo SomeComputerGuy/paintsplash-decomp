@@ -1,13 +1,7 @@
 #include "paintsplash.h"
+#include "Class_02333BCC.h"
 
-struct Obj02333BCC {
-    u8 _pad0x974[0x974];
-    be<u32> mSub0x974;
-};
-
-PAINTSPLASH_OFFSET(Obj02333BCC, mSub0x974, 0x974);
-
-static void callVirtualWhenDiffMeetsThreshold_02333BCC(Obj02333BCC* self, u32 argument)
+static void callVirtualWhenDiffMeetsThreshold_02333BCC(Class_02333BCC* self, u32 argument)
 {
     PAINTSPLASH_FUNC(0x02333BCC, void, self, argument);
     u32 arg = argument;
@@ -17,7 +11,7 @@ static void callVirtualWhenDiffMeetsThreshold_02333BCC(Obj02333BCC* self, u32 ar
     f32 second = gabi::call<f32>(0x02262FB8, self);
     f32 diff = gabi::fsubs_ppc(first, second);
     if (diff < gabi::load<f32>(ctx + 0x14u)) {
-        u32 subObject = self->mSub0x974;
+        u32 subObject = self->field_0x974;
         u32 function = gabi::load<u32>(subObject + 0x10Cu);
         gabi::call_ptr<void>(function, self, arg, 0u, 0u);
     }

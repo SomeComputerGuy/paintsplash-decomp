@@ -1,26 +1,11 @@
 #include "paintsplash.h"
+#include "Class_02104D4C.h"
 
-struct Floats02104D4C {
-    be<f32> mFirst;
-    be<f32> mSecond;
-    be<f32> mThird;
-    be<f32> mFourth;
-    be<f32> mFifth;
-    be<f32> mSixth;
-};
-
-PAINTSPLASH_OFFSET(Floats02104D4C, mFirst, 0x0);
-PAINTSPLASH_OFFSET(Floats02104D4C, mSecond, 0x4);
-PAINTSPLASH_OFFSET(Floats02104D4C, mThird, 0x8);
-PAINTSPLASH_OFFSET(Floats02104D4C, mFourth, 0xC);
-PAINTSPLASH_OFFSET(Floats02104D4C, mFifth, 0x10);
-PAINTSPLASH_OFFSET(Floats02104D4C, mSixth, 0x14);
-
-static void storeSixFloats_02104D4C(Floats02104D4C* self, f32 first, f32 second, f32 third, f32 fourth, f32 fifth, f32 sixth)
+static void storeSixFloats_02104D4C(Class_02104D4C* self, f32 first, f32 second, f32 third, f32 fourth, f32 fifth, f32 sixth)
 {
     PAINTSPLASH_FUNC(0x02104D4C, void, self, first, second, third, fourth, fifth, sixth);
     if (!self) return;
-    self->mFirst = first, self->mSecond = second, self->mThird = third, self->mFourth = fourth, self->mFifth = fifth, self->mSixth = sixth;
+    self->field_0x0 = first, self->field_0x4 = second, self->field_0x8 = third, self->field_0xC = fourth, self->field_0x10 = fifth, self->field_0x14 = sixth;
 }
 
 VERIFY(0x02104D4C, storeSixFloats_02104D4C);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self0218075C {
     u8 _pad0x0[0x380];
@@ -46,7 +47,7 @@ PAINTSPLASH_OFFSET(Self0218075C, mField0x518, 0x518);
 static void initBlocks_0218075C(Self0218075C* self, u32 mode)
 {
     PAINTSPLASH_FUNC(0x0218075C, void, self, mode);
-    f32 aval = self->mField0x4B4; f32 bval = self->mField0x4B8; f32 cval = self->mField0x4BC; f32 g0 = gabi::load<f32>(0x1001D89Cu); f32 g1 = gabi::load<f32>(0x1001DA70u); f32 g3 = gabi::load<f32>(0x1001DA6Cu); f32 g2 = gabi::load<f32>(0x1001DBD0u);
+    f32 aval = self->mField0x4B4; f32 bval = self->mField0x4B8; f32 cval = self->mField0x4BC; f32 g0 = g_1001D89C.get(); f32 g1 = g_1001DA70.get(); f32 g3 = g_1001DA6C.get(); f32 g2 = g_1001DBD0.get();
     self->mField0x480 = g0, self->mField0x484 = g0, self->mField0x488 = aval, self->mField0x48C = aval, self->mField0x490 = aval, self->mField0x494 = 11u, self->mField0x498 = g0, self->mField0x49C = g0, self->mField0x4A0 = bval, self->mField0x4A4 = bval, self->mField0x4A8 = bval, self->mField0x4AC = 11u, self->mField0x4B0 = cval, self->mField0x380 = 1;
     if (mode == 1u) {
         f32 fv = (f32)((double)bval + (double)g1); self->mField0x498 = g0; self->mField0x49C = g0;

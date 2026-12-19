@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj025669F4 {
     u8 _pad0xB48[0xB48];
@@ -18,7 +19,7 @@ static f32 getField0xB48_025669F4(Obj025669F4* argument)
 {
     PAINTSPLASH_FUNC(0x025669F4, f32, argument);
     Obj025669F4* object = gabi::call<Obj025669F4*>(0x0226DBCC, argument);
-    gabi::at<Flagged025669F4>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)))->mField0x14 = 1;
+    gabi::at<Flagged025669F4>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()))->mField0x14 = 1;
     return object->mField0xB48;
 }
 

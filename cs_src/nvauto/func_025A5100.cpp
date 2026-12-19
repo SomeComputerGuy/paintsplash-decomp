@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_025A5100 {
     u8 sp8[0x4];
@@ -18,7 +19,7 @@ static s32 func_025A5100(s32 arg0)
 loop_1:
     if ((gabi::load<s32>(temp_r30 + var_r28) | gabi::load<s32>(temp_r30 + var_r28 + 4)) != 0 && gabi::call<s32>(0x02414A40, temp_r30 + var_r28) != 0) {
         gabi::store<s32>(gabi::ea(frame.get()->sp8), gabi::load<s32>(temp_r30 + var_r28)); gabi::store<s32>(gabi::ea(frame.get()->spC), gabi::load<s32>(temp_r30 + var_r28 + 4));
-        callRet0 = gabi::call<s32>(0x0211B634, gabi::load<s32>(0x100B5F3Cu), (s32)gabi::ea(frame.get()->sp8));
+        callRet0 = gabi::call<s32>(0x0211B634, (s32)g_100B5F3C.get(), (s32)gabi::ea(frame.get()->sp8));
         if (callRet0 == 0) {
             return 0;
         }

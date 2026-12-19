@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Node025431CC {
     u8 _pad0x74[0x74];
@@ -50,7 +51,7 @@ static u32 findMatchingNode_025431CC(u32 first, u32 second, u32 third)
     PAINTSPLASH_FUNC(0x025431CC, u32, first, second, third);
     u32 firstResult = gabi::call<u32>(0x0228554C, first);
     u32 nodeAddr = gabi::call<u32>(0x02286814, firstResult, third);
-    u32 flagAddr = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 flagAddr = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<FlagObj025431CC>(flagAddr)->mWord0x14 = 1;
     while ((s32)nodeAddr != 0) {
         u32 entryAddr = gabi::at<Node025431CC>(nodeAddr)->mField0x74;

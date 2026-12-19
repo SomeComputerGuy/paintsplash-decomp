@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_02577E88(s32 arg0)
 {
@@ -13,7 +14,7 @@ static void func_02577E88(s32 arg0)
     var_r28 = 4;
     var_r29 = 0;
 loop_1:
-    temp_r3 = gabi::call<s32>(0x02318160, gabi::load<s32>(0x100B5F08u), var_r29);
+    temp_r3 = gabi::call<s32>(0x02318160, (s32)g_100B5F08.get(), var_r29);
     if (temp_r3 == 0) {
         var_r28 -= 1;
         var_r29 += 1;
@@ -25,7 +26,7 @@ loop_1:
     var_r29_2 = 4;
     var_r28_2 = 0;
 loop_4:
-    temp_r3_2 = gabi::call<s32>(0x02318160, gabi::load<s32>(0x100B5F08u), var_r28_2);
+    temp_r3_2 = gabi::call<s32>(0x02318160, (s32)g_100B5F08.get(), var_r28_2);
     if (temp_r3_2 == 0) {
         var_r29_2 -= 1;
         var_r28_2 += 1;
@@ -34,7 +35,7 @@ loop_4:
         }
     }
     gabi::call<s32>(0x02313D8C, gabi::call<s32>(0x02317DB4, temp_r3_2), arg0);
-    gabi::store<s32>(gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu)) + 0x14, 1);
+    gabi::store<s32>(gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get()) + 0x14, 1);
 }
 
 VERIFY(0x02577E88, func_02577E88);

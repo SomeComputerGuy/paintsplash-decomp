@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SourceWords02520BB4 {
     be<u32> mField0x0;
@@ -15,7 +16,7 @@ PAINTSPLASH_OFFSET(SourceWords02520BB4, mField0xC, 0xC);
 static u32 testConvertedFieldAndMarkGlobal_02520BB4(SourceWords02520BB4* source, u32 mask)
 {
     PAINTSPLASH_FUNC(0x02520BB4, u32, source, mask);
-    u32 globalObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 globalObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::Local<SourceWords02520BB4> temp;
     *temp = *source;
     u32 converted = gabi::call<u32>(0x0226DBCC, temp.get());

@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_1004027C.h"
 
-struct ClearField0x64Owner023BDFE8 {
-    u8 _pad0x64[0x64];
-    be<u32> mField0x64;
-};
-
-PAINTSPLASH_OFFSET(ClearField0x64Owner023BDFE8, mField0x64, 0x64);
-
-static void clearField0x64_023BDFE8(ClearField0x64Owner023BDFE8* self)
+static void clearField0x64_023BDFE8(Class_1004027C* self)
 {
     PAINTSPLASH_FUNC(0x023BDFE8, void, self);
-    self->mField0x64 = 0;
+    self->field_0x64 = 0;
 }
 
 VERIFY(0x023BDFE8, clearField0x64_023BDFE8);

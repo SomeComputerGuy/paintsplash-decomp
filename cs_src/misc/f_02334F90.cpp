@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj02334F90 {
     be<f32> mField0x0;
@@ -22,7 +23,7 @@ static u32 update02334F90(u32 self, be<f32>* out)
         return 0;
     }
     f32 value =
-        gabi::load<f32>(0x100384C8);
+        g_100384C8.get();
     u32 code =
         1;
     u32 retAddr =

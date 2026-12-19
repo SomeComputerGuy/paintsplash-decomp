@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_026D0370.h"
 
 struct VTable026D1B44 {
     u8 _pad0x84[0x84];
@@ -11,22 +12,15 @@ struct Handler026D1B44 {
     be<u32> mTable0x4;
 };
 
-struct Self026D1B44 {
-    be<u32> mField0x0;
-    be<u32> mHandler0x4;
-};
-
 PAINTSPLASH_OFFSET(VTable026D1B44, mSlot0x84, 0x84);
 PAINTSPLASH_OFFSET(Handler026D1B44, mEnabled0x0, 0x0);
 PAINTSPLASH_OFFSET(Handler026D1B44, mTable0x4, 0x4);
-PAINTSPLASH_OFFSET(Self026D1B44, mField0x0, 0x0);
-PAINTSPLASH_OFFSET(Self026D1B44, mHandler0x4, 0x4);
 
-static u32 dispatchHandler_026D1B44(Self026D1B44* self, u32 second, u32 third)
+static u32 dispatchHandler_026D1B44(Class_026D0370* self, u32 second, u32 third)
 {
     PAINTSPLASH_FUNC(0x026D1B44, u32, self, second, third);
-    u32 result = gabi::call<u32>(0x026D1854, (u32)self->mField0x0, second, third);
-    u32 handlerAddress = self->mHandler0x4;
+    u32 result = gabi::call<u32>(0x026D1854, (u32)self->field_0x0, second, third);
+    u32 handlerAddress = self->field_0x4;
     if (handlerAddress == 0u) {
         return result;
     }

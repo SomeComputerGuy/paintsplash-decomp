@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_0223E554(s32 arg0, s32 arg1, f32 arg2, f32 arg3)
 {
@@ -10,8 +11,8 @@ static void func_0223E554(s32 arg0, s32 arg1, f32 arg2, f32 arg3)
     f64 dVar5;
     f64 dVar6;
 
-    dVar5 = (f64)arg3; dVar4 = (f64)arg2; fVar1 = gabi::load<f32>((u32)(arg0 + 0x188)); fVar2 = gabi::load<f32>((u32)(arg0 + 0x194)); dVar6 = (f64)gabi::load<f32>(0x10028C0Cu);
-    gabi::call<void>(0x0223E0B8, arg0, 0, gabi::load<f32>(0x10028C0Cu), gabi::load<f32>(0x10028C10u));
+    dVar5 = (f64)arg3; dVar4 = (f64)arg2; fVar1 = gabi::load<f32>((u32)(arg0 + 0x188)); fVar2 = gabi::load<f32>((u32)(arg0 + 0x194)); dVar6 = (f64)g_10028C0C.get();
+    gabi::call<void>(0x0223E0B8, arg0, 0, g_10028C0C.get(), g_10028C10.get());
     gabi::call<void>(0x0223E204, arg0, arg1, (f32)dVar4, (f32)dVar5);
     if (fVar2 < fVar1) {
         gabi::store<u8>((u32)(gabi::load<s32>((u32)(gabi::load<s32>((u32)(arg0 + 0x198)) * 4 + gabi::load<s32>((u32)(arg0 + 0x180)))) + 0x380), 0u);

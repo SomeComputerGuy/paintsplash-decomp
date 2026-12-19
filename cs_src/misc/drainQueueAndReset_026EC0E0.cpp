@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct QueueOwner026EC0E0 {
     u8 _pad0x14[0x14];
@@ -26,7 +27,7 @@ static u32 drainQueueAndReset_026EC0E0(QueueOwner026EC0E0* self)
     if (self->mField0x38 == 0) {
         return 0u;
     }
-    self->mField0x24 = 0x20u; self->mField0x2C = gabi::load<f32>(0x100AB88Cu); self->mField0x20 = 0x10187838u; self->mField0x30 = 0xFFFFFFFFu; self->mField0x28 = gabi::load<f32>(0x100AB894u);
+    self->mField0x24 = 0x20u; self->mField0x2C = g_100AB88C.get(); self->mField0x20 = 0x10187838u; self->mField0x30 = 0xFFFFFFFFu; self->mField0x28 = g_100AB894.get();
     if (self->mField0x14 != 0) {
         do {
             gabi::call<void>(0x0269660C, gabi::ea(self) + 0x14u, self->mField0x1C.get());

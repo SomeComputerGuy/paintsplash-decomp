@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_024BC458.h"
 
 static void markGlobalReady()
 {
@@ -6,17 +7,10 @@ static void markGlobalReady()
     gabi::store<u32>(holder + 0x14u, 1u);
 }
 
-struct PairField024BC458 {
-    be<u32> mField0x0;
-    be<u32> mField0x4;
-};
-
-PAINTSPLASH_SIZE(PairField024BC458, 0x8);
-
-static void combineObjectsWithValues_024BC458(PairField024BC458* self, u32 first, u32 second, u32 third)
+static void combineObjectsWithValues_024BC458(Class_024BC458* self, u32 first, u32 second, u32 third)
 {
     PAINTSPLASH_FUNC(0x024BC458, void, self, first, second, third);
-    if ((self->mField0x0 | self->mField0x4) == 0u) {
+    if ((self->field_0x0 | self->field_0x4) == 0u) {
         return;
     }
     u32 checked = gabi::call<u32>(0x02414A40, self);

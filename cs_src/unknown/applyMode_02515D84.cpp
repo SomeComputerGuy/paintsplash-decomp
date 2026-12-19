@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ModeTarget02515D84 {
     u8 _opaque;
@@ -12,42 +13,42 @@ static void applyMode02515D84(ModeTarget02515D84* self, u32 mode, u32 argument5,
     bool useScaleCall = true;
     if (mode < 3u) {
         if (mode > 1u) {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C4B8u), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C4B8.get(), floatArg);
             savedFloat = scaled;
         } else if (mode == 1u) {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C40Cu), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C40C.get(), floatArg);
             savedFloat = scaled;
         } else {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C4B4u), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C4B4.get(), floatArg);
             savedFloat = scaled;
         }
     } else if (mode == 3u) {
-        f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C4BCu), floatArg);
+        f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C4BC.get(), floatArg);
         savedFloat = scaled;
     } else if (mode == 4u) {
         u32 queried = gabi::call<u32>(0x02264DE4, self);
         u32 checked = gabi::call<u32>(0x02252088, queried, 0x20u);
         if (checked == 0) {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C404u), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C404.get(), floatArg);
             savedFloat = scaled;
         } else if (gabi::call<u32>(0x0225C55C, self) == 0) {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C40Cu), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C40C.get(), floatArg);
             savedFloat = scaled;
         } else {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C4B4u), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C4B4.get(), floatArg);
             savedFloat = scaled;
         }
     } else if (mode == 5u) {
         u32 queried = gabi::call<u32>(0x02264DE4, self);
         u32 checked = gabi::call<u32>(0x02252088, queried, 0x20u);
         if (checked == 0) {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C3BCu), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C3BC.get(), floatArg);
             savedFloat = scaled;
         } else if (gabi::call<u32>(0x0225C55C, self) == 0) {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C4BCu), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C4BC.get(), floatArg);
             savedFloat = scaled;
         } else {
-            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, gabi::load<f32>(0x1006C4B8u), floatArg);
+            f32 scaled = gabi::call<f32>(0x02515D70, self, argument6, g_1006C4B8.get(), floatArg);
             savedFloat = scaled;
         }
     } else {

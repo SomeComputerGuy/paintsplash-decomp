@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ModeObject02424B90 {
     u8 _pad0x0[0xF4];
@@ -15,7 +16,7 @@ static void setMode02424B90(ModeObject02424B90* self, s32 mode)
     PAINTSPLASH_FUNC(0x02424B90, void, self, mode);
     self->mMode0xF4 = mode;
     if (mode != -1) {
-        f32 value = gabi::load<f32>(0x100464D4u);
+        f32 value = g_100464D4.get();
         gabi::call<void>(0x02424B2C, self, value, 4u);
     }
     self->mField0x11D = 0;

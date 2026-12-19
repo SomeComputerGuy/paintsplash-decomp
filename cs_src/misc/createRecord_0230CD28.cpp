@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Record0230CD28 {
     u8 _pad0x8[8];
@@ -30,7 +31,7 @@ static Record0230CD28* createRecord_0230CD28(Record0230CD28* self, Record0230CD2
     u32 block = gabi::call<u32>(0x02413DAC, 0x1Cu);
     if (block != 0u) block = gabi::call<u32>(0x02305678, block);
     f32 zeroFloat;
-    self->mField0x10 = block, zeroFloat = gabi::load<f32>(0x100362ECu);
+    self->mField0x10 = block, zeroFloat = g_100362EC.get();
     if (gabi::ea(self) + 0x14u != 0u) {
         self->mFloat0x18 = zeroFloat, self->mFloat0x14 = zeroFloat, self->mFloat0x1C = self->mFloat0x14.get();
     } else {

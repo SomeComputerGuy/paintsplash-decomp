@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_022E9554(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
 {
@@ -23,23 +24,23 @@ static void func_022E9554(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
     dVar8 = gabi::call<f64>(0x02260AF4, arg3);
     dVar9 = gabi::call<f64>(0x02260AFC, arg3);
     gabi::call_ptr<s32>(gabi::load<u32>((u32)(iVar4 + 0xb4)), dVar7, dVar8, dVar9, arg0);
-    dVar7 = (f64)gabi::load<f32>(0x1003417Cu);
-    gabi::call<void>(0x02261DA8, arg0, gabi::load<f32>(0x1003417Cu));
+    dVar7 = (f64)g_1003417C.get();
+    gabi::call<void>(0x02261DA8, arg0, g_1003417C.get());
     gabi::call<void>(0x022609FC, arg0);
-    fVar3 = gabi::load<f32>(0x10034100u);
+    fVar3 = g_10034100.get();
     gabi::store<u32>((u32)(arg0 + 0xb60), 7u);
     fVar2 = gabi::load<f32>((u32)(gabi::load<s32>((u32)(arg0 + 0x978)) + 0x50));
     if (fVar2 == fVar3) {
-        fVar2 = gabi::load<f32>(0x10034170u);
+        fVar2 = g_10034170.get();
     }
     gabi::store<f32>((u32)(arg0 + 0xb44), fVar2);
     fVar2 = gabi::load<f32>((u32)(gabi::load<s32>((u32)(arg0 + 0x978)) + 0x54));
     if (fVar2 == fVar3) {
-        fVar2 = gabi::load<f32>(0x10034174u);
+        fVar2 = g_10034174.get();
     }
     gabi::store<f32>((u32)(arg0 + 0xb48), fVar2);
     gabi::call<void>(0x02257B94, arg0, gabi::load<s32>((u32)(arg0 + 0x978)));
-    uVar5 = gabi::call<u32>(0x022D9420, gabi::load<s32>(0x100B5EF4u));
+    uVar5 = gabi::call<u32>(0x022D9420, (s32)g_100B5EF4.get());
     gabi::store<u32>((u32)(arg0 + 0xb68), uVar5);
     gabi::store<u8>((u32)(arg0 + 0xc12), gabi::load<u8>((u32)(arg3 + 0xc12)));
     gabi::store<u8>((u32)(arg0 + 0xc1d), gabi::load<u8>((u32)(arg3 + 0xc1d)));
@@ -70,7 +71,7 @@ static void func_022E9554(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
     gabi::call<void>(0x02263C48, arg0, -0x7ace7ffd);
     gabi::call<void>(0x02267D50, arg0);
     gabi::call<void>(0x02268A1C, arg0, arg1, 0);
-    iVar4 = gabi::call<s32>(0x022E2384, gabi::load<s32>(0x100B507Cu), 1);
+    iVar4 = gabi::call<s32>(0x022E2384, (s32)g_100B507C.get(), 1);
     gabi::call<void>(0x0226071C, arg0, iVar4);
     gabi::call<void>(0x0226634C, arg0);
     gabi::call<void>(0x022603B4, arg0);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LinkedDest02366D84 {
     be<f32> mField0x0;
@@ -35,7 +36,7 @@ PAINTSPLASH_OFFSET(Self02366D84, mField0x188, 0x188);
 static void copySelfFieldsToLinked_02366D84(Self02366D84* self, f32 value)
 {
     PAINTSPLASH_FUNC(0x02366D84, void, self, value);
-    f32 field0x78 = self->mField0x78; LinkedDest02366D84* dest = self->mField0x188; f32 constant = gabi::load<f32>(0x10039D2Cu); f32 field0x74 = self->mField0x74;
+    f32 field0x78 = self->mField0x78; LinkedDest02366D84* dest = self->mField0x188; f32 constant = g_10039D2C.get(); f32 field0x74 = self->mField0x74;
     dest->mField0x4 = value; dest->mField0x0 = constant; u32 field0x18 = dest->mField0x18;
     dest->mField0x10 = field0x74; dest->mField0x8 = field0x18; u32 field0x1C = dest->mField0x1C;
     dest->mField0x14 = field0x78; dest->mField0xC = field0x1C;

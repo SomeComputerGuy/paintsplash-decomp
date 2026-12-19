@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame024C4F00 {
     u8 _storage[0xEE0];
@@ -8,7 +9,7 @@ static void initTable_024C4F00()
 {
     PAINTSPLASH_FUNC(0x024C4F00, void);
     gabi::FrameLocal<Frame024C4F00> frame(0x8);
-    gabi::store<f32>(0x10143218u, gabi::load<f32>(0x1005B9F0u));
+    gabi::store<f32>(0x10143218u, g_1005B9F0.get());
     gabi::store<u32>(0x101432ACu, 0x1005B9F4u);
     gabi::store<u32>(0x101432C0u, 0x00000000u);
     gabi::store<u32>(0x101432C4u, 0x00000000u);
@@ -17,7 +18,7 @@ static void initTable_024C4F00()
     gabi::store<u32>(0x101432BCu, 0x00000000u);
     gabi::store<u32>(0x101432C8u, 0x00000000u);
     gabi::store<u32>(0x101432B0u, 0x024C3310u);
-    gabi::store<u32>(0x101432D4u, gabi::load<u32>(0x100B33A8u));
+    gabi::store<u32>(0x101432D4u, g_100B33A8.get());
     gabi::store<u32>(0x101432D0u, 0x1005BC58u);
     gabi::store<u32>(0x101432B8u, 0x00000000u);
     gabi::store<u32>(0x10143300u, 0x101432ACu);
@@ -221,7 +222,7 @@ static void initTable_024C4F00()
     gabi::store<u32>(0x10143618u, 0x101435C4u);
     gabi::store<u32>(0x101435F8u, 0x00000000u);
     gabi::store<u32>(0x10143600u, 0x00000000u);
-    gabi::store<u32>(0x10143228u, gabi::load<u32>(0x100B33C0u));
+    gabi::store<u32>(0x10143228u, g_100B33C0.get());
     gabi::store<u32>(0x1014322Cu, 0x1005B9F4u);
     gabi::store<u32>(0x10143234u, 0x1005B93Cu);
     gabi::store<u32>(0x10143614u, 0x1005BD7Cu);

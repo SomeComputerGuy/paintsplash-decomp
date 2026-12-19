@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj021DDA94 {
     u8 _pad0x60[0x60];
@@ -22,7 +23,7 @@ static f32 scaledAbsDifference021DDA94(f32 second, f32 first, f32 limit)
 static void computeMagnitudes021DDA94(Obj021DDA94* self)
 {
     PAINTSPLASH_FUNC(0x021DDA94, void, self);
-    f32 limit = gabi::load<f32>(0x10021BECu);
+    f32 limit = g_10021BEC.get();
     self->mResults0x84[0] = scaledAbsDifference021DDA94(self->mValues0x6C[0].get(), self->mValues0x60[0].get(), limit); self->mResults0x84[1] = scaledAbsDifference021DDA94(self->mValues0x6C[1].get(), self->mValues0x60[1].get(), limit); self->mResults0x84[2] = scaledAbsDifference021DDA94(self->mValues0x6C[2].get(), self->mValues0x60[2].get(), limit);
     f32 middle = gabi::fmuls_ppc(self->mResults0x84[1].get(), self->mResults0x84[1].get());
     f32 first = gabi::fmadds(self->mResults0x84[0].get(), self->mResults0x84[0].get(), middle);

@@ -1,4 +1,6 @@
 #include "paintsplash.h"
+#include "Class_023A5974.h"
+#include "g_globals.h"
 
 struct LinkedState023A3DB8 {
     u8 _pad0x101[0x101];
@@ -11,12 +13,6 @@ struct LinkedState023A3DB8 {
     be<u32> mField0x110;
 };
 
-struct LinkedStateOwner023A3DB8 {
-    u8 _pad0xE0[0xE0];
-    be<u32> mLinked;
-};
-
-PAINTSPLASH_OFFSET(LinkedStateOwner023A3DB8, mLinked, 0xE0);
 PAINTSPLASH_OFFSET(LinkedState023A3DB8, mField0x101, 0x101);
 PAINTSPLASH_OFFSET(LinkedState023A3DB8, mField0x103, 0x103);
 PAINTSPLASH_OFFSET(LinkedState023A3DB8, mField0x104, 0x104);
@@ -24,10 +20,10 @@ PAINTSPLASH_OFFSET(LinkedState023A3DB8, mField0x108, 0x108);
 PAINTSPLASH_OFFSET(LinkedState023A3DB8, mField0x10C, 0x10C);
 PAINTSPLASH_OFFSET(LinkedState023A3DB8, mField0x110, 0x110);
 
-static void initializeLinkedState_023A3DB8(LinkedStateOwner023A3DB8* self)
+static void initializeLinkedState_023A3DB8(Class_023A5974* self)
 {
     PAINTSPLASH_FUNC(0x023A3DB8, void, self);
-    gabi::at<LinkedState023A3DB8>(self->mLinked)->mField0x108 = gabi::load<f32>(0x1003F1A0u); gabi::at<LinkedState023A3DB8>(self->mLinked)->mField0x10C = gabi::load<u32>(0x100B525Cu); gabi::at<LinkedState023A3DB8>(self->mLinked)->mField0x110 = 0; gabi::at<LinkedState023A3DB8>(self->mLinked)->mField0x103 = 1;
+    gabi::at<LinkedState023A3DB8>(self->field_0xE0)->mField0x108 = g_1003F1A0.get(); gabi::at<LinkedState023A3DB8>(self->field_0xE0)->mField0x10C = g_100B525C.get(); gabi::at<LinkedState023A3DB8>(self->field_0xE0)->mField0x110 = 0; gabi::at<LinkedState023A3DB8>(self->field_0xE0)->mField0x103 = 1;
     gabi::call<void>(0x023A3D98, self);
 }
 

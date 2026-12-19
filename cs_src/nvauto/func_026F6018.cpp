@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_026F6018(s32 arg0, s32 arg1, s32 arg2, f32 arg3)
 {
@@ -6,7 +7,7 @@ static void func_026F6018(s32 arg0, s32 arg1, s32 arg2, f32 arg3)
     s32 iVar1;
     s32 iVar2;
 
-    iVar1 = gabi::ftoi(gabi::fmuls_ppc(gabi::load<f32>(0x100ABF70u), arg3)); iVar2 = 0x6f;
+    iVar1 = gabi::ftoi(gabi::fmuls_ppc(g_100ABF70.get(), arg3)); iVar2 = 0x6f;
     if (iVar1 < 0x70 && ((iVar2 = iVar1), iVar1 < 0)) {
         iVar2 = 0;
     }

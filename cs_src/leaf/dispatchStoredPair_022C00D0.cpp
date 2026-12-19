@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object022C00D0 {
     u8 _pad0x50[0x50];
@@ -20,7 +21,7 @@ static void dispatchStoredPair_022C00D0(Object022C00D0* self)
     if (gabi::call<u32>(0x022C0094u, self) == 0u) return;
     gabi::FrameLocal<Pair022C00D0> local(8u);
     for (u32 offset : {0u, 4u}) gabi::store<u32>(local.a + offset, gabi::load<u32>(gabi::ea(self) + 0x50u + offset));
-    gabi::call<void>(0x0211CB34u, gabi::load<u32>(0x100B5F3Cu), local.a, 1u);
+    gabi::call<void>(0x0211CB34u, g_100B5F3C.get(), local.a, 1u);
 }
 
 VERIFY(0x022C00D0, dispatchStoredPair_022C00D0);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct GlobalFloatTarget02506598 {
     be<f32> mField0x0;
@@ -27,7 +28,7 @@ PAINTSPLASH_OFFSET(GlobalFloatOuter02506598, mField0x188, 0x188);
 static f32 getGlobalFloatField0x0_02506598()
 {
     PAINTSPLASH_FUNC(0x02506598, f32);
-    return gabi::at<GlobalFloatOuter02506598>(gabi::load<u32>(0x100B5EECu))->mField0x188->mField0x4->mField0x160->mField0x0;
+    return gabi::at<GlobalFloatOuter02506598>(g_100B5EEC.get())->mField0x188->mField0x4->mField0x160->mField0x0;
 }
 
 VERIFY(0x02506598, getGlobalFloatField0x0_02506598);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Ctx024A1B3C {
     u8 _pad0x14[0x14];
@@ -24,7 +25,7 @@ PAINTSPLASH_OFFSET(Manager024A1B3C, mInner0x98, 0x98);
 static void ensureInner024A1B3C(u32 selfAddress)
 {
     PAINTSPLASH_FUNC(0x024A1B3C, void, selfAddress);
-    Manager024A1B3C* manager = gabi::at<Manager024A1B3C>((u32)gabi::load<u32>(0x100B5F40u));
+    Manager024A1B3C* manager = gabi::at<Manager024A1B3C>((u32)g_100B5F40.get());
     Inner024A1B3C* inner = manager->mInner0x98.get();
     u32 combined = (u32)inner->mField0x878 | (u32)inner->mField0x87C;
     if (combined == 0u) {
@@ -37,7 +38,7 @@ static void ensureInner024A1B3C(u32 selfAddress)
             gabi::call<void>(0x02152480, 0u, selfAddress);
         }
     }
-    Ctx024A1B3C* ctx = gabi::call<Ctx024A1B3C*>(0x0211CF98, (u32)gabi::load<u32>(0x100B5F3Cu));
+    Ctx024A1B3C* ctx = gabi::call<Ctx024A1B3C*>(0x0211CF98, (u32)g_100B5F3C.get());
     ctx->mField0x14 = 1u;
 }
 

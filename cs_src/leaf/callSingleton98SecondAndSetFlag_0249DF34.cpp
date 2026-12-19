@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Singleton2 {
     u8 _pad0x98[0x98];
@@ -23,7 +24,7 @@ static void setFlagOnGlobal_0211CF98()
 static void callSingleton98SecondAndSetFlag_0249DF34()
 {
     PAINTSPLASH_FUNC(0x0249DF34, void);
-    u32 singleton = gabi::load<u32>(0x100B5F40u);
+    u32 singleton = g_100B5F40.get();
     gabi::call<void>(0x0214FBF0, gabi::at<Singleton2>(singleton)->mField0x98.get());
     setFlagOnGlobal_0211CF98();
 }

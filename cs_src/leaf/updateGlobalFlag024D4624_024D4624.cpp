@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct PairWords024D4624 {
     be<u32> mFirst0x0;
@@ -22,12 +23,12 @@ static void updateGlobalFlag024D4624(u32 self)
             u32 queriedAgain = gabi::call<u32>(0x02414A40, local.get());
             u32 queriedObject = gabi::call<u32>(0x021349C0, queriedAgain);
             u32 queriedValue = gabi::call<u32>(0x021C3458, queriedObject);
-            u32 globalObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+            u32 globalObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
             gabi::store<u32>(globalObject + 0x14u, queriedValue ^ 1u);
             return;
         }
     }
-    u32 globalObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 globalObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(globalObject + 0x14u, 1u);
 }
 

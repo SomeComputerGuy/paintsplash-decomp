@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatPair0255CE94 {
     u8 _pad0x10[0x10];
@@ -12,7 +13,7 @@ PAINTSPLASH_OFFSET(FloatPair0255CE94, mField0x14, 0x14);
 static f32 clampFloatPair_0255CE94(u32 selfArgument)
 {
     PAINTSPLASH_FUNC(0x0255CE94, f32, selfArgument);
-    f32 threshold = gabi::load<f32>(0x10079D00u);
+    f32 threshold = g_10079D00.get();
     u32 converted;
     {
         converted = gabi::call<u32>(0x0226DBCC, selfArgument);
@@ -33,7 +34,7 @@ static f32 clampFloatPair_0255CE94(u32 selfArgument)
             }
         }
     }
-    u32 globalObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 globalObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(globalObject + 0x14u, 1u);
     return result;
 }

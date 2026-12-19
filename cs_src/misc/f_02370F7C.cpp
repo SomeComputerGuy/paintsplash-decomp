@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_02370F7C.h"
 
 struct FnOwner02370F7C {
     u8 _pad0xC[0xC];
@@ -10,20 +11,10 @@ struct Elem02370F7C {
     be<u32> mOwner0x1C;
 };
 
-struct Obj02370F7C {
-    u8 _pad0x2C[0x2C];
-    be<u32> mField0x2C;
-    be<u32> mElems0x30;
-    be<u32> mElems0x34;
-    be<u32> mElems0x38;
-};
-
 PAINTSPLASH_OFFSET(FnOwner02370F7C, mFn0xC, 0xC);
 PAINTSPLASH_OFFSET(Elem02370F7C, mOwner0x1C, 0x1C);
-PAINTSPLASH_OFFSET(Obj02370F7C, mField0x2C, 0x2C);
-PAINTSPLASH_OFFSET(Obj02370F7C, mElems0x30, 0x30);
 
-static void destroy02370F7C(Obj02370F7C* self, u32 flags)
+static void destroy02370F7C(Class_02370F7C* self, u32 flags)
 {
     PAINTSPLASH_FUNC(0x02370F7C, void, self, flags);
     if (!self) {
@@ -37,8 +28,8 @@ static void destroy02370F7C(Obj02370F7C* self, u32 flags)
             gabi::call_ptr<void>(owner->mFn0xC.get(), elem, 3u);
         }
     }
-    if (self->mField0x2C.get() != 0u) {
-        gabi::call<void>(0x0241406C, self->mField0x2C.get());
+    if (self->field_0x2C.get() != 0u) {
+        gabi::call<void>(0x0241406C, self->field_0x2C.get());
     }
     if ((flags & 1u) != 0u) {
         gabi::call<void>(0x0241406C, self);

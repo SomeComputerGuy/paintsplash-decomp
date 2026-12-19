@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0243F58C.h"
 
-struct Obj0243F58C {
-    u8 _pad0x78[0x78];
-    be<u32> mField0x78;
-};
-
-PAINTSPLASH_OFFSET(Obj0243F58C, mField0x78, 0x78);
-
-static void clearContainer_0243F58C(Obj0243F58C* self)
+static void clearContainer_0243F58C(Class_0243F58C* self)
 {
     PAINTSPLASH_FUNC(0x0243F58C, void, self);
-    u32 container = self->mField0x78;
+    u32 container = self->field_0x78;
     if (container == 0u) {
         return;
     }

@@ -1,12 +1,13 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void initializeGlobalCounters_02024068()
 {
     PAINTSPLASH_FUNC(0x02024068, void);
-    if (gabi::load<u32>(0x100D2280u) == 0u) {
+    if (g_100D2280.get() == 0u) {
         gabi::store<u32>(0x100D3474u, 0u); gabi::store<u32>(0x100D2280u, 1u);
     }
-    if (gabi::load<u32>(0x100D2284u) == 0u) {
+    if (g_100D2284.get() == 0u) {
         gabi::store<u32>(0x100D3478u, 0u); gabi::store<u32>(0x100D2284u, 1u);
     }
 }

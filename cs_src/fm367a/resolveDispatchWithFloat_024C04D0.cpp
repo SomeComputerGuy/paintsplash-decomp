@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Local024C04D0 {
     be<u32> mField0x0;
@@ -22,7 +23,7 @@ static void resolveDispatchWithFloat_024C04D0(u32 self, u32 arg, f32 value)
     u32 localFirst = gabi::call<u32>(0x02414A40, local.get());
     u32 localChecked = gabi::call<u32>(0x021349C0, localFirst);
     gabi::call<void>(0x021C55E4, localChecked + 0x210u, value);
-    u32 flagTarget = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 flagTarget = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<FlagTarget024C04D0>(flagTarget)->mField0x14 = 1u;
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct TripleEntry022ABA50 {
     be<f32> mX;
@@ -21,7 +22,7 @@ PAINTSPLASH_OFFSET(FilledEntries022ABA50, mField0x190, 0x190);
 static void fillTripleEntries_022ABA50(FilledEntries022ABA50* self)
 {
     PAINTSPLASH_FUNC(0x022ABA50, void, self);
-    f32 value = gabi::load<f32>(0x1002DA48u); self->mField0x190 = 0u, self->mField0x18C = 0u;
+    f32 value = g_1002DA48.get(); self->mField0x190 = 0u, self->mField0x18C = 0u;
     for (u32 index = 0u; index < 32u; ++index) { self->mEntries[index].mX = value, self->mEntries[index].mY = value, self->mEntries[index].mZ = value; }
 }
 

@@ -1,9 +1,5 @@
 #include "paintsplash.h"
-
-struct Self021650DC {
-    u8 _pad0x9[0x9];
-    be<u8> mField0x9;
-};
+#include "Class_021651E0.h"
 
 struct Entry021650DC {
     u8 _pad0x4[0x4];
@@ -17,15 +13,14 @@ struct Object021650DC {
     be<u32> mFunc0x24;
 };
 
-PAINTSPLASH_OFFSET(Self021650DC, mField0x9, 0x9);
 PAINTSPLASH_OFFSET(Entry021650DC, mObject0x4, 0x4);
 PAINTSPLASH_OFFSET(Object021650DC, mFunc0xC, 0xC);
 PAINTSPLASH_OFFSET(Object021650DC, mFunc0x24, 0x24);
 
-static void clearEntryArrays021650DC(Self021650DC* self)
+static void clearEntryArrays021650DC(Class_021651E0* self)
 {
     PAINTSPLASH_FUNC(0x021650DC, void, self);
-    if (!self->mField0x9) {
+    if (!self->field_0x9) {
         return;
     }
     u32 base = gabi::ea(self) + 0x18;

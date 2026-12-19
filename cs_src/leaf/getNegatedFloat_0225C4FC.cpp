@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatHolder0225C4FC {
     u8 _pad0x48[0x48];
@@ -23,7 +24,7 @@ static f32 getNegatedFloat_0225C4FC(u32 argument)
 {
     PAINTSPLASH_FUNC(0x0225C4FC, f32, argument);
     Outer0225C4FC* outer = gabi::call<Outer0225C4FC*>(0x0225A598, argument);
-    if (!outer) return gabi::load<f32>(0x1002A628u);
+    if (!outer) return g_1002A628.get();
     Middle0225C4FC* middle = gabi::call<Middle0225C4FC*>(0x02379F54, outer->mField0x8.get());
     return -middle->mField0x164.get()->mField0x48.get();
 }

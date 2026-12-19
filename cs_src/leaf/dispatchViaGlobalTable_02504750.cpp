@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 dispatchViaGlobalTable()
 {
     PAINTSPLASH_FUNC(0x02504750, u32);
-    u32 obj = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    u32 obj = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
     gabi::store<u32>(obj + 0x14u, 1u);
-    u32 node1 = gabi::load<u32>(gabi::load<u32>(0x100B5EECu) + 0x188u);
+    u32 node1 = gabi::load<u32>(g_100B5EEC.get() + 0x188u);
     u32 node2 = gabi::load<u32>(node1 + 4u);
     u32 node3 = gabi::load<u32>(node2 + 0x1BCu);
     u32 node4 = gabi::load<u32>(node3);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct MutexInstance0249352C {
     u8 _pad0x14[0x14];
@@ -26,9 +27,9 @@ PAINTSPLASH_OFFSET(GlobalEntryValue0249352C, mValue0x30, 0x30);
 static u32 invoke02121590WithGlobalEntry0249352C_0249352C(void* first, void* second, void* third, void* fourth)
 {
     PAINTSPLASH_FUNC(0x0249352C, u32, first, second, third, fourth);
-    GlobalEntry0249352C* entry = gabi::at<GlobalEntry0249352C>(gabi::load<u32>(0x100B5F40u));
+    GlobalEntry0249352C* entry = gabi::at<GlobalEntry0249352C>(g_100B5F40.get());
     u32 result = gabi::call<u32>(0x02121590, (u32)entry->mField0x88->mValue0x30, first, second, third, fourth, 0u);
-    u32 instance = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 instance = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<MutexInstance0249352C>(instance)->mField0x14 = 1;
     return result;
 }

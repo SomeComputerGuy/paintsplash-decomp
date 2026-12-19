@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Object0252253C);
 
@@ -36,7 +37,7 @@ static u32 callVirtual0252253C_0252253C(Object0252253C* self, u32 argument)
         u32 secondResult = gabi::call_ptr<u32>(secondHolder->mInner0x24->mFunc0xD4, secondObject);
         gabi::call<void>(0x023AECD8, secondResult, argument);
     }
-    u32 globalResultAddress = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 globalResultAddress = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<GlobalResult0252253C>(globalResultAddress)->mField0x14 = 1u;
     return globalResultAddress;
 }

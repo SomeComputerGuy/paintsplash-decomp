@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj02437E74 {
     u8 _opaque;
@@ -16,7 +17,7 @@ static void clearSlots02437E74(Obj02437E74* self, u32 index)
     u32 secondAddress = gabi::ea(self) + 0xCu + slot;
     u32 second = gabi::load<u32>(secondAddress);
     if ((s32)second != 0) {
-        gabi::call<void>(0x0233D954, gabi::load<u32>(0x100B5EE4u), second); gabi::store<u32>(secondAddress, 0u);
+        gabi::call<void>(0x0233D954, g_100B5EE4.get(), second); gabi::store<u32>(secondAddress, 0u);
     }
 }
 

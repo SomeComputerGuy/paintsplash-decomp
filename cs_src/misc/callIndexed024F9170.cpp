@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Opaque024F9170 {
     u8 _opaque;
@@ -27,7 +28,7 @@ static void callIndexed_024F9170(Opaque024F9170* self)
     u32 index = rawIndex < 10 ? (u32)rawIndex : 9u;
     u32 argument = *gabi::at<be<u32>>(gabi::ea(target) + 0x11ECu + ((index << 2) & ~3u));
     gabi::call<void>(0x02145388, target, argument);
-    Flagged024F9170* flagged = gabi::call<Flagged024F9170*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Flagged024F9170* flagged = gabi::call<Flagged024F9170*>(0x0211CF98, g_100B5F3C.get());
     flagged->mField0x14 = 1;
 }
 

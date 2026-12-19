@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Float3_025738EC {
     be<f32> mX0x0;
@@ -14,7 +15,7 @@ static void copyFloats_025738EC(Float3_025738EC* self, u32 argument)
 {
     PAINTSPLASH_FUNC(0x025738EC, void, self, argument);
     gabi::FrameLocal<Float3_025738EC> local(8);
-    gabi::call<void>(0x02302108, local.get(), gabi::load<u32>(0x100B5F20u), argument);
+    gabi::call<void>(0x02302108, local.get(), g_100B5F20.get(), argument);
     (self->mZ0x8 = local->mZ0x8, self->mY0x4 = local->mY0x4, self->mX0x0 = local->mX0x0);
 }
 

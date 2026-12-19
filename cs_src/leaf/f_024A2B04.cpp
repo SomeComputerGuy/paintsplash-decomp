@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self024A2B04 {
     be<u32> mField0x0;
@@ -21,7 +22,7 @@ static void f_024A2B04(Self024A2B04* self, u32 entryR4, u32 entryR5, u32 entryR6
     gabi::FrameLocal<Quad024A2B04> quad(8u);
     gabi::store<u32>(gabi::ea(quad.get()) + 0u, gabi::load<u32>(gabi::ea(self) + 0u));
     gabi::store<u32>(gabi::ea(quad.get()) + 4u, gabi::load<u32>(gabi::ea(self) + 4u));
-    gabi::call<void>(0x024A2768, quad.get(), entryR5, 0u, entryR6, floatIn1, floatDummyF2, floatIn3, floatIn4, gabi::f32_from_fpr(gabi::fsub_ppc(convertedDouble, gabi::load<f64>(0x10056188u))), gabi::load<f32>(0x1005617Cu));
+    gabi::call<void>(0x024A2768, quad.get(), entryR5, 0u, entryR6, floatIn1, floatDummyF2, floatIn3, floatIn4, gabi::f32_from_fpr(gabi::fsub_ppc(convertedDouble, g_10056188.get())), g_1005617C.get());
 }
 
 VERIFY(0x024A2B04, f_024A2B04);

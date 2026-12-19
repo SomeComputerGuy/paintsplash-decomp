@@ -1,26 +1,17 @@
 #include "paintsplash.h"
+#include "Class_020F7BF4.h"
 
-struct StateObj020F8968 {
-    u8 _pad0x40[0x40];
-    be<u32> mField0x40;
-    u8 _pad0x44[4];
-    be<u32> mField0x48;
-};
-
-PAINTSPLASH_OFFSET(StateObj020F8968, mField0x40, 0x40);
-PAINTSPLASH_OFFSET(StateObj020F8968, mField0x48, 0x48);
-
-static u32 checkStateAlt_020F8968(StateObj020F8968* self)
+static u32 checkStateAlt_020F8968(Class_020F7BF4* self)
 {
     PAINTSPLASH_FUNC(0x020F8968, u32, self);
-    u32 target = self->mField0x40;
+    u32 target = self->field_0x40;
     if (target == 0) {
         return 0;
     }
     if ((gabi::load<u32>(target + 0x9Cu) & 2u) == 0) {
         return 0;
     }
-    if ((self->mField0x48 & 0x80000000u) != 0) {
+    if ((self->field_0x48 & 0x80000000u) != 0) {
         return 0;
     }
     return 1;

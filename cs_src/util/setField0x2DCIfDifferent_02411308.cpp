@@ -1,17 +1,11 @@
 #include "paintsplash.h"
+#include "Class_02411308.h"
 
-struct Holder02411308 {
-    u8 _pad0x2DC[0x2DC];
-    be<u32> mField0x2DC;
-};
-
-PAINTSPLASH_OFFSET(Holder02411308, mField0x2DC, 0x2DC);
-
-static s32 setField0x2DCIfDifferent_02411308(Holder02411308* self, u32 value)
+static s32 setField0x2DCIfDifferent_02411308(Class_02411308* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x02411308, s32, self, value);
-    if (self->mField0x2DC == value) return 0;
-    self->mField0x2DC = value;
+    if (self->field_0x2DC == value) return 0;
+    self->field_0x2DC = value;
     return 1;
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Sub02181F34 {
     be<f32> mField0x0;
@@ -51,7 +52,7 @@ static u32 initObject02181F34(u32 selfAddr)
         if (selfAddr == 0u) return selfAddr;
     }
     Self02181F34* self = gabi::at<Self02181F34>(selfAddr);
-    self->mField0x8 = gabi::load<f32>(0x1001D898u);
+    self->mField0x8 = g_1001D898.get();
     self->mField0xC = self->mField0x8;
     self->mField0x4 = self->mField0xC;
     self->mField0x0 = self->mField0x4;

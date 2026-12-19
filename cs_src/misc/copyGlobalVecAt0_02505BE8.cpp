@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec02505BE8 { be<f32> mField0x0; be<f32> mField0x4; be<f32> mField0x8; };
 struct LevelC02505BE8 { u8 _pad0x164[0x164]; gptr<Vec02505BE8> mField0x164; };
@@ -9,7 +10,7 @@ PAINTSPLASH_OFFSET(LevelA02505BE8, mField0x188, 0x188); PAINTSPLASH_OFFSET(Level
 static void copyGlobalVecAt0_02505BE8(Vec02505BE8* dst)
 {
     PAINTSPLASH_FUNC(0x02505BE8, void, dst);
-    Vec02505BE8* vec = gabi::at<LevelA02505BE8>(gabi::load<u32>(0x100B5EECu))->mField0x188.get()->mField0x4.get()->mField0x164.get();
+    Vec02505BE8* vec = gabi::at<LevelA02505BE8>(g_100B5EEC.get())->mField0x188.get()->mField0x4.get()->mField0x164.get();
     const f32 first = vec->mField0x0, second = vec->mField0x4, third = vec->mField0x8;
     dst->mField0x4 = second; dst->mField0x0 = first; dst->mField0x8 = third;
 }

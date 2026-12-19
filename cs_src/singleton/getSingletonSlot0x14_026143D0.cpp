@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 gateValue_026143D0()
 {
@@ -14,11 +15,11 @@ static u32 getSingletonSlot0x14()
     }
     u32 result = 0;
     if ((s32)gateValue_026143D0() == 1) {
-        u32 object = gabi::load<u32>(0x100B5EDCu);
+        u32 object = g_100B5EDC.get();
         u32 fn = gabi::load<u32>(gabi::load<u32>(object) + 0x14u);
         result = gabi::call_ptr<u32>(fn, object);
     }
-    if (gabi::call<u32>(0x0243BE9C, gabi::load<u32>(0x100B5EDCu)) != 0) {
+    if (gabi::call<u32>(0x0243BE9C, g_100B5EDC.get()) != 0) {
         result = 0;
     }
     return result;

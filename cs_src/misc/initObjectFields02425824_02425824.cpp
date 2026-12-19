@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec3f02425824 {
     be<f32> mX0x0;
@@ -31,7 +32,7 @@ static void initObjectFields02425824(Object02425824* self)
     gabi::Local<Vec3f02425824> local;
     gabi::call<void>(0x024257DC, local.get(), self);
     gabi::call<void>(0x02424BD8, self, 0u, (f32)local.get()->mX0x0, (f32)local.get()->mY0x4, (f32)local.get()->mZ0x8);
-    f32 value = gabi::load<f32>(0x100464D4u);
+    f32 value = g_100464D4.get();
     self->mField0x8C = self->mField0xA4 = self->mField0x80 = self->mField0x88 = self->mField0x98 = self->mField0xA0 = self->mField0x84 = self->mField0x7C = self->mField0x9C = self->mField0x94 = value; self->mField0x90 = self->mField0xA8 = 4u;
 }
 

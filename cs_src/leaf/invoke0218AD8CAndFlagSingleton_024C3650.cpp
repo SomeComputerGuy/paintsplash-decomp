@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FlaggedObject024C3650 {
     u8 _pad0x14[0x14];
@@ -11,8 +12,8 @@ static void invoke0218AD8CAndFlagSingleton_024C3650()
 {
     PAINTSPLASH_FUNC(0x024C3650, void);
     FlaggedObject024C3650* flagged;
-    gabi::call<void>(0x0218AD8C, gabi::load<u32>(0x100B5F44u)),
-    flagged = gabi::call<FlaggedObject024C3650*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)),
+    gabi::call<void>(0x0218AD8C, g_100B5F44.get()),
+    flagged = gabi::call<FlaggedObject024C3650*>(0x0211CF98, g_100B5F3C.get()),
     flagged->mField0x14 = 1u;
 }
 

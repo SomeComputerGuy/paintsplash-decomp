@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(A40Result024B2D28);
 PAINTSPLASH_OPAQUE(Object024B2D28);
@@ -25,7 +26,7 @@ PAINTSPLASH_OFFSET(Global024B2D28, mField0x14, 0x14);
 static void flushPendingPair_024B2D28()
 {
     PAINTSPLASH_FUNC(0x024B2D28, void);
-    u32 global = gabi::load<u32>(0x100B5F40u);
+    u32 global = g_100B5F40.get();
     Manager024B2D28* manager = gabi::call<Manager024B2D28*>(0x02159148, gabi::load<u32>(global + 0x80u), 0u);
     gabi::FrameLocal<Pair024B2D28> local(sizeof(u64));
     local->mWords[0] = manager->mField0x540, local->mWords[1] = manager->mField0x544, local->mWords[2] = 0, local->mWords[3] = 0;
@@ -35,7 +36,7 @@ static void flushPendingPair_024B2D28()
             gabi::call<void>(0x021C2430, object);
         }
     }
-    Global024B2D28* result = gabi::call<Global024B2D28*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Global024B2D28* result = gabi::call<Global024B2D28*>(0x0211CF98, g_100B5F3C.get());
     result->mField0x14 = 1;
 }
 

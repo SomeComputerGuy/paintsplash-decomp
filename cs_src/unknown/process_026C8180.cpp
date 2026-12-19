@@ -1,9 +1,5 @@
 #include "paintsplash.h"
-
-struct Self026C8180 {
-    u8 _pad0x0[0x268];
-    be<u32> mField0x268;
-};
+#include "Class_026C82E8.h"
 
 struct ArgObject026C8180 {
     u8 _pad0x0[0x64];
@@ -27,11 +23,10 @@ struct Holder026C8180 {
     be<u32> mField0x480;
 };
 
-PAINTSPLASH_OFFSET(Self026C8180, mField0x268, 0x268);
 PAINTSPLASH_OFFSET(ArgObject026C8180, mField0x320, 0x320);
 PAINTSPLASH_OFFSET(Holder026C8180, mField0x480, 0x480);
 
-static u32 process026C8180(Self026C8180* self, ArgObject026C8180* arg4, u32 arg5, u32 arg6)
+static u32 process026C8180(Class_026C82E8* self, ArgObject026C8180* arg4, u32 arg5, u32 arg6)
 {
     PAINTSPLASH_FUNC(0x026C8180, u32, self, arg4, arg5, arg6);
     if (arg4->mField0x64.get() == 0) {
@@ -43,7 +38,7 @@ static u32 process026C8180(Self026C8180* self, ArgObject026C8180* arg4, u32 arg5
     if (arg6 == 0) {
         return 0;
     }
-    u32 index = self->mField0x268.get();
+    u32 index = self->field_0x268.get();
     u32 slot = gabi::ea(arg4) + (((index << 2) | (index >> 30)) & 0xFFFFFFFCu);
     Holder026C8180* holder = gabi::at<Holder026C8180>(gabi::load<u32>(slot + 0x154u));
     if (holder == NULL) {

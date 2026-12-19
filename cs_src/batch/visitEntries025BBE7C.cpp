@@ -1,11 +1,5 @@
 #include "paintsplash.h"
-
-struct VisitSelf025BBE7C {
-    u8 _pad0x19C[0x19C];
-    be<u32> mField0x19C;
-};
-
-PAINTSPLASH_OFFSET(VisitSelf025BBE7C, mField0x19C, 0x19C);
+#include "Class_025BBE7C.h"
 
 static void visitEntry025BBE7C(u32 entryAddress, f32 value)
 {
@@ -23,14 +17,14 @@ static void visitEntry025BBE7C(u32 entryAddress, f32 value)
     gabi::call_ptr<void>(functionAddress, resolved, 0, value);
 }
 
-static void visitEntries025BBE7C(VisitSelf025BBE7C* self, f32 value)
+static void visitEntries025BBE7C(Class_025BBE7C* self, f32 value)
 {
     PAINTSPLASH_FUNC(0x025BBE7C, void, self, value);
     u32 selfAddress = gabi::ea(self);
     for (u32 remaining = 4, entryAddress = selfAddress + 0x2A0u; remaining != 0; remaining--, entryAddress += 0x28u) {
         visitEntry025BBE7C(entryAddress, value);
     }
-    if ((s32)self->mField0x19C == 0) {
+    if ((s32)self->field_0x19C == 0) {
         return;
     }
     for (u32 remaining = 10, entryAddress = selfAddress + 8u; remaining != 0; remaining--, entryAddress += 0x28u) {

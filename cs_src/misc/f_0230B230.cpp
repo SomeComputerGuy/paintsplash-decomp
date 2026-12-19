@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self0230B230 {
     u8 _pad0x8[0x8];
@@ -23,7 +24,7 @@ static void update0230B230(Self0230B230* self, u32 arg)
     gabi::call<void>(
         0x0230696C, self, arg);
     f32 value =
-        gabi::load<f32>(0x100360E4);
+        g_100360E4.get();
     self->mField0x8 =
         0x100360E8;
     self->mField0xC =

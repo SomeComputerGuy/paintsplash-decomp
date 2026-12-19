@@ -1,12 +1,13 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void initializeGlobalIfNeeded_026DECB8(u32 self)
 {
     PAINTSPLASH_FUNC(0x026DECB8, void, self);
     gabi::FrameLocal<u32> bufferLocal(8);
     gabi::call<void>(0x026DAEA0u, 0u);
-    if (gabi::load<u32>(0x100D2600u) == 0) {
-        gabi::store<u32>(0x100D2600u, 1u);
+    if (g_100D2600.get() == 0) {
+        g_100D2600 = 1u;
         gabi::call<void>(0x026DABF0u, 0x100D1D10u);
         gabi::call<void>(0x0274626Cu, 0x100CE4ECu);
     }

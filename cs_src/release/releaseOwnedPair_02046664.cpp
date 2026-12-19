@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct OwnedPair02046664 {
     u8 _pad0x20[0x20];
@@ -31,7 +32,7 @@ static void releaseOwnedPair02046664(OwnedPair02046664* self, u32 flags)
     if (self->mField0x3C != 0) {
         self->mField0x40 = 0;
         if ((u32)self->mField0x3C != gabi::ea(&self->mEmbedded0x48)) {
-            gabi::call_ptr<void>(gabi::load<u32>(0x100B3338), (u32)self->mField0x3C);
+            gabi::call_ptr<void>(g_100B3338.get(), (u32)self->mField0x3C);
         }
     }
     self->mField0x44 = 0;
@@ -39,7 +40,7 @@ static void releaseOwnedPair02046664(OwnedPair02046664* self, u32 flags)
     if (self->mField0x20 != 0) {
         self->mField0x24 = 0;
         if ((u32)self->mField0x20 != gabi::ea(&self->mEmbedded0x2C)) {
-            gabi::call_ptr<void>(gabi::load<u32>(0x100B3338), (u32)self->mField0x20);
+            gabi::call_ptr<void>(g_100B3338.get(), (u32)self->mField0x20);
         }
     }
     self->mField0x28 = 0;

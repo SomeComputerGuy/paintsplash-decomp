@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Node02231730 {
     u8 _pad0x00[0x14];
@@ -39,14 +40,14 @@ static Obj02231730* initMatrixObj_02231730(Obj02231730* self)
     }
     gabi::call<void>(0x0237F6D8, self);
     self->mField0x64 = 0u; self->mField0x54 = 0x100284F8u; self->mField0x68 = 0u; self->mField0x60 = 0u; self->mField0x6C = 0u; self->mAlloc0x58 = 0u; self->mField0x5C = 0u; Obj02231730* alloc = gabi::call<Obj02231730*>(0x02413F0C, 0x240u); self->mAlloc0x58 = gabi::ea(alloc); u32 cursor = gabi::ea(alloc) + 0x150u;
-    if (gabi::load<u32>(0x100D22A4u) == 0u) {
-        f32 v13 = gabi::load<f32>(0x10028470u);
+    if (g_100D22A4.get() == 0u) {
+        f32 v13 = g_10028470.get();
         gabi::store<u32>(0x100D22A4u, 1u);
         gabi::store<f32>(0x100D2698u, v13);
         gabi::store<f32>(0x100D26A8u, v13);
         gabi::store<f32>(0x100D26A0u, v13);
         gabi::store<f32>(0x100D2694u, v13);
-        f32 v0 = gabi::load<f32>(0x10028474u);
+        f32 v0 = g_10028474.get();
         gabi::store<f32>(0x100D26ACu, v13);
         gabi::store<f32>(0x100D2690u, v0);
         gabi::store<f32>(0x100D26B0u, v13);

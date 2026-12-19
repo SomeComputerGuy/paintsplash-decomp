@@ -1,13 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0251A774.h"
 
 struct Vec4f0251A774 {
-    be<u32> mField0x00;
-    be<u32> mField0x04;
-    be<u32> mField0x08;
-    be<u32> mField0x0C;
-};
-
-struct Source0251A774 {
     be<u32> mField0x00;
     be<u32> mField0x04;
     be<u32> mField0x08;
@@ -28,8 +22,7 @@ struct FrameLayout0251A774 {
 
 PAINTSPLASH_OFFSET(FrameLayout0251A774, mLocal, 0x08);
 
-
-static u32 dispatch_0251A774(Source0251A774* arg3, u32 arg4, s32 arg5Flag)
+static u32 dispatch_0251A774(Class_0251A774* arg3, u32 arg4, s32 arg5Flag)
 {
     PAINTSPLASH_FUNC(0x0251A774, u32, arg3, arg4, arg5Flag);
     u32 first = gabi::call<u32>(0x0251611C, arg3, arg4, 1u);
@@ -39,7 +32,7 @@ static u32 dispatch_0251A774(Source0251A774* arg3, u32 arg4, s32 arg5Flag)
         return finalValue;
     }
     gabi::FrameLocal<Vec4f0251A774> stack((u32)offsetof(FrameLayout0251A774, mLocal));
-    stack->mField0x00 = arg3->mField0x00; stack->mField0x04 = arg3->mField0x04; stack->mField0x08 = arg3->mField0x08; stack->mField0x0C = arg3->mField0x0C;
+    stack->mField0x00 = arg3->field_0x0; stack->mField0x04 = arg3->field_0x4; stack->mField0x08 = arg3->field_0x8; stack->mField0x0C = arg3->field_0xC;
     u32 second = gabi::call<u32>(0x0226DBCC, stack.get());
     gabi::call<u32>(0x02264C70, second); u32 flag = arg5Flag != 0 ? 1u : 0u;
     gabi::call<u32>(0x023878DC, first, flag);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object023E0518 {
     u8 _pad0x48B8C8[0x48B8C8];
@@ -19,7 +20,7 @@ static void callWithSubObjectAndCheckFlags_023E0518(u8* self, u32 argument)
     u32 loadedValue = object->mField0x48B8C8.get();
     gabi::call<void>(0x023F52D0, loadedValue, subObject, argument);
     gabi::call<void>(0x02402558, subObject);
-    if (gabi::load<u8>(0x100B59C2u) != 0 && gabi::load<u8>(gabi::ea(self) + 0x48AC21u) != 0) {
+    if (g_100B59C2.get() != 0 && gabi::load<u8>(gabi::ea(self) + 0x48AC21u) != 0) {
         gabi::call<void>(0x02402558, gabi::at<u8>(gabi::ea(self) + 0x48AA34u));
     }
 }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object0259B344 {
     u8 _pad0x48[0x48];
@@ -33,13 +34,13 @@ static Object0259B344* allocateIfNullAndInitFields_0259B344(Object0259B344* self
     }
     self->mField0x58 = 1;
     {
-        self->mField0x54 = gabi::load<f32>(0x1008605Cu);
+        self->mField0x54 = g_1008605C.get();
     }
     self->mField0x48 = 0x10086084u;
     {
         self->mField0x59 = 0;
     }
-    self->mField0x50 = gabi::load<f32>(0x10086058u);
+    self->mField0x50 = g_10086058.get();
     return self;
 }
 

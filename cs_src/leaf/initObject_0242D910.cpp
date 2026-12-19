@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Sub0242D910 {
     u8 _opaque;
@@ -18,7 +19,7 @@ static void initObject_0242D910(Self0242D910* self)
 {
     PAINTSPLASH_FUNC(0x0242D910, void, self);
     gabi::call<void>(0x02426BDCu, self, 0u, 1u);
-    self->mField0xBC = gabi::load<f32>(0x100464D4u);
+    self->mField0xBC = g_100464D4.get();
     gabi::call<void>(0x02423D98u, &self->mSub0x110);
 }
 

@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_022FD3FC.h"
 
-struct NamedHolder022FD3FC {
-    u8 _pad0x28[0x28];
-    be<u32> mField0x28;
-};
-
-PAINTSPLASH_OFFSET(NamedHolder022FD3FC, mField0x28, 0x28);
-
-static u32 findNamedEntry022FD3FC(NamedHolder022FD3FC* self, u32 name)
+static u32 findNamedEntry022FD3FC(Class_022FD3FC* self, u32 name)
 {
     PAINTSPLASH_FUNC(0x022FD3FC, u32, self, name);
-    u32 holder = self->mField0x28;
+    u32 holder = self->field_0x28;
     if ((s32)holder == 0)
         return 0;
     u32 entry = gabi::load<u32>(gabi::load<u32>(holder));
@@ -30,7 +24,7 @@ static u32 findNamedEntry022FD3FC(NamedHolder022FD3FC* self, u32 name)
         }
         if (firstByte == secondByte)
             return entry;
-        entry = gabi::call<u32>(0x022F7884, (u32)self->mField0x28, entry);
+        entry = gabi::call<u32>(0x022F7884, (u32)self->field_0x28, entry);
         if ((s32)entry == 0)
             return 0;
     }

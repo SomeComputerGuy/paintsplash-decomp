@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Object0250D754);
 
@@ -18,7 +19,7 @@ static void dispatchIfCheckNonzero_0250D754(Object0250D754* self, u32 arg4)
         u32 stale = gabi::call<u32>(0x02244E94, self);
         gabi::call<void>(0x02247200, stale, converted);
     }
-    u32 marked = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 marked = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<MarkedGlobal0250D754>(marked)->mField0x14 = 1u;
 }
 

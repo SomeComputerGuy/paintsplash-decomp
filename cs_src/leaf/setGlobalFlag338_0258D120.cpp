@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct GlobalFlag0258D120 {
     u8 _pad0x338[0x338];
@@ -17,9 +18,9 @@ PAINTSPLASH_OFFSET(SingletonTarget0258D120, mField0x14, 0x14);
 static void setGlobalFlag338_0258D120()
 {
     PAINTSPLASH_FUNC(0x0258D120, void);
-    GlobalFlag0258D120* global = gabi::at<GlobalFlag0258D120>(gabi::load<u32>(0x100B5F78u));
+    GlobalFlag0258D120* global = gabi::at<GlobalFlag0258D120>(g_100B5F78.get());
     SingletonTarget0258D120* target;
-    global->mFlag = 1u, target = gabi::call<SingletonTarget0258D120*>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    global->mFlag = 1u, target = gabi::call<SingletonTarget0258D120*>(0x0211CF98u, g_100B5F3C.get());
     target->mField0x14 = 1u;
 }
 

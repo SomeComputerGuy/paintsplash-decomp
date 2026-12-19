@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Derived024E1F28 {
     u8 _pad0x0[0x120];
@@ -24,12 +25,12 @@ static u32 clearBit1At0x120_024E1F28(u32 self, u32 arg)
 {
     PAINTSPLASH_FUNC(0x024E1F28, u32, self, arg);
     u32 derivedFirst = gabi::call<u32>(0x021348B0, gabi::call<u32>(0x02414A40, self));
-    u32 globalResult = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 globalResult = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::FrameLocal<Local024E1F28> local(sizeof(void*));
     gabi::call<u32>(0x021AE9C0, derivedFirst, local.get(), arg, globalResult);
     u32 derived = gabi::call<u32>(0x021349C0, gabi::call<u32>(0x02414A40, local.get()));
     gabi::at<Derived024E1F28>(derived)->mWord0x120 &= 0xFFFFFFFDu;
-    u32 mark = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 mark = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<GlobalMark024E1F28>(mark)->mValue0x14 = 1u;
     return mark;
 }

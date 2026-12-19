@@ -1,19 +1,13 @@
 #include "paintsplash.h"
+#include "Class_027172BC.h"
 
-struct Holder027172BC {
-    u8 _pad0x8[8];
-    be<u32> mField0x8;
-};
-
-PAINTSPLASH_OFFSET(Holder027172BC, mField0x8, 0x8);
-
-static s32 lookup027172BC_027172BC(Holder027172BC* self, u32 value)
+static s32 lookup027172BC_027172BC(Class_027172BC* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x027172BC, s32, self, value);
     if (value == 0) {
         return (s32)0xFF676984u;
     }
-    s32 result = gabi::call<s32>(0x02716F90, self, self->mField0x8 - 8, value);
+    s32 result = gabi::call<s32>(0x02716F90, self, self->field_0x8 - 8, value);
     if (result != 0) {
         return -128;
     }

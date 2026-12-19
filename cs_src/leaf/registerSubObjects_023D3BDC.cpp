@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void registerSubObjects_023D3BDC(u32 self, u32 arg2)
 {
@@ -7,7 +8,7 @@ static void registerSubObjects_023D3BDC(u32 self, u32 arg2)
         return;
     }
     gabi::call<void>(0x023D3B94, self);
-    gabi::store<u32>(0x100B5494u, 0u);
+    g_100B5494 = 0u;
     gabi::call<void>(0x0274616C, self + 0xC0, 2u, 0x30u, 0x023EB33Cu, 0u, 0u);
     gabi::call<void>(0x0274616C, self + 0x60, 2u, 0x30u, 0x023EB33Cu, 0u, 0u);
     gabi::call<void>(0x0274616C, self, 2u, 0x30u, 0x023EB33Cu, 0u, 0u);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Ctx_02488BB8 {
     u8 _pad0x14[0x14];
@@ -11,8 +12,8 @@ static void resolveAndCallGlobal5F4C02488BB8(u32 value)
 {
     PAINTSPLASH_FUNC(0x02488BB8, void, value);
     u32 resolved = gabi::call<u32>(0x0211E564, value);
-    gabi::call<void>(0x0216C234, gabi::load<u32>(0x100B5F4Cu), resolved);
-    Ctx_02488BB8* ctx = gabi::call<Ctx_02488BB8*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    gabi::call<void>(0x0216C234, g_100B5F4C.get(), resolved);
+    Ctx_02488BB8* ctx = gabi::call<Ctx_02488BB8*>(0x0211CF98, g_100B5F3C.get());
     ctx->mField0x14 = 1u;
 
 }

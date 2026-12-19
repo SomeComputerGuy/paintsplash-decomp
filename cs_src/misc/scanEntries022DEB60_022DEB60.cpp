@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_022DEA28.h"
 
 struct Vtable022DEB60 {
     u8 _pad0x204[0x204];
@@ -10,20 +11,14 @@ struct Obj022DEB60 {
     gptr<Vtable022DEB60> mVtable0x974;
 };
 
-struct Self022DEB60 {
-    u8 _pad0x0C[0x0C];
-    be<u32> mEntries0x0C;
-};
-
 PAINTSPLASH_OFFSET(Vtable022DEB60, mFunc0x204, 0x204);
 PAINTSPLASH_OFFSET(Obj022DEB60, mVtable0x974, 0x974);
-PAINTSPLASH_OFFSET(Self022DEB60, mEntries0x0C, 0x0C);
 
-static u32 scanEntries022DEB60(Self022DEB60* self)
+static u32 scanEntries022DEB60(Class_022DEA28* self)
 {
     PAINTSPLASH_FUNC(0x022DEB60, u32, self);
     for (u32 index = 0; index < 0x2u; index++) {
-        u32 entry = gabi::load<u32>(self->mEntries0x0C + (index << 2));
+        u32 entry = gabi::load<u32>(self->field_0xC + (index << 2));
         u32 objAddr = gabi::load<u32>(entry + 0x04u);
         if (objAddr == 0) {
             continue;

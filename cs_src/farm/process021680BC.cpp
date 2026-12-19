@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Source021680BC {
     u8 _pad0x17[0x17];
@@ -22,7 +23,7 @@ static u32 process021680BC(Object021680BC* self)
 {
     PAINTSPLASH_FUNC(0x021680BC, u32, self);
     Source021680BC* source = self->mSource0x0C.get();
-    u8 flag = source->mField0x17.get(); u32 globalValue = gabi::load<u32>(0x100B5EC8u); u8* member = gabi::at<u8>(gabi::ea(self) + 0x44u);
+    u8 flag = source->mField0x17.get(); u32 globalValue = g_100B5EC8.get(); u8* member = gabi::at<u8>(gabi::ea(self) + 0x44u);
     u32 result;
     if (flag != 0) {
         result = gabi::call<u32>(0x02384F3C, globalValue, member, 0u);

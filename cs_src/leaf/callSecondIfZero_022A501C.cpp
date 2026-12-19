@@ -1,18 +1,12 @@
 #include "paintsplash.h"
+#include "Class_022A501C.h"
 
-struct Object022A501C {
-    u8 _pad0x1C[0x1C];
-    be<u32> mField0x1C;
-};
-
-PAINTSPLASH_OFFSET(Object022A501C, mField0x1C, 0x1C);
-
-static void callSecondIfZero_022A501C(Object022A501C* self)
+static void callSecondIfZero_022A501C(Class_022A501C* self)
 {
     PAINTSPLASH_FUNC(0x022A501C, void, self);
-    u32 result = gabi::call<u32>(0x02297374, self->mField0x1C.get());
+    u32 result = gabi::call<u32>(0x02297374, self->field_0x1C.get());
     if (result == 0) {
-        gabi::call<void>(0x02297E4C, self->mField0x1C.get());
+        gabi::call<void>(0x02297E4C, self->field_0x1C.get());
     }
 }
 

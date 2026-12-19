@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void applyValue0x20_0254BD50(u32 argument)
 {
@@ -9,7 +10,7 @@ static void applyValue0x20_0254BD50(u32 argument)
     gabi::call<void>(0x02262FE0, self, value);
     gabi::call<void>(0x02263080, self, value);
     gabi::call<void>(0x02263120, self, value);
-    u32 global = gabi::load<u32>(0x100B5F3Cu);
+    u32 global = g_100B5F3C.get();
     u32 result = gabi::call<u32>(0x0211CF98, global);
     gabi::store<u32>(result + 0x14u, 1u);
 }

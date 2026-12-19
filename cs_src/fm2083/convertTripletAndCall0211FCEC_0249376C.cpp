@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ScaledObj0249376C {
     u8 _pad0x164[0x164];
@@ -40,8 +41,8 @@ static void convertTripletAndCall0211FCEC_0249376C(u32 self, u32 arg4, u32 arg5,
 {
     PAINTSPLASH_FUNC(0x0249376C, void, self, arg4, arg5, arg6);
     ScaledObj0249376C* obj = gabi::call<ScaledObj0249376C*>(0x021348B0, gabi::call<u32>(0x02414A40, self));
-    gabi::call<void>(0x0211FCEC, gabi::at<HolderEntry0249376C>(gabi::at<Holder0249376C>(gabi::load<u32>(0x100B5F40u))->mField0x88.get())->mField0x34.get(), scaledValue0249376C(arg5, obj), scaledValue0249376C(arg4, obj), scaledValue0249376C(arg6, obj));
-    gabi::at<Singleton0249376C>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)))->mField0x14 = 1u;
+    gabi::call<void>(0x0211FCEC, gabi::at<HolderEntry0249376C>(gabi::at<Holder0249376C>(g_100B5F40.get())->mField0x88.get())->mField0x34.get(), scaledValue0249376C(arg5, obj), scaledValue0249376C(arg4, obj), scaledValue0249376C(arg6, obj));
+    gabi::at<Singleton0249376C>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()))->mField0x14 = 1u;
 }
 
 VERIFY(0x0249376C, convertTripletAndCall0211FCEC_0249376C);

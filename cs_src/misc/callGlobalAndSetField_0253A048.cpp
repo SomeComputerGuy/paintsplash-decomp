@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 
 struct Holder0253A048 {
@@ -27,12 +28,12 @@ static Holder0253A048* callGlobalAndSetField_0253A048(void* source)
 {
     PAINTSPLASH_FUNC(0x0253A048, Holder0253A048*, source);
     u32 saved = gabi::call<u32>(0x0211E564, source);
-    Obj0253A048* obj = gabi::call<Obj0253A048*>(0x022A4D44, gabi::at<void>(gabi::load<u32>(0x100B5F24u)), saved);
+    Obj0253A048* obj = gabi::call<Obj0253A048*>(0x022A4D44, gabi::at<void>(g_100B5F24.get()), saved);
     u32 result = gabi::call_ptr<u32>(obj->mVTable0xC->mFunc0x2C, obj);
     if (result == 1) {
         obj->mField0x28 = 1;
     }
-    Holder0253A048* holder = gabi::call<Holder0253A048*>(0x0211CF98, gabi::at<Holder0253A048>(gabi::load<u32>(0x100B5F3Cu)));
+    Holder0253A048* holder = gabi::call<Holder0253A048*>(0x0211CF98, gabi::at<Holder0253A048>(g_100B5F3C.get()));
     holder->mField0x14 = 1;
     return holder;
 }

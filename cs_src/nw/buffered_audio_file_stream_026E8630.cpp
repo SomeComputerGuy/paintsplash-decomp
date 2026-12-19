@@ -1,18 +1,10 @@
 #include "paintsplash.h"
+#include "Class_026E8630.h"
 
-struct BufferedAudioFileStream026E8630 {
-    u8 _pad0x90[0x90];
-    be<u32> mBuffer;
-    be<u32> mBufferSize;
-};
-
-PAINTSPLASH_OFFSET(BufferedAudioFileStream026E8630, mBuffer, 0x90);
-PAINTSPLASH_OFFSET(BufferedAudioFileStream026E8630, mBufferSize, 0x94);
-
-static u32 hasBuffer_026E8630(BufferedAudioFileStream026E8630* self)
+static u32 hasBuffer_026E8630(Class_026E8630* self)
 {
     PAINTSPLASH_FUNC(0x026E8630, u32, self);
-    if (!self->mBuffer || !self->mBufferSize) return 0;
+    if (!self->field_0x90 || !self->field_0x94) return 0;
     return 1;
 }
 

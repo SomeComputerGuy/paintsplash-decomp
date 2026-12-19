@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SourceValues0255B0D0 {
     u8 _pad0x27C[0x27C];
@@ -36,7 +37,7 @@ static void copyValuesAndRegister_0255B0D0(u32 argument, Dest0255B0D0* dest)
     dest->mField0x4 = value;
     value = source->mField0x284.get();
     dest->mField0x8 = value;
-    Singleton0255B0D0* singleton = gabi::call<Singleton0255B0D0*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Singleton0255B0D0* singleton = gabi::call<Singleton0255B0D0*>(0x0211CF98, g_100B5F3C.get());
     singleton->mField0x14 = 1u;
 }
 

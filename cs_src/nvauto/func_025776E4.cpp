@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_025776E4 {
     u8 sp8[0x4];
@@ -24,18 +25,18 @@ static void func_025776E4(s32 arg0, s32 arg1, s32 arg2, f32 farg0)
     u32 temp_retR4;
 
     callRet0 = gabi::call<s32>(0x0211E564, arg1);
-    temp_ret = gabi::call<s32>(0x02318438, gabi::load<s32>(0x100B5F08u), callRet0); temp_retR4 = gabi::cpu->r[4];
+    temp_ret = gabi::call<s32>(0x02318438, (s32)g_100B5F08.get(), callRet0); temp_retR4 = gabi::cpu->r[4];
     temp_r3 = (u32)temp_ret;
     var_r31 = temp_r3;
     gabi::call_ptr<void>(gabi::load<u32>(gabi::load<u32>(temp_r3 + 0x974) + 0xB4), temp_r3, temp_retR4, gabi::load<f32>(arg2), gabi::load<f32>(arg2 + 4), gabi::load<f32>(arg2 + 8));
     gabi::call<void>(0x02261DA8, (s32)var_r31, farg0);
     gabi::call<void>(0x022634A0, (s32)var_r31, 1, farg0);
-    temp_r3_2 = gabi::call<s32>(0x02323844, gabi::load<s32>(0x100B5EF0u));
+    temp_r3_2 = gabi::call<s32>(0x02323844, (s32)g_100B5EF0.get());
     callRet1 = gabi::call<s32>(0x02320708, temp_r3_2);
     if (callRet1 == 0) {
         gabi::call<void>(0x02318510, (s32)var_r31);
-        gabi::call<void>(0x0231876C, gabi::load<s32>(0x100B5F08u));
-        callRet2 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        gabi::call<void>(0x0231876C, (s32)g_100B5F08.get());
+        callRet2 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         gabi::store<s32>(callRet2 + 0x14, 1);
     } else {
         temp_r3_3 = gabi::call<s32>(0x02320708, temp_r3_2);
@@ -48,8 +49,8 @@ static void func_025776E4(s32 arg0, s32 arg1, s32 arg2, f32 farg0)
             } while (gabi::call<s32>(0x02317740, temp_r3_4) != 0);
         }
         gabi::call<void>(0x02318594, (s32)var_r31, var_r30);
-        gabi::call<void>(0x0231876C, gabi::load<s32>(0x100B5F08u));
-        callRet4 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        gabi::call<void>(0x0231876C, (s32)g_100B5F08.get());
+        callRet4 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         gabi::store<s32>(callRet4 + 0x14, 1);
     }
     if (var_r31 != 0u) {

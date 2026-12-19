@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Pair024C0218 {
     be<u32> mField0x0;
@@ -30,7 +31,7 @@ static u32 copyPairCall025A4148_024C0218(Pair024C0218* source, f32 value)
     gabi::call<void>(0x025A4148, local, value);
     u32 holder;
     {
-        holder = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+        holder = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
         gabi::at<GlobalHolder024C0218>(holder)->mField0x14 = 1u;
     }
     return holder;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Self024F954C);
 
@@ -16,7 +17,7 @@ static void forwardFloatsThroughShiftedHolder024F954C(Self024F954C* self, f32 fi
     u32 holder = gabi::call<u32>(0x021348B0, firstResult);
     u32 shiftedHolder = gabi::call<u32>(0x021B5718, holder);
     gabi::call<void>(0x0213B704, shiftedHolder, first, second, third);
-    gabi::call<GlobalHolder024F954C*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu))->mField0x14 = 1u;
+    gabi::call<GlobalHolder024F954C*>(0x0211CF98, g_100B5F3C.get())->mField0x14 = 1u;
 }
 
 VERIFY(0x024F954C, forwardFloatsThroughShiftedHolder024F954C);

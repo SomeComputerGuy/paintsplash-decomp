@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_025AAAA8.h"
 
 struct Vtbl025AAAA8 {
     u8 _pad0x34[0x34];
@@ -10,19 +11,13 @@ struct Node025AAAA8 {
     gptr<Vtbl025AAAA8> mField0x18;
 };
 
-struct Self025AAAA8 {
-    u8 _pad0xD0[0xD0];
-    be<u8> mField0xD0;
-};
-
 PAINTSPLASH_OFFSET(Vtbl025AAAA8, mField0x34, 0x34);
 PAINTSPLASH_OFFSET(Node025AAAA8, mField0x18, 0x18);
-PAINTSPLASH_OFFSET(Self025AAAA8, mField0xD0, 0xD0);
 
-static void notify025AAAA8(Self025AAAA8* self, f32 f1, f32 f2)
+static void notify025AAAA8(Class_025AAAA8* self, f32 f1, f32 f2)
 {
     PAINTSPLASH_FUNC(0x025AAAA8, void, self, f1, f2);
-    if (self->mField0xD0.get() != 0u) {
+    if (self->field_0xD0.get() != 0u) {
         gabi::call<void>(0x025A2C10u, self, f1, f2);
         return;
     }

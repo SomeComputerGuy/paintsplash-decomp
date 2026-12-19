@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0222C98C.h"
 
 struct LinkedEntry0222C98C {
     u8 _pad0x5C[0x5C];
@@ -13,17 +14,10 @@ PAINTSPLASH_OFFSET(LinkedEntry0222C98C, mField0x5C, 0x5C);
 PAINTSPLASH_OFFSET(LinkedEntry0222C98C, mField0x78, 0x78);
 PAINTSPLASH_OFFSET(LinkedEntry0222C98C, mField0x86, 0x86);
 
-struct EntryList0222C98C {
-    u8 _pad0x18[0x18];
-    be<u32> mCount0x18;
-};
-
-PAINTSPLASH_OFFSET(EntryList0222C98C, mCount0x18, 0x18);
-
-static void clearLinkedEntries_0222C98C(EntryList0222C98C* self)
+static void clearLinkedEntries_0222C98C(Class_0222C98C* self)
 {
     PAINTSPLASH_FUNC(0x0222C98C, void, self);
-    u32 count = self->mCount0x18; u32 index = 0; u32 byteOffset = 0;
+    u32 count = self->field_0x18; u32 index = 0; u32 byteOffset = 0;
     if (index < count) {
         do {
             u32 slot = gabi::ea(self) + 0x1Cu + byteOffset; u32 entryAddr = *gabi::at<be<u32>>(slot);
@@ -32,7 +26,7 @@ static void clearLinkedEntries_0222C98C(EntryList0222C98C* self)
                 if (value != 0) {
                     gabi::call<void>(0x022307E0, value);
                 }
-                gabi::call<void>(0x0222CBB0, entryAddr); *gabi::at<be<u32>>(slot) = 0; count = self->mCount0x18;
+                gabi::call<void>(0x0222CBB0, entryAddr); *gabi::at<be<u32>>(slot) = 0; count = self->field_0x18;
             }
             ++index; byteOffset += 4u;
         } while (index < count);

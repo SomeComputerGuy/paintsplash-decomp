@@ -1,20 +1,14 @@
 #include "paintsplash.h"
-
-struct SoundArchiveReader026D0434 {
-    u8 _pad0x3C[0x3C];
-    be<u32> mInfo;
-};
+#include "Class_026D0434.h"
 
 struct ArchiveFileTable026D0434 {
     be<u32> mCount;
 };
 
-PAINTSPLASH_OFFSET(SoundArchiveReader026D0434, mInfo, 0x3C);
-
-static u32 fileCount_026D0434(SoundArchiveReader026D0434* self)
+static u32 fileCount_026D0434(Class_026D0434* self)
 {
     PAINTSPLASH_FUNC(0x026D0434, u32, self);
-    u32 table = gabi::call<u32>(0x026D0428, (u32)self->mInfo);
+    u32 table = gabi::call<u32>(0x026D0428, (u32)self->field_0x3C);
     return gabi::at<ArchiveFileTable026D0434>(table)->mCount;
 }
 

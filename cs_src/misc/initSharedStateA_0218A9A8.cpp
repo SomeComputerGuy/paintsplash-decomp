@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SharedState0218A9A8 {
     u8 _pad0xFC[0xFC];
@@ -33,9 +34,9 @@ static void initSharedStateA_0218A9A8(Holder0218A9A8* self)
     SharedState0218A9A8* state = self->mState;
     if ((s32)state->mField0x108 != 0) {
         u32 field = gabi::ea(state) + 0xFC;
-        gabi::store<f32>(field, gabi::load<f32>(0x1001DCA0));
+        gabi::store<f32>(field, g_1001DCA0.get());
         field += 4;
-        gabi::store<f32>(field, gabi::load<f32>(0x1001E654));
+        gabi::store<f32>(field, g_1001E654.get());
         field += 4;
         gabi::store<u32>(field, gabi::load<u32>(field + 8));
         field += 4;
@@ -43,7 +44,7 @@ static void initSharedStateA_0218A9A8(Holder0218A9A8* self)
         field += 8;
         gabi::store<u32>(field, 11u);
     }
-    Registry0218A9A8* registry = gabi::at<Registry0218A9A8>(gabi::load<u32>(0x100B5EC8));
+    Registry0218A9A8* registry = gabi::at<Registry0218A9A8>(g_100B5EC8.get());
     u32 found = gabi::call<u32>(0x02385674, registry, STR(0x1001F30C));
     if (registry->mField0x108 == found) {
         self->mState->mField0x114 = 0u;

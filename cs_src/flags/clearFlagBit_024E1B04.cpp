@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Input024E1B04);
 PAINTSPLASH_OPAQUE(First024E1B04);
@@ -27,11 +28,11 @@ static void clearFlagBit_024E1B04(Input024E1B04* input, u32 arg)
 {
     PAINTSPLASH_FUNC(0x024E1B04, void, input, arg);
     Mid024E1B04* mid = gabi::call<Mid024E1B04*>(0x021348B0, gabi::call<First024E1B04*>(0x02414A40, input));
-    Global024E1B04* global = gabi::call<Global024E1B04*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Global024E1B04* global = gabi::call<Global024E1B04*>(0x0211CF98, g_100B5F3C.get());
     gabi::FrameLocal<Local024E1B04> local(sizeof(u64));
     gabi::call<void>(0x021AE9C0, mid, local.get(), arg, global);
     Target024E1B04* target = gabi::call<Target024E1B04*>(0x021349C0, gabi::call<First024E1B04*>(0x02414A40, local.get()));
-    target->mField0x1F8 = target->mField0x1F8 & 0xFFFFFFFFu, target->mField0x1FC = target->mField0x1FC & 0x7FFFFFFFu, gabi::call<Global024E1B04*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu))->mField0x14 = 1;
+    target->mField0x1F8 = target->mField0x1F8 & 0xFFFFFFFFu, target->mField0x1FC = target->mField0x1FC & 0x7FFFFFFFu, gabi::call<Global024E1B04*>(0x0211CF98, g_100B5F3C.get())->mField0x14 = 1;
 }
 
 VERIFY(0x024E1B04, clearFlagBit_024E1B04);

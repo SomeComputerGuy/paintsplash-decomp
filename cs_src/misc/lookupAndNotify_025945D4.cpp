@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Resolved025945D4 {
     u8 _opaque;
@@ -24,7 +25,7 @@ static void lookupAndNotify_025945D4(Resolved025945D4* self, u32 argument)
     if (condition != 0) {
         gabi::call<void>(0x026618D0, condition, argument);
     }
-    Notified025945D4* notified = gabi::call<Notified025945D4*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Notified025945D4* notified = gabi::call<Notified025945D4*>(0x0211CF98, g_100B5F3C.get());
     notified->mField0x14 = 1;
 }
 

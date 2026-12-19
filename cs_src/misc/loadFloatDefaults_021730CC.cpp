@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatDefaults021730CC {
     be<f32> mFirst;
@@ -19,7 +20,7 @@ PAINTSPLASH_SIZE(FloatDefaults021730CC, 0x20);
 static void loadFloatDefaults_021730CC()
 {
     PAINTSPLASH_FUNC(0x021730CC, void);
-    FloatDefaults021730CC* globals = gabi::at<FloatDefaults021730CC>(0x100D69D8u); f32 first = gabi::load<f32>(0x1001C6E4u), second = gabi::load<f32>(0x1001C6E8u);
+    FloatDefaults021730CC* globals = gabi::at<FloatDefaults021730CC>(0x100D69D8u); f32 first = g_1001C6E4.get(), second = g_1001C6E8.get();
     be<f32>* floatOut = &globals->mFirst;
     be<u32>* wordOut = reinterpret_cast<be<u32>*>(floatOut) + 4;
     *floatOut++ = first, *floatOut++ = second, *floatOut = second, *wordOut++ = 0u, *wordOut++ = 0u, *wordOut++ = 0u, *wordOut = 0u;

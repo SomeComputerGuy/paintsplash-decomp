@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0215C208.h"
 
 struct Other_0215C208 {
     be<u32> mWord0x00;
@@ -18,11 +19,6 @@ struct First_0215C208 {
     be<u8> mField0x01;
 };
 
-struct Self_0215C208 {
-    u8 _pad0x120[0x120];
-    be<u32> mField0x120;
-};
-
 struct Frame_0215C208 {
     be<u32> mWord0x00;
     be<u32> mWord0x04;
@@ -34,9 +30,8 @@ PAINTSPLASH_OFFSET(Mid_0215C208, mField0x120, 0x120);
 PAINTSPLASH_OFFSET(Mid_0215C208, mField0x530, 0x530);
 PAINTSPLASH_OFFSET(Mid_0215C208, mField0x534, 0x534);
 PAINTSPLASH_OFFSET(First_0215C208, mField0x01, 0x01);
-PAINTSPLASH_OFFSET(Self_0215C208, mField0x120, 0x120);
 
-static void forwardValues_0215C208(Self_0215C208* self, u32 arg4, Other_0215C208* other, u32 arg6, u32 arg7)
+static void forwardValues_0215C208(Class_0215C208* self, u32 arg4, Other_0215C208* other, u32 arg6, u32 arg7)
 {
     PAINTSPLASH_FUNC(0x0215C208, void, self, arg4, other, arg6, arg7);
     First_0215C208* first = gabi::call<First_0215C208*>(0x02134AD0, gabi::call<u32>(0x02414A40, gabi::at<u8>(gabi::ea(self) + 0x530)));
@@ -53,7 +48,7 @@ static void forwardValues_0215C208(Self_0215C208* self, u32 arg4, Other_0215C208
         gabi::call<void>(0x02164468, first, arg4, frame.get(), arg6, arg7);
     }
     Mid_0215C208* mid2 = gabi::call<Mid_0215C208*>(0x02134D2C, gabi::call<u32>(0x02414A40, other));
-    mid2->mField0x120 = mid2->mField0x120 | 4u, self->mField0x120 = self->mField0x120 | 4u;
+    mid2->mField0x120 = mid2->mField0x120 | 4u, self->field_0x120 = self->field_0x120 | 4u;
 }
 
 VERIFY(0x0215C208, forwardValues_0215C208);

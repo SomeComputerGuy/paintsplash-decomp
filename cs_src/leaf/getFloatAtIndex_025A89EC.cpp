@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Entry025A89EC {
     u8 _pad0x48[0x48];
@@ -23,7 +24,7 @@ static f32 getFloatAtIndex_025A89EC(Object025A89EC* self, s32 index)
         Entry025A89EC* entry = gabi::at<Entry025A89EC>(gabi::ea(self->mEntries0x48.get()) + ((u32)index * 0x68u));
         return entry->mValue0x48;
     }
-    return gabi::load<f32>(0x10087668u);
+    return g_10087668.get();
 }
 
 VERIFY(0x025A89EC, getFloatAtIndex_025A89EC);

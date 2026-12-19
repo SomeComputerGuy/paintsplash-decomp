@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Record022500D4 {
     be<u32> mFirst0x0;
@@ -13,7 +14,7 @@ PAINTSPLASH_OFFSET(Record022500D4, mThird0x8, 8);
 static void initGlobalRecord_022500D4()
 {
     PAINTSPLASH_FUNC(0x022500D4, void);
-    u32 record = gabi::load<u32>(0x100B4930u);
+    u32 record = g_100B4930.get();
     if (record == 0u) {
         record = gabi::call<u32>(0x02413DAC, 12u);
         if (record != 0u) record = gabi::call<u32>(0x02250088, record);

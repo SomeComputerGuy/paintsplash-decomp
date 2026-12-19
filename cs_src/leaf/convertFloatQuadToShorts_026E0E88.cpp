@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ShortQuad026E0E88 {
     be<u16> mShort0x0;
@@ -31,12 +32,12 @@ static void convertFloatQuadToShorts_026E0E88(u32 unused0x3, ShortQuad026E0E88* 
         converted = gabi::call<u32>(0x026E0A8C, source->mValue0xC.get());
         firstOut->mShort0xC = (u16)converted, firstOut->mShort0xE = 0u;
         if ((s32)flag0x8 != 0) {
-            if (gabi::load<u32>(0x100D2600u) == 0u) {
-                gabi::store<u32>(0x100D2600u, 1u);
+            if (g_100D2600.get() == 0u) {
+                g_100D2600 = 1u;
                 gabi::call<void>(0x026DABF0, 0x100D1D10u);
                 gabi::call<void>(0x0274626C, 0x100CE4ECu);
             }
-            if ((s32)gabi::load<u32>(0x100D1D24u) == 2) {
+            if ((s32)g_100D1D24.get() == 2) {
                 converted = gabi::call<u32>(0x026E0A8C, source->mValue0x0.get());
                 secondOut->mShort0x0 = (u16)converted, secondOut->mShort0x2 = 0u;
                 converted = gabi::call<u32>(0x026E0A8C, source->mValue0x4.get());

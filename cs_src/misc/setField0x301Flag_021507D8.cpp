@@ -1,15 +1,9 @@
 #include "paintsplash.h"
+#include "Class_021507D8.h"
 
-struct setField0x301FlagObj {
-    u8 _pad0x301[0x301];
-    be<u8> mField0x301;
-};
-
-PAINTSPLASH_OFFSET(setField0x301FlagObj, mField0x301, 0x301);
-
-static void setField0x301Flag(setField0x301FlagObj* self)
+static void setField0x301Flag(Class_021507D8* self)
 {
     PAINTSPLASH_FUNC(0x021507D8, void, self);
-    self->mField0x301 = 1;
+    self->field_0x301 = 1;
 }
 VERIFY(0x021507D8, setField0x301Flag);

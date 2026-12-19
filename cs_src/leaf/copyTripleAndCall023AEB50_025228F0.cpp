@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec3u025228F0 {
     be<u32> mX;
@@ -46,7 +47,7 @@ static GlobalCtx025228F0* copyTripleAndCall023AEB50_025228F0(Vec3u025228F0* self
         Mid24025228F0* result2 = gabi::call_ptr<Mid24025228F0*>(mid2->mHolder0x24->mFn0xD4.get(), mid2);
         gabi::call<void>(0x023AEB50, local.get(), result2);
     }
-    GlobalCtx025228F0* ctx = gabi::call<GlobalCtx025228F0*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    GlobalCtx025228F0* ctx = gabi::call<GlobalCtx025228F0*>(0x0211CF98, g_100B5F3C.get());
     ctx->mField0x14 = 1u;
     {
         *self = *local.get();

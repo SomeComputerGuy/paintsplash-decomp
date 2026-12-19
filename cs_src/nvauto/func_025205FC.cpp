@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_025205FC {
     u8 sp8[0xC];
@@ -27,7 +28,7 @@ loop_2:
         gabi::call<void>(0x02007604, arg1, var_r31);
         temp_r3 = gabi::call<s32>(0x0226DBCC, (s32)gabi::cpu->r[3]);
         if (temp_r3 != 0 && gabi::call<s32>(0x0228A754, (s32)gabi::ea(frame.get()->sp8), temp_r3) != 0) {
-            callRet1 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+            callRet1 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
             gabi::store<s32>(callRet1 + 0x14, 1);
             gabi::call<void>(0x0228A730, (s32)gabi::ea(frame.get()->sp8), 2);
             return var_r31;
@@ -35,14 +36,14 @@ loop_2:
         var_r28 -= 1;
         var_r31 += 1;
         if (var_r28 == 0) {
-            callRet2 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+            callRet2 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
             gabi::store<s32>(callRet2 + 0x14, 1);
             gabi::call<void>(0x0228A730, (s32)gabi::ea(frame.get()->sp8), 2);
             return -1;
         }
         goto loop_2;
     }
-    callRet3 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    callRet3 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     gabi::store<s32>(callRet3 + 0x14, 1);
     gabi::call<void>(0x0228A730, (s32)gabi::ea(frame.get()->sp8), 2);
     return -1;

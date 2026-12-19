@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Singleton024D15F4 {
     u8 _pad0x14[0x14];
@@ -24,8 +25,8 @@ static void copyAndInitFloatFields_024D15F4(u32 self)
     PAINTSPLASH_FUNC(0x024D15F4, void, self);
     u32 object = gabi::call<u32>(0x021348B0, gabi::call<u32>(0x02414A40, self));
     FloatObject024D15F4* floatObject = gabi::at<FloatObject024D15F4>(object);
-    floatObject->mField0x1B8 = floatObject->mField0x130, floatObject->mField0x1BC = gabi::load<f32>(0x1005C45Cu);
-    Singleton024D15F4* singleton = gabi::at<Singleton024D15F4>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    floatObject->mField0x1B8 = floatObject->mField0x130, floatObject->mField0x1BC = g_1005C45C.get();
+    Singleton024D15F4* singleton = gabi::at<Singleton024D15F4>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     singleton->mField0x14 = 1;
 }
 

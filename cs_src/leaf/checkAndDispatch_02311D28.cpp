@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct CheckedObject02311D28 {
     u8 _pad0x921C[0x921C];
@@ -33,7 +34,7 @@ static u32 checkAndDispatch_02311D28(u32 self)
     }
     checked = gabi::at<CheckedObject02311D28>(gabi::call<u32>(0x02306A78, self));
     if (checked->mField0x921D == 0) {
-        Mid02311D28* mid = gabi::at<Mid02311D28>(gabi::call<u32>(0x02323844, gabi::load<u32>(0x100B5EF0u)));
+        Mid02311D28* mid = gabi::at<Mid02311D28>(gabi::call<u32>(0x02323844, g_100B5EF0.get()));
         if (mid != nullptr) {
             Inner02311D28* inner = mid->mInner0x974.get();
             gabi::call_ptr<void>(inner->mFunc0x10C.get(), mid, 0x10036A18u, 0u, 0u);

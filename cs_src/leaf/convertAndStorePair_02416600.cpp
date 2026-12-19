@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ConvertSlot02416600 {
     be<u32> mValue0x00;
@@ -8,7 +9,7 @@ static u32 convertAndStorePair_02416600(u32 self, f32 first, f32 second)
 {
     PAINTSPLASH_FUNC(0x02416600, u32, self, first, second);
     gabi::Local<ConvertSlot02416600> slot;
-    u32 manager = gabi::load<u32>(0x100B5EC8u);
+    u32 manager = g_100B5EC8.get();
     u32 hashed = gabi::call<u32>(0x02385674, manager, 0x10044044u);
     u32 diff = gabi::load<u32>(manager + 0x108u) ^ hashed;
     u32 leading = diff != 0u ? (u32)__builtin_clz(diff) : 32u;

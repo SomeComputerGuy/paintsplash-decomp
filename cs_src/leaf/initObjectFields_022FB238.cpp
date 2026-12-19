@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct InitObject022FB238 {
     u8 _pad0x10[0x10];
@@ -40,7 +41,7 @@ static u32 initObjectFields_022FB238(InitObject022FB238* self, u32 argR4, u32 ar
     }
     InitObject022FB238* obj = gabi::at<InitObject022FB238>(object);
     gabi::call<void>(0x022F4DBC, obj, argR4, argR5);
-    f32 constA = gabi::load<f32>(0x100352A0u), constB = gabi::load<f32>(0x1003529Cu);
+    f32 constA = g_100352A0.get(), constB = g_1003529C.get();
     obj->mField0x94 = constA, obj->mField0x24 = 0x100352A8u, obj->mField0x71 = 1u,
     obj->mField0x88 = constB, obj->mField0x10 = 0x45u, obj->mField0x70 = 1u, obj->mField0x80 = 0u,
     obj->mField0x90 = constA, obj->mField0x9C = constA, obj->mField0x64 = 2u, obj->mField0x8C = 0u,

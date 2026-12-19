@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec302147D74 {
     be<f32> mX;
@@ -65,7 +66,7 @@ static Obj02147D74* initializeObject02147D74(Obj02147D74* self)
     gabi::store<u32>(base + 0x4u, 0);
     initBlock16_02147D74(base + 8u);
     gabi::store<u32>(base + 0x18u, 0);
-    f32 value = gabi::load<f32>(0x10019A4C);
+    f32 value = g_10019A4C.get();
     initVec302147D74(base + 0x1Cu, value);
     initVec302147D74(base + 0x28u, value);
     gabi::store<f32>(base + 0x3Cu, value);

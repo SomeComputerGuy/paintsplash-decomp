@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 
 struct Flag14Holder {
@@ -14,8 +15,8 @@ struct OpaqueFirstBDE0 {
 static OpaqueFirstBDE0* registerFirst0248BDE0()
 {
     PAINTSPLASH_FUNC(0x0248BDE0, OpaqueFirstBDE0*);
-    auto* first = gabi::call<OpaqueFirstBDE0*>(0x0212F194, gabi::load<u32>(0x100B5F40));
-    auto* flagHolder = gabi::call<Flag14Holder*>(0x0211CF98, gabi::at<Flag14Holder>(gabi::load<u32>(0x100B5F3C)));
+    auto* first = gabi::call<OpaqueFirstBDE0*>(0x0212F194, g_100B5F40.get());
+    auto* flagHolder = gabi::call<Flag14Holder*>(0x0211CF98, gabi::at<Flag14Holder>(g_100B5F3C.get()));
     flagHolder->mField0x14 = 1;
     return first;
 }

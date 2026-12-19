@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02698048.h"
 
-struct ResourceFont02698014 {
-    u8 _pad0x8[0x8];
-    be<u32> mFile;
-};
-
-PAINTSPLASH_OFFSET(ResourceFont02698014, mFile, 0x8);
-
-static u32 unload02698014(ResourceFont02698014* self)
+static u32 unload02698014(Class_02698048* self)
 {
     PAINTSPLASH_FUNC(0x02698014, u32, self);
-    u32 result = self->mFile;
+    u32 result = self->field_0x8;
     if (result != 0) {
         result = gabi::call<u32>(0x02698B44, self);
     }

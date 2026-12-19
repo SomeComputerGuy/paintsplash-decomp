@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object0216C1DC {
     u8 _pad0x448[0x448];
@@ -17,7 +18,7 @@ static void init0216C1DC(Object0216C1DC* self)
 {
     PAINTSPLASH_FUNC(0x0216C1DC, void, self);
     if (self->mField0x471.get() != 0u) {
-        gabi::call<void>(0x0216BDC0u, self, gabi::load<u32>(0x100B5F54u) + 0x10u);
+        gabi::call<void>(0x0216BDC0u, self, g_100B5F54.get() + 0x10u);
         gabi::call<void>(0x0216A630u, self->mField0x448.get());
     }
     self->mField0x46F = 1;

@@ -1,15 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02675BC0.h"
 
-struct Holder026761F0 {
-    be<u32> mField0x0;
-};
-
-PAINTSPLASH_OFFSET(Holder026761F0, mField0x0, 0x00);
-
-static f32 resolveAndForward_026761F0(Holder026761F0* self, f32 first, f32 second)
+static f32 resolveAndForward_026761F0(Class_02675BC0* self, f32 first, f32 second)
 {
     PAINTSPLASH_FUNC(0x026761F0, f32, self, first, second);
-    u32 resolved = self->mField0x0;
+    u32 resolved = self->field_0x0;
     if (resolved == 0) {
         return first;
     }

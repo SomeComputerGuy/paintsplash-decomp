@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj02310700 {
     u8 _pad0x8[0x8];
@@ -26,7 +27,7 @@ static Obj02310700* ensureObject02310700_02310700(Obj02310700* self, u32 argumen
     }
     gabi::call<void>(0x0230696C, self, argument);
     u32 tailAddress = gabi::ea(self) + 0x18u;
-    self->mField0xC = 0, self->mField0x10 = gabi::load<f32>(0x1003689Cu), self->mPtr0x8 = 0x10036934u, self->mField0x14 = tailAddress ^ tailAddress;
+    self->mField0xC = 0, self->mField0x10 = g_1003689C.get(), self->mPtr0x8 = 0x10036934u, self->mField0x14 = tailAddress ^ tailAddress;
     if (tailAddress == 0) {
         u32 allocated = gabi::call<u32>(0x02413DAC, 0x8u);
         if (allocated == 0) return self;

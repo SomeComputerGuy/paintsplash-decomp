@@ -1,29 +1,24 @@
 #include "paintsplash.h"
-
-struct Self026A2028 {
-    u8 _padBase[16];
-    be<u32> mEntries;
-};
-
-PAINTSPLASH_OFFSET(Self026A2028, mEntries, 16);
+#include "Class_026A1F90.h"
+#include "g_globals.h"
 
 struct ScaleLocal026A2028 {
     be<f32> mValue;
 };
 
-static void update026A2028(Self026A2028* self, u32 dest, f32 value)
+static void update026A2028(Class_026A1F90* self, u32 dest, f32 value)
 {
     PAINTSPLASH_FUNC(0x026A2028, void, self, dest, value);
     u32 count = gabi::load<u8>(gabi::ea(self) + 10);
     if ((s32)count == 0) {
         return;
     }
-    f32 scale = gabi::load<f32>(0x1009EE0C);
+    f32 scale = g_1009EE0C.get();
     u32 base = gabi::ea(self) + 16;
     u32 step = 0;
     gabi::Local<ScaleLocal026A2028> local;
     for (;;) {
-        u32 entryOffset = (u32)self->mEntries;
+        u32 entryOffset = (u32)self->field_0x10;
         u32 entryAddr = (s32)entryOffset == 0 ? 0 : base + entryOffset;
         u32 itemAddr = entryAddr + step;
         local->mValue =

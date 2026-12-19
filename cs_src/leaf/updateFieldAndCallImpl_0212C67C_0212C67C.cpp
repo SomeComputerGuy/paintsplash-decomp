@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct NestedObject0212C67C {
     u8 _pad0x188[0x188];
@@ -20,7 +21,7 @@ PAINTSPLASH_OFFSET(Object0212C67C, mField0x194, 0x194);
 static void updateFieldAndCallImpl_0212C67C(Object0212C67C* self, u32 index)
 {
     PAINTSPLASH_FUNC(0x0212C67C, void, self, index);
-    self->mField0x194 = gabi::load<f32>(0x10016E74u);
+    self->mField0x194 = g_10016E74.get();
     gabi::call<void>(0x0235E064, (u32)self->mNested0xC->mField0x188, index);
 }
 

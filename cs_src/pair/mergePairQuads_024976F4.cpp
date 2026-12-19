@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Pair024976F4 {
     be<u32> mValue0x0;
@@ -34,7 +35,7 @@ static void mergePairQuads_024976F4(Pair024976F4* first, Pair024976F4* second, f
     gabi::Local<Quad024976F4> firstLocal;
     gabi::Local<Quad024976F4> secondLocal;
     firstLocal->mValue0x0.set(first->mValue0x0.get()), firstLocal->mValue0x4.set(first->mValue0x4.get()), firstLocal->mValue0x8.set(0u), firstLocal->mValue0xC.set(0u), secondLocal->mValue0x0.set(second->mValue0x0.get()), secondLocal->mValue0x4.set(second->mValue0x4.get()), secondLocal->mValue0x8.set(0u), secondLocal->mValue0xC.set(0u);
-    gabi::call<void>(0x0212B9C0, gabi::load<u32>(gabi::load<u32>(0x100B5F40u) + 0x7Cu), 0u, firstLocal.get(), secondLocal.get()), gabi::call<RegisteredSingleton024976F4*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu))->mRegistered0x14 = 1u;
+    gabi::call<void>(0x0212B9C0, gabi::load<u32>(g_100B5F40.get() + 0x7Cu), 0u, firstLocal.get(), secondLocal.get()), gabi::call<RegisteredSingleton024976F4*>(0x0211CF98, g_100B5F3C.get())->mRegistered0x14 = 1u;
 }
 
 VERIFY(0x024976F4, mergePairQuads_024976F4);

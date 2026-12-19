@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SoundVoice026E3D34 {
     be<u32> mField0x0;
@@ -29,7 +30,7 @@ static SoundVoice026E3D34* createSoundVoice026E3D34(SoundVoice026E3D34* self)
             return object;
         }
     }
-    f32 gain = gabi::load<f32>(0x100AA5D0u);
+    f32 gain = g_100AA5D0.get();
     object->mField0x4 = 0,
     object->mField0x8 = 0,
     object->mField0x0 = 0;

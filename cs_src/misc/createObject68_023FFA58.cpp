@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object68_023FFA58 {
     u8 _pad0x18[0x18];
@@ -28,7 +29,7 @@ static Object68_023FFA58* createObject68_023FFA58(Object68_023FFA58* self)
         slot = gabi::call<u32>(0x02413DAC, 0x10u);
     }
     if (slot != 0) {
-        f32 first = gabi::load<f32>(0x100434F8u), second = gabi::load<f32>(0x10043538u);
+        f32 first = g_100434F8.get(), second = g_10043538.get();
         gabi::store<u32>(slot, 0), gabi::store<f32>(slot + 4, first), gabi::store<f32>(slot + 0xC, second), gabi::store<f32>(slot + 8, first);
     }
     slot = base + 0x64;

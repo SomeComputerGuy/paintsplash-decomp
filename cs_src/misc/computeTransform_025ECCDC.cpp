@@ -1,15 +1,5 @@
 #include "paintsplash.h"
-
-struct TransformInput025ECCDC {
-    u8 _pad0x4C4[0x4C4];
-    be<f32> mField0x4C4;
-    be<u16> mField0x4C8;
-    be<u16> mField0x4CA;
-};
-
-PAINTSPLASH_OFFSET(TransformInput025ECCDC, mField0x4C4, 0x4C4);
-PAINTSPLASH_OFFSET(TransformInput025ECCDC, mField0x4C8, 0x4C8);
-PAINTSPLASH_OFFSET(TransformInput025ECCDC, mField0x4CA, 0x4CA);
+#include "Class_025ECCDC.h"
 
 static f32 biasedU16_025ECCDC(u16 value, f64 subtract)
 {
@@ -19,12 +9,12 @@ static f32 biasedU16_025ECCDC(u16 value, f64 subtract)
     return (f32)(biased - subtract);
 }
 
-static u32 computeTransform_025ECCDC(TransformInput025ECCDC* self, u32 passthrough)
+static u32 computeTransform_025ECCDC(Class_025ECCDC* self, u32 passthrough)
 {
     PAINTSPLASH_FUNC(0x025ECCDC, u32, self, passthrough);
     f64 magic = gabi::at<be<f64>>(0x1008B4A8u)[0];
-    f32 first = biasedU16_025ECCDC(self->mField0x4C8, magic);
-    f32 second = biasedU16_025ECCDC(self->mField0x4CA, magic) * (first - first + 1);
+    f32 first = biasedU16_025ECCDC(self->field_0x4C8, magic);
+    f32 second = biasedU16_025ECCDC(self->field_0x4CA, magic) * (first - first + 1);
     f32 k0 = gabi::at<be<f32>>(0x1008B4A0u)[0] * (second - second + 1);
     f32 productA = first * k0;
     f32 productB = second * k0 * (productA - productA + 1);
@@ -32,7 +22,7 @@ static u32 computeTransform_025ECCDC(TransformInput025ECCDC* self, u32 passthrou
     f32 shifted = difference - gabi::at<be<f32>>(0x1008B4B4u)[0];
     f32 sum = shifted + gabi::at<be<f32>>(0x1008B4B8u)[0];
     sum = sum + gabi::at<be<f32>>(0x1008B4BCu)[0];
-    f32 combined = self->mField0x4C4 + sum;
+    f32 combined = self->field_0x4C4 + sum;
     return gabi::call<u32>(0x025E4318, gabi::ea(self) + 0x4D4, passthrough, (f32)gabi::at<be<f32>>(0x1008B49Cu)[0], combined, (f32)gabi::at<be<f32>>(0x1008B4C0u)[0]);
 }
 

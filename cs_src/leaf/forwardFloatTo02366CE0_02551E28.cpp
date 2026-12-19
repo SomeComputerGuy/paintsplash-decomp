@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Object02551E28);
 
@@ -29,7 +30,7 @@ PAINTSPLASH_OFFSET(Level102551E28, mField0x188, 0x188);
 static void forwardFloatTo02366CE0_02551E28(f32 firstValue)
 {
     PAINTSPLASH_FUNC(0x02551E28, void, firstValue);
-    Object02551E28* object = gabi::at<Level102551E28>(gabi::load<u32>(0x100B5EECu))->mField0x188->mField0x8->mField0x5C->mField0x0.get();
+    Object02551E28* object = gabi::at<Level102551E28>(g_100B5EEC.get())->mField0x188->mField0x8->mField0x5C->mField0x0.get();
     if (!object) return;
     gabi::call<void>(0x02366CE0, object, firstValue);
 }

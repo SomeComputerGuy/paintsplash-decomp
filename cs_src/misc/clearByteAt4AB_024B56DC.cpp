@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ByteOwner024B56DC {
     u8 _pad0x80[0x80];
@@ -23,13 +24,13 @@ PAINTSPLASH_OFFSET(GlobalHolder024B56DC, mField0x14, 0x14);
 static u32 clearByteAt4AB_024B56DC()
 {
     PAINTSPLASH_FUNC(0x024B56DC, u32);
-    u32 owner = gabi::load<u32>(0x100B5F40u);
+    u32 owner = g_100B5F40.get();
     u32 target = gabi::at<ByteOwner024B56DC>(owner)->mField0x80;
     u32 result = gabi::call<u32>(0x02159148, target, 0u);
     gabi::at<ByteTarget024B56DC>(result)->mField0x4AB = 0u;
     u32 holder;
     {
-        holder = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+        holder = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
         gabi::at<GlobalHolder024B56DC>(holder)->mField0x14 = 1u;
     }
     return holder;

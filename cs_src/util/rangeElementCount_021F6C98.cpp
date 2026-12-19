@@ -1,21 +1,13 @@
 #include "paintsplash.h"
+#include "Class_021F6C98.h"
 
-struct Range_021F6C98 {
-    u8 _pad0x0[0x4];
-    be<u32> mBegin;
-    be<u32> mEnd;
-};
-
-PAINTSPLASH_OFFSET(Range_021F6C98, mBegin, 0x4);
-PAINTSPLASH_OFFSET(Range_021F6C98, mEnd, 0x8);
-
-static u32 countRangeElements_021F6C98(Range_021F6C98* self)
+static u32 countRangeElements_021F6C98(Class_021F6C98* self)
 {
     PAINTSPLASH_FUNC(0x021F6C98, u32, self);
-    u32 begin = self->mBegin;
+    u32 begin = self->field_0x4;
     if (begin == 0)
         return 0;
-    u32 end = self->mEnd;
+    u32 end = self->field_0x8;
     return (u32)(((s32)(end - begin)) >> 2);
 }
 

@@ -1,19 +1,12 @@
 #include "paintsplash.h"
+#include "Class_02400C64.h"
+#include "g_globals.h"
 
-struct ClampedFields02400C2C {
-    u8 _pad0x0[0x8];
-    be<f32> mField0x08;
-    be<f32> mField0x0C;
-};
-
-PAINTSPLASH_OFFSET(ClampedFields02400C2C, mField0x08, 0x08);
-PAINTSPLASH_OFFSET(ClampedFields02400C2C, mField0x0C, 0x0C);
-
-static void storeClampedField_02400C2C(ClampedFields02400C2C* self, f32 firstValue, f32 secondValue)
+static void storeClampedField_02400C2C(Class_02400C64* self, f32 firstValue, f32 secondValue)
 {
     PAINTSPLASH_FUNC(0x02400C2C, void, self, firstValue, secondValue);
-    f32 limit = gabi::load<f32>(0x10043618u);
-    self->mField0x08 = firstValue, self->mField0x0C = secondValue < limit ? limit : secondValue;
+    f32 limit = g_10043618.get();
+    self->field_0x8 = firstValue, self->field_0xC = secondValue < limit ? limit : secondValue;
 }
 
 VERIFY(0x02400C2C, storeClampedField_02400C2C);

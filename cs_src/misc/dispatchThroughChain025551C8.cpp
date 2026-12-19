@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ChainTarget025551C8 {
     u8 _opaque;
@@ -53,7 +54,7 @@ PAINTSPLASH_OFFSET(DerefInput025551C8, mField0x1C, 0x1C);
 static void dispatchThroughChain025551C8(DerefInput025551C8* self)
 {
     PAINTSPLASH_FUNC(0x025551C8, void, self);
-    ChainLevel1025551C8* level1 = gabi::at<ChainLevel0025551C8>(gabi::load<u32>(0x100B5EECu))->mField0x188.get();
+    ChainLevel1025551C8* level1 = gabi::at<ChainLevel0025551C8>(g_100B5EEC.get())->mField0x188.get();
     ChainLevel2025551C8* level2 = level1->mField0x4.get();
     ChainLevel3025551C8* level3 = level2->mField0x1BC.get();
     ChainLevel4025551C8* level4 = level3->mField0x0.get();

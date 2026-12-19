@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Derived024E7000 {
     u8 _pad0x0[0x120];
@@ -26,12 +27,12 @@ static u32 setBit2At0x120_024E7000(u32 self, u32 arg)
 {
     PAINTSPLASH_FUNC(0x024E7000, u32, self, arg);
     Opaque024E7000* derivedFirst = gabi::call<Opaque024E7000*>(0x021348B0, gabi::call<Opaque024E7000*>(0x02414A40, self));
-    GlobalMark024E7000* globalResult = gabi::call<GlobalMark024E7000*>(0x0211CF98, (u32)gabi::load<u32>(0x100B5F3Cu));
+    GlobalMark024E7000* globalResult = gabi::call<GlobalMark024E7000*>(0x0211CF98, (u32)g_100B5F3C.get());
     gabi::Local<Local024E7000> local;
     gabi::call<u32>(0x021AE9C0, derivedFirst, local.get(), arg, globalResult);
     Derived024E7000* derived = gabi::call<Derived024E7000*>(0x021349C0, gabi::call<Opaque024E7000*>(0x02414A40, local.get()));
     derived->mWord0x120 |= 0x0004u;
-    GlobalMark024E7000* mark = gabi::call<GlobalMark024E7000*>(0x0211CF98, (u32)gabi::load<u32>(0x100B5F3Cu));
+    GlobalMark024E7000* mark = gabi::call<GlobalMark024E7000*>(0x0211CF98, (u32)g_100B5F3C.get());
     mark->mValue0x14 = 1u;
     return gabi::ea(mark);
 }

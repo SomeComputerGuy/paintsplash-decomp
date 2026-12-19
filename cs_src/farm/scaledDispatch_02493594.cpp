@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Tmp02493594 {
     be<u32> mHi0x0;
@@ -26,13 +27,13 @@ static u32 scaledDispatch02493594(u32 self, u32 arg4, u32 arg5, u32 arg6, u32 ar
     f32 divisor = gabi::load<f32>(context + 0x164u);
     f64 magic = gabi::load<f64>(
         0x100540E8u);
-    u32 dest = gabi::load<u32>(gabi::load<u32>(0x100B5F40u) + 0x88u);
+    u32 dest = gabi::load<u32>(g_100B5F40.get() + 0x88u);
     u32 target = gabi::load<u32>(dest + 0x30u);
     gabi::FrameLocal<Tmp02493594> tmp(sizeof(Tmp02493594));
     u32 tmpAddr = gabi::ea(tmp.get());
     u32 result = gabi::call<u32>(0x02121590u, target, scaleBits02493594(tmpAddr, magic, divisor, arg4), scaleBits02493594(tmpAddr, magic, divisor, arg5), scaleBits02493594(tmpAddr, magic, divisor, arg6), scaleBits02493594(tmpAddr, magic, divisor, arg7), scaleBits02493594(tmpAddr, magic, divisor, arg8));
     u32 other = gabi::call<u32>(0x0211CF98u,
-        gabi::load<u32>(0x100B5F3Cu));
+        g_100B5F3C.get());
     gabi::store<u32>(other + 0x14u, 1);
     return result;
 }

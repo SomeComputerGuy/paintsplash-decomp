@@ -1,30 +1,18 @@
 #include "paintsplash.h"
-
-struct LinkedObject02158824 {
-    u8 _pad0x98[0x98];
-    be<u32> mField0x98;
-    be<u32> mField0x9C;
-    u8 _pad0xA0[0x178];
-    be<u32> mField0x218;
-    be<u32> mField0x21C;
-};
+#include "Class_02154A00.h"
 
 struct LocalPair02158824 {
     be<u32> mField0x0;
     be<u32> mField0x4;
 };
 
-PAINTSPLASH_OFFSET(LinkedObject02158824, mField0x98, 0x98);
-PAINTSPLASH_OFFSET(LinkedObject02158824, mField0x9C, 0x9C);
-PAINTSPLASH_OFFSET(LinkedObject02158824, mField0x218, 0x218);
-PAINTSPLASH_OFFSET(LinkedObject02158824, mField0x21C, 0x21C);
 PAINTSPLASH_OFFSET(LocalPair02158824, mField0x0, 0x0);
 PAINTSPLASH_OFFSET(LocalPair02158824, mField0x4, 0x4);
 
-static void updateLinkedObject02158824(LinkedObject02158824* self)
+static void updateLinkedObject02158824(Class_02154A00* self)
 {
     PAINTSPLASH_FUNC(0x02158824, void, self);
-    if ((self->mField0x218 | self->mField0x21C) == 0) {
+    if ((self->field_0x218 | self->field_0x21C) == 0) {
         return;
     }
     if (gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x218u) == 0) {

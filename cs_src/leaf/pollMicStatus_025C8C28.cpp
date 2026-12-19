@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self025C8C28 {
     u8 _pad0x4[4];
@@ -25,7 +26,7 @@ static void pollMicStatus_025C8C28(Self025C8C28* self)
         return;
     }
     gabi::call<void>(0xC0004650, 0x101663D0u);
-    if (gabi::load<u8>(0x10166408u) != 0) {
+    if (g_10166408.get() != 0) {
         gabi::call<void>(0x025C8434, self);
     }
     self->mDone0x24 = 0;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct IndexedObject02503A40 {
     u8 _pad0x168[0x168];
@@ -31,7 +32,7 @@ PAINTSPLASH_OFFSET(ChainC02503A40, mIndex0x19C, 0x19C);
 static void setByteViaGlobals_02503A40(u32 value)
 {
     PAINTSPLASH_FUNC(0x02503A40, void, value);
-    u32 first = gabi::load<u32>(0x100B5EECu); u32 second = gabi::load<u32>(first + 0x188u); u32 third = gabi::load<u32>(second + 0x4u); ChainB02503A40* thirdObject = gabi::at<ChainB02503A40>(third); u32 fourth = thirdObject->mField0x1BC; ChainC02503A40* fourthObject = gabi::at<ChainC02503A40>(fourth); u32 holder = fourthObject->mBase0x0; ChainC02503A40* holderObject = gabi::at<ChainC02503A40>(holder); u32 index = holderObject->mIndex0x19C << 2; u32 objectAddress = gabi::load<u32>(holderObject->mTable0x180 + index); IndexedObject02503A40* object = gabi::at<IndexedObject02503A40>(objectAddress); if ((u32)object->mByte0x1EC == value) return; object->mByte0x1EC = (u8)value; if (value == 0) return; u32 handlerObject = gabi::load<u32>(objectAddress + 0x168u); u32 target = gabi::load<u32>(handlerObject + 0x1Cu);
+    u32 first = g_100B5EEC.get(); u32 second = gabi::load<u32>(first + 0x188u); u32 third = gabi::load<u32>(second + 0x4u); ChainB02503A40* thirdObject = gabi::at<ChainB02503A40>(third); u32 fourth = thirdObject->mField0x1BC; ChainC02503A40* fourthObject = gabi::at<ChainC02503A40>(fourth); u32 holder = fourthObject->mBase0x0; ChainC02503A40* holderObject = gabi::at<ChainC02503A40>(holder); u32 index = holderObject->mIndex0x19C << 2; u32 objectAddress = gabi::load<u32>(holderObject->mTable0x180 + index); IndexedObject02503A40* object = gabi::at<IndexedObject02503A40>(objectAddress); if ((u32)object->mByte0x1EC == value) return; object->mByte0x1EC = (u8)value; if (value == 0) return; u32 handlerObject = gabi::load<u32>(objectAddress + 0x168u); u32 target = gabi::load<u32>(handlerObject + 0x1Cu);
     gabi::tail_ptr<void>(target, object, 0xFFFFFFFFu);
 }
 

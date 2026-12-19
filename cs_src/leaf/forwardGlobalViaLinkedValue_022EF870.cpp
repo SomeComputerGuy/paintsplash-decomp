@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner022EF870 {
     u8 _pad0x44[0x44];
@@ -29,7 +30,7 @@ static u32 forwardGlobalViaLinkedValue_022EF870(Owner022EF870* self)
     if (value < 0) {
         return gabi::ea(self);
     }
-    return gabi::call<u32>(0x0222333C, gabi::load<u32>(0x100B5F58u), (u32)value);
+    return gabi::call<u32>(0x0222333C, g_100B5F58.get(), (u32)value);
 }
 
 VERIFY(0x022EF870, forwardGlobalViaLinkedValue_022EF870);

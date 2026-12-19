@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_021618B0.h"
 
 struct Leaf02163214 {
     u8 _pad0x0[0x2C];
@@ -21,17 +22,10 @@ struct Holder02163214 {
 
 PAINTSPLASH_OFFSET(Holder02163214, mField0x38, 0x38);
 
-struct Struct02163214 {
-    u8 _pad0x0[0x57CC];
-    be<u32> mIndex0x57CC;
-};
-
-PAINTSPLASH_OFFSET(Struct02163214, mIndex0x57CC, 0x57CC);
-
-static void setFieldAtIndex_02163214(Struct02163214* self)
+static void setFieldAtIndex_02163214(Class_021618B0* self)
 {
     PAINTSPLASH_FUNC(0x02163214, void, self);
-    Holder02163214* holder = gabi::at<Holder02163214>(gabi::ea(self) + self->mIndex0x57CC * 0x28);
+    Holder02163214* holder = gabi::at<Holder02163214>(gabi::ea(self) + self->field_0x57CC * 0x28);
     Mid02163214* mid = holder->mField0x38;
     if (mid == nullptr) {
         return;

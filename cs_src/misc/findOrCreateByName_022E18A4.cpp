@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Local022E18A4 {
     be<u32> mWord0x0;
@@ -16,7 +17,7 @@ static u32 findOrCreateByName_022E18A4(u32 self)
 {
     PAINTSPLASH_FUNC(0x022E18A4, u32, self);
     gabi::FrameLocal<Local022E18A4> local(offsetof(Frame022E18A4, mLocal0x8));
-    gabi::call<u32>(0x022DEE38, local.get(), gabi::load<u32>(0x100B5F04u), self);
+    gabi::call<u32>(0x022DEE38, local.get(), g_100B5F04.get(), self);
     u32 converted = gabi::call<u32>(0x0226DBCC, local.get());
     u32 found = gabi::call<u32>(0x022DEA20, converted);
     if (found == 0u) {

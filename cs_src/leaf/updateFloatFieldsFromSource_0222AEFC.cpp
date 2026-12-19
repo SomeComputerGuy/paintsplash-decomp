@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0222AEFC.h"
 
 PAINTSPLASH_OPAQUE(EntryObject0222AEFC);
 
@@ -14,13 +15,6 @@ struct TargetObject0222AEFC {
 PAINTSPLASH_OFFSET(TargetObject0222AEFC, mMarker0x10, 0x10);
 PAINTSPLASH_OFFSET(TargetObject0222AEFC, mThird0x28, 0x28);
 
-struct SelfObject0222AEFC {
-    u8 _pad0x18[0x18];
-    be<u32> mCount0x18;
-};
-
-PAINTSPLASH_OFFSET(SelfObject0222AEFC, mCount0x18, 0x18);
-
 struct SourceObject0222AEFC {
     be<f32> mFirst0x0;
     be<f32> mSecond0x4;
@@ -29,10 +23,10 @@ struct SourceObject0222AEFC {
 
 PAINTSPLASH_OFFSET(SourceObject0222AEFC, mThird0x8, 0x8);
 
-static void updateFloatFieldsFromSource_0222AEFC(SelfObject0222AEFC* self, SourceObject0222AEFC* source)
+static void updateFloatFieldsFromSource_0222AEFC(Class_0222AEFC* self, SourceObject0222AEFC* source)
 {
     PAINTSPLASH_FUNC(0x0222AEFC, void, self, source);
-    u32 count = self->mCount0x18.get(); u32 index = 0u;
+    u32 count = self->field_0x18.get(); u32 index = 0u;
     if (index >= count) return;
     for (;;) {
         EntryObject0222AEFC* entry = gabi::call<EntryObject0222AEFC*>(0x0222AED8, self, index);
@@ -50,7 +44,7 @@ static void updateFloatFieldsFromSource_0222AEFC(SelfObject0222AEFC* self, Sourc
             if (targetThird != third) {
                 u32 marker = target->mMarker0x10.get(); target->mThird0x28 = third; gabi::store<u8>(marker, 1u);
             }
-            count = self->mCount0x18.get(); } index = index + 1u;
+            count = self->field_0x18.get(); } index = index + 1u;
         if (index >= count) break;
     }
 }

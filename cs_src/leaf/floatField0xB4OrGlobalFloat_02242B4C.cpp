@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner02242B4C {
     u8 _pad0xB0[0xB0];
@@ -20,7 +21,7 @@ static f32 floatField0xB4OrGlobalFloat_02242B4C(Obj02242B4C* self)
 {
     PAINTSPLASH_FUNC(0x02242B4C, f32, self);
     Inner02242B4C* inner = self->mInner0x4;
-    if (inner->mField0xB0 == 0) return gabi::load<f32>(0x10028C5Cu);
+    if (inner->mField0xB0 == 0) return g_10028C5C.get();
     return inner->mField0xB4;
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Out02288008 {
     u8 _pad0x4[4];
@@ -23,7 +24,7 @@ static void updateFloatFieldsFromGetters_02288008(u32 unused, Out02288008* out, 
     gabi::Local<u32> padB;
     f32 third = gabi::call<f32>(0x022633E4u, object);
     gabi::Local<u32> padC;
-    f32 scale = gabi::load<f32>(0x1002AE40u);
+    f32 scale = g_1002AE40.get();
     gabi::Local<u32> padD;
     f32 scaledThird = gabi::fmuls_ppc(third, scale);
     gabi::Local<u32> padE;

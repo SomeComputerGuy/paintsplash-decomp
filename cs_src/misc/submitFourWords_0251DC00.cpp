@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FourWords0251DC00 {
     be<u32> mFirst;
@@ -15,7 +16,7 @@ static void submitFourWords_0251DC00(FourWords0251DC00* self, u32 arg, f32 value
     local.get()->mSecond = gabi::load<u32>(gabi::ea(self) + 4u),
     local.get()->mThird = gabi::load<u32>(gabi::ea(self) + 8u),
     local.get()->mFourth = gabi::load<u32>(gabi::ea(self) + 12u),
-    gabi::call<void>(0x02513488, local.get(), arg, 1u, 0u, value, gabi::load<f32>(0x1006C3BCu));
+    gabi::call<void>(0x02513488, local.get(), arg, 1u, 0u, value, g_1006C3BC.get());
 }
 
 VERIFY(0x0251DC00, submitFourWords_0251DC00);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec02286B3C {
     be<f32> mX0x0;
@@ -43,7 +44,7 @@ static u32 initObject02286B3C(u32 selfAddr)
     }
     Self02286B3C* self = gabi::at<Self02286B3C>(selfAddr);
     self->mField0x4 = 1;
-    self->mField0x0 = (u8)((u32)self->mField0x4 - 1u); initVec02286B3C(selfAddr + 8u, gabi::load<f32>(0x1002AE2Cu)); self->mField0x18 = gabi::load<f32>(0x1002AE2Cu);
+    self->mField0x0 = (u8)((u32)self->mField0x4 - 1u); initVec02286B3C(selfAddr + 8u, g_1002AE2C.get()); self->mField0x18 = g_1002AE2C.get();
     self->mField0x14 = self->mField0x18;
     self->mField0x1C = gabi::f32_bits(self->mField0x18) - gabi::f32_bits(self->mField0x14);
     return selfAddr;

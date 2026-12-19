@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner022EF89C {
     u8 _pad0x54[0x54];
@@ -26,7 +27,7 @@ static void storeInnerFloatOrGlobal_022EF89C(Outer022EF89C* self)
     PAINTSPLASH_FUNC(0x022EF89C, void, self);
     Middle022EF89C* middle = self->mMiddle0x0.get();
     Inner022EF89C* inner = middle->mObject0x978.get();
-    middle->mField0xB48 = inner != nullptr ? static_cast<f32>(inner->mField0x54) : gabi::load<f32>(0x100345B8u);
+    middle->mField0xB48 = inner != nullptr ? static_cast<f32>(inner->mField0x54) : g_100345B8.get();
 }
 
 VERIFY(0x022EF89C, storeInnerFloatOrGlobal_022EF89C);

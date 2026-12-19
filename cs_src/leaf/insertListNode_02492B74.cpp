@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ListNode02492B74 {
     be<u32> mField0x00;
@@ -20,7 +21,7 @@ static void insertListNode_02492B74(ListNode02492B74* node, u32 field0, u32 fiel
         node = gabi::call<ListNode02492B74*>(0x02413DAC, 0x10u);
         if (!node) return;
     }
-    node->mNext0x0C = gabi::at<ListNode02492B74>(gabi::load<u32>(0x100B33C0u));
+    node->mNext0x0C = gabi::at<ListNode02492B74>(g_100B33C0.get());
     gabi::store<u32>(0x100B33C0u, gabi::ea(node)); node->mField0x00 = field0; node->mField0x08 = field8; node->mField0x04 = field4;
 }
 

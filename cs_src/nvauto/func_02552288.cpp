@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u8 func_02552288(s32 arg0)
 {
@@ -17,28 +18,28 @@ static u8 func_02552288(s32 arg0)
     s32 callRet8;
     s32 callRet9;
 
-    callRet0 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    callRet0 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     if (gabi::load<s32>(callRet0 + 0x68) & 0x80000000u) {
-        temp_r30_2 = gabi::call<s32>(0x022D9420, gabi::load<s32>(0x100B5EF4u));
-        temp_r3 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        temp_r30_2 = gabi::call<s32>(0x022D9420, (s32)g_100B5EF4.get());
+        temp_r3 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         if (temp_r30_2 == 0) {
             gabi::store<s32>(temp_r3 + 0x14, 1);
             return 0u;
         }
         callRet1 = gabi::call<s32>(0x021155E0, gabi::load<s32>(temp_r3 + 0x34));
         gabi::store<s32>(callRet1, temp_r30_2);
-        callRet2 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        callRet2 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         callRet3 = gabi::call<s32>(0x021155E0, gabi::load<s32>(callRet2 + 0x34));
         temp_r30 = gabi::load<s32>(callRet3);
-        callRet4 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        callRet4 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         gabi::store<s32>(callRet4 + 0x14, 1);
         callRet5 = gabi::call<s32>(0x022644B4, temp_r30, arg0);
         return (u8)(callRet5 ^ 1);
     }
-    callRet6 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    callRet6 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     callRet7 = gabi::call<s32>(0x021155E0, gabi::load<s32>(callRet6 + 0x34));
     temp_r30 = gabi::load<s32>(callRet7);
-    callRet8 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    callRet8 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     gabi::store<s32>(callRet8 + 0x14, 1);
     callRet9 = gabi::call<s32>(0x022644B4, temp_r30, arg0);
     return (u8)(callRet9 ^ 1);

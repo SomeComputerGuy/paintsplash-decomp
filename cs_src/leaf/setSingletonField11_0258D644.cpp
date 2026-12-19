@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Singleton0258D644 {
     u8 _pad0x38[0x38];
@@ -21,7 +22,7 @@ static void setSingletonField11_0258D644()
     if (singleton != 0) {
         gabi::at<Singleton0258D644>(singleton)->mField0x38 = 11u;
     }
-    SingletonTarget0258D644* target = gabi::call<SingletonTarget0258D644*>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    SingletonTarget0258D644* target = gabi::call<SingletonTarget0258D644*>(0x0211CF98u, g_100B5F3C.get());
     target->mField0x14 = 1u;
 }
 

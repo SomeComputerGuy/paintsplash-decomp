@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec3f022948DC {
     be<f32> mX0x0;
@@ -41,7 +42,7 @@ PAINTSPLASH_OFFSET(Args022948DC, mF16, 0x10);
 static s32 transform022948DC(Self022948DC* self)
 {
     PAINTSPLASH_FUNC(0x022948DC, s32, self);
-    f32 global = gabi::load<f32>(0x1002B68Cu);
+    f32 global = g_1002B68C.get();
     gabi::Local<Vec3f022948DC> tmp;
     gabi::Local<Args022948DC> args;
     args->mFC = 0u, args->mF16 = 1u, args->mF8 = 0u, tmp->mZ0x8 = global,
@@ -51,7 +52,7 @@ static s32 transform022948DC(Self022948DC* self)
     gabi::Local<Vec3f022948DC> vec;
     gabi::Local<Vec3f022948DC> out;
     Res022948DC* resPtr = gabi::at<Res022948DC>(res);
-    f32 resX = resPtr->mX0x0.get(), factor = gabi::load<f32>(0x1002B690u),
+    f32 resX = resPtr->mX0x0.get(), factor = g_1002B690.get(),
         resY = resPtr->mY0x4.get(), resZ = resPtr->mZ0x8.get();
     vec->mX0x0 = resX, vec->mY0x4 = resY, vec->mZ0x8 = resZ, out->mX0x0 = vec->mX0x0.get(),
     out->mY0x4 = vec->mY0x4.get(), out->mZ0x8 = vec->mZ0x8.get();

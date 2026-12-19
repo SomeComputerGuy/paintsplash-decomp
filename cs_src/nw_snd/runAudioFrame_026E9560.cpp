@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct AudioDriver026E9560 {
     u8 _pad0x920[0x920];
@@ -18,7 +19,7 @@ static void runAudioFrame_026E9560(AudioDriver026E9560* self)
     gabi::call<void>(0x026E612C, selfAddress);
     if (self->mHasWork.get() != 0) return;
     if (gabi::call<u32>(0x0274F630, selfAddress + 0x6D8u, self->mSerial.get() | 0x10000000u, 0u) != 0) return;
-    if (gabi::load<s32>(0x100D2B9Cu) == 0) {
+    if ((s32)g_100D2B9C.get() == 0) {
         gabi::store<u32>(0x100D33A4u, 0u);
         gabi::store<u32>(0x100D33A8u, 0x100D2BA0u);
         gabi::store<u32>(0x100D2B9Cu, 1u);

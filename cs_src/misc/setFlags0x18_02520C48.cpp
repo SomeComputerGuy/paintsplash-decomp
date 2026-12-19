@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Quad02520C48 {
     be<u32> mField0x00;
@@ -32,7 +33,7 @@ static u32 setFlags0x18_02520C48(Quad02520C48* input, u32 flags)
     local->mField0x00 = input->mField0x00; local->mField0x04 = input->mField0x04; local->mField0x08 = input->mField0x08; local->mField0x0C = input->mField0x0C;
     u32 object = gabi::call<u32>(0x0226DBCC, local.get());
     object = gabi::call<u32>(0x0225B5D8, object);
-gabi::at<Flags02520C48>(object)->mFlags |= flags; u32 global = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+gabi::at<Flags02520C48>(object)->mFlags |= flags; u32 global = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
 
     gabi::at<Global02520C48>(global)->mField0x14 = 1;
     return global;

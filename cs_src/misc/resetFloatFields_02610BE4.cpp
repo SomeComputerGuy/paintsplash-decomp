@@ -1,35 +1,16 @@
 #include "paintsplash.h"
+#include "Class_1008FF0C.h"
+#include "g_globals.h"
 
-
-struct Self02610BE4 {
-    u8 _pad0x54[0x54];
-    be<u32> mField0x54;
-    u8 _pad0x58[0xD8];
-    be<f32> mField0x130;
-    be<f32> mField0x134;
-    be<f32> mField0x138;
-    be<f32> mField0x13C;
-    be<f32> mField0x140;
-    be<u32> mField0x144;
-};
-
-PAINTSPLASH_OFFSET(Self02610BE4, mField0x54, 0x54);
-PAINTSPLASH_OFFSET(Self02610BE4, mField0x130, 0x130);
-PAINTSPLASH_OFFSET(Self02610BE4, mField0x134, 0x134);
-PAINTSPLASH_OFFSET(Self02610BE4, mField0x138, 0x138);
-PAINTSPLASH_OFFSET(Self02610BE4, mField0x13C, 0x13C);
-PAINTSPLASH_OFFSET(Self02610BE4, mField0x140, 0x140);
-PAINTSPLASH_OFFSET(Self02610BE4, mField0x144, 0x144);
-
-static u32 resetFloatFields_02610BE4(Self02610BE4* self)
+static u32 resetFloatFields_02610BE4(Class_1008FF0C* self)
 {
     PAINTSPLASH_FUNC(0x02610BE4, u32, self);
     f32 first;
     u32 result;
-    result = gabi::call<u32>(0x02631824, gabi::at<void>(self->mField0x54), 0x1008F9B0u), first = gabi::load<f32>(0x1008F000u);
-    if (self->mField0x13C != first) {
-        f32 extra = self->mField0x140, second = gabi::load<f32>(0x1008F9ACu);
-        self->mField0x144 = 4, self->mField0x130 = first, self->mField0x138 = extra, self->mField0x134 = second, self->mField0x13C = first;
+    result = gabi::call<u32>(0x02631824, gabi::at<void>(self->field_0x54), 0x1008F9B0u), first = g_1008F000.get();
+    if (self->field_0x13C_f32 != first) {
+        f32 extra = self->field_0x140_f32, second = g_1008F9AC.get();
+        self->field_0x144 = 4, self->field_0x130_f32 = first, self->field_0x138_f32 = extra, self->field_0x134_f32 = second, self->field_0x13C_f32 = first;
     }
     return result;
 }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SettingsObject024C9944 {
     u8 _pad0x0[0x3458];
@@ -21,7 +22,7 @@ static FlaggedObject024C9944* setSettingsSlot024C9944(Self024C9944* self, u32 va
     PAINTSPLASH_FUNC(0x024C9944, FlaggedObject024C9944*, self, value);
     SettingsObject024C9944* settings = gabi::call<SettingsObject024C9944*>(0x021348B0, gabi::call<u32>(0x02414A40, self));
     settings->mWord0x345C = value, settings->mWord0x3458 = 0u;
-    FlaggedObject024C9944* flagged = gabi::call<FlaggedObject024C9944*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    FlaggedObject024C9944* flagged = gabi::call<FlaggedObject024C9944*>(0x0211CF98, g_100B5F3C.get());
     flagged->mFlag0x14 = 1u;
     return flagged;
 }

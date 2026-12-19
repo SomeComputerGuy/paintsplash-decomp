@@ -1,19 +1,14 @@
 #include "paintsplash.h"
+#include "Class_0231D158.h"
 
 struct Result0231CFA4 {
     u8 _pad0x50[0x50];
     be<u32> mField0x50;
 };
 
-struct Object0231CFA4 {
-    u8 _pad0x97C[0x97C];
-    be<u32> mField0x97C;
-};
-
 PAINTSPLASH_OFFSET(Result0231CFA4, mField0x50, 0x50);
-PAINTSPLASH_OFFSET(Object0231CFA4, mField0x97C, 0x97C);
 
-static void checkFlagsAndNotify_0231CFA4(Object0231CFA4* self)
+static void checkFlagsAndNotify_0231CFA4(Class_0231D158* self)
 {
     PAINTSPLASH_FUNC(0x0231CFA4, void, self);
     Result0231CFA4* result = gabi::call<Result0231CFA4*>(0x0231B9C8, self);
@@ -24,7 +19,7 @@ static void checkFlagsAndNotify_0231CFA4(Object0231CFA4* self)
     if (((flags >> 3) & 1u) != 0) {
         return;
     }
-    if ((self->mField0x97C.get() & 0x0626u) != 0) {
+    if ((self->field_0x97C.get() & 0x0626u) != 0) {
         return;
     }
     if ((flags & 1u) == 0) {

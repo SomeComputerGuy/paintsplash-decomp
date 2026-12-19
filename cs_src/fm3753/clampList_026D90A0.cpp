@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_026D90A0.h"
 
 struct Holder026D90A0 {
     u8 _pad0x24[0x24];
@@ -14,12 +15,6 @@ struct Node026D90A0 {
     gptr<Holder026D90A0> mField0x298;
 };
 
-struct List026D90A0 {
-    be<u32> mField0x0;
-    u8 _pad0xC[0x8];
-    be<u32> mField0xC;
-};
-
 struct Other026D90A0 {
     u8 _pad0x40[0x40];
     be<u32> mField0x40;
@@ -31,7 +26,6 @@ PAINTSPLASH_OFFSET(Node026D90A0, mField0x40, 0x40);
 PAINTSPLASH_OFFSET(Node026D90A0, mField0xEE, 0xEE);
 PAINTSPLASH_OFFSET(Node026D90A0, mField0x298, 0x298);
 PAINTSPLASH_OFFSET(Holder026D90A0, mFunc0x24, 0x24);
-PAINTSPLASH_OFFSET(List026D90A0, mField0xC, 0xC);
 PAINTSPLASH_OFFSET(Other026D90A0, mField0xEE, 0xEE);
 
 static s32 clamp026D90A0(s32 value)
@@ -43,13 +37,13 @@ static s32 clamp026D90A0(s32 value)
     return value;
 }
 
-static u32 clampList_026D90A0(List026D90A0* self, Other026D90A0* other)
+static u32 clampList_026D90A0(Class_026D90A0* self, Other026D90A0* other)
 {
     PAINTSPLASH_FUNC(0x026D90A0, u32, self, other);
     s32 limit = clamp026D90A0((s32)(other->mField0x40 + other->mField0xEE));
-    if (self->mField0xC == 0)
+    if (self->field_0xC == 0)
         return 0;
-    while ((s32)self->mField0x0 >= (s32)self->mField0xC) {
+    while ((s32)self->field_0x0 >= (s32)self->field_0xC) {
         Node026D90A0* node = gabi::call<Node026D90A0*>(0x026D8C30, self);
         if (node == nullptr)
             return 0;

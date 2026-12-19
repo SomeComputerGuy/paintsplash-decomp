@@ -1,16 +1,11 @@
 #include "paintsplash.h"
+#include "Class_021D4D2C.h"
+#include "g_globals.h"
 
-struct FloatField021D4D2C {
-    u8 _pad0x4[0x4];
-    be<f32> mField0x4;
-};
-
-PAINTSPLASH_OFFSET(FloatField021D4D2C, mField0x4, 0x4);
-
-static u32 isFieldNotGreaterThanGlobal_021D4D2C(FloatField021D4D2C* self)
+static u32 isFieldNotGreaterThanGlobal_021D4D2C(Class_021D4D2C* self)
 {
     PAINTSPLASH_FUNC(0x021D4D2C, u32, self);
-    f64 value = gabi::fpr_from_f32(self->mField0x4), global = gabi::fpr_from_f32(gabi::load<f32>(0x100D6D34));
+    f64 value = gabi::fpr_from_f32(self->field_0x4), global = gabi::fpr_from_f32(g_100D6D34.get());
     return value > global ? 0u : 1u;
 }
 

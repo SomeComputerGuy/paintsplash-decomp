@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_02464A8C {
     u8 sp8[0x4];
@@ -13,9 +14,9 @@ static void func_02464A8C(s32 arg0, s32 arg1)
     gabi::Local<Frame_02464A8C> frame;
     s32 callRet0;
 
-    gabi::store<f32>(gabi::ea(frame.get()->sp8), gabi::load<f32>(arg1)); gabi::store<f32>(gabi::ea(frame.get()->spC), gabi::load<f32>(arg1 + 4)); gabi::store<f32>(gabi::ea(frame.get()->sp10), gabi::load<f32>(arg1 + 8)); gabi::store<f32>(gabi::ea(frame.get()->sp14), gabi::load<f32>(0x1004BB28u));
+    gabi::store<f32>(gabi::ea(frame.get()->sp8), gabi::load<f32>(arg1)); gabi::store<f32>(gabi::ea(frame.get()->spC), gabi::load<f32>(arg1 + 4)); gabi::store<f32>(gabi::ea(frame.get()->sp10), gabi::load<f32>(arg1 + 8)); gabi::store<f32>(gabi::ea(frame.get()->sp14), g_1004BB28.get());
     gabi::call<void>(0x0222E158, arg0, (s32)gabi::ea(frame.get()->sp8));
-    callRet0 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    callRet0 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     gabi::store<s32>(callRet0 + 0x14, 1);
 }
 

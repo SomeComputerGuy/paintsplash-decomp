@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct EntryHolder020ABCC0 {
     u8 _pad0x4C[0x4C];
@@ -23,17 +24,17 @@ static f64 getDoubleAt020ABCC0_020ABCC0(Owner020ABCC0* self, u32 index)
     PAINTSPLASH_FUNC(0x020ABCC0, f64, self, index);
     EntryHolder020ABCC0* inner = self->mInner0x8.get();
     if (index >= inner->mCount0x50) {
-        return gabi::load<f64>(0x1000C3D0u);
+        return g_1000C3D0.get();
     }
     u32 entryAddr = inner->mEntries0x4C + (index << 4);
     if ((s32)gabi::call<u32>(0x020A7280, entryAddr) != 0) {
-        return gabi::load<f64>(0x1000C3D0u);
+        return g_1000C3D0.get();
     }
     if ((*gabi::at<be<u32>>(entryAddr + 0xCu) & 0x80000000u) != 0) {
-        return gabi::load<f64>(0x1000C3D0u);
+        return g_1000C3D0.get();
     }
     if ((s32)gabi::call<u32>(0x020A758C, entryAddr) != 8) {
-        return gabi::load<f64>(0x1000C3D0u);
+        return g_1000C3D0.get();
     }
     u32 total = 0;
     if ((s32)index != 0) {

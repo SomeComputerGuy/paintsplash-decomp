@@ -1,31 +1,16 @@
 #include "paintsplash.h"
+#include "Class_0260E93C.h"
+#include "g_globals.h"
 
-struct Fields02610B84 {
-    u8 _pad0x20[0x20];
-    be<f32> mField0x20;
-    be<f32> mField0x24;
-    be<f32> mField0x28;
-    be<f32> mField0x2C;
-    be<f32> mField0x30;
-    be<u32> mField0x34;
-};
-
-PAINTSPLASH_OFFSET(Fields02610B84, mField0x20, 0x20);
-PAINTSPLASH_OFFSET(Fields02610B84, mField0x24, 0x24);
-PAINTSPLASH_OFFSET(Fields02610B84, mField0x28, 0x28);
-PAINTSPLASH_OFFSET(Fields02610B84, mField0x2C, 0x2C);
-PAINTSPLASH_OFFSET(Fields02610B84, mField0x30, 0x30);
-PAINTSPLASH_OFFSET(Fields02610B84, mField0x34, 0x34);
-
-static u32 initializeFieldsAndTailCall_02610B84(Fields02610B84* self)
+static u32 initializeFieldsAndTailCall_02610B84(Class_0260E93C* self)
 {
     PAINTSPLASH_FUNC(0x02610B84, u32, self);
-    f32 limit = gabi::load<f32>(0x1008F000u);
-    if (self->mField0x2C != limit) {
-        f32 next = self->mField0x30, constant = gabi::load<f32>(0x1008F988u);
-        self->mField0x34 = 4u, self->mField0x20 = limit, self->mField0x28 = next, self->mField0x24 = constant, self->mField0x2C = limit;
+    f32 limit = g_1008F000.get();
+    if (self->field_0x2C_f32 != limit) {
+        f32 next = self->field_0x30_f32, constant = g_1008F988.get();
+        self->field_0x34 = 4u, self->field_0x20_f32 = limit, self->field_0x28_f32 = next, self->field_0x24_f32 = constant, self->field_0x2C_f32 = limit;
     }
-    f32 tail = gabi::load<f32>(0x1008F008u);
+    f32 tail = g_1008F008.get();
     return gabi::call<u32>(0x025A1B34, 0x1008F98Cu, 0x1008F990u, 0u, 0x21u, limit, limit, tail);
 }
 

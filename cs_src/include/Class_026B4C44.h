@@ -1,0 +1,60 @@
+#pragma once
+#include "paintsplash.h"
+
+struct Class_026B4C44 {
+    be<u32> field_0x0;
+    be<u8> field_0x4;
+    be<u8> field_0x5;
+    be<u8> field_0x6;
+    u8 _pad0x7[0x15];
+    be<u32> field_0x1C;
+    u8 _pad0x20[0x21C];
+    be<u32> field_0x23C;
+    u8 _pad0x240[0x4];
+    be<u32> field_0x244;
+    u8 _pad0x248[0xFC];
+    be<u32> field_0x344;
+    be<u32> field_0x348;
+    be<u32> field_0x34C;
+    u8 _pad0x350[0x40];
+    be<u32> field_0x390;
+    be<u32> field_0x394;
+    be<u32> field_0x398;
+    u8 _pad0x39C[0x1C4];
+    be<u32> field_0x560;
+    be<u32> field_0x564;
+    be<u32> field_0x568;
+    be<u32> field_0x56C;
+    be<u32> field_0x570;
+    be<u32> field_0x574;
+    be<u32> field_0x578;
+    be<u32> field_0x57C;
+    u8 _pad0x580[0x300];
+    be<u32> field_0x880;
+    u8 _pad0x884[0x150];
+    be<u32> field_0x9D4;
+};
+
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x0, 0x0);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x4, 0x4);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x5, 0x5);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x6, 0x6);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x1C, 0x1C);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x23C, 0x23C);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x244, 0x244);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x344, 0x344);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x348, 0x348);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x34C, 0x34C);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x390, 0x390);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x394, 0x394);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x398, 0x398);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x560, 0x560);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x564, 0x564);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x568, 0x568);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x56C, 0x56C);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x570, 0x570);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x574, 0x574);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x578, 0x578);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x57C, 0x57C);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x880, 0x880);
+PAINTSPLASH_OFFSET(Class_026B4C44, field_0x9D4, 0x9D4);

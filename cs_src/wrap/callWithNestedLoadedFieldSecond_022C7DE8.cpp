@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct InnerObject {
     be<u32> mField0x00;
@@ -17,7 +18,7 @@ static u32 callWithNestedLoadedFieldSecond_022C7DE8(u32 unused, OuterObject* out
 {
     PAINTSPLASH_FUNC(0x022C7DE8, u32, unused, outer);
     u32 value = gabi::call<u32>(0x02203594, outer->mField0x08->mField0x00.get());
-    return gabi::call<u32>(0x022125C0, gabi::at<void>(gabi::load<u32>(0x100B5F54)), value);
+    return gabi::call<u32>(0x022125C0, gabi::at<void>(g_100B5F54.get()), value);
 }
 
 VERIFY(0x022C7DE8, callWithNestedLoadedFieldSecond_022C7DE8);

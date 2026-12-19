@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Self0267B670);
 
@@ -11,7 +12,7 @@ static void dispatchByChecks_0267B670(Self0267B670* self)
         if (second == 0)
             return;
     }
-    u32 fn = gabi::load<u32>(0x10166C00u);
+    u32 fn = g_10166C00.get();
     gabi::tail_ptr<void>(fn, self);
 }
 

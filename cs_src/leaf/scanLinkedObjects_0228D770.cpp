@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void scanLinkedObjects_0228D770(u32 unusedArgR3)
 {
     PAINTSPLASH_FUNC(0x0228D770, void, unusedArgR3);
-    u32 listHead = gabi::load<u32>(0x100B5F00u) + 0x34u;
+    u32 listHead = g_100B5F00.get() + 0x34u;
     for (u32 outerIndex = 0; outerIndex < 4u; outerIndex++) {
-        u32 object = gabi::call<u32>(0x02318160u, gabi::load<u32>(0x100B5F08u), outerIndex);
+        u32 object = gabi::call<u32>(0x02318160u, g_100B5F08.get(), outerIndex);
         if (object == 0) {
             continue;
         }

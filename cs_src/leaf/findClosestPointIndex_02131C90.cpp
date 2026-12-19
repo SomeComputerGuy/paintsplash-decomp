@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct PointPair02131C90 {
     be<f32> mFirst0x0;
@@ -13,7 +14,7 @@ static u32 findClosestPointIndex_02131C90(f32 first, f32 unused, f32 second)
 {
     PAINTSPLASH_FUNC(0x02131C90, u32, first, unused, second);
     (void)unused;
-    f32 bestValue = gabi::load<f32>(0x100179DCu);
+    f32 bestValue = g_100179DC.get();
     gabi::Local<PointPair02131C90> point;
     u32 bestIndex = 0x10u;
     u32 remaining = 0x18u;

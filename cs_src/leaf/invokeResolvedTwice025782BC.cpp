@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct MarkTarget025782BC {
     u8 _pad0x14[0x14];
@@ -13,7 +14,7 @@ static MarkTarget025782BC* invokeResolvedTwice025782BC(u32 self)
     gabi::call<void>(0x02313D8Cu, first, 0u);
     u32 second = gabi::call<u32>(0x02317DB4u, gabi::call<u32>(0x0226DBCCu, self));
     gabi::call<void>(0x02313D8Cu, second, 0u);
-    auto* marked = gabi::call<MarkTarget025782BC*>(0x0211CF98u, gabi::at<MarkTarget025782BC>(gabi::load<u32>(0x100B5F3Cu)));
+    auto* marked = gabi::call<MarkTarget025782BC*>(0x0211CF98u, gabi::at<MarkTarget025782BC>(g_100B5F3C.get()));
     marked->mField0x14 = 1;
     return marked;
 }

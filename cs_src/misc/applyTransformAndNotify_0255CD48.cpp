@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LinkedTransform0255CD48 {
     be<u32> mField0x0;
@@ -19,10 +20,10 @@ static void applyTransformAndNotify_0255CD48(LinkedTransform0255CD48* self, u32 
     LinkedTransform0255CD48* copy = local.get();
     copy->mField0x0 = self->mField0x0; copy->mField0x4 = self->mField0x4; copy->mField0x8 = self->mField0x8; copy->mField0xC = self->mField0xC;
     u32 resolved = gabi::call<u32>(0x0255AF94u, copy, passedThrough);
-    u32 manager = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    u32 manager = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
     gabi::store<u32>(manager + 0x14u, 1u);
     u32 field = gabi::load<u32>(resolved + 4u);
-    if ((s32)field >= 0) gabi::call<void>(0x0222333Cu, gabi::load<u32>(0x100B5F58u), field);
+    if ((s32)field >= 0) gabi::call<void>(0x0222333Cu, g_100B5F58.get(), field);
 }
 
 VERIFY(0x0255CD48, applyTransformAndNotify_0255CD48);

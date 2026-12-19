@@ -1,13 +1,14 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void storeFloatInObject_024B53F4(f32 value)
 {
     PAINTSPLASH_FUNC(0x024B53F4, void, value);
-    u32 resolved = gabi::call<u32>(0x02159148, gabi::load<u32>(gabi::load<u32>(0x100B5F40u) + 0x80u), 0u);
+    u32 resolved = gabi::call<u32>(0x02159148, gabi::load<u32>(g_100B5F40.get() + 0x80u), 0u);
     u32 inner = gabi::load<u32>(resolved + 0xB9Cu);
     u32 result = gabi::call<u32>(0x02134F88, inner);
     gabi::store<f32>(result + 0x27Cu, value);
-    u32 markedObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 markedObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(markedObject + 0x14u, 1u);
 }
 

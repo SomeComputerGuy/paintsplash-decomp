@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SourceWords02521EC0 {
     be<u32> mField0x0;
@@ -24,7 +25,7 @@ static void setFlagsOnConverted_02521EC0(SourceWords02521EC0* source, u32 firstF
     if ((s32)secondFlag != 0) {
         gabi::store<u8>(converted + 0x406u, 1u);
     }
-    u32 globalObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 globalObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(globalObject + 0x14u, 1u);
 }
 

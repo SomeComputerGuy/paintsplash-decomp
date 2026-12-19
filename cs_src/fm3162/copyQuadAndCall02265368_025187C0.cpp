@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SingletoncopyQuadAndCall02265368 {
     u8 _pad0x14[0x14];
@@ -17,7 +18,7 @@ PAINTSPLASH_OFFSET(SingletoncopyQuadAndCall02265368, mRegistered0x14, 0x14);
 static void copyQuadAndCall02265368_025187C0(QuadcopyQuadAndCall02265368* self)
 {
     PAINTSPLASH_FUNC(0x025187C0, void, self);
-    SingletoncopyQuadAndCall02265368* singleton = gabi::call<SingletoncopyQuadAndCall02265368*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    SingletoncopyQuadAndCall02265368* singleton = gabi::call<SingletoncopyQuadAndCall02265368*>(0x0211CF98, g_100B5F3C.get());
     singleton->mRegistered0x14 = 1u;
     gabi::Local<QuadcopyQuadAndCall02265368> copy;
     *copy.get() = *self;

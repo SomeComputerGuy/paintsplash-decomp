@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct CreatedState022A5694 {
     u8 _pad0x08[0x08];
@@ -29,7 +30,7 @@ static CreatedState022A5694* createState_022A5694(CreatedState022A5694* self)
             return nullptr;
     }
     gabi::call<void>(0x02294518, self);
-    (self->mByte0x0F = 0, self->mByte0x0C = 1, self->mField0x10 = 0, self->mFloat0x18 = gabi::load<f32>(0x1002CE08), self->mFloat0x14 = gabi::load<f32>(0x1002CE08), self->mByte0x0D = 0, self->mByte0x0E = 0, self->mField0x08 = 0x1002D0FC, self->mField0x20 = 0, self->mFloat0x1C = gabi::load<f32>(0x100B4CA8), self->mField0x24 = 0);
+    (self->mByte0x0F = 0, self->mByte0x0C = 1, self->mField0x10 = 0, self->mFloat0x18 = g_1002CE08.get(), self->mFloat0x14 = g_1002CE08.get(), self->mByte0x0D = 0, self->mByte0x0E = 0, self->mField0x08 = 0x1002D0FC, self->mField0x20 = 0, self->mFloat0x1C = g_100B4CA8.get(), self->mField0x24 = 0);
     if (gabi::ea(self) + 0x28 != 0) {
         self->mField0x28 = 0;
     } else {

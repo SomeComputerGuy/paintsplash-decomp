@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_02561884.h"
 
 struct FlagHolder_02561884 {
     u8 _pad0x84[0x84];
@@ -7,17 +8,10 @@ struct FlagHolder_02561884 {
 
 PAINTSPLASH_OFFSET(FlagHolder_02561884, flags, 0x84);
 
-struct FlagOwner_02561884 {
-    u8 _pad4[4];
-    be<u32> holderAddr;
-};
-
-PAINTSPLASH_OFFSET(FlagOwner_02561884, holderAddr, 4);
-
-static void updateFlagBit_02561884(FlagOwner_02561884* self, u32 flag)
+static void updateFlagBit_02561884(Class_02561884* self, u32 flag)
 {
     PAINTSPLASH_FUNC(0x02561884, void, self, flag);
-    u32 holderAddr = self->holderAddr;
+    u32 holderAddr = self->field_0x4;
     if (holderAddr == 0) {
         return;
     }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_02163ED0.h"
 
 struct Inner02163E44 {
     u8 _pad0x0[0xEC];
@@ -12,24 +13,18 @@ struct Entry02163E44 {
     be<u32> mField0x348;
 };
 
-struct Host02163E44 {
-    u8 _pad0x0[0x57CC];
-    be<u32> mDefaultIndex0x57CC;
-};
-
 PAINTSPLASH_OFFSET(Inner02163E44, mFunc0xEC, 0xEC);
 PAINTSPLASH_OFFSET(Entry02163E44, mInner0x24, 0x24);
 PAINTSPLASH_OFFSET(Entry02163E44, mField0x348, 0x348);
-PAINTSPLASH_OFFSET(Host02163E44, mDefaultIndex0x57CC, 0x57CC);
 
-static u32 activateEntry02163E44(Host02163E44* self, u32 argument, s32 index)
+static u32 activateEntry02163E44(Class_02163ED0* self, u32 argument, s32 index)
 {
     PAINTSPLASH_FUNC(0x02163E44, u32, self, argument, index);
     if (argument == 0) {
         return 0;
     }
     if (index < 0) {
-        index = (s32)self->mDefaultIndex0x57CC;
+        index = (s32)self->field_0x57CC;
     }
     u32 entryAddress = gabi::load<u32>(gabi::ea(self) + (u32)index * 0x28u + 0x38u);
     if (entryAddress == 0) {

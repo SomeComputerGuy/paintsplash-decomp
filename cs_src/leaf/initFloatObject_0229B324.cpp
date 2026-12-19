@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object0229B324 {
     be<u8> mByte0x0;
@@ -32,7 +33,7 @@ static void initFloatObject_0229B324(u32 self)
     Object0229B324* object = gabi::at<Object0229B324>(target);
     for (Entry0229B324 entry : {Entry0229B324{gabi::ea(object), true}, Entry0229B324{gabi::ea(object) + 4u, false}, Entry0229B324{gabi::ea(object) + 0x10u, false}, Entry0229B324{gabi::ea(object) + 8u, false}, Entry0229B324{gabi::ea(object) + 1u, true}, Entry0229B324{gabi::ea(object) + 0xCu, false}}) {
         if (entry.mIsByte) gabi::store<u8>(entry.mAddress, 0u);
-        else gabi::store<f32>(entry.mAddress, gabi::load<f32>(0x1002BD20u));
+        else gabi::store<f32>(entry.mAddress, g_1002BD20.get());
     }
 }
 

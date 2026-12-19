@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_025AA634.h"
 
 struct FuncHolder025AA634 {
     u8 _pad0x94[0x94];
@@ -10,26 +11,18 @@ struct Receiver025AA634 {
     gptr<FuncHolder025AA634> mHolder0xC;
 };
 
-struct Owner025AA634 {
-    u8 _pad0xD0[0xD0];
-    be<u8> mFlag0xD0;
-    be<u8> mFlag0xD1;
-};
-
 PAINTSPLASH_OFFSET(FuncHolder025AA634, mFunc0x94, 0x94);
 PAINTSPLASH_OFFSET(Receiver025AA634, mHolder0xC, 0xC);
-PAINTSPLASH_OFFSET(Owner025AA634, mFlag0xD0, 0xD0);
-PAINTSPLASH_OFFSET(Owner025AA634, mFlag0xD1, 0xD1);
 
 static void callReceiverFunc_025AA634(Receiver025AA634* receiver, f32 floatValue)
 {
     gabi::call_ptr<void>(receiver->mHolder0xC->mFunc0x94.get(), receiver, 0u, floatValue);
 }
 
-static void callFloatHandlerOrReceivers_025AA634(Owner025AA634* self, f32 floatValue)
+static void callFloatHandlerOrReceivers_025AA634(Class_025AA634* self, f32 floatValue)
 {
     PAINTSPLASH_FUNC(0x025AA634, void, self, floatValue);
-    if (self->mFlag0xD0.get() != 0 || self->mFlag0xD1.get() != 0) {
+    if (self->field_0xD0.get() != 0 || self->field_0xD1.get() != 0) {
         gabi::call<void>(0x025A2BD0, floatValue);
         return;
     }

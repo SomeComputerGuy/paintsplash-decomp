@@ -1,19 +1,13 @@
 #include "paintsplash.h"
+#include "Class_0225F4AC.h"
 
-struct Self0225F4AC {
-    u8 _pad0x964[0x964];
-    be<u32> mField0x964;
-};
-
-PAINTSPLASH_OFFSET(Self0225F4AC, mField0x964, 0x964);
-
-static void clearNonNullField0x964_0225F4AC(Self0225F4AC* self)
+static void clearNonNullField0x964_0225F4AC(Class_0225F4AC* self)
 {
     PAINTSPLASH_FUNC(0x0225F4AC, void, self);
-    u32 value = self->mField0x964.get();
+    u32 value = self->field_0x964.get();
     if (value != 0) {
         gabi::call<void>(0x02271CB0, value, 3u);
-        self->mField0x964 = 0u;
+        self->field_0x964 = 0u;
     }
 }
 

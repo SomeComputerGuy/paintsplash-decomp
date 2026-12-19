@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static f32 func_0266FBC4(s32 arg0, s32 arg1)
 {
@@ -8,7 +9,7 @@ static f32 func_0266FBC4(s32 arg0, s32 arg1)
 
     temp_r11_2 = arg0 + arg1 * 0x39;
     temp_r11 = temp_r11_2 ^ temp_r11_2 << 0xD;
-    return (f32)-((f64)(temp_r11 * (temp_r11 * temp_r11 * 0x3D73 + 0xC0AE5) + 0x5208DD0D & 0x7FFFFFFF) * gabi::load<f64>(0x100955F0u) - gabi::load<f64>(0x100955E0u));
+    return (f32)-((f64)(temp_r11 * (temp_r11 * temp_r11 * 0x3D73 + 0xC0AE5) + 0x5208DD0D & 0x7FFFFFFF) * g_100955F0.get() - g_100955E0.get());
 }
 
 VERIFY(0x0266FBC4, func_0266FBC4);

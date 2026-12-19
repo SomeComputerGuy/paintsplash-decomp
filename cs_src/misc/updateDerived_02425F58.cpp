@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object02425F58 {
     u8 _pad0x7C[0x7C];
@@ -57,7 +58,7 @@ static u32 floatBits02425(f32 value)
 static void updateDerived_02425F58(Object02425F58* self)
 {
     PAINTSPLASH_FUNC(0x02425F58, void, self);
-    u32 globalPtr = gabi::load<u32>(0x100B5EDC);
+    u32 globalPtr = g_100B5EDC.get();
     f32 ret1 = gabi::call<f32>(0x0243BE8C, globalPtr);
     f32 mainValue = gabi::fsubs_ppc(ret1, intToFloat02425(self->mField0xF8));
     f32 ret2 = gabi::call<f32>(0x0243BE94, gabi::load<u32>(0x100B5EDC + (floatBits02425(mainValue) - floatBits02425(mainValue))));

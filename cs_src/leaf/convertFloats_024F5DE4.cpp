@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatPair024F5DE4 {
     be<f32> mFirst0x0;
@@ -14,7 +15,7 @@ static void convertFloats024F5DE4(u32 self, u32 arg4, u32 arg5, f32 unusedF1, f3
     (buffer->mFirst0x0 = argF4, buffer->mSecond0x4 = argF6, 0u);
     gabi::call<void>(0x02136960, buffer.get(), gabi::at<FloatPair024F5DE4>(buffer.a + 4u), unusedF1, argF3);
     (gabi::store<f32>(self, buffer->mFirst0x0), gabi::store<f32>(arg4, argF5), gabi::store<f32>(arg5, buffer->mSecond0x4), 0u);
-    u32 singleton = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 singleton = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(singleton + 0x14u, 1u);
 }
 

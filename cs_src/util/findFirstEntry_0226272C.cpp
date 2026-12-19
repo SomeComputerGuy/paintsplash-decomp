@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self0226272C {
     u8 _pad0x67C[0x67C];
@@ -25,9 +26,9 @@ static u32 findFirstEntry_0226272C(Self0226272C* self)
             break;
         }
     }
-    if (gabi::load<u32>(0x10125F9Cu) == 0) {
+    if (g_10125F9C.get() == 0) {
         gabi::store<u32>(0x10125F9Cu, 1u);
-        f32 v = gabi::load<f32>(0x1002A628u);
+        f32 v = g_1002A628.get();
         gabi::store<f32>(0x10125F8Cu, v);
         gabi::store<f32>(0x10125F90u, v);
         gabi::store<f32>(0x10125F94u, v);

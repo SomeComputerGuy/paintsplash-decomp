@@ -1,15 +1,11 @@
 #include "paintsplash.h"
+#include "Class_024BA678.h"
+#include "g_globals.h"
 
-
-struct Self024BA678 {
-    be<u32> mPair0x0;
-    be<u32> mPair0x4;
-};
 struct Derived024BA678 {
     u8 _pad0x120[0x120];
     be<u32> mFlags0x120;
 };
-PAINTSPLASH_OFFSET(Self024BA678, mPair0x4, 0x4);
 PAINTSPLASH_OFFSET(Derived024BA678, mFlags0x120, 0x120);
 struct FlaggedObject024BA678 {
     u8 _pad0x14[0x14];
@@ -17,10 +13,10 @@ struct FlaggedObject024BA678 {
 };
 PAINTSPLASH_OFFSET(FlaggedObject024BA678, mField0x14, 0x14);
 
-static void toggleFlagBit19_024BA678(Self024BA678* self, u32 arg4)
+static void toggleFlagBit19_024BA678(Class_024BA678* self, u32 arg4)
 {
     PAINTSPLASH_FUNC(0x024BA678, void, self, arg4);
-    if ((self->mPair0x0 | self->mPair0x4) == 0u) {
+    if ((self->field_0x0 | self->field_0x4) == 0u) {
         return;
     }
     if (gabi::call<u32>(0x02414A40, self) == 0u) {
@@ -33,7 +29,7 @@ static void toggleFlagBit19_024BA678(Self024BA678* self, u32 arg4)
     } else {
         derived->mFlags0x120 &= 0xFFF7FFFFu;
     }
-    FlaggedObject024BA678* flagged = gabi::call<FlaggedObject024BA678*>(0x0211CF98, gabi::load<u32>(0x100B5F3C));
+    FlaggedObject024BA678* flagged = gabi::call<FlaggedObject024BA678*>(0x0211CF98, g_100B5F3C.get());
     flagged->mField0x14 = 1u;
 }
 VERIFY(0x024BA678, toggleFlagBit19_024BA678);

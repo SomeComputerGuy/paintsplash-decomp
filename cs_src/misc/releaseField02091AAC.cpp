@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner02091AAC {
     gptr<Inner02091AAC> mNext0x0;
@@ -20,7 +21,7 @@ static void releaseField_02091AAC(Self02091AAC* self)
         Inner02091AAC* next = inner->mNext0x0;
         self->mField0x48 = next;
         gabi::call<void>(0x020FE484, inner, 2u);
-        gabi::call_ptr<void>(gabi::load<u32>(0x100B3338u), inner);
+        gabi::call_ptr<void>(g_100B3338.get(), inner);
     }
 }
 

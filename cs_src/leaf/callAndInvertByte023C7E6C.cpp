@@ -1,15 +1,10 @@
 #include "paintsplash.h"
+#include "Class_023C7E6C.h"
 
-struct Self023C7E6C {
-    u8 _pad0x4[0x4];
-    be<u32> mField0x4;
-};
-PAINTSPLASH_OFFSET(Self023C7E6C, mField0x4, 0x4);
-
-static u32 callAndInvertByte023C7E6C(Self023C7E6C* self)
+static u32 callAndInvertByte023C7E6C(Class_023C7E6C* self)
 {
     PAINTSPLASH_FUNC(0x023C7E6C, u32, self);
-    u32 value = self->mField0x4;
+    u32 value = self->field_0x4;
     if (value == 0) {
         return 0;
     }

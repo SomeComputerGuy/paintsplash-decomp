@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 checkThreeGlobals_023DED68()
 {
@@ -7,10 +8,10 @@ static u32 checkThreeGlobals_023DED68()
     if (gabi::call<u32>(0x022E1B38) == 0u) {
         return result & 0xFFu;
     }
-    if (gabi::call<u32>(0x022B6740, gabi::load<u32>(0x100B5EECu)) != 0u) {
+    if (gabi::call<u32>(0x022B6740, g_100B5EEC.get()) != 0u) {
         return result & 0xFFu;
     }
-    if (gabi::call<u32>(0x02301564, gabi::load<u32>(0x100B5F20u)) != 0u) {
+    if (gabi::call<u32>(0x02301564, g_100B5F20.get()) != 0u) {
         return result & 0xFFu;
     }
     result = 0u;

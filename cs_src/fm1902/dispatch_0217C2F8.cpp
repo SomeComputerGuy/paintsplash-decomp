@@ -1,13 +1,5 @@
 #include "paintsplash.h"
-
-struct Self0217C2F8 {
-    u8 _pad0x01[0x01];
-    be<u8> mFlag0x01;
-    u8 _pad0x02[0x02];
-    be<u32> mObject0x04;
-    u8 _pad0x08[0x18];
-    u8 _pad0x260[0x260];
-};
+#include "Class_0217C39C.h"
 
 struct Entry0217C2F8 {
     u8 _pad0x01[0x01];
@@ -19,15 +11,13 @@ struct Target0217C2F8 {
     be<u32> mFunc0x44;
 };
 
-PAINTSPLASH_OFFSET(Self0217C2F8, mFlag0x01, 0x01);
-PAINTSPLASH_OFFSET(Self0217C2F8, mObject0x04, 0x04);
 PAINTSPLASH_OFFSET(Entry0217C2F8, mFlag0x01, 0x01);
 PAINTSPLASH_OFFSET(Target0217C2F8, mFunc0x44, 0x44);
 
-static u32 dispatch_0217C2F8(Self0217C2F8* self)
+static u32 dispatch_0217C2F8(Class_0217C39C* self)
 {
     PAINTSPLASH_FUNC(0x0217C2F8, u32, self);
-    if (self->mFlag0x01 == 0)
+    if (self->field_0x1 == 0)
         return gabi::ea(self);
     u32 base = gabi::ea(self);
     for (u32 remaining = 5; remaining != 0; remaining -= 1u) {
@@ -38,7 +28,7 @@ static u32 dispatch_0217C2F8(Self0217C2F8* self)
             gabi::call<u32>(0x0217AA04, entryAddr);
         }
     }
-    u32 targetAddr = self->mObject0x04;
+    u32 targetAddr = self->field_0x4;
     Target0217C2F8* target = gabi::at<Target0217C2F8>(targetAddr);
     gabi::call_ptr<u32>(target->mFunc0x44, self);
     return gabi::call<u32>(0x0217AD38, self);

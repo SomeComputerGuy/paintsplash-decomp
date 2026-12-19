@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 loadFieldAtClampedIndex_024F8BE8(u32 object, s32 index)
 {
@@ -13,7 +14,7 @@ static u32 loadFieldAtClampedIndex_024F8BE8(u32 object, s32 index)
     u32 wordIndex = (u32)clamped;
     u32 offset = ((wordIndex << 2) | (wordIndex >> 30)) & 0xFFFFFFFCu;
     u32 result = gabi::load<u32>(base + offset + 0x1194u);
-    u32 markedObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 markedObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(markedObject + 0x14u, 1u);
     return result;
 }

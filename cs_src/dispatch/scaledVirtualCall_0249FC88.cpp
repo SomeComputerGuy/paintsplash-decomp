@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(InputA0249FC88);
 PAINTSPLASH_OPAQUE(InputB0249FC88);
@@ -36,7 +37,7 @@ static void scaledVirtualCall_0249FC88(InputA0249FC88* a, InputB0249FC88* b, f32
     Third0249FC88* third = gabi::call<Third0249FC88*>(0x021348B0, gabi::call<First0249FC88*>(0x02414A40, b));
     f32 factor = third->mField0x164;
     gabi::call<void>(second->mVtable0x04.get()->mFn0xC4, second, 0u, gabi::fmuls_fpr((f64)scale, (f64)factor));
-    Global0249FC88* global = gabi::call<Global0249FC88*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Global0249FC88* global = gabi::call<Global0249FC88*>(0x0211CF98, g_100B5F3C.get());
     global->mField0x14 = 1;
 }
 

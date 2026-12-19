@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct DispatchVtable021187DC {
     u8 _pad0x194[0x194];
@@ -24,7 +25,7 @@ PAINTSPLASH_OFFSET(DispatchNode021187DC, next, 0x4);
 static void dispatch_021187DC(DispatchSelf021187DC* self)
 {
     PAINTSPLASH_FUNC(0x021187DC, void, self);
-    DispatchNode021187DC* node = gabi::at<DispatchNode021187DC>(gabi::load<u32>(0x100B33C4));
+    DispatchNode021187DC* node = gabi::at<DispatchNode021187DC>(g_100B33C4.get());
     if (!node) return;
     for (;;) {
         DispatchOwner021187DC* owner = self->owner;

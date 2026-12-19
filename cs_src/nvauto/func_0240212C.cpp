@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_0240212C(s32 arg0)
 {
@@ -12,9 +13,9 @@ static void func_0240212C(s32 arg0)
 
     var_r3 = arg0;
     if (var_r3 != 0 || ((var_r3 = gabi::call<s32>(0x02413DAC, 0x30)), var_r3 == 0 == 0)) {
-        if (gabi::load<s32>(0x100D22A4u) == 0) {
+        if ((s32)g_100D22A4.get() == 0) {
             gabi::store<s32>(0x100D22A4u, 1);
-            temp_f13 = gabi::load<f32>(0x10043618u); temp_f0 = gabi::load<f32>(0x10043614u);
+            temp_f13 = g_10043618.get(); temp_f0 = g_10043614.get();
             gabi::store<f32>(0x100D2690u, temp_f13); gabi::store<f32>(0x100D2694u, temp_f0); gabi::store<f32>(0x100D2698u, temp_f0); gabi::store<f32>(0x100D269Cu, temp_f0); gabi::store<f32>(0x100D26A0u, temp_f0); gabi::store<f32>(0x100D26A4u, temp_f13); gabi::store<f32>(0x100D26A8u, temp_f0); gabi::store<f32>(0x100D26ACu, temp_f0); gabi::store<f32>(0x100D26B0u, temp_f0); gabi::store<f32>(0x100D26B4u, temp_f0); gabi::store<f32>(0x100D26B8u, temp_f13); gabi::store<f32>(0x100D26BCu, temp_f0);
         }
         if ((u32)var_r3 != 0x100D2690) {

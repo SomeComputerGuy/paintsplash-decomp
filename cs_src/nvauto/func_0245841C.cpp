@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Stack8_0245841C {
     u8 mBytes[0x4];
@@ -41,7 +42,7 @@ static void func_0245841C(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4, s32 
     gabi::store<s32>(gabi::ea(spC.get()), arg6);
     gabi::store<s32>(gabi::ea(sp18.get()), arg_spC);
     gabi::call<s32>(0x02457F54, 0x10133268, 0x10133368, 0x10133468, arg0, arg1, arg2, arg3, arg4);
-    gabi::store<s32>(gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu)) + 0x14, 1);
+    gabi::store<s32>(gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get()) + 0x14, 1);
 }
 
 VERIFY(0x0245841C, func_0245841C);

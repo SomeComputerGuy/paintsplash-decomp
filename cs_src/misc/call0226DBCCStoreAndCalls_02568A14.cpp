@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct GlobalHolder02568A14 {
     u8 _pad0x14[0x14];
@@ -15,7 +16,7 @@ static u32 call0226DBCCStoreAndCalls_02568A14(u32 argumentR3)
     *local = value;
     gabi::call<void>(0x022EB01C, value, 8u, 0u);
     gabi::call<void>(0x022EE224, local.get(), 3u);
-    u32 holder = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 holder = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<GlobalHolder02568A14>(holder)->mField0x14 = 1u;
     return holder;
 }

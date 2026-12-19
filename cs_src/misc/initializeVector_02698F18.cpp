@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vector02698F18 {
     be<f32> mField0x0;
@@ -23,7 +24,7 @@ static Vector02698F18* initializeVector_02698F18(Vector02698F18* self)
             return nullptr;
         }
     }
-    f32 first = gabi::load<f32>(0x1009EC78u); f32 second = gabi::load<f32>(0x1009EC7Cu);
+    f32 first = g_1009EC78.get(); f32 second = g_1009EC7C.get();
     obj->mField0x14 = 0; obj->mField0x10 = 0x0269914Cu; obj->mField0x0 = first; obj->mField0x4 = first; obj->mField0x8 = first; obj->mField0xC = second;
     return obj;
 }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Source022605FC {
     u8 _pad0x04[4];
@@ -35,7 +36,7 @@ static void storeSourceFields_022605FC(Dest022605FC* dest, Source022605FC* sourc
     u64 biasedBits = ((u64)0x43300000u << 32) | ((u32)(s32)(s16)source->mField0x10 ^ 0x80000000u);
     f64 biased;
     __builtin_memcpy(&biased, &biasedBits, 8);
-    f64 value = gabi::fsub_ppc(biased, gabi::load<f64>(0x1002A670u));
+    f64 value = gabi::fsub_ppc(biased, g_1002A670.get());
     dest->mField0x364 = gabi::f32_from_fpr(value), dest->mField0x37C = source->mField0x14, dest->mField0x380 = source->mField0x18;
     gabi::call<void>(0x0225BC58, dest, (f32)source->mField0x04, (f32)source->mField0x08, (f32)source->mField0x0C);
     Dest022605FC* result = gabi::call<Dest022605FC*>(0x0225BD40, dest);

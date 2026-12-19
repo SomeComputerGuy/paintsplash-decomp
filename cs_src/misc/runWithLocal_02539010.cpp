@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Local02539010 {
     u8 _pad0x10[0x10];
@@ -24,7 +25,7 @@ static void runWithLocal_02539010()
     gabi::call<void>(0x02538D2C, local.get());
     Obj02539010* object = gabi::call<Obj02539010*>(0x0226DBCC, local.get());
     gabi::call<void>(0x022AB0D4, object);
-    gabi::at<Flagged02539010>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)))->mField0x14 = 1;
+    gabi::at<Flagged02539010>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()))->mField0x14 = 1;
 }
 
 VERIFY(0x02539010, runWithLocal_02539010);

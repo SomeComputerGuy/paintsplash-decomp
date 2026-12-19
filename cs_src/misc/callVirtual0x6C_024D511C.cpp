@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Opaque024D511C {
     u8 _opaque;
@@ -29,7 +30,7 @@ static void callVirtual0x6C_024D511C(Opaque024D511C* self, u32 argument)
     PAINTSPLASH_FUNC(0x024D511C, void, self, argument);
     Target024D511C* target = gabi::at<Target024D511C>(gabi::call<u32>(0x021348B0, gabi::call<u32>(0x02414A40, self)));
     gabi::call_ptr<void>(target->mInner0x4->mFunc0x6C, target, argument);
-    Flagged024D511C* flagged = gabi::call<Flagged024D511C*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Flagged024D511C* flagged = gabi::call<Flagged024D511C*>(0x0211CF98, g_100B5F3C.get());
     flagged->mField0x14 = 1;
 }
 

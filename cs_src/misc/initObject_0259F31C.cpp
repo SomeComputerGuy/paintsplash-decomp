@@ -1,29 +1,21 @@
 #include "paintsplash.h"
+#include "Class_10086C70.h"
+#include "g_globals.h"
 
-struct Self0259F31C {
-    u8 _pad0x0[0xC];
-    be<u32> mField0xC;
-    u8 _pad0x10[8];
-    be<u32> mField0x18;
-};
-
-PAINTSPLASH_OFFSET(Self0259F31C, mField0xC, 0xC);
-PAINTSPLASH_OFFSET(Self0259F31C, mField0x18, 0x18);
-
-static void initObject_0259F31C(Self0259F31C* self, u32 arg)
+static void initObject_0259F31C(Class_10086C70* self, u32 arg)
 {
     PAINTSPLASH_FUNC(0x0259F31C, void, self, arg);
     if (gabi::ea(self) == 0u) {
         return;
     }
     u32 obj1;
-    self->mField0xC = 0x10086C70u, self->mField0x18 = 0x10086CE0u, obj1 = gabi::load<u32>(0x10165C7Cu);
+    self->field_0xC = 0x10086C70u, self->field_0x18 = 0x10086CE0u, obj1 = g_10165C7C.get();
     if (obj1 != 0u) {
         u32 fnObj = gabi::load<u32>(obj1 + 0x10u);
         u32 fn = gabi::load<u32>(fnObj + 0xCu);
         gabi::call_ptr<void>(fn, obj1, 3u);
     }
-    u32 obj2 = gabi::load<u32>(0x10165C80u);
+    u32 obj2 = g_10165C80.get();
     if (obj2 != 0u) {
         u32 fnObj = gabi::load<u32>(obj2 + 0x10u);
         u32 fn = gabi::load<u32>(fnObj + 0xCu);

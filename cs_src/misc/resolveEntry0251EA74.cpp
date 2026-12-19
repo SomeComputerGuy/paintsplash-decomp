@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct In0251EA74 {
     be<u32> mWords[4];
@@ -18,7 +19,7 @@ PAINTSPLASH_OFFSET(Out0251EA74, mWords, 0x00);
 static void resolveEntry0251EA74(Out0251EA74* out, In0251EA74* in)
 {
     PAINTSPLASH_FUNC(0x0251EA74, void, out, in);
-    u32 sing = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 sing = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(sing + 0x14u, 1u);
     u32 either = in->mWords[0].get() | in->mWords[1].get();
     u32 clz = either != 0 ? (u32)__builtin_clz(either) : 32u;

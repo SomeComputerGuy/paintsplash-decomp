@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Floats026ED4EC {
     be<f32> mField0x0;
@@ -21,7 +22,7 @@ static Floats026ED4EC* initializeFloats_026ED4EC(Floats026ED4EC* self)
             return nullptr;
         }
     }
-    f32 first = gabi::load<f32>(0x100AB888u); f32 second = gabi::load<f32>(0x100AB88Cu);
+    f32 first = g_100AB888.get(); f32 second = g_100AB88C.get();
     obj->mField0x0 = first; obj->mField0x8 = second; obj->mField0x4 = second; obj->mField0xC = second; obj->mField0x10 = second; obj->mField0x14 = second;
     return obj;
 }

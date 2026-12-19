@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner0232EA48 {
     be<u32> mField0x0;
@@ -24,7 +25,7 @@ PAINTSPLASH_OFFSET(Obj0232EA48, mField0x9F0, 0x9F0);
 static void resetObject_0232EA48(Obj0232EA48* self)
 {
     PAINTSPLASH_FUNC(0x0232EA48, void, self);
-    f32 value = gabi::load<f32>(0x10038010);
+    f32 value = g_10038010.get();
     self->mField0x9F0 = value;
     self->mField0x2F8 = self->mField0x9F0;
     self->mField0x9E8 = self->mField0x2F8;

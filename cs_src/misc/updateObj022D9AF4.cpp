@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj022D9AF4 {
     u8 _opaque;
@@ -19,13 +20,13 @@ sharedPath:
     if (gabi::call<u32>(0x02257AF4, obj) == 0) goto finalPath;
     return;
 secondPath: {
-        f32 value = gabi::load<f32>(0x10032EE0u);
+        f32 value = g_10032EE0.get();
         gabi::call<void>(0x022642EC, obj, 0u, value);
         gabi::call<void>(0x02264584, obj, 0u, value);
         if (gabi::call<u32>(0x02257AF4, obj) != 0) return;
     }
 finalPath:
-    gabi::call<void>(0x022D9AD4, gabi::load<u32>(0x100B5048u), 1u, obj, 0u);
+    gabi::call<void>(0x022D9AD4, g_100B5048.get(), 1u, obj, 0u);
 }
 
 VERIFY(0x022D9AF4, updateObj022D9AF4);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct VTable026547A4 {
     u8 _pad0x34[0x34];
@@ -19,7 +20,7 @@ static void process026547A4(Self026547A4* self, f32 floatArgument)
     u32 helper = gabi::call<u32>(0x02660E04, object);
     u32 manager = gabi::load<u32>(helper + 0x78u);
     gabi::call<void>(0x02358574, manager, 6u, floatArgument);
-    f32 difference = gabi::load<f32>(0x10094950u) - floatArgument;
+    f32 difference = g_10094950.get() - floatArgument;
     gabi::call<void>(0x02358574, manager, 7u, difference);
 }
 

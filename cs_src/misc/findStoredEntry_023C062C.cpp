@@ -1,9 +1,5 @@
 #include "paintsplash.h"
-
-struct StoredSource023C062C {
-    u8 _pad0x3C[0x3C];
-    be<u32> mSize0x3C;
-};
+#include "Class_023C062C.h"
 
 struct StoredEntry023C062C {
     u8 _pad0x4[0x4];
@@ -11,14 +7,13 @@ struct StoredEntry023C062C {
     be<u8> mField0x6;
 };
 
-PAINTSPLASH_OFFSET(StoredSource023C062C, mSize0x3C, 0x3C);
 PAINTSPLASH_OFFSET(StoredEntry023C062C, mField0x4, 0x4);
 PAINTSPLASH_OFFSET(StoredEntry023C062C, mField0x6, 0x6);
 
-static u32 findStoredEntry_023C062C(StoredSource023C062C* source)
+static u32 findStoredEntry_023C062C(Class_023C062C* source)
 {
     PAINTSPLASH_FUNC(0x023C062C, u32, source);
-    u32 size = source->mSize0x3C;
+    u32 size = source->field_0x3C;
     u32 end = 0;
     if (size != 0u) {
         end = gabi::ea(source) + 0x3Cu + size;

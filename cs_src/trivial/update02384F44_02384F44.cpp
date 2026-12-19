@@ -1,17 +1,12 @@
 #include "paintsplash.h"
+#include "Class_02384F44.h"
+#include "g_globals.h"
 
-struct Obj02384F44 {
-    u8 _pad0x10C[0x10C];
-    be<u8> mByte0x10C;
-};
-
-PAINTSPLASH_OFFSET(Obj02384F44, mByte0x10C, 0x10C);
-
-static void update02384F44(Obj02384F44* self, u32 arg4)
+static void update02384F44(Class_02384F44* self, u32 arg4)
 {
     PAINTSPLASH_FUNC(0x02384F44, void, self, arg4);
-    if (self->mByte0x10C != 0) {
-        gabi::call<void>(0x02384F3C, gabi::load<u32>(0x100B5EC8u), arg4, 0u);
+    if (self->field_0x10C != 0) {
+        gabi::call<void>(0x02384F3C, g_100B5EC8.get(), arg4, 0u);
         return;
     }
     u32 resolved = gabi::call<u32>(0x02384ED8, self, arg4);

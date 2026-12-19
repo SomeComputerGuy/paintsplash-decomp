@@ -1,16 +1,12 @@
 #include "paintsplash.h"
+#include "Class_02517870.h"
+#include "g_globals.h"
 
 struct Vec4f02517870 {
     be<u32> mWord0x0;
     be<u32> mWord0x4;
     be<u32> mWord0x8;
     be<u32> mWord0xC;
-};
-
-struct Vec3f02517870 {
-    be<f32> mX;
-    be<f32> mY;
-    be<f32> mZ;
 };
 
 struct Matrix02517870 {
@@ -38,7 +34,7 @@ PAINTSPLASH_OFFSET(FlagObj02517870, mWord0x14, 0x14);
 
 static constexpr u32 kFlagSlot02517870 = 0x100B5F3Cu;
 
-static void normalizeVector_02517870(Vec3f02517870* out, Vec4f02517870* input, u32 index)
+static void normalizeVector_02517870(Class_02517870* out, Vec4f02517870* input, u32 index)
 {
     PAINTSPLASH_FUNC(0x02517870, void, out, input, index);
     gabi::NativeFrame<0x50u> frame;
@@ -47,15 +43,15 @@ static void normalizeVector_02517870(Vec3f02517870* out, Vec4f02517870* input, u
     u32 first = gabi::call<u32>(0x0226DBCC, buf);
     u32 second = gabi::call<u32>(0x0225A598, first);
     Matrix02517870* matrix = gabi::at<Matrix02517870>(second + ((index << 2) & ~3u));
-    f32 x = matrix->mFloat0x3C, y = matrix->mFloat4C, z = matrix->mFloat5C, sentinel = gabi::load<f32>(0x1006C3BCu);
+    f32 x = matrix->mFloat0x3C, y = matrix->mFloat4C, z = matrix->mFloat5C, sentinel = g_1006C3BC.get();
     if (!(x == sentinel && y == sentinel && z == sentinel)) {
         f32 lenSq = gabi::fmadds(z, z, gabi::fmadds(x, x, gabi::fmuls_ppc(y, y)));
         f32 len = gabi::call<f32>(0x0274C924, lenSq);
-        f32 factor = gabi::fdivs_ppc(gabi::load<f32>(0x1006C3FCu), len);
+        f32 factor = gabi::fdivs_ppc(g_1006C3FC.get(), len);
         x = gabi::fmuls_ppc(x, factor), z = gabi::fmuls_ppc(z, factor), y = gabi::fmuls_ppc(y, factor);
     }
     u32 flagAddr = gabi::call<u32>(0x0211CF98, gabi::load<u32>(kFlagSlot02517870));
-    gabi::at<FlagObj02517870>(flagAddr)->mWord0x14 = 1, out->mZ = z, out->mY = y, out->mX = x;
+    gabi::at<FlagObj02517870>(flagAddr)->mWord0x14 = 1, out->field_0x8 = z, out->field_0x4 = y, out->field_0x0 = x;
 }
 
 VERIFY(0x02517870, normalizeVector_02517870);

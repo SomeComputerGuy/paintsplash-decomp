@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02247C64.h"
 
-struct Object02247C64 {
-    u8 _pad0x0[0x10];
-    be<u32> mFlags0x10;
-};
-
-PAINTSPLASH_OFFSET(Object02247C64, mFlags0x10, 0x10);
-
-static u32 isFlagEnabled02247C64(Object02247C64* self, u32 argument)
+static u32 isFlagEnabled02247C64(Class_02247C64* self, u32 argument)
 {
     PAINTSPLASH_FUNC(0x02247C64, u32, self, argument);
-    if (((self->mFlags0x10 >> 8) & 1u) == 0) {
+    if (((self->field_0x10 >> 8) & 1u) == 0) {
         return 0;
     }
     if ((s32)gabi::call<s32>(0x0228552C, argument) == 6) {

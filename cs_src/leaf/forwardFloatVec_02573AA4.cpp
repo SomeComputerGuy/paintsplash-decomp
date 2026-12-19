@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec3_02573AA4 {
     be<f32> mX0x0;
@@ -21,9 +22,9 @@ static Flagged02573AA4* forwardFloatVec_02573AA4(f32 x, f32 y, f32 z)
     PAINTSPLASH_FUNC(0x02573AA4, Flagged02573AA4*, x, y, z);
     gabi::FrameLocal<Vec3_02573AA4> local(8);
     local->mX0x0 = x, local->mY0x4 = y, local->mZ0x8 = z;
-    gabi::call<void>(0x023010EC, gabi::load<u32>(0x100B5F20u), local.get());
+    gabi::call<void>(0x023010EC, g_100B5F20.get(), local.get());
     Flagged02573AA4* flagged;
-    flagged = gabi::call<Flagged02573AA4*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)), flagged->mFlag0x14 = 1u;
+    flagged = gabi::call<Flagged02573AA4*>(0x0211CF98, g_100B5F3C.get()), flagged->mFlag0x14 = 1u;
     return flagged;
 }
 

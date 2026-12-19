@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_1003B79C.h"
 
-struct Object02378428 {
-    u8 _pad0x2C0[0x2C0];
-    be<u32> mField0x2C0;
-};
-
-PAINTSPLASH_OFFSET(Object02378428, mField0x2C0, 0x2C0);
-
-static void call02383704WithNestedObject_02378428(Object02378428* self)
+static void call02383704WithNestedObject_02378428(Class_1003B79C* self)
 {
     PAINTSPLASH_FUNC(0x02378428, void, self);
-    u32 nestedArg = self->mField0x2C0;
+    u32 nestedArg = self->field_0x2C0;
     gabi::call<void>(0x02383704, nestedArg, self, 0u);
 }
 

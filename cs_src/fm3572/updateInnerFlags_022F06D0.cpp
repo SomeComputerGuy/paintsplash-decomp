@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner022F06D0 {
     u8 _pad0x00[0x84];
@@ -29,7 +30,7 @@ static void updateInnerFlags_022F06D0(Self022F06D0* self)
     PAINTSPLASH_FUNC(0x022F06D0, void, self);
     Inner022F06D0* inner = self->mInner0x114.get();
     if (inner != nullptr) {
-        u32 globalObj = gabi::load<u32>(0x100B5EC8u);
+        u32 globalObj = g_100B5EC8.get();
         u32 globalValue = gabi::load<u32>(globalObj + 0xE0u);
         gabi::call<void>(0x023778F4, inner, globalValue);
         u32 updatedEA = gabi::ea(self->mInner0x114.get());

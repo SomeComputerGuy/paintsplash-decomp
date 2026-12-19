@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct QuadValue02520A94 {
     be<u32> mField0x0;
@@ -31,6 +32,6 @@ PAINTSPLASH_OFFSET(FlagTarget02520A94, mField0x14, 0x14);
 static void convertVectorAndApply_02520A94(QuadValue02520A94* source)
 {
     PAINTSPLASH_FUNC(0x02520A94, void, source);
-    gabi::Local<QuadValue02520A94> local; *local = *source; u32 converted = gabi::call<u32>(0x0226DBCC, local.get()); gabi::Local<FloatOut02520A94> out; gabi::call<void>(0x022652E8, out.get(), converted); f32 first = out->mFirst0x0; f32 third = out->mThird0x8; f32 second = gabi::load<f32>(0x1006C3BCu); gabi::call<void>(0x0225BD5C, converted, first, second, third); FlagTarget02520A94* flagTarget = gabi::at<FlagTarget02520A94>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu))); flagTarget->mField0x14 = 1;
+    gabi::Local<QuadValue02520A94> local; *local = *source; u32 converted = gabi::call<u32>(0x0226DBCC, local.get()); gabi::Local<FloatOut02520A94> out; gabi::call<void>(0x022652E8, out.get(), converted); f32 first = out->mFirst0x0; f32 third = out->mThird0x8; f32 second = g_1006C3BC.get(); gabi::call<void>(0x0225BD5C, converted, first, second, third); FlagTarget02520A94* flagTarget = gabi::at<FlagTarget02520A94>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get())); flagTarget->mField0x14 = 1;
 }
 VERIFY(0x02520A94, convertVectorAndApply_02520A94);

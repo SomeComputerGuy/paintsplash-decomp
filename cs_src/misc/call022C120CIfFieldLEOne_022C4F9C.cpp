@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner022C4F9C {
     u8 _pad0x4[0x4];
@@ -20,7 +21,7 @@ static u32 call022C120CIfFieldLEOne_022C4F9C(Holder022C4F9C* self)
     if (inner->mField0x4 > 1) {
         return gabi::ea(self);
     }
-    u32 table = gabi::load<u32>(0x100B4EF4);
+    u32 table = g_100B4EF4.get();
     return gabi::call<u32>(0x022C120C, table, 4u, self, 1u);
 }
 

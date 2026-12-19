@@ -1,13 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02591040.h"
 
-struct Obj02591040 {
-    be<u32> mField0x0;
-};
-
-static u32 call0266294CWithField0x0IfNonZero_02591040(Obj02591040* self)
+static u32 call0266294CWithField0x0IfNonZero_02591040(Class_02591040* self)
 {
     PAINTSPLASH_FUNC(0x02591040, u32, self);
-    u32 value = self->mField0x0.get();
+    u32 value = self->field_0x0.get();
     if (value == 0) {
         return 0;
     }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj02423D00 {
     be<f32> mField0x0;
@@ -23,11 +24,11 @@ static Obj02423D00* createOrInit_02423D00(Obj02423D00* self)
             return self;
         }
     }
-    f32 first = gabi::load<f32>(0x100464D4);
+    f32 first = g_100464D4.get();
     self->mField0x0 = first;
-    f32 third = gabi::f32_from_bits(gabi::f32_bits(gabi::load<f32>(0x100464DC)) ^ gabi::f32_bits(self->mField0x0) ^ gabi::f32_bits(first));
+    f32 third = gabi::f32_from_bits(gabi::f32_bits(g_100464DC.get()) ^ gabi::f32_bits(self->mField0x0) ^ gabi::f32_bits(first));
     self->mField0x14 = third;
-    f32 second = gabi::f32_from_bits(gabi::f32_bits(gabi::load<f32>(0x100464D8)) ^ gabi::f32_bits(self->mField0x14) ^ gabi::f32_bits(third));
+    f32 second = gabi::f32_from_bits(gabi::f32_bits(g_100464D8.get()) ^ gabi::f32_bits(self->mField0x14) ^ gabi::f32_bits(third));
     self->mField0x10 = second;
     u32 tag = 0x10046788u ^ (gabi::f32_bits(self->mField0x10) ^ gabi::f32_bits(second));
     self->mField0x1C = tag;

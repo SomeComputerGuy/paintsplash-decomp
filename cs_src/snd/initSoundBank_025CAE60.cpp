@@ -1,23 +1,15 @@
 #include "paintsplash.h"
+#include "Class_025CAE60.h"
+#include "g_globals.h"
 
-struct SoundBank025CAE60 {
-    u8 _pad0x2B8[0x2B8];
-    be<f32> mFloat0x2B8;
-    be<u32> mInitialized0x2BC;
-};
-
-PAINTSPLASH_OFFSET(SoundBank025CAE60, mFloat0x2B8, 0x2B8);
-PAINTSPLASH_OFFSET(SoundBank025CAE60, mInitialized0x2BC, 0x2BC);
-PAINTSPLASH_SIZE(SoundBank025CAE60, 0x2C0);
-
-static void initSoundBank025CAE60(SoundBank025CAE60* self)
+static void initSoundBank025CAE60(Class_025CAE60* self)
 {
     PAINTSPLASH_FUNC(0x025CAE60, void, self);
-    if (self->mInitialized0x2BC != 0) {
+    if (self->field_0x2BC != 0) {
         return;
     }
     gabi::call<void>(0xC0004650, 0x101663D0u);
-    self->mFloat0x2B8 = gabi::load<f32>(0x10088084u);
+    self->field_0x2B8 = g_10088084.get();
     gabi::store<u8>(0x10166408u, 0);
     gabi::store<u8>(0x10166405u, 0);
     gabi::store<u8>(0x10166407u, 0);
@@ -47,7 +39,7 @@ static void initSoundBank025CAE60(SoundBank025CAE60* self)
     }
     u32 callbackResult = gabi::call<u32>(0xC0004BB8, 0x025CA8C8u);
     gabi::store<u32>(0x101663CCu, callbackResult);
-    self->mInitialized0x2BC = 1;
+    self->field_0x2BC = 1;
     gabi::call<void>(0xC0004658, 0x101663D0u);
 }
 

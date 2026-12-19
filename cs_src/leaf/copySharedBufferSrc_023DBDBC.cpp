@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Src023DBDBC {
     be<u32> mWord0x00;
@@ -22,7 +23,7 @@ PAINTSPLASH_OFFSET(FrameLayout023DBDBC, mFrame, 0x08);
 static void copySharedBufferSrc_023DBDBC(u32 base, Src023DBDBC* src)
 {
     PAINTSPLASH_FUNC(0x023DBDBC, void, base, src);
-    gabi::store<f32>(base + 0x48B8E0u, gabi::load<f32>(0x100412E0u)); gabi::store<u32>(base + 0x48B8D4u, src->mWord0x00.get()); gabi::store<u32>(base + 0x48B8D8u, src->mWord0x04.get()); gabi::store<u32>(base + 0x48B8DCu, src->mWord0x08.get()); u32 flag = gabi::load<u32>(0x100B5F54u);
+    gabi::store<f32>(base + 0x48B8E0u, g_100412E0.get()); gabi::store<u32>(base + 0x48B8D4u, src->mWord0x00.get()); gabi::store<u32>(base + 0x48B8D8u, src->mWord0x04.get()); gabi::store<u32>(base + 0x48B8DCu, src->mWord0x08.get()); u32 flag = g_100B5F54.get();
     if ((s32)flag != 0) {
         gabi::FrameLocal<Frame023DBDBC> frame((u32)offsetof(FrameLayout023DBDBC, mFrame));
         frame->mWord0x00 = src->mWord0x00.get(); frame->mWord0x04 = src->mWord0x04.get(); frame->mWord0x08 = src->mWord0x08.get();

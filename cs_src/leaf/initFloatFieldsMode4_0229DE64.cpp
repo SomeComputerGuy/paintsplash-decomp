@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct InitFieldsinitFloatFieldsMode4 {
     u8 _pad0x8[0x8];
@@ -15,7 +16,7 @@ PAINTSPLASH_OFFSET(InitFieldsinitFloatFieldsMode4, mField0x58, 0x58);
 static void initFloatFieldsMode4_0229DE64(InitFieldsinitFloatFieldsMode4* self)
 {
     PAINTSPLASH_FUNC(0x0229DE64, void, self);
-    self->mField0x54 = gabi::load<f32>(0x100B4BECu), self->mField0x58 = gabi::load<f32>(0x1002C634u), gabi::call<void>(0x0229DBCC, self, 4u);
+    self->mField0x54 = g_100B4BEC.get(), self->mField0x58 = g_1002C634.get(), gabi::call<void>(0x0229DBCC, self, 4u);
 }
 
 VERIFY(0x0229DE64, initFloatFieldsMode4_0229DE64);

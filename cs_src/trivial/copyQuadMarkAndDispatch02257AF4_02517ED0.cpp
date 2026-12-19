@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct QuadWords02517ED0 {
     be<u32> mField0x0;
@@ -22,7 +23,7 @@ static u32 copyQuadMarkAndDispatch02257AF4_02517ED0(QuadWords02517ED0* self)
 {
     PAINTSPLASH_FUNC(0x02517ED0, u32, self);
     gabi::NativeFrame<0x20u> frame; *gabi::at<QuadWords02517ED0>(frame + 0x8u) = *self; u32 converted = gabi::call<u32>(0x0226DBCC, frame + 0x8u);
-    u32 marked = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 marked = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<MarkedGlobal02517ED0>(marked)->mField0x14 = 1u;
     return gabi::call<u32>(0x02257AF4, converted);
 }

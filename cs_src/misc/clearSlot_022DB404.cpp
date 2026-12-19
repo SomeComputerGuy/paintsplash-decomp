@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self022DB404 {
     u8 _pad0x0[0x534];
@@ -24,7 +25,7 @@ static void clearSlot_022DB404(Self022DB404* self)
     gabi::call_ptr<void>(fn, self, argValue, 2u);
     u32 global;
     s32 result;
-    self->mField0x99C = 0, result = gabi::call<s32>(0x02257AF4u, self), global = gabi::load<u32>(0x100B5048u);
+    self->mField0x99C = 0, result = gabi::call<s32>(0x02257AF4u, self), global = g_100B5048.get();
     u32 callResult;
     if (result == 0) {
         callResult = gabi::call<u32>(0x022D9AE8u, global, 1u);

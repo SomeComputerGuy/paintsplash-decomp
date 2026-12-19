@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self0259FB30 {
     u8 _pad0x00[0x0C];
@@ -36,7 +37,7 @@ static u32 getOrCreate0259FB30(Self0259FB30* self, Value0259FB30* second, Value0
     if (value != 0u) {
         value = gabi::call<u32>(0x0259F3D0, value);
     }
-    gabi::store<u32>(0x10165C80u, value);
+    g_10165C80 = value;
     return current;
 }
 

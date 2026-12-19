@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_02423478 {
     u8 sp10[0x4];
@@ -19,11 +20,11 @@ static void func_02423478(s32 arg0)
     s32 iVar5;
     f64 dVar6;
 
-    gabi::call<void>(0x0262FC28, arg0, gabi::load<s32>((u32)(gabi::load<s32>(0x100B5F6Cu) + 0xc)), gabi::load<s32>((u32)(gabi::load<s32>(0x100B5F6Cu) + 4)), 0x10046260);
+    gabi::call<void>(0x0262FC28, arg0, gabi::load<s32>((u32)((s32)g_100B5F6C.get() + 0xc)), gabi::load<s32>((u32)((s32)g_100B5F6C.get() + 4)), 0x10046260);
     gabi::call<void>(0x0262FE84, arg0);
     gabi::call<void>(0x02631A74, arg0);
-    iVar2 = gabi::load<s32>(0x10092A74u); dVar6 = (f64)gabi::load<f32>(0x10046208u);
-    gabi::call<void>(0x02633A30, arg0, 0x100462b4, 0x100462c0, 0x10046244, gabi::load<s32>(0x10092A74u), 1, 0, 1, gabi::load<f32>(0x10046208u));
+    iVar2 = (s32)g_10092A74.get(); dVar6 = (f64)g_10046208.get();
+    gabi::call<void>(0x02633A30, arg0, 0x100462b4, 0x100462c0, 0x10046244, (s32)g_10092A74.get(), 1, 0, 1, g_10046208.get());
     gabi::call<void>(0x02633A30, arg0, 0x1004620c, 0x1004627c, 0x100462cc, iVar2, 1, 0, 1, (f32)dVar6);
     gabi::call<void>(0x02633A30, arg0, 0x10046234, 0x100462dc, 0x10046288, iVar2, 1, 0, 1, (f32)dVar6);
     gabi::call<void>(0x02633A30, arg0, 0x100462b4, 0x10046298, 0x10046244, iVar2, 1, 0, 1, (f32)dVar6);

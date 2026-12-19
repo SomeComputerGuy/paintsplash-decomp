@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct DispatchTable0274DE0C {
     be<u32> mEntries[32];
@@ -11,7 +12,7 @@ static s32 dispatchByIndex_0274DE0C(u32 index)
     PAINTSPLASH_FUNC(0x0274DE0C, s32, index);
     if (index - 1 >= 0x20u) return -1;
     DispatchTable0274DE0C* table = gabi::at<DispatchTable0274DE0C>(0x1018D35Cu);
-    if (gabi::load<s32>(0x1018D358u) != 1) {
+    if ((s32)g_1018D358.get() != 1) {
         gabi::call<void>(0x0274DD50, table);
     }
     u32 func = table->mEntries[index - 1];

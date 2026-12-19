@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 initSamplerObject023B89C0(u32 self, u32 argument0, u32 argument1)
 {
@@ -11,7 +12,7 @@ static u32 initSamplerObject023B89C0(u32 self, u32 argument0, u32 argument1)
     gabi::call<void>(0x0237776C, selfAddr, argument0);
     gabi::store<u32>(selfAddr + 0x10u, argument1);
     gabi::store<u32>(selfAddr + 0x24u, 0x1003F830u);
-    f32 value = gabi::load<f32>(0x1003F808u);
+    f32 value = g_1003F808.get();
     gabi::store<u8>(selfAddr + 0x28u, 1u);
     gabi::store<f32>(selfAddr + 0x30u, value);
     gabi::store<f32>(selfAddr + 0x2Cu, value);

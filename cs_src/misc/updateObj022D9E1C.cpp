@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj022D9E1C {
     u8 _pad0x514[0x514];
@@ -13,7 +14,7 @@ static void updateObj022D9E1C(u32 ignored, Obj022D9E1C* obj)
     if (gabi::call<u32>(0x022DBA58, obj) != 0) {
         gabi::call<void>(0x022DB380, obj);
         u32 mode = obj->mField0x514.get() != 0 ? 1u : 0u;
-        gabi::call<void>(0x022D9AD4, gabi::load<u32>(0x100B5048u), mode, obj, 0u);
+        gabi::call<void>(0x022D9AD4, g_100B5048.get(), mode, obj, 0u);
         gabi::call<void>(0x022DAFE0, obj, 0u);
         return;
     }
@@ -22,9 +23,9 @@ static void updateObj022D9E1C(u32 ignored, Obj022D9E1C* obj)
     }
     gabi::call<void>(0x022DB380, obj);
     if (obj->mField0x514.get() == 0) {
-        gabi::call<void>(0x022D9AD4, gabi::load<u32>(0x100B5048u), 0u, obj, 0u);
+        gabi::call<void>(0x022D9AD4, g_100B5048.get(), 0u, obj, 0u);
     } else {
-        gabi::call<void>(0x022D9AD4, gabi::load<u32>(0x100B5048u), 1u, obj, 0u);
+        gabi::call<void>(0x022D9AD4, g_100B5048.get(), 1u, obj, 0u);
     }
 }
 

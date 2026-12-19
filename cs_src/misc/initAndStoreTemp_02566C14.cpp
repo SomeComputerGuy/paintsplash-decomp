@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FlaggedHolder02566C14 {
     u8 _pad0x14[0x14];
@@ -15,7 +16,7 @@ PAINTSPLASH_OFFSET(SingleWord02566C14, mWord0x0, 0x0);
 static void initAndStoreTemp02566C14(u32 self)
 {
     PAINTSPLASH_FUNC(0x02566C14, void, self);
-    FlaggedHolder02566C14* flagged = gabi::at<FlaggedHolder02566C14>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3C)));
+    FlaggedHolder02566C14* flagged = gabi::at<FlaggedHolder02566C14>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     flagged->mFlag0x14 = 1;
     gabi::FrameLocal<SingleWord02566C14> temp(0x8);
     u32 value = gabi::call<u32>(0x0226DBCC, self);

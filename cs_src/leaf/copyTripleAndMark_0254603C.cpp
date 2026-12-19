@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Src0254603C {
     be<u32> mField0x00;
@@ -29,7 +30,7 @@ static void copyTripleAndMark_0254603C(Dst0254603C* self, Src0254603C* src)
         obj = gabi::call<Dst0254603C*>(0x023C93A8, self);
         obj->mField0xC0 = src->mField0x00.get(); obj->mField0xC4 = src->mField0x04.get(); obj->mField0xC8 = src->mField0x08.get();
     }
-    Ctx0254603C* ctx = gabi::call<Ctx0254603C*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    Ctx0254603C* ctx = gabi::call<Ctx0254603C*>(0x0211CF98, g_100B5F3C.get());
     ctx->mField0x14 = 1;
 }
 

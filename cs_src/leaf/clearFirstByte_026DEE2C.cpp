@@ -1,15 +1,10 @@
 #include "paintsplash.h"
+#include "Class_026D3178.h"
 
-struct Object026DEE2C {
-    be<u8> mField0x0;
-};
-
-PAINTSPLASH_OFFSET(Object026DEE2C, mField0x0, 0);
-
-static u32 clearFirstByte_026DEE2C(Object026DEE2C* self)
+static u32 clearFirstByte_026DEE2C(Class_026D3178* self)
 {
     PAINTSPLASH_FUNC(0x026DEE2C, u32, self);
-    self->mField0x0 = 0u;
+    self->field_0x0 = 0u;
     return gabi::ea(self) + 0x248u;
 }
 

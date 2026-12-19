@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 checkTimer_025379A8(f32 limit)
 {
@@ -16,7 +17,7 @@ static u32 checkTimer_025379A8(f32 limit)
     if ((s32)res != 1) {
         return 0;
     }
-    (ticks = (((u64)gabi::load<u32>(0x10154428u)) << 32) | gabi::load<u32>(0x1015442Cu), high = (u32)((ticks * 1000ull) >> 32), low = (u32)(ticks * 1000ull), info = gabi::call<u32>(0xC0004690, 1u), scaled = gabi::call<f32>(0x0274E044, high, low, 0u, gabi::load<u32>(info) >> 2), finalValue = gabi::call<f32>(0x0274D90C, scaled));
+    (ticks = (((u64)g_10154428.get()) << 32) | g_1015442C.get(), high = (u32)((ticks * 1000ull) >> 32), low = (u32)(ticks * 1000ull), info = gabi::call<u32>(0xC0004690, 1u), scaled = gabi::call<f32>(0x0274E044, high, low, 0u, gabi::load<u32>(info) >> 2), finalValue = gabi::call<f32>(0x0274D90C, scaled));
     return (finalValue < limit) ? 0u : 1u;
 }
 

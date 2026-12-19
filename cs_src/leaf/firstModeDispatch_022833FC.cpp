@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ByteTriple022833FC {
     be<u8> mFirst0x0;
@@ -29,7 +30,7 @@ static u32 firstModeDispatch_022833FC(u8* self, u32 second)
     gabi::Local<WordPair022833FC> words;
     words->mSecond0x4 = 0xFFFFFFFFu;
     words->mFirst0x0 = result + (u32)words->mSecond0x4 + 1u;
-    gabi::call<void>(0x022850D4, gabi::load<u32>(0x100B4974u), self, second, words.get(), bytes.get());
+    gabi::call<void>(0x022850D4, g_100B4974.get(), self, second, words.get(), bytes.get());
     return shift;
 }
 

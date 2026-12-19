@@ -1,12 +1,13 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 getTableEntry_0212D940(u32 arg3, u32 value)
 {
     PAINTSPLASH_FUNC(0x0212D940, u32, arg3, value);
-    u32 global = gabi::load<u32>(0x100B33D8u);
+    u32 global = g_100B33D8.get();
     if ((s32)global < 0) {
         gabi::call<void>(0x0212CFDC, arg3);
-        global = gabi::load<u32>(0x100B33D8u);
+        global = g_100B33D8.get();
         if ((s32)global < 0) {
             return 0;
         }

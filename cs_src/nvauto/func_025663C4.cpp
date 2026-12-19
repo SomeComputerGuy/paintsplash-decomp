@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 func_025663C4(s32 arg0)
 {
@@ -8,7 +9,7 @@ static u32 func_025663C4(s32 arg0)
     u32 uVar3;
     u32 uVar4;
 
-    iVar1 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    iVar1 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     gabi::store<u32>((u32)(iVar1 + 0x14), 1u);
     uVar4 = (u32)gabi::cntlzw(gabi::load<u32>((u32)arg0) | gabi::load<u32>((u32)(arg0 + 4)));
     if (uVar4 >> 5 == 0 && ((piVar2 = gabi::call<u32>(0x02414A40, arg0)), piVar2 != 0x0u) && gabi::load<s32>(piVar2) != 0 && gabi::load<s32>(piVar2 + 5 * 4) == gabi::load<s32>((u32)(arg0 + 8))) {

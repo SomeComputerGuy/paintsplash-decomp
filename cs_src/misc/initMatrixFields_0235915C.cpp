@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self0235915C {
     be<f32> mField0x0;
@@ -19,7 +20,7 @@ static Self0235915C* initMatrixFields0235915C(Self0235915C* self)
             return self;
         }
     }
-    f32 constant0xD0 = gabi::load<f32>(0x100395D0), constant0xD4 = gabi::load<f32>(0x100395D4), constant0xD8 = gabi::load<f32>(0x100395D8), constant0xDC = gabi::load<f32>(0x100395DC), constant0xE0 = gabi::load<f32>(0x100395E0), constant0xE4 = gabi::load<f32>(0x100395E4);
+    f32 constant0xD0 = g_100395D0.get(), constant0xD4 = g_100395D4.get(), constant0xD8 = g_100395D8.get(), constant0xDC = g_100395DC.get(), constant0xE0 = g_100395E0.get(), constant0xE4 = g_100395E4.get();
     (self->mField0x0 = constant0xD0, self->mField0x4 = constant0xD0, self->mField0x8 = constant0xD4, self->mField0xC = constant0xD8, self->mField0x10 = constant0xDC, self->mField0x14 = constant0xE0, self->mField0x18 = constant0xE4);
     return self;
 }

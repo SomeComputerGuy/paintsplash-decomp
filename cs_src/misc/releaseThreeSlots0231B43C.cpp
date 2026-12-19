@@ -1,30 +1,21 @@
 #include "paintsplash.h"
+#include "Class_0231B4C4.h"
+#include "g_globals.h"
 
-struct Obj0231B43C {
-    u8 _pad0xC98[0xC98];
-    be<u32> mSlot0xC98;
-    be<u32> mSlot0xC9C;
-    be<u32> mSlot0xCA0;
-};
-
-PAINTSPLASH_OFFSET(Obj0231B43C, mSlot0xC98, 0xC98);
-PAINTSPLASH_OFFSET(Obj0231B43C, mSlot0xC9C, 0xC9C);
-PAINTSPLASH_OFFSET(Obj0231B43C, mSlot0xCA0, 0xCA0);
-
-static void releaseThreeSlots0231B43C(Obj0231B43C* self)
+static void releaseThreeSlots0231B43C(Class_0231B4C4* self)
 {
     PAINTSPLASH_FUNC(0x0231B43C, void, self);
-    if ((s32)self->mSlot0xC98 != 0) {
-        gabi::call<void>(0x02287330, gabi::load<u32>(0x100B497Cu), self->mSlot0xC98.get());
-        self->mSlot0xC98 = 0;
+    if ((s32)self->field_0xC98 != 0) {
+        gabi::call<void>(0x02287330, g_100B497C.get(), self->field_0xC98.get());
+        self->field_0xC98 = 0;
     }
-    if ((s32)self->mSlot0xC9C != 0) {
-        gabi::call<void>(0x02287330, gabi::load<u32>(0x100B497Cu), self->mSlot0xC9C.get());
-        self->mSlot0xC9C = 0;
+    if ((s32)self->field_0xC9C != 0) {
+        gabi::call<void>(0x02287330, g_100B497C.get(), self->field_0xC9C.get());
+        self->field_0xC9C = 0;
     }
-    if ((s32)self->mSlot0xCA0 != 0) {
-        gabi::call<void>(0x02287330, gabi::load<u32>(0x100B497Cu), self->mSlot0xCA0.get());
-        self->mSlot0xCA0 = 0;
+    if ((s32)self->field_0xCA0 != 0) {
+        gabi::call<void>(0x02287330, g_100B497C.get(), self->field_0xCA0.get());
+        self->field_0xCA0 = 0;
     }
 }
 

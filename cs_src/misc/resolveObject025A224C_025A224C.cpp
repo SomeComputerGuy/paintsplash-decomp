@@ -1,14 +1,10 @@
 #include "paintsplash.h"
+#include "Class_025A224C.h"
 
-struct Object025A224C {
-    be<u32> mField0x00;
-    be<u32> mField0x04;
-};
-
-static u32 resolveObject025A224C(Object025A224C* self)
+static u32 resolveObject025A224C(Class_025A224C* self)
 {
     PAINTSPLASH_FUNC(0x025A224C, u32, self);
-    if ((self->mField0x00.get() | self->mField0x04.get()) == 0) {
+    if ((self->field_0x0.get() | self->field_0x4.get()) == 0) {
         return 1u;
     }
     u32 first = gabi::call<u32>(0x02414A40, self);

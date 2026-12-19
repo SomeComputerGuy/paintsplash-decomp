@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 writeRegisterMasked02706368(u32 value)
 {
     PAINTSPLASH_FUNC(0x02706368, u32, value);
-    u32 current = gabi::load<u32>(0x1018CC74u);
+    u32 current = g_1018CC74.get();
     if (value == 0) {
         return current;
     }

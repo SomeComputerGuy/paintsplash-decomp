@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct QuadSource0251689C {
     be<u32> mWord0x00;
@@ -30,7 +31,7 @@ static u32 copyQuadAndCallWithTriple_0251689C(QuadSource0251689C* source, FloatT
     f32 first = triple->mFloat0x00, second = triple->mFloat0x04, third = triple->mFloat0x08;
     gabi::call<u32>(0x0225CDF0, transformed, first, second, third);
     gabi::call<u32>(0x022609FC, transformed);
-    GlobalMark0251689C* mark = gabi::call<GlobalMark0251689C*>(0x0211CF98, (u32)gabi::load<u32>(0x100B5F3Cu));
+    GlobalMark0251689C* mark = gabi::call<GlobalMark0251689C*>(0x0211CF98, (u32)g_100B5F3C.get());
     mark->mValue0x14 = 1u;
     return gabi::ea(mark);
 }

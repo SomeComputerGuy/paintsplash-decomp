@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void updateObjectState_023195A8(u32 ignored, u32 object)
 {
@@ -20,11 +21,11 @@ static void updateObjectState_023195A8(u32 ignored, u32 object)
         return;
     }
     f32 value = gabi::call<f32>(0x02317748, object);
-    f32 compared = gabi::call<f32>(0x02319110, gabi::load<f32>(0x100372BCu));
+    f32 compared = gabi::call<f32>(0x02319110, g_100372BC.get());
     if (value < compared) {
-        f32 compared2 = gabi::call<f32>(0x02319110, gabi::load<f32>(0x100372ACu));
+        f32 compared2 = gabi::call<f32>(0x02319110, g_100372AC.get());
         if (value < compared2) {
-            f32 compared3 = gabi::call<f32>(0x02319110, gabi::load<f32>(0x10037294u));
+            f32 compared3 = gabi::call<f32>(0x02319110, g_10037294.get());
             if (value < compared3) {
                 gabi::call<void>(0x023191D4, 0u, object, 0u);
             }

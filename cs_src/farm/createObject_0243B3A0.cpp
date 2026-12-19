@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 createObject0243B3A0(u32 objIn)
 {
@@ -14,7 +15,7 @@ static u32 createObject0243B3A0(u32 objIn)
     gabi::store<u32>(obj + 0x20u, 0);
     gabi::store<u32>(obj + 0x28u, saved2C);
     gabi::store<u32>(obj + 0x8u, 0);
-    f32 cval = gabi::load<f32>(0x100475D8u);
+    f32 cval = g_100475D8.get();
     gabi::store<u32>(obj, 0x100475ECu);
     gabi::store<f32>(obj + 0x4Cu, cval);
     gabi::store<f32>(obj + 0xCu, cval);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static constexpr u32 kOutFrameOffset02301114 = 8;
 
@@ -34,8 +35,8 @@ static f32 getFloat02301114_02301114(Obj02301114* self)
         return out->mValue0x8.get();
     }
     u32 ptr = self->mPtr0x8954.get();
-    if (ptr == 0) return gabi::load<f32>(0x100354D8u);
-    return gabi::fadds_ppc(gabi::load<f32>(ptr + 0x230u), gabi::load<f32>(0x100357ECu));
+    if (ptr == 0) return g_100354D8.get();
+    return gabi::fadds_ppc(gabi::load<f32>(ptr + 0x230u), g_100357EC.get());
 }
 
 VERIFY(0x02301114, getFloat02301114_02301114);

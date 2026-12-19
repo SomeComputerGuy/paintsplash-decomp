@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Self0254A79C);
 
@@ -24,7 +25,7 @@ static u32 getNestedField0254A79C(Self0254A79C* self)
         Inner0254A79C* found = gabi::call<Inner0254A79C*>(0x02203624, inner);
         if (found != nullptr) result = found->mField0x04;
     }
-    u32 flaggedAddress = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 flaggedAddress = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<FlaggedObject0254A79C>(flaggedAddress)->mField0x14 = 1u;
     return result;
 }

@@ -1,18 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0270582C.h"
 
-struct PackedBytesObject0270582C {
-    u8 _pad0x02[0x02];
-    be<u8> mByte0x02;
-    be<u8> mByte0x03;
-};
-
-PAINTSPLASH_OFFSET(PackedBytesObject0270582C, mByte0x02, 0x02);
-PAINTSPLASH_OFFSET(PackedBytesObject0270582C, mByte0x03, 0x03);
-
-static u32 packTwoBytesToWord_0270582C(PackedBytesObject0270582C* self)
+static u32 packTwoBytesToWord_0270582C(Class_0270582C* self)
 {
     PAINTSPLASH_FUNC(0x0270582C, u32, self);
-    u32 lowByte = self->mByte0x02; u32 highByte = self->mByte0x03;
+    u32 lowByte = self->field_0x2; u32 highByte = self->field_0x3;
     return ((((lowByte << 2) | (lowByte >> 30)) & 4u) | (((s32)highByte >> 6) & 3u));
 }
 

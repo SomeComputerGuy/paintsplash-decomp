@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 
 struct Holder02588100 {
@@ -22,7 +23,7 @@ static u32 copyAndCallGlobal_02588100(Copy02588100* source)
     local->mField0x0 = source->mField0x0, local->mField0x4 = source->mField0x4, local->mField0x8 = source->mField0x8, local->mField0xC = source->mField0xC;
     Holder02588100* holder;
     u32 result;
-    result = gabi::call<u32>(0x025E6070, gabi::at<void>(gabi::load<u32>(0x100B5F7Cu)), local.get()), holder = gabi::call<Holder02588100*>(0x0211CF98, gabi::at<Holder02588100>(gabi::load<u32>(0x100B5F3Cu)));
+    result = gabi::call<u32>(0x025E6070, gabi::at<void>(g_100B5F7C.get()), local.get()), holder = gabi::call<Holder02588100*>(0x0211CF98, gabi::at<Holder02588100>(g_100B5F3C.get()));
     holder->mField0x14 = 1;
     return result;
 }

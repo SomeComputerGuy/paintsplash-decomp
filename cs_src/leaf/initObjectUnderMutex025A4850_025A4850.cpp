@@ -1,20 +1,7 @@
 #include "paintsplash.h"
+#include "Class_10087438.h"
 
-struct MutexObject025A4850 {
-    u8 _pad0xC[0xC];
-    be<u32> mPointer0xC;
-    u8 _pad0x10[8];
-    be<u32> mPointer0x18;
-    u8 _pad0x1C[8];
-    u8 _pad0x24[4];
-    be<u32> mInner0x28;
-};
-
-PAINTSPLASH_OFFSET(MutexObject025A4850, mPointer0xC, 0xC);
-PAINTSPLASH_OFFSET(MutexObject025A4850, mPointer0x18, 0x18);
-PAINTSPLASH_OFFSET(MutexObject025A4850, mInner0x28, 0x28);
-
-static u32 initObjectUnderMutex025A4850(MutexObject025A4850* self, u32 argument)
+static u32 initObjectUnderMutex025A4850(Class_10087438* self, u32 argument)
 {
     PAINTSPLASH_FUNC(0x025A4850, u32, self, argument);
     if (self == nullptr) return 0u;
@@ -22,7 +9,7 @@ static u32 initObjectUnderMutex025A4850(MutexObject025A4850* self, u32 argument)
     gabi::store<u32>(gabi::ea(self) + 0x18u, 0x10087480u);
     u32 audioBase = gabi::call<u32>(0x026D5C78);
     gabi::call<void>(0xC0004708u, audioBase + 0x928u);
-    u32 inner = self->mInner0x28.get();
+    u32 inner = self->field_0x28.get();
     if (inner != 0u) {
         u32 vtable = gabi::load<u32>(inner);
         u32 function = gabi::load<u32>(vtable + 0xCu);

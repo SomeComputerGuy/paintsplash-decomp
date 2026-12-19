@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec0210E63C {
     be<f32> x;
@@ -23,7 +24,7 @@ static void update0210E63C(Vec0210E63C* dest, Vec0210E63C* src)
     f32 scale =
         first;
     f32 limit =
-        gabi::load<f32>(0x100154C4);
+        g_100154C4.get();
     if (scale > limit) {
         scale =
             gabi::fdivs_ppc(second, first);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Pair022E97D8 {
     be<u32> mWords[2];
@@ -23,7 +24,7 @@ static u32 checkByteAndCall02114CE4_022E97D8(Self022E97D8* self)
     if (self->mField0xC26.get() != 0) {
         gabi::Local<Pair022E97D8> argument;
         u32 ret;
-        argument->mWords[0] = self->mWords[0], argument->mWords[1] = self->mWords[1], ret = gabi::call<u32>(0x02114CE4, gabi::load<u32>(0x100B5F3Cu), argument.get());
+        argument->mWords[0] = self->mWords[0], argument->mWords[1] = self->mWords[1], ret = gabi::call<u32>(0x02114CE4, g_100B5F3C.get(), argument.get());
         result = (ret ^ 1u) & 0xFFu;
     }
     return result;

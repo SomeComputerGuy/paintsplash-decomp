@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct RegisteredGlobal024F5F98 {
     u8 _pad0x14[0x14];
@@ -13,7 +14,7 @@ static void forwardFloatPair024F5F98(u32 arg1, u32 arg2, u32 arg3, f32 firstFloa
     u32 locked = gabi::call<u32>(0x02414A40, arg1);
     u32 object = gabi::call<u32>(0x021348B0, locked);
     gabi::call<void>(0x02136ABC, object, arg2, arg3, firstFloat, secondFloat);
-    RegisteredGlobal024F5F98* global = gabi::call<RegisteredGlobal024F5F98*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    RegisteredGlobal024F5F98* global = gabi::call<RegisteredGlobal024F5F98*>(0x0211CF98, g_100B5F3C.get());
     global->mField0x14 = 1;
 }
 

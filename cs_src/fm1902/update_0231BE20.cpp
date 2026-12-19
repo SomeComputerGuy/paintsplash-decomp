@@ -1,17 +1,12 @@
 #include "paintsplash.h"
+#include "Class_0231D158.h"
 
 struct Inner0231BE20 {
     u8 _pad0x18[0x18];
     be<u32> mField0x18;
 };
 
-struct Self0231BE20 {
-    u8 _pad0xA60[0xA60];
-    be<u32> mCount0xA60;
-};
-
 PAINTSPLASH_OFFSET(Inner0231BE20, mField0x18, 0x18);
-PAINTSPLASH_OFFSET(Self0231BE20, mCount0xA60, 0xA60);
 
 struct Out0231BE20 {
     be<u32> mFirst;
@@ -27,18 +22,18 @@ struct FrameLayout0231BE20 {
 
 PAINTSPLASH_OFFSET(FrameLayout0231BE20, mLocal, 0x08);
 
-static u32 update_0231BE20(Self0231BE20* self)
+static u32 update_0231BE20(Class_0231D158* self)
 {
     PAINTSPLASH_FUNC(0x0231BE20, u32, self);
     u32 innerAddr = gabi::call<u32>(0x0225B5D8, self);
     Inner0231BE20* inner = gabi::at<Inner0231BE20>(innerAddr);
     if ((((inner->mField0x18 >> 7) & 1u)) == 0)
         return innerAddr;
-    s32 count = (s32)self->mCount0xA60;
+    s32 count = (s32)self->field_0xA60;
     if (count == 0)
         return gabi::call<u32>(0x0231BDC0, self);
     count -= 1;
-    self->mCount0xA60 = (u32)count;
+    self->field_0xA60 = (u32)count;
     u32 check = gabi::call<u32>(0x0231BCC8, self);
     if (check == 0)
         return check;

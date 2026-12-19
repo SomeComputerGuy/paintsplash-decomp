@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatVecSource024CCE70 {
     u8 _pad0x24[0x24];
@@ -25,7 +26,7 @@ static void copyFloatVec3024CCE70(u32 source, be<f32>* outX, be<f32>* outY, be<f
     *outX = vec->mField0x24;
     *outY = vec->mField0x28;
     *outZ = vec->mField0x2C;
-    FlagObject024CCE70* flag = gabi::call<FlagObject024CCE70*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    FlagObject024CCE70* flag = gabi::call<FlagObject024CCE70*>(0x0211CF98, g_100B5F3C.get());
     flag->mField0x14 = 1u;
 }
 

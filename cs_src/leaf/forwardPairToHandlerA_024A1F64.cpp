@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SourcePair024A1F64 {
     be<u32> mWords[2];
@@ -26,7 +27,7 @@ static void forwardPairToHandlerA_024A1F64(SourcePair024A1F64* source, u32 fourt
         }
     }
     gabi::call<void>(0x021509E0u, firstTarget, fourthArg, fifthArg, sixthArg, seventhArg);
-    u32 holderObject = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    u32 holderObject = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
     gabi::store<u32>(holderObject + 0x14u, 1u);
 }
 

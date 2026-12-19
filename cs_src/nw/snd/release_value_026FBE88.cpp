@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct WaveChannel026FBE88 {
     u8 _pad0x1F0[0x1F0];
@@ -15,7 +16,7 @@ static f32 releaseValue026FBE88(const WaveChannel026FBE88* self)
 {
     PAINTSPLASH_FUNC(0x026FBE88, f32, self);
     f32 target = self->mReleaseTarget; s32 elapsed = self->mReleaseElapsed, duration = self->mReleaseDuration;
-    if (target == gabi::load<f32>(0x100ABCEC) || elapsed >= duration) return gabi::load<f32>(0x100ABCEC);
+    if (target == g_100ABCEC.get() || elapsed >= duration) return g_100ABCEC.get();
     return gabi::fdivs_ppc(gabi::fmuls_ppc(target, (f32)(s32)((u32)duration - (u32)elapsed)), (f32)duration);
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object0225BC58 {
     u8 _pad0x358[0x358];
@@ -33,7 +34,7 @@ static void updateFlags0225BC58(Object0225BC58* object, f32 first, f32 second, f
         gabi::call<void>(0x02286D1C, object->mField0x898.get(), object->mField0x37C.get(), object);
     }
     f32 product = first * second;
-    if (product == gabi::load<f32>(0x1002A628u)) {
+    if (product == g_1002A628.get()) {
         object->mFlags0x520 |= 0x2000u;
     } else {
         object->mFlags0x520 &= ~0x2000u;

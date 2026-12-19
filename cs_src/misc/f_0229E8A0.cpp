@@ -1,4 +1,6 @@
 #include "paintsplash.h"
+#include "Class_0229F46C.h"
+#include "g_globals.h"
 
 struct Holder0229E8A0 {
     u8 _pad0x10C[0x10C];
@@ -10,19 +12,10 @@ struct ObjectB0229E8A0 {
     gptr<Holder0229E8A0> mField0x974;
 };
 
-struct ObjectA0229E8A0 {
-    u8 _pad0x8[0x8];
-    be<f32> mField0x8;
-    u8 _pad0xC[0xD];
-    be<u8> mField0x19;
-};
-
 PAINTSPLASH_OFFSET(Holder0229E8A0, mFunc0x10C, 0x10C);
 PAINTSPLASH_OFFSET(ObjectB0229E8A0, mField0x974, 0x974);
-PAINTSPLASH_OFFSET(ObjectA0229E8A0, mField0x8, 0x8);
-PAINTSPLASH_OFFSET(ObjectA0229E8A0, mField0x19, 0x19);
 
-static void func0229E8A0(ObjectA0229E8A0* a, ObjectB0229E8A0* b)
+static void func0229E8A0(Class_0229F46C* a, ObjectB0229E8A0* b)
 {
     PAINTSPLASH_FUNC(0x0229E8A0, void, a, b);
     auto dispatch = [b](const char* name) {
@@ -47,7 +40,7 @@ checkByte:
         return;
     }
 byteCheck:
-    if (a->mField0x19 == 0) {
+    if (a->field_0x19 == 0) {
         goto floatCheck;
     }
     if (gabi::call<u32>(0x02263F38, b, STR(0x1002C6E0), 0u) != 0) {
@@ -58,7 +51,7 @@ byteCheck:
 floatCheck:
     {
         f32 value = gabi::call<f32>(0x02260AF4, b);
-        f32 threshold = gabi::fadds_ppc((f32)a->mField0x8, gabi::load<f32>(0x100B4B94));
+        f32 threshold = gabi::fadds_ppc((f32)a->field_0x8, g_100B4B94.get());
         if (value == threshold) {
             if (gabi::call<u32>(0x02263F38, b, STR(0x1002C6F8), 0u) != 0) {
                 return;
@@ -69,7 +62,7 @@ floatCheck:
     }
     {
         f32 value = gabi::call<f32>(0x02260AF4, b);
-        if (!(value > (f32)a->mField0x8)) {
+        if (!(value > (f32)a->field_0x8)) {
             goto lowPath;
         }
         f32 saved = gabi::call<f32>(0x02262FB8, b);

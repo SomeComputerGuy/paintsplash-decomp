@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Quad02521A2C {
     be<u32> mField0x0;
@@ -27,12 +28,12 @@ static void processObject_02521A2C(Quad02521A2C* self)
     if (check == 0u) {
         u32 inner;
         f32 value;
-        inner = gabi::load<u32>(result + 0x974u), value = gabi::load<f32>(0x1006C4A0u);
+        inner = gabi::load<u32>(result + 0x974u), value = g_1006C4A0.get();
         u32 callResult = gabi::call<u32>(0x02515D00u, result, 0u, 0u, value);
         u32 fn = gabi::load<u32>(inner + 0x10Cu);
         gabi::call_ptr<void>(fn, result, callResult, 0u, 0u);
     }
-    u32 global = gabi::load<u32>(0x100B5F3Cu);
+    u32 global = g_100B5F3C.get();
     u32 created = gabi::call<u32>(0x0211CF98u, global);
     gabi::store<u32>(created + 0x14u, 1u);
 }

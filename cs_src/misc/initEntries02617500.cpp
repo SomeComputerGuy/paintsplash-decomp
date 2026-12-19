@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self02617500 {
     u8 _opaque;
@@ -41,7 +42,7 @@ static void initEntries02617500(Self02617500* self)
     gabi::store<u32>(base + 0x1438u, 0xFFFFFFFFu);
     u32 w1470 = gabi::load<u32>(base + 0x1470u);
     gabi::store<u8>(base + 0x144Fu, (u8)0u);
-    u32 g = gabi::load<u32>(0x100B5F28u);
+    u32 g = g_100B5F28.get();
     if (w146C != 0) {
         u32 w8 = gabi::load<u32>(w146C + 8u);
         if (w8 == w1470) gabi::call<void>(0x02230048, g, w146C);

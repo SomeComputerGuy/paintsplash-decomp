@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Opaque024D47C4 {
     u8 _opaque;
@@ -17,7 +18,7 @@ static void runSequence024D47C4_024D47C4(Opaque024D47C4* self)
     u32 first = gabi::call<u32>(0x02414A40, self);
     u32 second = gabi::call<u32>(0x021348B0, first);
     gabi::call<u32>(0x021AC6E4, second);
-    gabi::at<DoneTarget024D47C4>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)))->mField0x14 = 1;
+    gabi::at<DoneTarget024D47C4>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()))->mField0x14 = 1;
 }
 
 VERIFY(0x024D47C4, runSequence024D47C4_024D47C4);

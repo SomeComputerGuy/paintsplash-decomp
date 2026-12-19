@@ -1,34 +1,23 @@
 #include "paintsplash.h"
+#include "Class_10094BC4.h"
 
 struct DelegateEntry0265FB64 {
     be<u32> mReserved0x0;
     be<u32> mFunction0x4;
 };
 
-struct DelegateObject0265FB64 {
-    u8 _pad0x10[0x10];
-    be<u32> mObject0x10;
-    be<s16> mAdjustment0x14;
-    be<s16> mIndex0x16;
-    be<u32> mFunction0x18;
-};
-
-PAINTSPLASH_OFFSET(DelegateObject0265FB64, mObject0x10, 0x10);
-PAINTSPLASH_OFFSET(DelegateObject0265FB64, mAdjustment0x14, 0x14);
-PAINTSPLASH_OFFSET(DelegateObject0265FB64, mIndex0x16, 0x16);
-PAINTSPLASH_OFFSET(DelegateObject0265FB64, mFunction0x18, 0x18);
 PAINTSPLASH_OFFSET(DelegateEntry0265FB64, mFunction0x4, 0x4);
 PAINTSPLASH_SIZE(DelegateEntry0265FB64, 8);
 
-static void invokeDelegate_0265FB64(DelegateObject0265FB64* self)
+static void invokeDelegate_0265FB64(Class_10094BC4* self)
 {
     PAINTSPLASH_FUNC(0x0265FB64, void, self);
-    s32 index = self->mIndex0x16;
+    s32 index = self->field_0x16;
     u8* adjusted;
     u32 target;
-    adjusted = gabi::at<u8>((u32)self->mObject0x10) + (s32)self->mAdjustment0x14;
+    adjusted = gabi::at<u8>((u32)self->field_0x10) + (s32)self->field_0x14;
     if (index < 0) {
-        target = self->mFunction0x18;
+        target = self->field_0x18;
     } else {
         if (index == 0) {
             return;

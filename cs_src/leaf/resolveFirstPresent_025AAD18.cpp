@@ -1,17 +1,12 @@
 #include "paintsplash.h"
+#include "Class_025AAD18.h"
+#include "g_globals.h"
 
-struct Self025AAD18 {
-    u8 _pad0xD0[0xD0];
-    be<u8> mFlag0xD0;
-};
-
-PAINTSPLASH_OFFSET(Self025AAD18, mFlag0xD0, 0xD0);
-
-static f32 resolveFirstPresent_025AAD18(Self025AAD18* self)
+static f32 resolveFirstPresent_025AAD18(Class_025AAD18* self)
 {
     PAINTSPLASH_FUNC(0x025AAD18, f32, self);
     u32 selfAddr = gabi::ea(self);
-    if (self->mFlag0xD0 != 0) {
+    if (self->field_0xD0 != 0) {
         return gabi::call<f32>(0x025A2D5C, self);
     }
     u32 first = gabi::call<u32>(0x02414A40, selfAddr + 0x20);
@@ -20,7 +15,7 @@ static f32 resolveFirstPresent_025AAD18(Self025AAD18* self)
         return gabi::call<f32>(0x025DAF10, first);
     }
     if (second == 0) {
-        return gabi::load<f32>(0x10087890u);
+        return g_10087890.get();
     }
     return gabi::call<f32>(0x025DAF10, second);
 }

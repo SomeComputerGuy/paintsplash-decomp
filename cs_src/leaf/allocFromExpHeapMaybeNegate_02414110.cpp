@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Owner02414110 {
     u8 _opaque;
@@ -11,7 +12,7 @@ static u32 allocFromExpHeapMaybeNegate_02414110(Owner02414110* self, s32 value)
     if (adjusted >= 1 && gabi::ea(self) < 0x2000u) {
         adjusted = -adjusted;
     }
-    return gabi::call<u32>(0xC0004510, gabi::load<u32>(0x10130B50u), self, (u32)adjusted);
+    return gabi::call<u32>(0xC0004510, g_10130B50.get(), self, (u32)adjusted);
 }
 
 VERIFY(0x02414110, allocFromExpHeapMaybeNegate_02414110);

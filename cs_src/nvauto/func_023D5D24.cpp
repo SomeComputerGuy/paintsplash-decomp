@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_023D5D24 {
     u8 sp34[0x4];
@@ -61,16 +62,16 @@ static void func_023D5D24(s32 arg0, s32 arg1)
     f32 spC;
     f32 sp8;
 
-    temp_f6 = gabi::load<f32>(arg1 + 4); temp_f8 = gabi::load<f32>(0x1012B4E8u); temp_f10 = gabi::load<f32>(0x1012B4E0u); temp_f9 = gabi::load<f32>(0x1012B4E4u); temp_f5 = gabi::load<f32>(arg1); temp_f11 = gabi::load<f32>(arg1 + 8);
-    temp_f29 = gabi::fmsubs(temp_f9, temp_f11, gabi::fmuls_ppc(temp_f8, temp_f6)); temp_f31 = gabi::load<f32>(0x10040EF8u);
-    temp_f9_2 = gabi::fadds_ppc(gabi::fmadds(temp_f8, temp_f11, gabi::fmadds(temp_f10, temp_f5, gabi::fmuls_ppc(temp_f9, temp_f6))), temp_f31); temp_f27 = gabi::fmsubs(temp_f10, temp_f6, gabi::fmuls_ppc(temp_f9, temp_f5)); temp_f28 = gabi::fmsubs(temp_f8, temp_f5, gabi::fmuls_ppc(temp_f10, temp_f11)); temp_f30 = gabi::load<f32>(0x100410D0u);
-    if (!(temp_f9_2 > gabi::load<f32>(0x1016964Cu))) {
-        var_f0 = gabi::load<f32>(0x10040EE8u); var_f7 = temp_f31;
+    temp_f6 = gabi::load<f32>(arg1 + 4); temp_f8 = g_1012B4E8_f32.get(); temp_f10 = g_1012B4E0_f32.get(); temp_f9 = g_1012B4E4_f32.get(); temp_f5 = gabi::load<f32>(arg1); temp_f11 = gabi::load<f32>(arg1 + 8);
+    temp_f29 = gabi::fmsubs(temp_f9, temp_f11, gabi::fmuls_ppc(temp_f8, temp_f6)); temp_f31 = g_10040EF8.get();
+    temp_f9_2 = gabi::fadds_ppc(gabi::fmadds(temp_f8, temp_f11, gabi::fmadds(temp_f10, temp_f5, gabi::fmuls_ppc(temp_f9, temp_f6))), temp_f31); temp_f27 = gabi::fmsubs(temp_f10, temp_f6, gabi::fmuls_ppc(temp_f9, temp_f5)); temp_f28 = gabi::fmsubs(temp_f8, temp_f5, gabi::fmuls_ppc(temp_f10, temp_f11)); temp_f30 = g_100410D0.get();
+    if (!(temp_f9_2 > g_1016964C.get())) {
+        var_f0 = g_10040EE8.get(); var_f7 = temp_f31;
         var_f12 = var_f0; var_f13 = var_f0;
     } else {
         temp_f1 = gabi::call<f32>(0x0274C924, gabi::fmuls_ppc(2.0f, temp_f9_2));
         temp_f10_2 = gabi::fdivs_ppc(temp_f31, temp_f1);
-        var_f0 = gabi::fmuls_ppc(temp_f27, temp_f10_2); var_f12 = gabi::fmuls_ppc(temp_f1, gabi::load<f32>(0x100410D4u)); var_f13 = gabi::fmuls_ppc(temp_f28, temp_f10_2); var_f7 = gabi::fmuls_ppc(temp_f29, temp_f10_2);
+        var_f0 = gabi::fmuls_ppc(temp_f27, temp_f10_2); var_f12 = gabi::fmuls_ppc(temp_f1, g_100410D4.get()); var_f13 = gabi::fmuls_ppc(temp_f28, temp_f10_2); var_f7 = gabi::fmuls_ppc(temp_f29, temp_f10_2);
     }
     temp_f11_2 = gabi::fdivs_ppc(temp_f30, gabi::fmadds(var_f12, var_f12, gabi::fmadds(var_f0, var_f0, gabi::fmadds(var_f7, var_f7, gabi::fmuls_ppc(var_f13, var_f13)))));
     temp_f30_2 = gabi::fmuls_ppc(var_f7, temp_f11_2); temp_f10_3 = gabi::fmuls_ppc(var_f13, temp_f11_2);

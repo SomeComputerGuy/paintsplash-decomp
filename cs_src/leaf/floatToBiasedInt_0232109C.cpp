@@ -1,16 +1,11 @@
 #include "paintsplash.h"
+#include "Class_0232109C.h"
+#include "g_globals.h"
 
-struct FloatHolder0232109C {
-    u8 _pad0xA58[0xA58];
-    be<f32> mFloat0xA58;
-};
-
-PAINTSPLASH_OFFSET(FloatHolder0232109C, mFloat0xA58, 0xA58);
-
-static u32 floatToBiasedInt_0232109C(FloatHolder0232109C* self)
+static u32 floatToBiasedInt_0232109C(Class_0232109C* self)
 {
     PAINTSPLASH_FUNC(0x0232109C, u32, self);
-    f32 value = self->mFloat0xA58, global = gabi::load<f32>(0x100378A8u);
+    f32 value = self->field_0xA58, global = g_100378A8.get();
     f32 difference = gabi::fsubs_ppc(value, global);
     u32 diffBits = gabi::f32_bits(difference);
     u32 shiftAmt = 1u, expMask = 0x7F800000u, signMask = 0x80000000u;

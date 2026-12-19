@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Global02464B44 {
     u8 _pad0x14[0x14];
@@ -18,7 +19,7 @@ static u32 handleIfResolved_02464B44(u8* self, u32 argument)
             gabi::call<void>(0x0222E158, self, next);
         }
     }
-    u32 global = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 global = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<Global02464B44>(global)->mField0x14 = 1;
     return global;
 }

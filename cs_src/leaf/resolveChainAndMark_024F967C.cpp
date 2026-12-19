@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Mark024F967C {
     u8 _pad0x14[0x14];
@@ -14,7 +15,7 @@ static Mark024F967C* resolveChainAndMark_024F967C(u32 first, u32 second, u32 thi
     u32 resolved = gabi::call<u32>(0x021348B0u, step);
     u32 chained = gabi::call<u32>(0x021B5718u, resolved);
     gabi::call<void>(0x0213B99Cu, chained, second, third);
-    Mark024F967C* marked = gabi::call<Mark024F967C*>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    Mark024F967C* marked = gabi::call<Mark024F967C*>(0x0211CF98u, g_100B5F3C.get());
     marked->mField0x14 = 1u;
     return marked;
 }

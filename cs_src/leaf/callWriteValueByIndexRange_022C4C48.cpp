@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Buffer022C4C48);
 
@@ -14,7 +15,7 @@ static void callWriteValueByIndexRange_022C4C48(Object022C4C48* self, s32 select
     PAINTSPLASH_FUNC(0x022C4C48, void, self, selector);
     s32 index = self->mField0xA4C;
     if (index < 0) return;
-    Buffer022C4C48* buffer = gabi::at<Buffer022C4C48>(gabi::load<u32>(0x100B5F58u));
+    Buffer022C4C48* buffer = gabi::at<Buffer022C4C48>(g_100B5F58.get());
     if (selector == 0) {
         gabi::call<void>(0x02223360, buffer, index);
         return;

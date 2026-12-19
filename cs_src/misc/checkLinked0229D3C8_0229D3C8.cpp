@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Linked0229D3C8);
 
@@ -32,7 +33,7 @@ static u32 checkLinked0229D3C8_0229D3C8(Object0229D3C8* self)
     if (gabi::call<u32>(0x0231D034, linked) != 0u) {
         return 0u;
     }
-    Global0229D3C8* global = gabi::at<Global0229D3C8>(gabi::load<u32>(0x100B5EDCu));
+    Global0229D3C8* global = gabi::at<Global0229D3C8>(g_100B5EDC.get());
     u32 result = gabi::call_ptr<u32>(global->mInner0x0->mFunc0x1C, global);
     return (result & 0x100u) != 0u ? 1u : 0u;
 }

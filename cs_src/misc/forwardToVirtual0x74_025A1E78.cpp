@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_025A1E78.h"
 
 struct VirtualTable025A1E78 {
     u8 _pad0x74[0x74];
@@ -15,19 +16,14 @@ struct VirtualSomething025A1E78 {
     gptr<VirtualTable025A1E78> mTable0x18;
 };
 
-struct VirtualSelf025A1E78 {
-    be<u32> mField0x0;
-    be<u32> mField0x4;
-};
-
 PAINTSPLASH_OFFSET(VirtualTable025A1E78, mFunc0x74, 0x74);
 PAINTSPLASH_OFFSET(VirtualSomething025A1E78, mSub0x10, 0x10);
 PAINTSPLASH_OFFSET(VirtualSomething025A1E78, mTable0x18, 0x18);
 
-static void forwardToVirtual0x74_025A1E78(VirtualSelf025A1E78* self, f32 first, f32 second)
+static void forwardToVirtual0x74_025A1E78(Class_025A1E78* self, f32 first, f32 second)
 {
     PAINTSPLASH_FUNC(0x025A1E78, void, self, first, second);
-    if ((self->mField0x0.get() | self->mField0x4.get()) == 0)
+    if ((self->field_0x0.get() | self->field_0x4.get()) == 0)
         return;
     VirtualSomething025A1E78* something = gabi::call<VirtualSomething025A1E78*>(0x02414A40, self);
     if (something == nullptr)

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct EntryVtbl025AC488 {
     u8 _pad0x54[0x54];
@@ -56,10 +57,10 @@ static void callEntryCallbacks_025AC488(Self025AC488* self)
     entry2 = callEntryFnD4025AC488(entry2); entry3 = callEntryFnD4025AC488(entry3); entry4 = callEntryFnD4025AC488(entry4);
     if (entry0 != nullptr)
         return;
-    f32 value = gabi::load<f32>(0x10087978u); callEntryFn54025AC488(entry1, value); callEntryFn54025AC488(entry2, value);
+    f32 value = g_10087978.get(); callEntryFn54025AC488(entry1, value); callEntryFn54025AC488(entry2, value);
     callEntryFn54025AC488(entry3, value); callEntryFn54025AC488(entry4, value); u32 count = self->mCount0x738.get();
     if ((s32)count > 0) {
-        self->mCount0x738 = count - 1; gabi::call<void>(0x025AC254, self, gabi::load<f32>(0x10087980u)); self->mFlag0x73C = 1;
+        self->mCount0x738 = count - 1; gabi::call<void>(0x025AC254, self, g_10087980.get()); self->mFlag0x73C = 1;
     } else {
         self->mFlag0x73C = 0;
     }

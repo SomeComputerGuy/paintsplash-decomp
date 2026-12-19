@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_026A1F90.h"
 
-struct Self026A1F90 {
-    u8 _pad0xA[0xa];
-    be<u8> mCount;
-};
-
-PAINTSPLASH_OFFSET(Self026A1F90, mCount, 0xa);
-
-static void apply026A1F90(Self026A1F90* self, u32 dest, u32 src, f32 param)
+static void apply026A1F90(Class_026A1F90* self, u32 dest, u32 src, f32 param)
 {
     PAINTSPLASH_FUNC(0x026A1F90, void, self, dest, src, param);
-    u32 count = self->mCount;
+    u32 count = self->field_0xA;
     if (count == 0) {
         return;
     }

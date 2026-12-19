@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void callFloatFunctionIfModeSet_024B371C(f32 floatR1, f32 floatR2, f32 floatR3, f32 floatR4)
 {
     PAINTSPLASH_FUNC(0x024B371C, void, floatR1, floatR2, floatR3, floatR4);
-    u32 mode = gabi::load<u32>(gabi::load<u32>(0x100B5F40u) + 0x7Cu);
+    u32 mode = gabi::load<u32>(g_100B5F40.get() + 0x7Cu);
     mode = gabi::load<u32>(mode + 0x24);
     if (mode == 0) {
         return;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Arg0228E704 {
     be<u32> mBase0x0;
@@ -22,7 +23,7 @@ static void processEntries_0228E704(u32 unused, Arg0228E704* argument)
             }
         }
     }
-    gabi::call<void>(0x02251548, gabi::load<u32>(0x100B5EF4u) + 0xCu);
+    gabi::call<void>(0x02251548, g_100B5EF4.get() + 0xCu);
 }
 
 VERIFY(0x0228E704, processEntries_0228E704);

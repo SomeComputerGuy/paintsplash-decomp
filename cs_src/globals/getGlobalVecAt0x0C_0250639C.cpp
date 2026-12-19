@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct GlobalVecTarget0250639C { u8 _pad0xC[0xC]; be<f32> mX; be<f32> mY; be<f32> mZ; };
 struct GlobalVecSource0250639C { u8 _pad0x164[0x164]; gptr<GlobalVecTarget0250639C> mTarget; };
@@ -16,7 +17,7 @@ PAINTSPLASH_OFFSET(GlobalVecOuter0250639C, mMid, 0x188);
 static void getGlobalVecAt0x0C_0250639C(GlobalVecOut0250639C* out)
 {
     PAINTSPLASH_FUNC(0x0250639C, void, out);
-    GlobalVecTarget0250639C* source = gabi::at<GlobalVecOuter0250639C>(gabi::load<u32>(0x100B5EECu))->mMid->mSource->mTarget;
+    GlobalVecTarget0250639C* source = gabi::at<GlobalVecOuter0250639C>(g_100B5EEC.get())->mMid->mSource->mTarget;
     f32 x = source->mX.get(); f32 y = source->mY.get(); f32 z = source->mZ.get();
     out->mX = x; out->mY = y; out->mZ = z;
 }

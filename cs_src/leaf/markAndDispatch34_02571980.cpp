@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SingletonTarget02571980 {
     u8 _pad0x14[0x14];
@@ -10,9 +11,9 @@ PAINTSPLASH_OFFSET(SingletonTarget02571980, mField0x14, 0x14);
 static void markAndDispatch34_02571980()
 {
     PAINTSPLASH_FUNC(0x02571980, void);
-    SingletonTarget02571980* target = gabi::call<SingletonTarget02571980*>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    SingletonTarget02571980* target = gabi::call<SingletonTarget02571980*>(0x0211CF98u, g_100B5F3C.get());
     u32 object;
-    target->mField0x14 = 1u, object = gabi::load<u32>(0x100B5EDCu);
+    target->mField0x14 = 1u, object = g_100B5EDC.get();
     u32 func = gabi::load<u32>(gabi::load<u32>(object) + 0x34u);
     gabi::call_ptr<void>(func, object);
 }

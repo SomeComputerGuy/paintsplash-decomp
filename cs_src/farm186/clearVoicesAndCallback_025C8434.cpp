@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_025C8434.h"
 
 struct Voice025C8434 {
     be<u32> mEntry0x0;
@@ -9,13 +10,6 @@ struct Voice025C8434 {
 PAINTSPLASH_OFFSET(Voice025C8434, mEntry0x0, 0x0);
 PAINTSPLASH_OFFSET(Voice025C8434, mField0x108, 0x108);
 
-struct Self025C8434 {
-    u8 _pad0x2BC[0x2BC];
-    be<u32> mFlag0x2BC;
-};
-
-PAINTSPLASH_OFFSET(Self025C8434, mFlag0x2BC, 0x2BC);
-
 struct CallbackGlobal025C8434 {
     be<u32> mValue0x0;
 };
@@ -24,12 +18,12 @@ struct ByteGlobal025C8434 {
     be<u8> mValue0x0;
 };
 
-static void clearVoicesAndCallback_025C8434(Self025C8434* self)
+static void clearVoicesAndCallback_025C8434(Class_025C8434* self)
 {
     PAINTSPLASH_FUNC(0x025C8434, void, self);
-    if (self->mFlag0x2BC == 0u) return;
+    if (self->field_0x2BC == 0u) return;
     gabi::call<void>(0xC0004650u, 0x101663D0u);
-    gabi::call<void>(0xC0004BB8u, gabi::at<CallbackGlobal025C8434>(0x101663CCu)->mValue0x0.get()); gabi::at<CallbackGlobal025C8434>(0x101663CCu)->mValue0x0 = 0u; gabi::at<ByteGlobal025C8434>(0x10166408u)->mValue0x0 = 0u; self->mFlag0x2BC = 0u;
+    gabi::call<void>(0xC0004BB8u, gabi::at<CallbackGlobal025C8434>(0x101663CCu)->mValue0x0.get()); gabi::at<CallbackGlobal025C8434>(0x101663CCu)->mValue0x0 = 0u; gabi::at<ByteGlobal025C8434>(0x10166408u)->mValue0x0 = 0u; self->field_0x2BC = 0u;
     for (u32 count = 2u; count != 0u; count--) {
         u32 offset = (2u - count) * 0x13Cu;
         Voice025C8434* voice = gabi::at<Voice025C8434>(gabi::ea(self) + 0x40u + offset);

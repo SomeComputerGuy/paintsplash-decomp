@@ -1,16 +1,7 @@
 #include "paintsplash.h"
+#include "Class_0273CC24.h"
 
-struct Holder0273CC24 {
-    u8 _pad0x8[8];
-    be<u32> mField0x8;
-    u8 _pad0xC[8];
-    be<u32> mField0x14;
-};
-
-PAINTSPLASH_OFFSET(Holder0273CC24, mField0x8, 0x8);
-PAINTSPLASH_OFFSET(Holder0273CC24, mField0x14, 0x14);
-
-static s32 lookup0273CC24_0273CC24(Holder0273CC24* self, u32 value)
+static s32 lookup0273CC24_0273CC24(Class_0273CC24* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x0273CC24, s32, self, value);
     const s32 kNotFound = -1;
@@ -18,9 +9,9 @@ static s32 lookup0273CC24_0273CC24(Holder0273CC24* self, u32 value)
     if (value == 0) {
         return (s32)0xFF676984u;
     }
-    s32 result = gabi::call<s32>(0x0273C948, self, self->mField0x8 - 8, value);
+    s32 result = gabi::call<s32>(0x0273C948, self, self->field_0x8 - 8, value);
     if (result != 0) {
-        gabi::call<Pair32>(0x0273C818, value, self->mField0x14.get(), 1u);
+        gabi::call<Pair32>(0x0273C818, value, self->field_0x14.get(), 1u);
         return kError;
     }
     Pair32 pair = gabi::call<Pair32>(0x0273C818, value, 6u, 2u);

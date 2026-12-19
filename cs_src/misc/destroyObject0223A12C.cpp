@@ -1,17 +1,11 @@
 #include "paintsplash.h"
+#include "Class_100287F4.h"
 
-struct Object0223A12C {
-    u8 _pad0x34[0x34];
-    be<u32> mField0x34;
-};
-
-PAINTSPLASH_OFFSET(Object0223A12C, mField0x34, 0x34);
-
-static void destroyObject0223A12C(Object0223A12C* self, u32 flags)
+static void destroyObject0223A12C(Class_100287F4* self, u32 flags)
 {
     PAINTSPLASH_FUNC(0x0223A12C, void, self, flags);
     if (!self) return;
-    self->mField0x34 = 0x100287F4u; u32 result = gabi::call<u32>(0x02414A40, gabi::at<u8>(gabi::ea(self) + 0x50u));
+    self->field_0x34 = 0x100287F4u; u32 result = gabi::call<u32>(0x02414A40, gabi::at<u8>(gabi::ea(self) + 0x50u));
     if (result != 0) {
         result = gabi::call<u32>(0x02414A40, gabi::at<u8>(gabi::ea(self) + 0x50u));
         gabi::call<void>(0x02377884, result);

@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0216CFA0.h"
 
-struct StateObject0216CFA0 {
-    u8 _pad0x10[0x10];
-    be<u32> mState0x10;
-};
-
-PAINTSPLASH_OFFSET(StateObject0216CFA0, mState0x10, 0x10);
-
-static void dispatchByStateField0x10_0216CFA0(StateObject0216CFA0* self)
+static void dispatchByStateField0x10_0216CFA0(Class_0216CFA0* self)
 {
     PAINTSPLASH_FUNC(0x0216CFA0, void, self);
-    switch (self->mState0x10) {
+    switch (self->field_0x10) {
     case 1:
         gabi::call<void>(0x0216CA88, self);
         return;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SingletonCopy {
     u8 _pad0x14[0x14];
@@ -27,7 +28,7 @@ static SingletonCopy* copyFourAndRegisterSingleton_0251D024(FourWords* self)
     copy->mWord0x0 = self->mWord0x0, copy->mWord0x4 = self->mWord0x4, copy->mWord0x8 = self->mWord0x8, copy->mWord0xC = self->mWord0xC;
     u32 converted = gabi::call<u32>(0x0226DBCC, copy.get());
     gabi::call<u32>(0x02265010, converted);
-    SingletonCopy* singleton = gabi::call<SingletonCopy*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    SingletonCopy* singleton = gabi::call<SingletonCopy*>(0x0211CF98, g_100B5F3C.get());
     singleton->mRegistered0x14 = 1u;
     return singleton;
 }

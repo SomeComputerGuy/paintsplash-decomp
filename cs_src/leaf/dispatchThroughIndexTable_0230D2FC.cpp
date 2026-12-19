@@ -1,21 +1,13 @@
 #include "paintsplash.h"
+#include "Class_10036394.h"
 
-struct Object0230D2FC {
-    u8 _pad0x8[0x8];
-    be<u32> mTable0x8;
-    be<u32> mIndex0xC;
-};
-
-PAINTSPLASH_OFFSET(Object0230D2FC, mTable0x8, 0x8);
-PAINTSPLASH_OFFSET(Object0230D2FC, mIndex0xC, 0xC);
-
-static void dispatchThroughIndexTable_0230D2FC(Object0230D2FC* self)
+static void dispatchThroughIndexTable_0230D2FC(Class_10036394* self)
 {
     PAINTSPLASH_FUNC(0x0230D2FC, void, self);
-    u32 index = self->mIndex0xC;
+    u32 index = self->field_0xC;
     if (index > 10u) return;
     u32 selector = gabi::load<u8>(0x10036318u + index);
-    u32 function = gabi::load<u32>(self->mTable0x8 + selector + 4u);
+    u32 function = gabi::load<u32>(self->field_0x8 + selector + 4u);
     gabi::tail_ptr<void>(function, self);
 }
 

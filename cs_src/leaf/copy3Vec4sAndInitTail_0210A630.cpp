@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Dest0210A630 {
     u8 _pad0x30[0x30];
@@ -21,7 +22,7 @@ static void copy3Vec4sAndInitTail_0210A630(const u8* src, Dest0210A630* dst)
         for (u32 offset = 0u; offset != 0x30u; offset += 4u)
             gabi::store<u32>(gabi::ea(dst) + offset, gabi::load<u32>(gabi::ea(src) + offset));
     }
-    f32 first = gabi::load<f32>(0x100154C4u), second = gabi::load<f32>(0x1001395Cu);
+    f32 first = g_100154C4.get(), second = g_1001395C.get();
     dst->mField0x30 = first; dst->mField0x3C = second; dst->mField0x34 = first; dst->mField0x38 = first;
 }
 

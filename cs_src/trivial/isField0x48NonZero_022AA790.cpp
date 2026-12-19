@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_022A9200.h"
 
-struct Obj022AA790 {
-    u8 _pad0x48[0x48];
-    be<u32> mField0x48;
-};
-
-PAINTSPLASH_OFFSET(Obj022AA790, mField0x48, 0x48);
-
-static u32 isField0x48NonZero_022AA790(Obj022AA790* self)
+static u32 isField0x48NonZero_022AA790(Class_022A9200* self)
 {
     PAINTSPLASH_FUNC(0x022AA790, u32, self);
-    return self->mField0x48 != 0;
+    return self->field_0x48 != 0;
 }
 
 VERIFY(0x022AA790, isField0x48NonZero_022AA790);

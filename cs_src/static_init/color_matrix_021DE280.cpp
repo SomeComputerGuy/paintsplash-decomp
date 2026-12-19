@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static f32 lowWordToF32_021DE280(u32 low, u32 baseAddr)
 {
@@ -23,14 +24,14 @@ static void computeBlock_021DE280(u32 index, u32 storeAddr, u32 constAddr)
 static void updateColorMatrix_021DE280(u32 _unused, u32 _unused2)
 {
     PAINTSPLASH_FUNC(0x021DE280, void, _unused, _unused2);
-    f32 globalPart = lowWordToF32_021DE280(gabi::load<u32>(0x1009D368), 0x10021E98);
-    f32 divisor = (globalPart, gabi::load<f32>(0x10021E90));
+    f32 globalPart = lowWordToF32_021DE280(g_1009D368.get(), 0x10021E98);
+    f32 divisor = (globalPart, g_10021E90.get());
     f32 scale = gabi::fdivs_ppc(globalPart, divisor);
-    Pair32 conv1 = gabi::call<Pair32>(0x0274DB88, gabi::fmuls_ppc(gabi::load<f32>(0x10021EA0), scale));
+    Pair32 conv1 = gabi::call<Pair32>(0x0274DB88, gabi::fmuls_ppc(g_10021EA0.get(), scale));
     computeBlock_021DE280(conv1.r4, 0x100D6EA4, 0x10021EA4);
-    Pair32 conv2 = gabi::call<Pair32>(0x0274DB88, gabi::fmuls_ppc(gabi::load<f32>(0x10021EA8), scale));
+    Pair32 conv2 = gabi::call<Pair32>(0x0274DB88, gabi::fmuls_ppc(g_10021EA8.get(), scale));
     computeBlock_021DE280(conv2.r4, 0x100D6EA8, 0x10021EA4);
-    Pair32 conv3 = gabi::call<Pair32>(0x0274DB88, gabi::fmuls_ppc(gabi::load<f32>(0x10021EAC), scale));
+    Pair32 conv3 = gabi::call<Pair32>(0x0274DB88, gabi::fmuls_ppc(g_10021EAC.get(), scale));
     computeBlock_021DE280(conv3.r4, 0x100D6EAC, 0x10021EA4);
 }
 

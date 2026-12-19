@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Singleton0253983C {
     u8 _pad0x14[0x14];
@@ -25,8 +26,8 @@ static Singleton0253983C* copyFourViaGlobal_0253983C(FourWords0253983C* self)
     PAINTSPLASH_FUNC(0x0253983C, Singleton0253983C*, self);
     gabi::FrameLocal<FourWords0253983C> copy(offsetof(Frame0253983C, mCopy0x8));
     copy->mWord0x0 = self->mWord0x0, copy->mWord0x4 = self->mWord0x4, copy->mWord0x8 = self->mWord0x8, copy->mWord0xC = self->mWord0xC;
-    gabi::call<u32>(0x022A4C98, gabi::load<u32>(0x100B5F24u), copy.get());
-    Singleton0253983C* singleton = gabi::call<Singleton0253983C*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    gabi::call<u32>(0x022A4C98, g_100B5F24.get(), copy.get());
+    Singleton0253983C* singleton = gabi::call<Singleton0253983C*>(0x0211CF98, g_100B5F3C.get());
     singleton->mRegistered0x14 = 1u;
     return singleton;
 }

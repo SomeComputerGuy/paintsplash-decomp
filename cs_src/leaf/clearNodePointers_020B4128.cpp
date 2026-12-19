@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner020B4128 {
     u8 _pad0x04[0x04];
@@ -39,7 +40,7 @@ static void clearNodePointers_020B4128(Self020B4128* self)
     if ((s32)self->mField0x40.get() != 0) {
         (void)self->mField0x44.get(); self->mField0x44 = 0u; u32 field40 = self->mField0x40.get();
         if (field40 != gabi::ea(self) + 0x4Cu) {
-            gabi::call_ptr<void>(gabi::load<u32>(0x100B3338u), field40);
+            gabi::call_ptr<void>(g_100B3338.get(), field40);
         }
     }
     Inner020B4128* inner = self->mField0x00.get(); self->mField0x48 = 0u; self->mField0x40 = 0u; self->mField0x44 = 0u;
@@ -49,10 +50,10 @@ static void clearNodePointers_020B4128(Self020B4128* self)
         if ((s32)inner->mField0x24.get() != 0) {
             (void)inner->mField0x28.get(); inner->mField0x28 = 0u; u32 field24 = inner->mField0x24.get();
             if (field24 != gabi::ea(inner) + 0x30u) {
-                gabi::call_ptr<void>(gabi::load<u32>(0x100B3338u), field24);
+                gabi::call_ptr<void>(g_100B3338.get(), field24);
             }
         }
-        inner->mField0x24 = 0u; inner->mField0x2C = 0u; gabi::call<void>(0x020FBA7Cu, gabi::ea(inner) + 0x14u, 2u); gabi::call_ptr<void>(gabi::load<u32>(0x100B3338u), inner); self->mField0x3C = self->mField0x3C.get() - 1u;
+        inner->mField0x24 = 0u; inner->mField0x2C = 0u; gabi::call<void>(0x020FBA7Cu, gabi::ea(inner) + 0x14u, 2u); gabi::call_ptr<void>(g_100B3338.get(), inner); self->mField0x3C = self->mField0x3C.get() - 1u;
     }
     self->mField0x00 = nullptr; self->mField0x54 = 0u;
 }

@@ -1,10 +1,5 @@
 #include "paintsplash.h"
-
-struct Vector023227F8 {
-    be<f32> mField0x0;
-    be<f32> mField0x4;
-    be<f32> mField0x8;
-};
+#include "Class_0257E8C4.h"
 
 struct Other023227F8 {
     u8 _pad0xD44[0xD44];
@@ -17,7 +12,7 @@ struct FloatSlot023227F8 {
 
 PAINTSPLASH_OFFSET(Other023227F8, mField0xD44, 0xD44);
 
-static void storeConstantVectorOrForward_023227F8(Vector023227F8* self, Other023227F8* other)
+static void storeConstantVectorOrForward_023227F8(Class_0257E8C4* self, Other023227F8* other)
 {
     PAINTSPLASH_FUNC(0x023227F8, void, self, other);
     u32 next = other->mField0xD44;
@@ -26,7 +21,7 @@ static void storeConstantVectorOrForward_023227F8(Vector023227F8* self, Other023
         return;
     }
     f32 value = gabi::at<FloatSlot023227F8>(0x1003773C)->mValue;
-    self->mField0x8 = value, self->mField0x4 = value, self->mField0x0 = value;
+    self->field_0x8 = value, self->field_0x4 = value, self->field_0x0 = value;
 }
 
 VERIFY(0x023227F8, storeConstantVectorOrForward_023227F8);

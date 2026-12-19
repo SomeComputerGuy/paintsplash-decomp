@@ -1,25 +1,13 @@
 #include "paintsplash.h"
+#include "Class_0235A68C.h"
 
-struct Object0235A6F8 {
-    u8 _pad0xE0[0xE0];
-    be<u32> mField0xE0;
-    be<u32> mField0xE4;
-    be<u32> mField0xE8;
-    be<u32> mField0xEC;
-};
-
-PAINTSPLASH_OFFSET(Object0235A6F8, mField0xE0, 0xE0);
-PAINTSPLASH_OFFSET(Object0235A6F8, mField0xE4, 0xE4);
-PAINTSPLASH_OFFSET(Object0235A6F8, mField0xE8, 0xE8);
-PAINTSPLASH_OFFSET(Object0235A6F8, mField0xEC, 0xEC);
-
-static void writeFieldWordsToOuts_0235A6F8(Object0235A6F8* self, u32 outFirst, u32 outSecond, u32 outThird, u32 outFourth)
+static void writeFieldWordsToOuts_0235A6F8(Class_0235A68C* self, u32 outFirst, u32 outSecond, u32 outThird, u32 outFourth)
 {
     PAINTSPLASH_FUNC(0x0235A6F8, void, self, outFirst, outSecond, outThird, outFourth);
-    gabi::store<u32>(outFirst, self->mField0xE0);
-    gabi::store<u32>(outSecond, self->mField0xE4);
-    gabi::store<u32>(outThird, self->mField0xE8);
-    gabi::store<u32>(outFourth, self->mField0xEC);
+    gabi::store<u32>(outFirst, self->field_0xE0);
+    gabi::store<u32>(outSecond, self->field_0xE4);
+    gabi::store<u32>(outThird, self->field_0xE8);
+    gabi::store<u32>(outFourth, self->field_0xEC);
 }
 
 VERIFY(0x0235A6F8, writeFieldWordsToOuts_0235A6F8);

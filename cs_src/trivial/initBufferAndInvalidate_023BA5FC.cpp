@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Buffer023BA5FC {
     be<f32> mField0x0;
@@ -70,7 +71,7 @@ static void initBufferAndInvalidate_023BA5FC(Owner023BA5FC* self)
     PAINTSPLASH_FUNC(0x023BA5FC, void, self);
     Buffer023BA5FC* buffer = gabi::call<Buffer023BA5FC*>(0x02414110, 0xC0u, 0x40u);
     gabi::call<void>(0x0274DF3C, buffer, 0x30u);
-    f32 first = gabi::load<f32>(0x1003FC40u); f32 second = gabi::load<f32>(0x1003FC44u); buffer->mField0x8 = first; buffer->mField0x34 = second; buffer->mField0x1C = second; buffer->mField0x4 = second; buffer->mField0xA8 = second; buffer->mField0x80 = second; buffer->mField0x90 = second; buffer->mField0x20 = second; buffer->mField0x30 = second; buffer->mField0x48 = second; buffer->mField0x4C = second; buffer->mField0x98 = second; buffer->mField0x38 = second; buffer->mField0xAC = first; buffer->mField0x60 = first; buffer->mField0x68 = first; buffer->mField0x18 = first; buffer->mField0x7C = first; buffer->mField0x94 = first; buffer->mField0xB0 = first; buffer->mField0x0 = first; buffer->mField0x64 = first; buffer->mField0x78 = first; buffer->mField0x50 = first; self->mBuffer0x30 = buffer;
+    f32 first = g_1003FC40.get(); f32 second = g_1003FC44.get(); buffer->mField0x8 = first; buffer->mField0x34 = second; buffer->mField0x1C = second; buffer->mField0x4 = second; buffer->mField0xA8 = second; buffer->mField0x80 = second; buffer->mField0x90 = second; buffer->mField0x20 = second; buffer->mField0x30 = second; buffer->mField0x48 = second; buffer->mField0x4C = second; buffer->mField0x98 = second; buffer->mField0x38 = second; buffer->mField0xAC = first; buffer->mField0x60 = first; buffer->mField0x68 = first; buffer->mField0x18 = first; buffer->mField0x7C = first; buffer->mField0x94 = first; buffer->mField0xB0 = first; buffer->mField0x0 = first; buffer->mField0x64 = first; buffer->mField0x78 = first; buffer->mField0x50 = first; self->mBuffer0x30 = buffer;
     gabi::call<void>(0xC0004F70, 0x40u, buffer, 0xC0u);
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Self024EBF90);
 
@@ -22,11 +23,11 @@ static u32 testResultObject024EBF90(Self024EBF90* self, u32 arg)
     gabi::Local<Local024EBF90> local;
     u32 firstResult = gabi::call<u32>(0x02414A40, self);
     u32 holder = gabi::call<u32>(0x021348B0, firstResult);
-    gabi::call<void>(0x021AE9C0, holder, local.get(), arg, gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    gabi::call<void>(0x021AE9C0, holder, local.get(), arg, gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     u32 fetched = gabi::call<u32>(0x02414A40, local.get());
     u32 resultPtr = gabi::call<u32>(0x021349C0, fetched);
     u32 checkResult = gabi::call<u32>(0x021C341C, resultPtr);
-    GlobalHolder024EBF90* lockedGlobal024EBF90 = gabi::call<GlobalHolder024EBF90*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    GlobalHolder024EBF90* lockedGlobal024EBF90 = gabi::call<GlobalHolder024EBF90*>(0x0211CF98, g_100B5F3C.get());
     lockedGlobal024EBF90->mField0x14 = 1u;
     return checkResult == 0u ? 0u : 1u;
 }

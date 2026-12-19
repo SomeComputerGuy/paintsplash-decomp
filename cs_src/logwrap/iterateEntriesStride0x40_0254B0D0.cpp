@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void iterateEntriesStride0x40(u32 argument)
 {
@@ -10,12 +11,12 @@ static void iterateEntriesStride0x40(u32 argument)
         for (u32 i = 0; i < gabi::load<u32>(resolved + 0x8u); ++i) {
             u32 field = gabi::load<u32>(gabi::load<u32>(resolved + 0x4u) + offset + 0x38u);
             if ((s32)field >= 0) {
-                gabi::call<void>(0x02223360, gabi::load<u32>(0x100B5F58u), field);
+                gabi::call<void>(0x02223360, g_100B5F58.get(), field);
             }
             offset += 0x40u;
         }
     }
-    u32 slot = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 slot = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(slot + 0x14u, 1u);
 }
 

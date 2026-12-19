@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Leaf0262F6E4 {
     u8 _pad0x20[0x20];
@@ -24,7 +25,7 @@ static f32 getLinkedFloat0x20_0262F6E4(Object0262F6E4* self)
     PAINTSPLASH_FUNC(0x0262F6E4, f32, self);
     Mid0262F6E4* mid = self->mField0x88;
     if (mid == nullptr)
-        return gabi::load<f32>(0x100924DCu);
+        return g_100924DC.get();
     return mid->mField0x64->mField0x20;
 }
 

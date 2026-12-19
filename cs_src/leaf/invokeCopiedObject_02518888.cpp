@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Quad02518888 {
     be<u32> mField0x0;
@@ -23,7 +24,7 @@ static Mark02518888* invokeCopiedObject_02518888(Quad02518888* self)
     *local.get() = *self;
     u32 resolved = gabi::call<u32>(0x0226DBCCu, local.get());
     gabi::call<void>(0x022679B8u, resolved);
-    Mark02518888* marked = gabi::call<Mark02518888*>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    Mark02518888* marked = gabi::call<Mark02518888*>(0x0211CF98u, g_100B5F3C.get());
     marked->mField0x14 = 1u;
     return marked;
 }

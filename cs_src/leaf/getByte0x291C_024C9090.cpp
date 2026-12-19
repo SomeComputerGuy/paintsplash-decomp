@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LockedObject024C9090 {
     u8 _pad0x14[0x14];
@@ -23,7 +24,7 @@ static u32 getByte0x291C_024C9090(Object024C9090* self)
     u32 linked = gabi::call<u32>(0x021348B0, dispatched);
     u8 savedField = gabi::at<Returned024C9090>(linked)->mField0x291C;
     {
-        u32 lockedObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+        u32 lockedObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
         gabi::at<LockedObject024C9090>(lockedObject)->mField0x14 = 1u;
     }
     return savedField;

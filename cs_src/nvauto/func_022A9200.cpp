@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static s32 func_022A9200(s32 arg0, s32 arg1)
 {
@@ -23,7 +24,7 @@ static s32 func_022A9200(s32 arg0, s32 arg1)
         if (temp_r4 != 0u) {
             temp_r0 = gabi::load<u32>(temp_r30 + 4);
             if (gabi::load<u32>(temp_r4 + 8) == temp_r0) {
-                var_r3 = gabi::load<s32>(0x100B5F28u);
+                var_r3 = (s32)g_100B5F28.get();
                 if (gabi::load<u32>(temp_r4 + 8) == temp_r0) {
                     var_r3 = gabi::call<s32>(0x02230094, var_r3, (s32)temp_r4);
                 }
@@ -33,7 +34,7 @@ static s32 func_022A9200(s32 arg0, s32 arg1)
         if (temp_r4_2 != 0u) {
             temp_r0_2 = gabi::load<u32>(temp_r30 + 0xC);
             if (gabi::load<u32>(temp_r4_2 + 8) == temp_r0_2) {
-                var_r3 = gabi::load<s32>(0x100B5F28u);
+                var_r3 = (s32)g_100B5F28.get();
                 if (gabi::load<u32>(temp_r4_2 + 8) == temp_r0_2) {
                     var_r3 = gabi::call<s32>(0x02230094, var_r3, (s32)temp_r4_2);
                 }
@@ -43,7 +44,7 @@ static s32 func_022A9200(s32 arg0, s32 arg1)
         if (temp_r4_3 != 0u) {
             temp_r0_3 = gabi::load<u32>(temp_r30 + 0x14);
             if (gabi::load<u32>(temp_r4_3 + 8) == temp_r0_3) {
-                var_r3 = gabi::load<s32>(0x100B5F28u);
+                var_r3 = (s32)g_100B5F28.get();
                 if (gabi::load<u32>(temp_r4_3 + 8) == temp_r0_3) {
                     var_r3 = gabi::call<s32>(0x02230094, var_r3, (s32)temp_r4_3);
                 }
@@ -53,7 +54,7 @@ static s32 func_022A9200(s32 arg0, s32 arg1)
         if (temp_r4_4 != 0u) {
             temp_r9 = gabi::load<u32>(temp_r30 + 0x1C);
             if (gabi::load<u32>(temp_r4_4 + 8) == temp_r9) {
-                var_r3 = gabi::load<s32>(0x100B5F28u);
+                var_r3 = (s32)g_100B5F28.get();
                 if (gabi::load<u32>(temp_r4_4 + 8) == temp_r9) {
                     var_r3 = gabi::call<s32>(0x02230094, var_r3, (s32)temp_r4_4);
                 }
@@ -63,7 +64,7 @@ static s32 func_022A9200(s32 arg0, s32 arg1)
         if (temp_r4_5 != 0u) {
             temp_r10 = gabi::load<u32>(temp_r30 + 0x24);
             if (gabi::load<u32>(temp_r4_5 + 8) == temp_r10) {
-                var_r3 = gabi::load<s32>(0x100B5F28u);
+                var_r3 = (s32)g_100B5F28.get();
                 if (gabi::load<u32>(temp_r4_5 + 8) == temp_r10) {
                     var_r3 = gabi::call<s32>(0x02230094, var_r3, (s32)temp_r4_5);
                 }

@@ -1,10 +1,5 @@
 #include "paintsplash.h"
-
-struct Vec3Out02504EF4 {
-    be<f32> mX;
-    be<f32> mY;
-    be<f32> mZ;
-};
+#include "Class_02504EF4.h"
 
 struct Vec3Source02504EF4 {
     u8 _pad0x6C[0x6C];
@@ -22,7 +17,7 @@ PAINTSPLASH_OFFSET(Vec3Source02504EF4, mValues, 0x6C);
 PAINTSPLASH_OFFSET(IndexedNode02504EF4, mTable, 0x180);
 PAINTSPLASH_OFFSET(IndexedNode02504EF4, mIndex, 0x19C);
 
-static void copyVec3FromSelectedObject_02504EF4(Vec3Out02504EF4* out)
+static void copyVec3FromSelectedObject_02504EF4(Class_02504EF4* out)
 {
     PAINTSPLASH_FUNC(0x02504EF4, void, out);
     u32 level1 = *gabi::at<be<u32>>(0x100B5EECu);
@@ -39,7 +34,7 @@ static void copyVec3FromSelectedObject_02504EF4(Vec3Out02504EF4* out)
         source = gabi::at<Vec3Source02504EF4>(gabi::load<u32>(entry + 0x164u));
     }
     f32 first = source->mValues[0], second = source->mValues[1], third = source->mValues[2];
-    out->mY = second, out->mX = first, out->mZ = third;
+    out->field_0x4 = second, out->field_0x0 = first, out->field_0x8 = third;
 }
 
 VERIFY(0x02504EF4, copyVec3FromSelectedObject_02504EF4);

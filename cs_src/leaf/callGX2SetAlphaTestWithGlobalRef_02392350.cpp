@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void callGX2SetAlphaTestWithGlobalRef_02392350()
 {
     PAINTSPLASH_FUNC(0x02392350, void);
-    f32 alphaRef = gabi::load<f32>(0x1003E548u);
+    f32 alphaRef = g_1003E548.get();
     gabi::call<void>(0xC0004FA0u, 0u, 0u, alphaRef);
 }
 

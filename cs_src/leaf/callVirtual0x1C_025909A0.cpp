@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vtable025909A0 {
     u8 _pad0x1C[0x1C];
@@ -32,7 +33,7 @@ static Flagged025909A0* callVirtual0x1C_025909A0(Self025909A0* self)
         gabi::call_ptr<void>(inner->mVtable0x44->mFunc0x1C, inner);
     }
     Flagged025909A0* flagged;
-    flagged = gabi::call<Flagged025909A0*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)), flagged->mFlag0x14 = 1u;
+    flagged = gabi::call<Flagged025909A0*>(0x0211CF98, g_100B5F3C.get()), flagged->mFlag0x14 = 1u;
     return flagged;
 }
 

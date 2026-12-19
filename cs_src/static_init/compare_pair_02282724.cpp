@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Node_02282724 {
     u8 _pad0x18[0x18];
@@ -38,7 +39,7 @@ static s32 comparePair_02282724(Node_02282724* self, Node_02282724* other, s32 m
         return 7;
     }
     f32 selfValue = gabi::call<f32>(0x02265134, self);
-    f32 otherValue = (selfValue = gabi::fsubs_ppc(selfValue, gabi::load<f32>(0x1002AD18)), gabi::call<f32>(0x02265134, other));
+    f32 otherValue = (selfValue = gabi::fsubs_ppc(selfValue, g_1002AD18.get()), gabi::call<f32>(0x02265134, other));
     if (selfValue < otherValue) {
         return -1;
     }

@@ -1,18 +1,12 @@
 #include "paintsplash.h"
+#include "Class_02148054.h"
 
-struct Object02148054 {
-    u8 _pad0x4[0x4];
-    be<u32> mVtable0x4;
-};
-
-PAINTSPLASH_OFFSET(Object02148054, mVtable0x4, 0x4);
-
-static u32 destroyObject_02148054(Object02148054* self, u32 flag)
+static u32 destroyObject_02148054(Class_02148054* self, u32 flag)
 {
     PAINTSPLASH_FUNC(0x02148054, u32, self, flag);
     u32 result = gabi::ea(self);
     if (self != nullptr) {
-        self->mVtable0x4 = 0x10019F08u;
+        self->field_0x4 = 0x10019F08u;
         gabi::call<void>(0x02147FA4u, self);
         result = gabi::call<u32>(0x02145634u, self, 0u);
         if ((flag & 1u) != 0) {

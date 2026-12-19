@@ -1,11 +1,5 @@
 #include "paintsplash.h"
-
-struct Arg022ED864 {
-    u8 _pad0xA8[0xA8];
-    be<u32> mField0xA8;
-};
-
-PAINTSPLASH_OFFSET(Arg022ED864, mField0xA8, 0xA8);
+#include "Class_022ED864.h"
 
 struct Vec022ED864 {
     be<u32> values0;
@@ -24,10 +18,10 @@ struct Item022ED864 {
 
 PAINTSPLASH_OFFSET(Item022ED864, mField0x14, 0x14);
 
-static void update022ED864(Arg022ED864* argA, Vec022ED864* argB)
+static void update022ED864(Class_022ED864* argA, Vec022ED864* argB)
 {
     PAINTSPLASH_FUNC(0x022ED864, void, argA, argB);
-    u32 ptr = (u32)argA->mField0xA8 + 0x30;
+    u32 ptr = (u32)argA->field_0xA8 + 0x30;
     gabi::Local<Vec022ED864> local;
     local->values0 = argB->values0,
     local->values1 = argB->values1,

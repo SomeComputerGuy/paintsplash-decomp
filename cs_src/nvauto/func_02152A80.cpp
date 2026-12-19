@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 func_02152A80(s32 arg0)
 {
@@ -25,12 +26,12 @@ static u32 func_02152A80(s32 arg0)
             iVar2 = gabi::call<s32>(0x02414A40, arg0 + 0x458);
             iVar2 = gabi::call<s32>(0x02134AD0, iVar2);
             dVar5 = gabi::call<f64>(0x0216302C, iVar2, 0);
-            uVar3 = gabi::call<u32>(0x02413CF0, gabi::ftoi(gabi::fsub_ppc(dVar5, (f64)gabi::load<f32>(0x1001AEF8u))));
+            uVar3 = gabi::call<u32>(0x02413CF0, gabi::ftoi(gabi::fsub_ppc(dVar5, (f64)g_1001AEF8.get())));
             gabi::call<void>(0x0216309C, iVar1, 0, (f32)(f64)(s32)(uVar3 ^ 0x80000000u ^ 0x80000000u));
             gabi::store<u32>((u32)(arg0 + 0x46c), 0u);
             iVar1 = gabi::call<s32>(0x02414A40, arg0 + 0x458);
             iVar1 = gabi::call<s32>(0x02134AD0, iVar1);
-            iVar2 = gabi::call<s32>(0x02166038, gabi::load<s32>(0x100B5F50u));
+            iVar2 = gabi::call<s32>(0x02166038, (s32)g_100B5F50.get());
             gabi::call<void>(0x021637B4, iVar1, iVar2);
             pcVar4 = gabi::load<u32>((u32)(gabi::load<s32>((u32)(arg0 + 0x274)) + 0x10));
             if (pcVar4 != 0x0u && gabi::load<s8>(pcVar4) != '\0') {

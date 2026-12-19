@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Pool0239EAC8 {
     u8 _pad0x180[0x180];
@@ -27,7 +28,7 @@ PAINTSPLASH_OFFSET(PoolEntry0239EAC8, mSecond, 0x24);
 static PoolEntry0239EAC8* addPoolEntry_0239EAC8(PoolOuter0239EAC8* self)
 {
     PAINTSPLASH_FUNC(0x0239EAC8, PoolEntry0239EAC8*, self);
-    f32 value = gabi::load<f32>(0x1003F1A0u); Pool0239EAC8* pool = self->mPool.get();
+    f32 value = g_1003F1A0.get(); Pool0239EAC8* pool = self->mPool.get();
     u32 index = pool->mCount;
     pool->mCount = index + 1u; PoolEntry0239EAC8* entry = gabi::at<PoolEntry0239EAC8>(pool->mBase + index * 0x28u);
     entry->mFirst = value; entry->mSecond = value;

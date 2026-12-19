@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object02252718 {
     be<s32> mField0x0;
@@ -13,7 +14,7 @@ static void setField0x2CToConst_02252718(Object02252718* self)
 {
     PAINTSPLASH_FUNC(0x02252718, void, self);
     if (self->mField0x0 == 1) return;
-    self->mField0x2C = gabi::load<f32>(0x10029F6Cu);
+    self->mField0x2C = g_10029F6C.get();
 }
 
 VERIFY(0x02252718, setField0x2CToConst_02252718);

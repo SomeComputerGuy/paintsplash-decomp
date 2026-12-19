@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct PointerHolder02591F88 {
     be<u32> mField0x0;
@@ -27,7 +28,7 @@ static void resolveAndCall_02591F88(u32 self, u32 arg)
     u32 resolved = gabi::call<u32>(0x02660E04, gabi::at<PointerHolder02591F88>(inner)->mField0x0.get());
     u32 converted = gabi::call<u32>(0x0211E564, arg);
     gabi::call<void>(0x0263E700, field, resolved, 0u, converted);
-    u32 locked = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 locked = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<LockedSingleton02591F88>(locked)->mField0x14 = 1u;
 }
 VERIFY(0x02591F88, resolveAndCall_02591F88);

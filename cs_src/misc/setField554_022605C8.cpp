@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_1002A810.h"
 
-struct Holder022605C8 {
-    u8 _pad0x554[0x554];
-    be<u8> mField0x554;
-};
-
-PAINTSPLASH_OFFSET(Holder022605C8, mField0x554, 0x554);
-
-static void setField554_022605C8(Holder022605C8* self)
+static void setField554_022605C8(Class_1002A810* self)
 {
     PAINTSPLASH_FUNC(0x022605C8, void, self);
-    self->mField0x554 = 1;
+    self->field_0x554 = 1;
 }
 
 VERIFY(0x022605C8, setField554_022605C8);

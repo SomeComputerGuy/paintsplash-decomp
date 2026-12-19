@@ -1,15 +1,10 @@
 #include "paintsplash.h"
+#include "Class_022CE804.h"
 
-struct Holder022CE804 {
-    be<u32> mFlags;
-};
-
-PAINTSPLASH_OFFSET(Holder022CE804, mFlags, 0x0);
-
-static u32 categoryFromFlags022CE804(Holder022CE804* self)
+static u32 categoryFromFlags022CE804(Class_022CE804* self)
 {
     PAINTSPLASH_FUNC(0x022CE804, u32, self);
-    u32 flags = self->mFlags;
+    u32 flags = self->field_0x0;
     if ((flags & 0x20000u) != 0u) return 10u;
     if ((flags & 0x10000u) != 0u) return 6u;
     return 7u;

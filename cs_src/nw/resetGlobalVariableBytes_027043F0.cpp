@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void resetGlobalVariableBytes_027043F0()
 {

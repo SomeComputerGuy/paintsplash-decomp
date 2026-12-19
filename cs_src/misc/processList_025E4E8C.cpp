@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner025E4E8C {
     u8 _pad0x24[0x24];
@@ -60,7 +61,7 @@ static void processList_025E4E8C(Self025E4E8C* self)
     u64 bits = (0x43300000ull << 32) | self->mField0x0C;
     f64 countDouble;
     __builtin_memcpy(&countDouble, &bits, 8);
-    f32 scaled = (f32)gabi::fsub_ppc(countDouble, gabi::load<f64>(0x1008A2E8u)); u32 node = self->mField0x10; u32 rotated = clzRotatedByte_025E4E8C(node ^ (selfAddr + 0x10u)) & 0xFFu; f32 accumulator = gabi::fmuls_ppc(scaled, gabi::load<f32>(0x1008A2F0u)); f32 stepValue = gabi::load<f32>(0x1008A2F4u);
+    f32 scaled = (f32)gabi::fsub_ppc(countDouble, g_1008A2E8.get()); u32 node = self->mField0x10; u32 rotated = clzRotatedByte_025E4E8C(node ^ (selfAddr + 0x10u)) & 0xFFu; f32 accumulator = gabi::fmuls_ppc(scaled, g_1008A2F0.get()); f32 stepValue = g_1008A2F4.get();
     while (rotated != 0) {
         u32 prevAddr = gabi::load<u32>(node - 0x10u);
         if ((s32)prevAddr != 0) {

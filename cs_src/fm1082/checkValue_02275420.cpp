@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Held02275420 {
     u8 _pad0x00[0x6B];
@@ -19,7 +20,7 @@ PAINTSPLASH_OFFSET(Inner02275420, mField0x134, 0x134);
 static u32 checkValue_02275420(u32 base, u32 argument)
 {
     PAINTSPLASH_FUNC(0x02275420, u32, base, argument);
-    f32 limit = gabi::load<f32>(0x1002ABDCu), current = gabi::load<f32>(base + 0x8050u);
+    f32 limit = g_1002ABDC.get(), current = gabi::load<f32>(base + 0x8050u);
     if (current < limit)
         return 0;
     Held02275420* held = gabi::call<Held02275420*>(0x0231C030, argument);

@@ -1,18 +1,13 @@
 #include "paintsplash.h"
+#include "Class_022682D4.h"
 
-struct SetterSelf {
-    u8 _pad944[0x944];
-    be<u32> mField;
-};
-PAINTSPLASH_OFFSET(SetterSelf, mField, 0x944);
-
-static u32 setFieldCapped022682D4(SetterSelf* self, u32 value)
+static u32 setFieldCapped022682D4(Class_022682D4* self, u32 value)
 {
     PAINTSPLASH_FUNC(0x022682D4, u32, self, value);
-    u32 result = self->mField;
+    u32 result = self->field_0x944;
     if (result != value) {
         result = gabi::call<u32>(0x02259A04, result, 3u);
-        self->mField = value;
+        self->field_0x944 = value;
     }
     return result;
 }

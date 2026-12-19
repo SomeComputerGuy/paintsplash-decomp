@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Indexed0255C854 {
     u8 _pad0x9A8[0x9A8];
@@ -19,9 +20,9 @@ static u32 dispatchByIndex_0255C854(u32 input, u32 argument)
     u32 object = gabi::call<u32>(0x0226DBCC, input);
     s32 index = gabi::at<Indexed0255C854>(object)->mIndex0x9A8;
     if (index != -1) {
-        gabi::call<void>(0x02222754, gabi::load<u32>(0x100B5F58u), (u32)index, argument);
+        gabi::call<void>(0x02222754, g_100B5F58.get(), (u32)index, argument);
     }
-    u32 global = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 global = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<Global0255C854>(global)->mField0x14 = 1;
     return global;
 }

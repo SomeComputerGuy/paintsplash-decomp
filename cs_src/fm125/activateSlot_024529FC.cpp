@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj024529FC {
     u8 _pad0x3C[0x3C];
@@ -27,7 +28,7 @@ static void activateSlot_024529FC(Obj024529FC* self, u32 index)
     if (self->mField0x3C = 1u, current == 0u) {
         return;
     }
-    gabi::call<void>(0x025E090C, gabi::load<u32>(0x100B5EC4), current);
+    gabi::call<void>(0x025E090C, g_100B5EC4.get(), current);
     self->mField0x4C = 0u;
 }
 

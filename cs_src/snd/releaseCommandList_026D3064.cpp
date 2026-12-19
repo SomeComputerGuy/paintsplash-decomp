@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_026D3178.h"
 
 struct Command026D3064 {
     gptr<Command026D3064> mNext;
@@ -6,18 +7,12 @@ struct Command026D3064 {
     be<u32> mField0x8;
 };
 
-struct Manager026D3064 {
-    u8 _pad0x4A4[0x4A4];
-    be<u32> mField0x4A4;
-};
-
 PAINTSPLASH_OFFSET(Command026D3064, mField0x8, 0x8);
-PAINTSPLASH_OFFSET(Manager026D3064, mField0x4A4, 0x4A4);
 
-static void releaseCommandList_026D3064(Manager026D3064* self, Command026D3064* command)
+static void releaseCommandList_026D3064(Class_026D3178* self, Command026D3064* command)
 {
     PAINTSPLASH_FUNC(0x026D3064, void, self, command);
-    self->mField0x4A4 = command->mField0x8;
+    self->field_0x4A4 = command->mField0x8;
     for (;;) {
         Command026D3064* next = command->mNext.get();
         if (next == nullptr) break;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_021630C8.h"
 
 struct EntryTarget021630C8 {
     u8 _opaque;
@@ -11,23 +12,17 @@ struct Entry021630C8 {
     be<s32> mField0x40;
 };
 
-struct Holder021630C8 {
-    u8 _pad0x57CC[0x57CC];
-    be<u32> mIndex0x57CC;
-};
-
 struct GlobalFloat021630C8 {
     be<f32> mValue;
 };
 
 PAINTSPLASH_OFFSET(Entry021630C8, mTarget0x38, 0x38);
 PAINTSPLASH_OFFSET(Entry021630C8, mField0x40, 0x40);
-PAINTSPLASH_OFFSET(Holder021630C8, mIndex0x57CC, 0x57CC);
 
-static f32 getEntryFloatC_021630C8(Holder021630C8* self, s32 argument)
+static f32 getEntryFloatC_021630C8(Class_021630C8* self, s32 argument)
 {
     PAINTSPLASH_FUNC(0x021630C8, f32, self, argument);
-    Entry021630C8* entry = gabi::at<Entry021630C8>(gabi::ea(self) + self->mIndex0x57CC * 0x28u);
+    Entry021630C8* entry = gabi::at<Entry021630C8>(gabi::ea(self) + self->field_0x57CC * 0x28u);
     if (argument >= entry->mField0x40) {
         return gabi::at<GlobalFloat021630C8>(0x1001BA98u)->mValue;
     }

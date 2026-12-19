@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_02147638(s32 arg0, s32 arg1)
 {
@@ -92,12 +93,12 @@ block_16:
             if (gabi::load<u32>(arg1 + 4) != 2) {
                 gabi::call<void>(0x02414A40, arg1 + 8);
                 temp_r3_5 = (u32)gabi::call<s32>(0x02135090, (s32)gabi::cpu->r[3]);
-                gabi::store<f32>(temp_r3_5 + 0x70, gabi::load<f32>(0x10019A50u));
-                gabi::store<f32>(temp_r3_5 + 0x74, gabi::load<f32>(0x10019A50u));
-                gabi::store<f32>(temp_r3_5 + 0x6C, gabi::load<f32>(0x10019A50u));
+                gabi::store<f32>(temp_r3_5 + 0x70, g_10019A50.get());
+                gabi::store<f32>(temp_r3_5 + 0x74, g_10019A50.get());
+                gabi::store<f32>(temp_r3_5 + 0x6C, g_10019A50.get());
                 return;
             }
-            temp_f31_5 = gabi::load<f32>(0x10019AB8u);
+            temp_f31_5 = g_10019AB8.get();
             gabi::call<void>(0x02414A40, arg1 + 8);
             temp_r3_6 = (u32)gabi::call<s32>(0x02135090, (s32)gabi::cpu->r[3]);
             gabi::store<f32>(temp_r3_6 + 0x74, temp_f31_5); gabi::store<f32>(temp_r3_6 + 0x6C, temp_f31_5); gabi::store<f32>(temp_r3_6 + 0x70, temp_f31_5);
@@ -106,13 +107,13 @@ block_16:
 block_6:
         gabi::call<void>(0x02414A40, arg1 + 8);
         temp_r3_7 = (u32)gabi::call<s32>(0x02135090, (s32)gabi::cpu->r[3]);
-        gabi::store<f32>(temp_r3_7 + 0x74, gabi::load<f32>(0x10019A50u));
-        gabi::store<f32>(temp_r3_7 + 0x6C, gabi::load<f32>(0x10019A50u));
-        gabi::store<f32>(temp_r3_7 + 0x70, gabi::load<f32>(0x10019A50u));
+        gabi::store<f32>(temp_r3_7 + 0x74, g_10019A50.get());
+        gabi::store<f32>(temp_r3_7 + 0x6C, g_10019A50.get());
+        gabi::store<f32>(temp_r3_7 + 0x70, g_10019A50.get());
         return;
     }
 block_18:
-    temp_f31_6 = gabi::load<f32>(0x10019AECu);
+    temp_f31_6 = g_10019AEC.get();
     gabi::call<void>(0x02414A40, arg1 + 8);
     temp_r3_8 = (u32)gabi::call<s32>(0x02135090, (s32)gabi::cpu->r[3]);
     gabi::store<f32>(temp_r3_8 + 0x74, temp_f31_6); gabi::store<f32>(temp_r3_8 + 0x70, temp_f31_6); gabi::store<f32>(temp_r3_8 + 0x6C, temp_f31_6);

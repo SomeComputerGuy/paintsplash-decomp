@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Src021EF310 {
     be<u32> mWord0x0;
@@ -23,9 +24,9 @@ PAINTSPLASH_OFFSET(Src021EF310, mWord0x8, 0x8);
 static u32 init021EF310(Self021EF310* self)
 {
     PAINTSPLASH_FUNC(0x021EF310, u32, self);
-    gabi::call<void>(0x0243C5D0, gabi::load<u32>(gabi::load<u32>(0x100B5F60u)), 0x100224DCu, 0x100224D8u, 0xFFFFFFFFu);
-    gabi::call<void>(0x0243C778, gabi::load<u32>(gabi::load<u32>(0x100B5F60u)), self->mField0x0.get(), 12u, 0xFFFFFFFFu);
-    u32 result = gabi::call<u32>(0x0243C834, gabi::load<u32>(gabi::load<u32>(0x100B5F60u)), 0xFFFFFFFFu);
+    gabi::call<void>(0x0243C5D0, gabi::load<u32>(g_100B5F60.get()), 0x100224DCu, 0x100224D8u, 0xFFFFFFFFu);
+    gabi::call<void>(0x0243C778, gabi::load<u32>(g_100B5F60.get()), self->mField0x0.get(), 12u, 0xFFFFFFFFu);
+    u32 result = gabi::call<u32>(0x0243C834, gabi::load<u32>(g_100B5F60.get()), 0xFFFFFFFFu);
     Src021EF310* src = self->mField0x0.get();
     self->mCopy0x4 = src->mWord0x0;
     self->mCopy0x8 = src->mWord0x4;

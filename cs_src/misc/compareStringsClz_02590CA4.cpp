@@ -1,15 +1,11 @@
 #include "paintsplash.h"
+#include "Class_02590CA4.h"
+#include "g_globals.h"
 
-struct StringOwner02590CA4 {
-    be<u32> mField0x0;
-};
-
-PAINTSPLASH_OFFSET(StringOwner02590CA4, mField0x0, 0x0);
-
-static u32 compareStringsClz_02590CA4(StringOwner02590CA4* owner, u32 firstText, u32 secondArgument)
+static u32 compareStringsClz_02590CA4(Class_02590CA4* owner, u32 firstText, u32 secondArgument)
 {
     PAINTSPLASH_FUNC(0x02590CA4, u32, owner, firstText, secondArgument);
-    u32 inner = owner->mField0x0, base = gabi::load<u32>(0x100B5F3Cu);
+    u32 inner = owner->field_0x0, base = g_100B5F3C.get();
     u32 returned = gabi::call<u32>(0x0211CF98, base);
     gabi::store<u32>(returned + 0x14, 1);
     if (inner == 0) {

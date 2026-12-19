@@ -1,18 +1,11 @@
 #include "paintsplash.h"
+#include "Class_0229DE94.h"
+#include "g_globals.h"
 
-struct FloatFields0229DE94 {
-    u8 _pad0xC[0xC];
-    be<f32> mField0xC;
-    be<f32> mField0x10;
-};
-
-PAINTSPLASH_OFFSET(FloatFields0229DE94, mField0xC, 0xC);
-PAINTSPLASH_OFFSET(FloatFields0229DE94, mField0x10, 0x10);
-
-static void initFloatFieldsFromGlobals_0229DE94(FloatFields0229DE94* self)
+static void initFloatFieldsFromGlobals_0229DE94(Class_0229DE94* self)
 {
     PAINTSPLASH_FUNC(0x0229DE94, void, self);
-    self->mField0xC = gabi::load<f32>(0x100B4C4Cu); self->mField0x10 = gabi::load<f32>(0x100B4C50u);
+    self->field_0xC = g_100B4C4C.get(); self->field_0x10 = g_100B4C50.get();
 }
 
 VERIFY(0x0229DE94, initFloatFieldsFromGlobals_0229DE94);

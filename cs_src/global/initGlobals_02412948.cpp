@@ -1,10 +1,11 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void initGlobals_02412948()
 {
     PAINTSPLASH_FUNC(0x02412948, void);
-    if (gabi::load<u32>(0x101306E4u) == 0) {
-        f32 value = gabi::load<f32>(0x10043A08u);
+    if (g_101306E4.get() == 0) {
+        f32 value = g_10043A08.get();
         gabi::store<u32>(0x101306E4u, 1u);
         gabi::store<f32>(0x101306E8u, value);
         gabi::store<f32>(0x101306F0u, value);

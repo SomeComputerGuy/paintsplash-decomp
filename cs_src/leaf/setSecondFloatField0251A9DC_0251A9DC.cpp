@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 setSecondFloatField0251A9DC(u32 self, u32 argument, double value)
 {
@@ -13,7 +14,7 @@ static u32 setSecondFloatField0251A9DC(u32 self, u32 argument, double value)
             gabi::store<u8>(flagTarget, 1u);
         }
     }
-    u32 notify = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    u32 notify = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
     gabi::store<u32>(notify + 0x14u, 1u);
     return notify;
 }

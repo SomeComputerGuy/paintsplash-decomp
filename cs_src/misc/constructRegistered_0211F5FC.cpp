@@ -1,22 +1,13 @@
 #include "paintsplash.h"
+#include "Class_0211F5FC.h"
 
-struct Obj0211F5FC {
-    u8 _pad0x4[0x4];
-    be<u32> mVTable0x4;
-    u8 _pad0x8[0x4];
-    be<u32> mField0xC;
-};
-
-PAINTSPLASH_OFFSET(Obj0211F5FC, mVTable0x4, 0x4);
-PAINTSPLASH_OFFSET(Obj0211F5FC, mField0xC, 0xC);
-
-static void constructRegistered_0211F5FC(Obj0211F5FC* self, u32 flags)
+static void constructRegistered_0211F5FC(Class_0211F5FC* self, u32 flags)
 {
     PAINTSPLASH_FUNC(0x0211F5FC, void, self, flags);
     if (self == nullptr) {
         return;
     }
-    self->mVTable0x4 = 0x100163F0u, self->mField0xC = 0x10016430u;
+    self->field_0x4 = 0x100163F0u, self->field_0xC = 0x10016430u;
     gabi::call<void>(0x0211F5E8u, self);
     gabi::call<void>(0x021302B0u, gabi::ea(self) + 8u, 0u);
     gabi::call<void>(0x02130E3Cu, self, 0u);

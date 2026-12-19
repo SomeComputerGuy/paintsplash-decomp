@@ -1,19 +1,13 @@
 #include "paintsplash.h"
+#include "Class_0237EC1C.h"
 
-struct ReleaseObject0237EBDC {
-    be<u32> mField0x0;
-    be<u32> mChild0x4;
-};
-
-PAINTSPLASH_OFFSET(ReleaseObject0237EBDC, mChild0x4, 0x4);
-
-static void releaseChild0237EBDC(ReleaseObject0237EBDC* self)
+static void releaseChild0237EBDC(Class_0237EC1C* self)
 {
     PAINTSPLASH_FUNC(0x0237EBDC, void, self);
-    u32 child = self->mChild0x4;
+    u32 child = self->field_0x4;
     if (child != 0) {
         gabi::call<void>(0x0241413C, child);
-        self->mChild0x4 = 0;
+        self->field_0x4 = 0;
     }
 }
 

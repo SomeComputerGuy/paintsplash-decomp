@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Frame_02521858 {
     u8 sp8[0x4];
@@ -27,39 +28,39 @@ static void func_02521858(s32 arg0, s32 arg1, s32 arg2, s32 arg3)
     iVar1 = gabi::call<s32>(0x0226DBCC, (s32)gabi::ea(frame.get()->sp8));
     gabi::store<u32>(gabi::ea(frame.get()->sp18), gabi::load<u32>((u32)arg1)); gabi::store<u32>(gabi::ea(frame.get()->sp1C), gabi::load<u32>((u32)(arg1 + 4))); gabi::store<u32>(gabi::ea(frame.get()->sp20), gabi::load<u32>((u32)(arg1 + 8))); gabi::store<u32>(gabi::ea(frame.get()->sp24), gabi::load<u32>((u32)(arg1 + 0xc)));
     iVar2 = gabi::call<s32>(0x0226DBCC, (s32)gabi::ea(frame.get()->sp18));
-    iVar3 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    iVar3 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     if ((gabi::load<u32>((u32)(iVar3 + 0x68)) & 0x80000000u) != 0) {
         cVar7 = gabi::call<s8>(0x022637E0, iVar1);
         if (cVar7 == '\0') {
-            iVar2 = gabi::call<s32>(0x02515D00, iVar1, 0, 0, gabi::load<f32>(0x1006C4A0u));
+            iVar2 = gabi::call<s32>(0x02515D00, iVar1, 0, 0, g_1006C4A0.get());
             gabi::call_ptr<s32>(gabi::load<u32>((u32)(gabi::load<s32>((u32)(iVar1 + 0x974)) + 0x10c)), iVar1, iVar2, 0, 0);
         }
-        iVar1 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        iVar1 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         gabi::store<u32>((u32)(iVar1 + 0x14), 0u);
         return;
     }
-    iVar3 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+    iVar3 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
     piVar4 = (u32)gabi::call<s32>(0x02114EEC, gabi::load<s32>((u32)(iVar3 + 0x34)));
     if (gabi::load<s32>(piVar4) < 1) {
-        iVar3 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        iVar3 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         piVar4 = (u32)gabi::call<s32>(0x02114EEC, gabi::load<s32>((u32)(iVar3 + 0x34)));
         iVar3 = gabi::call<s32>(0x02413D20, arg2, arg3);
         gabi::store<s32>(piVar4, iVar3);
         uVar5 = gabi::call<u32>(0x025149B0, iVar1, iVar2, 1);
-        iVar1 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        iVar1 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         gabi::store<u32>((u32)(iVar1 + 0x14), uVar5 ^ 1);
     } else {
-        iVar3 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        iVar3 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         piVar4 = (u32)gabi::call<s32>(0x02114EEC, gabi::load<s32>((u32)(iVar3 + 0x34)));
         iVar3 = gabi::load<s32>(piVar4) + -1;
         if (iVar3 < 0) {
             iVar3 = 0;
         }
-        iVar6 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        iVar6 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         piVar4 = (u32)gabi::call<s32>(0x02114EEC, gabi::load<s32>((u32)(iVar6 + 0x34)));
         gabi::store<s32>(piVar4, iVar3);
         uVar5 = gabi::call<u32>(0x025149B0, iVar1, iVar2, 0);
-        iVar1 = gabi::call<s32>(0x0211CF98, gabi::load<s32>(0x100B5F3Cu));
+        iVar1 = gabi::call<s32>(0x0211CF98, (s32)g_100B5F3C.get());
         gabi::store<u32>((u32)(iVar1 + 0x14), uVar5 ^ 1);
     }
     return;

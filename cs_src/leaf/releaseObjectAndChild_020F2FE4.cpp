@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Child020F2FE4 {
     u8 _pad0x04[0x04];
@@ -44,15 +45,15 @@ static void releaseObjectAndChild_020F2FE4(Owner020F2FE4* self, u32 flag)
         if ((s32)child->mField0x24 != 0) {
             u32 clearedValue = child->mField0x28; (void)clearedValue; child->mField0x28 = 0u; u32 value = child->mField0x24;
             if (value != gabi::ea(child) + 0x30u) {
-                u32 fn = gabi::load<u32>(0x100B3338u);
+                u32 fn = g_100B3338.get();
                 gabi::call_ptr<void>(fn, value);
             }
         }
-        child->mField0x24 = 0u; child->mField0x2C = 0u; gabi::call<void>(0x020FBA7Cu, gabi::at<Child020F2FE4>(gabi::ea(child) + 0x14u), 2u); u32 fn = gabi::load<u32>(0x100B3338u); gabi::call_ptr<void>(fn, child); self->mCounter0x3C -= 1u;
+        child->mField0x24 = 0u; child->mField0x2C = 0u; gabi::call<void>(0x020FBA7Cu, gabi::at<Child020F2FE4>(gabi::ea(child) + 0x14u), 2u); u32 fn = g_100B3338.get(); gabi::call_ptr<void>(fn, child); self->mCounter0x3C -= 1u;
     }
     self->mChild0x00 = nullptr; if (gabi::ea(self) + 4u != 0u) { if ((s32)self->mField0x28 != 0) { u32 clearedValue = self->mField0x2C; (void)clearedValue; self->mField0x2C = 0u; u32 value = self->mField0x28;
             if (value != gabi::ea(self) + 0x34u) {
-                u32 fn = gabi::load<u32>(0x100B3338u);
+                u32 fn = g_100B3338.get();
                 gabi::call_ptr<void>(fn, value);
             }
         }

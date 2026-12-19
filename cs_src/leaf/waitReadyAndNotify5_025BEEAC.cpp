@@ -1,13 +1,7 @@
 #include "paintsplash.h"
+#include "Class_025BEEAC.h"
 
-struct WaitState025BEEAC {
-    u8 _pad0x228[0x228];
-    be<u32> mField0x228;
-};
-
-PAINTSPLASH_OFFSET(WaitState025BEEAC, mField0x228, 0x228);
-
-static void waitReadyAndNotify5_025BEEAC(WaitState025BEEAC* self)
+static void waitReadyAndNotify5_025BEEAC(Class_025BEEAC* self)
 {
     PAINTSPLASH_FUNC(0x025BEEAC, void, self);
     while (gabi::call<s32>(0x025BE258, self) == 0) {
@@ -17,7 +11,7 @@ static void waitReadyAndNotify5_025BEEAC(WaitState025BEEAC* self)
         u32 ticks = gabi::call<u32>(0x0274E044, 0u, scaled, 0u, 1000u);
         gabi::call<void>(0xC0004798u, ticks);
     }
-    if (self->mField0x228 == 6u) {
+    if (self->field_0x228 == 6u) {
         gabi::call<void>(0x025BE5A8, self, 5u);
     }
 }

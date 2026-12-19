@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void markEntryAndUpdate_0217D064(u32 object, u32 index)
 {
@@ -8,7 +9,7 @@ static void markEntryAndUpdate_0217D064(u32 object, u32 index)
         return;
     }
     gabi::store<u32>(entry + 0x56Cu, 2u);
-    u32 first = gabi::call<u32>(0x0217D044, object, index, gabi::load<f32>(0x1001D614u));
+    u32 first = gabi::call<u32>(0x0217D044, object, index, g_1001D614.get());
     u32 second = gabi::call<u32>(0x0217CE2C, first, index);
     if (gabi::load<u8>(second + 1u) == 0u) {
         return;

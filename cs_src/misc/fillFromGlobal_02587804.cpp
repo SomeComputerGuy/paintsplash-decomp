@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FourWords02587804 {
     be<u32> mWord0x00;
@@ -22,10 +23,10 @@ static void fillFromGlobal_02587804(u32 self, u32 arg2)
 {
     PAINTSPLASH_FUNC(0x02587804, void, self, arg2);
     gabi::FrameLocal<FillStack02587804> frame(sizeof(u64));
-    gabi::call<void>(0x025E4910, &frame->mTemp, gabi::load<u32>(0x100B5F7Cu), 0u);
+    gabi::call<void>(0x025E4910, &frame->mTemp, g_100B5F7C.get(), 0u);
     frame->mCopy.mWord0x00 = frame->mTemp.mWord0x00, frame->mCopy.mWord0x04 = frame->mTemp.mWord0x04, frame->mCopy.mWord0x08 = frame->mTemp.mWord0x08, frame->mCopy.mWord0x0C = frame->mTemp.mWord0x0C;
-    gabi::call<void>(0x025E5A9C, gabi::load<u32>(0x100B5F7Cu), &frame->mCopy, self, arg2);
-    u32 singleton = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    gabi::call<void>(0x025E5A9C, g_100B5F7C.get(), &frame->mCopy, self, arg2);
+    u32 singleton = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<SingletonFlag02587804>(singleton)->mField0x14 = 1u;
 }
 

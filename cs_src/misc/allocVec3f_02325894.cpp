@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec3f02325894 {
     be<f32> mX;
@@ -17,7 +18,7 @@ static Vec3f02325894* allocVec3f_02325894(Vec3f02325894* value)
         value = gabi::call<Vec3f02325894*>(0x02413DACu, 0x0Cu);
         if (!value) return value;
     }
-    f32 component = gabi::load<f32>(0x1003773Cu);
+    f32 component = g_1003773C.get();
     value->mX = value->mY = value->mZ = component;
     return value;
 }

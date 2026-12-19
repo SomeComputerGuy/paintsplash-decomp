@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_0224AFF4.h"
 
 struct Inner0224AFF4 {
     u8 _pad0x0[0x14];
@@ -11,11 +12,6 @@ struct Other0224AFF4 {
     be<u32> mPtr0x64;
     u8 _pad0xB0[0xB0];
     be<u8> mByte0x118;
-};
-
-struct First0224AFF4 {
-    u8 _pad0x4[4];
-    be<u32> mWord0x4;
 };
 
 struct Result0224AFF4 {
@@ -48,7 +44,6 @@ PAINTSPLASH_OFFSET(Inner0224AFF4, mFn0x14, 0x14);
 PAINTSPLASH_OFFSET(Other0224AFF4, mWord0x60, 0x60);
 PAINTSPLASH_OFFSET(Other0224AFF4, mPtr0x64, 0x64);
 PAINTSPLASH_OFFSET(Other0224AFF4, mByte0x118, 0x118);
-PAINTSPLASH_OFFSET(First0224AFF4, mWord0x4, 4);
 PAINTSPLASH_OFFSET(Result0224AFF4, mWord0x14, 0x14);
 PAINTSPLASH_OFFSET(Frame0224AFF4, mWord0x8, 0x8);
 PAINTSPLASH_OFFSET(Frame0224AFF4, mWord0x18, 0x18);
@@ -56,7 +51,7 @@ PAINTSPLASH_OFFSET(Frame0224AFF4, mWord0x34, 0x34);
 
 static constexpr u32 kGlobalSlot0224AFF4 = 0x100B5F00u;
 
-static u32 validateObject_0224AFF4(First0224AFF4* first, Other0224AFF4* other)
+static u32 validateObject_0224AFF4(Class_0224AFF4* first, Other0224AFF4* other)
 {
     PAINTSPLASH_FUNC(0x0224AFF4, u32, first, other);
     u8 flagByte = other->mByte0x118;
@@ -72,7 +67,7 @@ static u32 validateObject_0224AFF4(First0224AFF4* first, Other0224AFF4* other)
     if (((void)checked, (s32)checkedAddr) == 0 || (s32)checked->mWord0x0 == 0 || checked->mWord0x14 != result->mWord0x8) return 0;
     u32 midAddr = gabi::call<u32>(0x0226DBCC, result);
     u32 finalAddr = gabi::call<u32>(0x022EBCB0, midAddr);
-    if (finalAddr != first->mWord0x4) return 0;
+    if (finalAddr != first->field_0x4) return 0;
     return 1;
 }
 

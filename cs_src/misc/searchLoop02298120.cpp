@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 searchLoop02298120(u32 self)
 {
     PAINTSPLASH_FUNC(0x02298120, u32, self);
     u32 acc = 0u;
     for (;;) {
-        u32 value = gabi::call<u32>(0x02323844, gabi::load<u32>(0x100B5EF0u));
+        u32 value = gabi::call<u32>(0x02323844, g_100B5EF0.get());
         acc = gabi::call<u32>(0x0228C95C, acc, self, value);
         if (acc == 0u)
             return 0u;

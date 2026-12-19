@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_02311DD8.h"
 
-struct Object02311DD8 {
-    u8 _pad0x0C[0x0C];
-    be<u32> mKind0x0C;
-};
-
-PAINTSPLASH_OFFSET(Object02311DD8, mKind0x0C, 0x0C);
-
-static void dispatchKind02311DD8(Object02311DD8* self)
+static void dispatchKind02311DD8(Class_02311DD8* self)
 {
     PAINTSPLASH_FUNC(0x02311DD8, void, self);
-    u32 kind = self->mKind0x0C;
+    u32 kind = self->field_0xC;
     if (kind > 6u) return;
     switch (kind) {
     case 0:

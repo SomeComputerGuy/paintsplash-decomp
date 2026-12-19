@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object0214DBA8 {
     u8 _pad0x4[0x4];
@@ -31,7 +32,7 @@ static Object0214DBA8* allocateAndInitialize_0214DBA8(Object0214DBA8* self, u32 
     gabi::store<u32>(targetAddr + 0x2EC, 0u);
     gabi::store<u32>(targetAddr + 0x2F8, 0xFFFFFFFFu);
     gabi::store<u32>(targetAddr + 0x4, 0x1001A760u);
-    gabi::store<f32>(targetAddr + 0x2F4, gabi::load<f32>(0x1001A730u));
+    gabi::store<f32>(targetAddr + 0x2F4, g_1001A730.get());
     return gabi::at<Object0214DBA8>(targetAddr);
 }
 

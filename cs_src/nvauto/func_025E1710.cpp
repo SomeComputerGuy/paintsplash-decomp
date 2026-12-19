@@ -1,18 +1,19 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_025E1710(s32 arg0)
 {
     PAINTSPLASH_FUNC(0x025E1710, void, arg0);
-    gabi::store<s32>(0x10166578u, arg0);
-    if (gabi::load<u32>(0x1016657Cu) < 0x10) {
-        if (gabi::load<u32>(0x1016657Cu) == 1) {
+    g_10166578 = (s32)(arg0);
+    if (g_1016657C.get() < 0x10) {
+        if (g_1016657C.get() == 1) {
             if (arg0 == 0) {
                 return;
             }
-            gabi::store<s32>(0x10166578u, 0);
+            g_10166578 = 0;
             return;
         }
-        if (gabi::load<u32>(0x1016657Cu) == 2) {
+        if (g_1016657C.get() == 2) {
             if (arg0 != 0) {
                 if ((u32)arg0 < 3) {
                     return;
@@ -20,11 +21,11 @@ static void func_025E1710(s32 arg0)
                 if (arg0 == 5) {
                     return;
                 }
-                gabi::store<s32>(0x10166578u, 1);
+                g_10166578 = 1;
                 return;
             }
         } else {
-            if (gabi::load<u32>(0x1016657Cu) != 4) {
+            if (g_1016657C.get() != 4) {
                 return;
             }
             if (arg0 != 0) {
@@ -36,30 +37,30 @@ static void func_025E1710(s32 arg0)
                 }
             }
         }
-        gabi::store<s32>(0x10166578u, 1);
+        g_10166578 = 1;
         return;
     }
-    if (gabi::load<u32>(0x1016657Cu) == 0x10) {
+    if (g_1016657C.get() == 0x10) {
         if (arg0 == 6) {
             return;
         }
-        gabi::store<s32>(0x10166578u, 6);
+        g_10166578 = 6;
         return;
     }
-    if (gabi::load<u32>(0x1016657Cu) == 0x20) {
+    if (g_1016657C.get() == 0x20) {
         if (arg0 == 7) {
             return;
         }
-        gabi::store<s32>(0x10166578u, 7);
+        g_10166578 = 7;
         return;
     }
-    if (gabi::load<u32>(0x1016657Cu) != 0x40) {
+    if (g_1016657C.get() != 0x40) {
         return;
     }
     if (arg0 == 6) {
         return;
     }
-    gabi::store<s32>(0x10166578u, 0xb);
+    g_10166578 = 0xb;
     return;
 }
 

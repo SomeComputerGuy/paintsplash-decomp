@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SampleCursor026AB0F4 {
     be<f32> mStartFrame;
@@ -26,7 +27,7 @@ static void locateByteInterval_026AB0F4(const AnimationCurve026AB0F4* self, Samp
     if (byteAt(last) <= search) {
         u32 index = last & 0xFFFFu;
         f32 start = 0.0f;
-        cursor->mIndex = index, start = f32(byteAt(index)), cursor->mStartFrame = start, cursor->mEndFrame = gabi::fadds_ppc(start, gabi::load<f32>(0x1009EC7Cu));
+        cursor->mIndex = index, start = f32(byteAt(index)), cursor->mStartFrame = start, cursor->mEndFrame = gabi::fadds_ppc(start, g_1009EC7C.get());
     } else {
         u32 index = cursor->mIndex;
         if (search < byteAt(index)) { do { --index; } while (search < byteAt(index)); }

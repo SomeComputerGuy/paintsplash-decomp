@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Sub025C8354 {
     u8 _opaque[4];
@@ -64,7 +65,7 @@ static Object025C8354* initObject025C8354(Object025C8354* self, u32 value)
     gabi::call<void>(0x0274D65C, &self->mSub0x14, 0x0Cu);
     self->mField0x24 = 0u, self->mField0x34 = 0u, self->mField0x3C = 0u, self->mField0x30 = 0u, self->mField0x38 = 0u, self->mField0x2C = 0u, self->mField0x20 = 0u, self->mField0x28 = 0u;
     gabi::call<void>(0x02745FEC, &self->mSub0x40, 2u, 0x13Cu, 0x025CB3C4u);
-    self->mField0x2BC = 0u, self->mField0x2B8 = gabi::load<f32>(0x10088040u), self->mField0x10 = 0u;
+    self->mField0x2BC = 0u, self->mField0x2B8 = g_10088040.get(), self->mField0x10 = 0u;
     gabi::call<void>(0xC0004648u, 0x101663D0u, 0x10088044u);
     return self;
 }

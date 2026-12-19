@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 forwardToGlobal_024A8870(u32 value, u32 flag)
 {
@@ -6,7 +7,7 @@ static u32 forwardToGlobal_024A8870(u32 value, u32 flag)
     if (flag != 0u) {
         return value;
     }
-    u32 global = gabi::load<u32>(0x100B5F44u);
+    u32 global = g_100B5F44.get();
     if (value == 0u) {
         return gabi::call<u32>(0x0218AD70, global);
     }

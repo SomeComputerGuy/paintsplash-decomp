@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 struct FlaggedGlobal0255B6B4 {
     u8 _pad0x14[0x14];
     be<u32> mField0x14;
@@ -27,6 +28,6 @@ static void dispatchResolved0255B6B4(Input0255B6B4* self, u32 second, u32 third,
     PAINTSPLASH_FUNC(0x0255B6B4, void, self, second, third, fourth);
     Resolved0255B6B4* resolved = gabi::call<Resolved0255B6B4*>(0x0226DBCC, self);
     gabi::call<void>(0x02261ADC, resolved, second, third, fourth);
-    gabi::call<FlaggedGlobal0255B6B4*>(0x0211CF98, gabi::at<FlaggedGlobal0255B6B4>(gabi::load<u32>(0x100B5F3Cu)))->mField0x14 = 1u;
+    gabi::call<FlaggedGlobal0255B6B4*>(0x0211CF98, gabi::at<FlaggedGlobal0255B6B4>(g_100B5F3C.get()))->mField0x14 = 1u;
 }
 VERIFY(0x0255B6B4, dispatchResolved0255B6B4);

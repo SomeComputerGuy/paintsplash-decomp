@@ -1,9 +1,5 @@
 #include "paintsplash.h"
-
-struct BlendRuntime023540E0 {
-    u8 _pad0x8[0x8];
-    be<u32> mState;
-};
+#include "Class_023540E0.h"
 
 struct FinalizeMethod023540E0 {
     be<s16> mSelfOffset;
@@ -17,16 +13,15 @@ struct FinalizeMethod023540E0 {
     };
 };
 
-PAINTSPLASH_OFFSET(BlendRuntime023540E0, mState, 0x8);
 PAINTSPLASH_OFFSET(FinalizeMethod023540E0, mSelfOffset, 0x0);
 PAINTSPLASH_OFFSET(FinalizeMethod023540E0, mKind, 0x2);
 PAINTSPLASH_OFFSET(FinalizeMethod023540E0, mFunction, 0x4);
 PAINTSPLASH_OFFSET(FinalizeMethod023540E0, mSubTableOffset, 0x6);
 
-static void finalizeBlend023540E0(BlendRuntime023540E0* self)
+static void finalizeBlend023540E0(Class_023540E0* self)
 {
     PAINTSPLASH_FUNC(0x023540E0, void, self);
-    u32 state = self->mState.get();
+    u32 state = self->field_0x8.get();
     u32 index = (state & 3u) | ((state >> 2) & 1u);
     FinalizeMethod023540E0* entry = gabi::at<FinalizeMethod023540E0>(0x10039540 + index * 8);
     s32 kind = entry->mKind.get();
@@ -38,7 +33,7 @@ static void finalizeBlend023540E0(BlendRuntime023540E0* self)
         u32 function = gabi::load<u32>(subTable + (u32)kind * 8 + 4);
         gabi::call_ptr<void>(function, target);
     }
-    self->mState = self->mState.get() | 4u;
+    self->field_0x8 = self->field_0x8.get() | 4u;
 }
 
 VERIFY(0x023540E0, finalizeBlend023540E0);

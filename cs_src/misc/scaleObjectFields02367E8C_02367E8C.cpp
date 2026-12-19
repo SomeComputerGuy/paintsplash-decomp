@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object02367E8C {
     u8 _pad0xC[0xC];
@@ -27,7 +28,7 @@ static void scaleObjectFields02367E8C(Object02367E8C* self)
     u32 first = gabi::call<u32>(0x0237C638, gabi::load<u32>(firstHolder + 0x180u));
     u32 secondHolder = self->mField0xC;
     u32 second = gabi::call<u32>(0x0237C648, gabi::load<u32>(secondHolder + 0x180u));
-    f32 firstValue = unsignedWordToFloat02367E8C(first); f32 secondValue = unsignedWordToFloat02367E8C(second); f32 constant = gabi::load<f32>(0x1003A028u);
+    f32 firstValue = unsignedWordToFloat02367E8C(first); f32 secondValue = unsignedWordToFloat02367E8C(second); f32 constant = g_1003A028.get();
     f32 firstRatio = gabi::fdivs_ppc(constant, firstValue); f32 secondRatio = gabi::fdivs_ppc(constant, secondValue); u32 targetHolder = self->mField0x3C;
     u32 target = gabi::load<u32>(targetHolder + 0x30u);
     gabi::store<f32>(target + 0x24u, gabi::fmuls_ppc(firstRatio, (f32)self->mField0x34)); f32 secondField = (f32)self->mField0x38; gabi::store<u8>(target + 0x14u, 1u);

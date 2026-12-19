@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct OutputRate026DAB38 {
     u8 _pad0x0[0xC624];
@@ -13,9 +14,9 @@ static void setOutputRate_026DAB38(OutputRate026DAB38* self, u32 mode)
 {
     PAINTSPLASH_FUNC(0x026DAB38, void, self, mode);
     if (mode == 0) {
-        self->mBlockCount.set(0x90), self->mSampleRate.set(gabi::load<f32>(0x100AA5E4u));
+        self->mBlockCount.set(0x90), self->mSampleRate.set(g_100AA5E4.get());
     } else if (mode == 1) {
-        self->mBlockCount.set(0x60), self->mSampleRate.set(gabi::load<f32>(0x100AA5E8u));
+        self->mBlockCount.set(0x60), self->mSampleRate.set(g_100AA5E8.get());
     }
 }
 

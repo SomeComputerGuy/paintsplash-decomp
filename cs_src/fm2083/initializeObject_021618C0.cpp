@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FnHolder021618C0 {
     u8 _pad0x84[0x84];
@@ -44,13 +45,13 @@ static void initializeObject_021618C0(Self021618C0* self, u32 arg4, u32 arg5, u3
     gabi::call<void>(0x021302F0, self);
     gabi::call<void>(0x02746684, gabi::ea(self) + 0x5748u, arg4);
     self->mField0x4C = arg10, self->mField0x40 = arg8, self->mField0x1C = arg5, self->mField0x3C = arg9, self->mField0x581C = 0u;
-    Pair32 pair = gabi::call<Pair32>(0x0216B480, gabi::load<u32>(0x100B5F4Cu), arg6);
+    Pair32 pair = gabi::call<Pair32>(0x0216B480, g_100B5F4C.get(), arg6);
     self->mField0x28 = pair.r3, self->mField0x2C = pair.r4;
     if ((s32)arg7 != 0) {
-        Pair32 pair2 = gabi::call<Pair32>(0x0216B5CC, gabi::load<u32>(0x100B5F4Cu), arg7);
+        Pair32 pair2 = gabi::call<Pair32>(0x0216B5CC, g_100B5F4C.get(), arg7);
         self->mField0x30 = pair2.r3, self->mField0x34 = pair2.r4;
     }
-    f32 first = gabi::load<f32>(0x1001BA9Cu), second = gabi::load<f32>(0x1001BA98u);
+    f32 first = g_1001BA9C.get(), second = g_1001BA98.get();
     u32 resultB0 = gabi::call<u32>(0x021618B0, gabi::call<u32>(0x021618A8, self, first), second, second, second);
     gabi::call<void>(0x0215FD40, resultB0);
     gabi::call_ptr<void>((self->mField0x18 = 1u, self->mField0x04->mFn0x84.get()), self);

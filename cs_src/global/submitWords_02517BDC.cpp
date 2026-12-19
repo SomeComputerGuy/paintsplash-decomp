@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SourceWords02517BDC {
     be<u32> mWord0x0;
@@ -19,7 +20,7 @@ static void submitWords_02517BDC(SourceWords02517BDC* self)
     local->mWord0x0 = self->mWord0x0; local->mWord0x4 = self->mWord0x4; local->mWord0x8 = self->mWord0x8; local->mWord0xC = self->mWord0xC;
     u32 result = gabi::call<u32>(0x0226DBCC, gabi::at<SourceWords02517BDC>(gabi::native_sp() + 8u));
     gabi::call<void>(0x02267644, result);
-    u32 tail = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 tail = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(tail + 0x14u, 1u);
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_026ECB5C.h"
 
 struct Mat026ECB5C {
     be<f32> m00;
@@ -29,20 +30,14 @@ struct Src026ECB5C {
     be<f32> mValue0xC;
 };
 
-struct Arg3Block026ECB5C {
-    u8 _pad0x28[0x28];
-    be<f32> mValue0x28;
-};
-
 struct LocalFrame026ECB5C {
     be<f32> mPair0x8[2];
     be<f32> mExtra0x10;
 };
 
 PAINTSPLASH_OFFSET(Mat026ECB5C, mScale0x48, 0x48);
-PAINTSPLASH_OFFSET(Arg3Block026ECB5C, mValue0x28, 0x28);
 
-static void transformWithMat_026ECB5C(Arg3Block026ECB5C* arg3, Mat026ECB5C* mat, Vec026ECB5C* vec, Src026ECB5C* src, u32 arg7, u32 arg8)
+static void transformWithMat_026ECB5C(Class_026ECB5C* arg3, Mat026ECB5C* mat, Vec026ECB5C* vec, Src026ECB5C* src, u32 arg7, u32 arg8)
 {
     PAINTSPLASH_FUNC(0x026ECB5C, void, arg3, mat, vec, src, arg7, arg8);
     f32 v13a = vec->mPair0x0[0]; f32 v13b = vec->mPair0x0[1]; f32 a8 = mat->m10; f32 b8 = mat->m11; f32 a7 = mat->m00; f32 b7 = mat->m01; f32 a11 = mat->m40; f32 b11 = mat->m41;
@@ -54,7 +49,7 @@ static void transformWithMat_026ECB5C(Arg3Block026ECB5C* arg3, Mat026ECB5C* mat,
     frame->mPair0x8[0] = h11a; frame->mPair0x8[1] = gabi::fadds_ppc(n13a, n13b);
     f32 t0 = frame->mPair0x8[0]; f32 t1 = frame->mPair0x8[1]; f32 t10 = gabi::fmuls_ppc(t1, t1); f32 t11 = gabi::fmadds(t0, t0, t10);
     f32 h9a = gabi::fadds_ppc(n8a, n8b); f32 f1res = gabi::fmadds(h9a, h9a, t11); frame->mExtra0x10 = h9a;
-    f32 f2res = gabi::call<f32>(0x0274C924, f1res); f32 f5v = src->mValue0x4; f32 f1v = mat->mScale0x48; f32 f7v = src->mValue0xC; f32 f6v = src->mValue0x8; f32 f3v = arg3->mValue0x28; f32 f4v = src->mValue0x0;
+    f32 f2res = gabi::call<f32>(0x0274C924, f1res); f32 f5v = src->mValue0x4; f32 f1v = mat->mScale0x48; f32 f7v = src->mValue0xC; f32 f6v = src->mValue0x8; f32 f3v = arg3->field_0x28; f32 f4v = src->mValue0x0;
     gabi::call<void>(0x026ECB4C, frame.get(), arg7, arg8, f1v, f2res, f3v, f4v, f5v, f6v, f7v);
 }
 

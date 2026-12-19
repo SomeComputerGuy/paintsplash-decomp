@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_0220AFE8()
 {
@@ -8,7 +9,7 @@ static void func_0220AFE8()
     gabi::store<u32>(0x100D7AF0u, gabi::load<u32>(0x10023178u));
     gabi::store<u32>(0x100D7B00u, gabi::load<u32>(0x1002317Cu));
     gabi::store<u32>(0x100D7B04u, gabi::load<u32>(0x10023180u));
-    gabi::store<u32>(0x100D7AE0u, 0x1002328cu);
+    g_100D7AE0 = 0x1002328cu;
     gabi::store<u32>(0x100D7AD0u, gabi::load<u32>(0x1002316Cu));
     gabi::store<u32>(0x100D7AE4u, 0x10023248u);
     gabi::store<u32>(0x100D7AF4u, gabi::load<u32>(0x10023174u));
@@ -28,7 +29,7 @@ static void func_0220AFE8()
     gabi::store<u32>(0x100D7B28u, gabi::load<u32>(0x10023190u));
     gabi::store<u32>(0x100D7B2Cu, gabi::load<u32>(0x10023178u));
     gabi::store<u32>(0x100D7B3Cu, gabi::load<u32>(0x10023194u));
-    gabi::store<u32>(0x100D7B58u, 0x10023270u);
+    g_100D7B58 = 0x10023270u;
     gabi::store<u32>(0x100D7B40u, gabi::load<u32>(0x10023198u));
     gabi::store<u32>(0x100D7B5Cu, 0x10023248u);
     gabi::store<u32>(0x100D7B6Cu, gabi::load<u32>(0x1002318Cu));
@@ -57,11 +58,11 @@ static void func_0220AFE8()
     gabi::store<u32>(0x100D7BECu, gabi::load<u32>(0x1002318Cu));
     gabi::store<u32>(0x100D7BDCu, gabi::load<u32>(0x10023190u));
     gabi::store<u32>(0x100D7BE0u, gabi::load<u32>(0x10023178u));
-    gabi::store<u32>(0x100D7BFCu, 0x1c2u);
+    g_100D7BFC = 0x1c2u;
     gabi::store<u32>(0x100D7BF0u, gabi::load<u32>(0x100231ACu));
     gabi::store<u32>(0x100D7C0Cu, 0x100232b4u); gabi::store<u32>(0x100D7C00u, 5u); gabi::store<u32>(0x100D7C04u, 4u);
     gabi::store<u32>(0x100D7BF4u, gabi::load<u32>(0x100231A4u));
-    gabi::store<u32>(0x100D7C08u, 0u);
+    g_100D7C08 = 0u;
     gabi::store<u32>(0x100D7BF8u, gabi::load<u32>(0x100231B0u));
     gabi::store<u32>(0x100D7C14u, gabi::load<u32>(0x10023190u));
     gabi::store<u32>(0x100D7C18u, gabi::load<u32>(0x10023190u));
@@ -92,7 +93,7 @@ static void func_0220AFE8()
     gabi::store<u32>(0x100D7C8Cu, gabi::load<u32>(0x10023174u));
     gabi::store<u32>(0x100D7C90u, gabi::load<u32>(0x10023174u));
     gabi::store<u32>(0x100D7C94u, gabi::load<u32>(0x1002319Cu));
-    gabi::store<u32>(0x100D7C84u, 0x100232d0u);
+    g_100D7C84 = 0x100232d0u;
     gabi::store<u32>(0x100D7CA4u, gabi::load<u32>(0x100231BCu));
     gabi::store<u32>(0x100D7C88u, 0x10023248u);
     gabi::store<u32>(0x100D7C98u, gabi::load<u32>(0x10023174u));
@@ -117,14 +118,14 @@ static void func_0220AFE8()
     gabi::store<u32>(0x100D7CE0u, gabi::load<u32>(0x100231C8u));
     gabi::store<u32>(0x100D7CE4u, gabi::load<u32>(0x100231CCu));
     gabi::store<u32>(0x100D7CE8u, gabi::load<u32>(0x10023184u));
-    gabi::store<u32>(0x100D7D30u, 4u);
+    g_100D7D30 = 4u;
     gabi::store<u32>(0x100D7D04u, gabi::load<u32>(0x10023174u));
     gabi::store<u32>(0x100D7D08u, gabi::load<u32>(0x10023174u));
     gabi::store<u32>(0x100D7D0Cu, gabi::load<u32>(0x1002319Cu));
     gabi::store<u32>(0x100D7D1Cu, gabi::load<u32>(0x1002319Cu));
     gabi::store<u32>(0x100D7D20u, gabi::load<u32>(0x1002319Cu));
     gabi::store<u32>(0x100D7D24u, gabi::load<u32>(0x10023184u));
-    gabi::store<u32>(0x100D7D34u, 0x20eu);
+    g_100D7D34 = 0x20eu;
     gabi::store<u32>(0x100B4460u, gabi::load<u32>(0x100231ACu));
     gabi::store<u32>(0x100D7D38u, 0x10023260u); gabi::store<u32>(0x100D7D3Cu, 0x10023248u);
     gabi::store<u32>(0x100B446Cu, gabi::load<u32>(0x100231D8u));
@@ -146,7 +147,7 @@ static void func_0220AFE8()
     gabi::store<u32>(0x100D7D58u, gabi::load<u32>(0x1002317Cu));
     gabi::store<u32>(0x100D7D5Cu, gabi::load<u32>(0x10023180u));
     gabi::store<u32>(0x100D7D60u, gabi::load<u32>(0x10023184u));
-    gabi::store<u32>(0x100D7D70u, 0x26eu);
+    g_100D7D70 = 0x26eu;
     gabi::store<u32>(0x100B4498u, gabi::load<u32>(0x100231A0u));
     gabi::store<u32>(0x100B44A4u, gabi::load<u32>(0x100231ACu));
     gabi::store<u32>(0x100B44C0u, gabi::load<u32>(0x100231ECu));

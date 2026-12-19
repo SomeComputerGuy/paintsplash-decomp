@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object02517E28 {
     be<u32> mField0x0;
@@ -31,7 +32,7 @@ static u32 run02517E28(Object02517E28* obj, u32 firstIndex, u32 secondIndex)
         return (u32)quotient - (u32)(value >> 31);
     };
     gabi::call<void>(0x022677D0u, first, scaled(firstIndex), scaled(secondIndex));
-    u32 holder = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    u32 holder = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
     gabi::store<u32>(holder + 0x14u, 1u);
     return holder;
 }

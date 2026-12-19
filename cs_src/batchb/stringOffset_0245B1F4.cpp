@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 rot24_0245B1F4(u32 v)
 {
@@ -11,8 +12,8 @@ static u32 stringOffset0245B1F4(const u8* name, u32 arg2, u32 arg3)
     u32 nameAddr = gabi::ea(name), flagAddr = 0x10133E6Cu, tableAddr = 0x10132014u, nw = 0, t0 = 0;
     u32 flag = gabi::load<u32>(flagAddr);
     if ((s32)flag == 0) {
-        u32 w0 = rot24_0245B1F4(gabi::load<u32>(0x10049FD0u));
-        gabi::store<u32>(tableAddr + 0u, w0), gabi::store<u32>(flagAddr, 1u), gabi::store<u32>(tableAddr + 4u, rot24_0245B1F4(gabi::load<u32>(0x10049FD4u))), gabi::store<u32>(tableAddr + 0xCu, rot24_0245B1F4(gabi::load<u32>(0x10049FDCu))), gabi::store<u32>(tableAddr + 8u, rot24_0245B1F4(gabi::load<u32>(0x10049FD8u)));
+        u32 w0 = rot24_0245B1F4(g_10049FD0.get());
+        gabi::store<u32>(tableAddr + 0u, w0), gabi::store<u32>(flagAddr, 1u), gabi::store<u32>(tableAddr + 4u, rot24_0245B1F4(g_10049FD4.get())), gabi::store<u32>(tableAddr + 0xCu, rot24_0245B1F4(g_10049FDC.get())), gabi::store<u32>(tableAddr + 8u, rot24_0245B1F4(g_10049FD8.get()));
         nw = rot24_0245B1F4(gabi::load<u32>(nameAddr)), t0 = w0;
     } else {
         nw = (t0 = gabi::load<u32>(tableAddr), rot24_0245B1F4(gabi::load<u32>(nameAddr)));

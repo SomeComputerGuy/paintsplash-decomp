@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj0235DE60 {
     u8 _pad0x24[0x24];
@@ -42,7 +43,7 @@ static Obj0235DE60* initObject0235DE60(Obj0235DE60* self, u32 arg1, u32 arg2, u3
         if ((s32)allocated == 0) return nullptr;
         obj = gabi::at<Obj0235DE60>(allocated);
     }
-    obj->mField0x38 = arg4; obj->mField0x30 = arg2; f32 globalB = gabi::load<f32>(0x10039BB0u); f32 globalA = gabi::load<f32>(0x10039BB4u); obj->mField0x44 = globalB; obj->mField0x24 = globalA; obj->mField0x34 = arg3; obj->mField0x4C = globalA; obj->mField0x2C = arg1; obj->mField0x3C = arg5; obj->mField0x50 = 0; obj->mField0x40 = globalB; obj->mField0x28 = 1; obj->mField0x48 = globalA; u32 inlineAddr = gabi::ea(obj) + 0x54u;
+    obj->mField0x38 = arg4; obj->mField0x30 = arg2; f32 globalB = g_10039BB0.get(); f32 globalA = g_10039BB4.get(); obj->mField0x44 = globalB; obj->mField0x24 = globalA; obj->mField0x34 = arg3; obj->mField0x4C = globalA; obj->mField0x2C = arg1; obj->mField0x3C = arg5; obj->mField0x50 = 0; obj->mField0x40 = globalB; obj->mField0x28 = 1; obj->mField0x48 = globalA; u32 inlineAddr = gabi::ea(obj) + 0x54u;
     if (inlineAddr != 0) {
         gabi::store<f32>(inlineAddr + 4u, globalB); gabi::store<f32>(inlineAddr, globalB); gabi::store<f32>(inlineAddr + 8u, globalA);
     } else {
@@ -51,8 +52,8 @@ static Obj0235DE60* initObject0235DE60(Obj0235DE60* self, u32 arg1, u32 arg2, u3
             gabi::store<f32>(allocatedSub + 4u, globalB); gabi::store<f32>(allocatedSub, globalB); gabi::store<f32>(allocatedSub + 8u, globalA);
         }
     }
-    gabi::call<void>(0x0235DA00, obj, gabi::load<f32>(0x10039BB8u), globalA, gabi::load<f32>(0x10039BB8u), globalA, gabi::load<f32>(0x10039BD8u), gabi::load<f32>(0x10039BDCu));
-    gabi::call<void>(0x0235DE48, obj, gabi::load<f32>(0x10039BE0u), gabi::load<f32>(0x10039BE4u), gabi::load<f32>(0x10039BE8u), gabi::load<f32>(0x10039BECu));
+    gabi::call<void>(0x0235DA00, obj, g_10039BB8.get(), globalA, g_10039BB8.get(), globalA, g_10039BD8.get(), g_10039BDC.get());
+    gabi::call<void>(0x0235DE48, obj, g_10039BE0.get(), g_10039BE4.get(), g_10039BE8.get(), g_10039BEC.get());
     return obj;
 }
 

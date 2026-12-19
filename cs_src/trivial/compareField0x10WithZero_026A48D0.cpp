@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_026A48D0.h"
 
-struct Obj026A48D0 {
-    u8 _pad0x10[0x10];
-    be<u8> mField0x10;
-};
-
-PAINTSPLASH_OFFSET(Obj026A48D0, mField0x10, 0x10);
-
-static void compareField0x10WithZero_026A48D0(Obj026A48D0* self)
+static void compareField0x10WithZero_026A48D0(Class_026A48D0* self)
 {
     PAINTSPLASH_FUNC(0x026A48D0, void, self);
-    if (self->mField0x10 == 0) {
+    if (self->field_0x10 == 0) {
     }
 }
 

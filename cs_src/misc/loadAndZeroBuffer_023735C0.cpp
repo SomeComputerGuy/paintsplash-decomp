@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 loadAndZeroBuffer_023735C0(u32 self, u32 arg2, u32 arg3)
 {
@@ -7,7 +8,7 @@ static u32 loadAndZeroBuffer_023735C0(u32 self, u32 arg2, u32 arg3)
         self = gabi::call<u32>(0x02413DAC, 8u);
         if (self == 0u) return self;
     }
-    u32 globalPtr = gabi::load<u32>(0x100B5EC8u);
+    u32 globalPtr = g_100B5EC8.get();
     u32 result = gabi::call<u32>(0x02385160, globalPtr, arg2);
     u32 obj = gabi::load<u32>(result + 0x2E8u);
     s32 capacity = (s32)gabi::load<u32>(obj + 0x2Cu);

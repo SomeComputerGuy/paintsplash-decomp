@@ -1,12 +1,8 @@
 #include "paintsplash.h"
+#include "Class_023FA1C8.h"
 
 struct SlotSource023FE3E8 {
     be<u32> mField0x0;
-};
-
-struct SlotTarget023FE3E8 {
-    u8 _pad0x0[0x4];
-    be<u32> mField0x4;
 };
 
 struct SlotEntry023FE3E8 {
@@ -17,7 +13,6 @@ struct SlotEntry023FE3E8 {
     be<u32> mField0x14;
 };
 
-PAINTSPLASH_OFFSET(SlotTarget023FE3E8, mField0x4, 0x4);
 PAINTSPLASH_OFFSET(SlotEntry023FE3E8, mField0x8, 0x8);
 
 struct SlotValues023FE3E8 {
@@ -27,10 +22,10 @@ struct SlotValues023FE3E8 {
     be<u32> mField0xC;
 };
 
-static void insertSlotEntry_023FE3E8(SlotTarget023FE3E8* self, SlotSource023FE3E8* source, SlotValues023FE3E8* values)
+static void insertSlotEntry_023FE3E8(Class_023FA1C8* self, SlotSource023FE3E8* source, SlotValues023FE3E8* values)
 {
     PAINTSPLASH_FUNC(0x023FE3E8, void, self, source, values);
-    self->mField0x4 = source->mField0x0; u32 value = source->mField0x0;
+    self->field_0x4 = source->mField0x0; u32 value = source->mField0x0;
     u32 scaled = (u32)(((u64)0xCCCCCCCDu * value) >> 32);
     scaled = ((scaled << 28) | (scaled >> 4)) & 0x0FFFFFFFu;
     u32 remainder = value - scaled * 20u;

@@ -1,13 +1,5 @@
 #include "paintsplash.h"
-
-struct BufferOwner026FB3DC {
-    u8 _pad0x330[0x330];
-    be<u32> mField0x330;
-    be<u32> mField0x334;
-    be<u32> mField0x338;
-};
-
-PAINTSPLASH_OFFSET(BufferOwner026FB3DC, mField0x330, 0x330);
+#include "Class_026FB3DC.h"
 
 struct BufferObject026FB3DC {
     u8 _pad0x4[0x4];
@@ -23,7 +15,7 @@ PAINTSPLASH_OFFSET(BufferObject026FB3DC, mField0x4, 0x4);
 PAINTSPLASH_OFFSET(BufferObject026FB3DC, mField0x10, 0x10);
 PAINTSPLASH_OFFSET(BufferObject026FB3DC, mField0x2C4, 0x2C4);
 
-static void buildBufferFromEntries_026FB3DC(BufferOwner026FB3DC* self, u32 entries)
+static void buildBufferFromEntries_026FB3DC(Class_026FB3DC* self, u32 entries)
 {
     PAINTSPLASH_FUNC(0x026FB3DC, void, self, entries);
     u32 context = gabi::call<u32>(0x026D2DC4, self, entries);
@@ -37,7 +29,7 @@ static void buildBufferFromEntries_026FB3DC(BufferOwner026FB3DC* self, u32 entri
         sourceAddress += 0x10u;
         destinationAddress += 0x10u;
     }
-    object->mField0x2C4 = self->mField0x330; object->mField0x2C8 = self->mField0x334;
+    object->mField0x2C4 = self->field_0x330; object->mField0x2C8 = self->field_0x334;
     gabi::call<void>(0x026D2EC4, context, buffer);
 }
 

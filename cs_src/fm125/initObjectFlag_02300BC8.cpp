@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Root02300BC8 {
     u8 _pad0x1BC[0x1BC];
@@ -30,7 +31,7 @@ static void initObjectFlag_02300BC8()
     Root02300BC8* root = gabi::call<Root02300BC8*>(0x023006D0);
     u32 holder = root->mField0x1BC;
     Obj02300BC8* obj = gabi::at<Obj02300BC8>(gabi::load<u32>(holder));
-    gabi::call<void>(0x0223E1F4, obj, 11u, gabi::load<f32>(0x100354D8), gabi::load<f32>(0x100354D4));
+    gabi::call<void>(0x0223E1F4, obj, 11u, g_100354D8.get(), g_100354D4.get());
     u32 index = obj->mField0x19C;
     u32 entryAddr = gabi::load<u32>(obj->mField0x180 + index * 4u);
     Entry02300BC8* entry = gabi::at<Entry02300BC8>(entryAddr);

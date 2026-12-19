@@ -1,22 +1,13 @@
 #include "paintsplash.h"
+#include "Class_022037FC.h"
 
-struct Holder02203770 {
-    u8 _pad0x00[0x04];
-    be<u32> mField0x04;
-    u8 _pad0x08[0x04];
-    be<u32> mField0x0C;
-};
-
-PAINTSPLASH_OFFSET(Holder02203770, mField0x04, 0x04);
-PAINTSPLASH_OFFSET(Holder02203770, mField0x0C, 0x0C);
-
-static u32 getField0x0CIfField0x04Zero_02203770(Holder02203770* self)
+static u32 getField0x0CIfField0x04Zero_02203770(Class_022037FC* self)
 {
     PAINTSPLASH_FUNC(0x02203770, u32, self);
-    if (self->mField0x04 != 0u) {
+    if (self->field_0x4 != 0u) {
         return 0;
     }
-    return self->mField0x0C;
+    return self->field_0xC;
 }
 
 VERIFY(0x02203770, getField0x0CIfField0x04Zero_02203770);

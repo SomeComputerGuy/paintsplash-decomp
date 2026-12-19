@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct SubObject026ECE2C {
     be<f32> mFirst0x0;
@@ -28,8 +29,8 @@ static SelfObject026ECE2C* constructObjectWithScaledConstants_026ECE2C(SelfObjec
         subObject = gabi::call<SubObject026ECE2C*>(0x02413DAC, 0x10u);
         if (!subObject) return self;
     }
-    f32 firstConstant = gabi::load<f32>(0x1009D364u), secondConstant = gabi::load<f32>(0x100AB8C4u), doubledConstant = gabi::fadds_ppc(firstConstant, firstConstant), thirdConstant = gabi::load<f32>(0x100AB8C0u), quotient = gabi::fdivs_ppc(firstConstant, secondConstant), fourthConstant = gabi::load<f32>(0x100AB8C8u), product = gabi::fmuls_ppc(firstConstant, thirdConstant), secondQuotient = gabi::fdivs_ppc(doubledConstant, fourthConstant);
-    subObject->mFirst0x0 = product; f32 fifthConstant = gabi::load<f32>(0x100AB88Cu); subObject->mFourth0xC = fifthConstant; subObject->mSecond0x4 = quotient; subObject->mThird0x8 = secondQuotient;
+    f32 firstConstant = g_1009D364.get(), secondConstant = g_100AB8C4.get(), doubledConstant = gabi::fadds_ppc(firstConstant, firstConstant), thirdConstant = g_100AB8C0.get(), quotient = gabi::fdivs_ppc(firstConstant, secondConstant), fourthConstant = g_100AB8C8.get(), product = gabi::fmuls_ppc(firstConstant, thirdConstant), secondQuotient = gabi::fdivs_ppc(doubledConstant, fourthConstant);
+    subObject->mFirst0x0 = product; f32 fifthConstant = g_100AB88C.get(); subObject->mFourth0xC = fifthConstant; subObject->mSecond0x4 = quotient; subObject->mThird0x8 = secondQuotient;
     return self;
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatTripleTarget024CCB8C {
     u8 _pad0x84[0x84];
@@ -23,7 +24,7 @@ static void storeFloatTriple_024CCB8C(u32 self, f32 firstValue, f32 secondValue,
     PAINTSPLASH_FUNC(0x024CCB8C, void, self, firstValue, secondValue, thirdValue);
     u32 resolvedObject = gabi::call<u32>(0x02414A40, self);
     FloatTripleTarget024CCB8C* target = gabi::call<FloatTripleTarget024CCB8C*>(0x021348B0, resolvedObject);
-    target->mValue0x84 = firstValue, target->mValue0x88 = secondValue, target->mValue0x8C = thirdValue, gabi::call<RegisteredSingleton024CCB8C*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu))->mRegistered0x14 = 1u;
+    target->mValue0x84 = firstValue, target->mValue0x88 = secondValue, target->mValue0x8C = thirdValue, gabi::call<RegisteredSingleton024CCB8C*>(0x0211CF98, g_100B5F3C.get())->mRegistered0x14 = 1u;
 }
 
 VERIFY(0x024CCB8C, storeFloatTriple_024CCB8C);

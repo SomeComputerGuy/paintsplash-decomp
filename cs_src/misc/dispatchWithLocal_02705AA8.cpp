@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "Class_02705B6C.h"
 
 struct VDispatch02705AA8 {
     u8 _pad0x94[0x94];
@@ -12,11 +13,6 @@ struct DispatchArg02705AA8 {
     gptr<VDispatch02705AA8> mTable0xC;
 };
 
-struct BaseArg02705AA8 {
-    u8 _pad0x8[0x8];
-    be<u32> mField0x8;
-};
-
 struct LocalFrame02705AA8 {
     be<u32> mField0x8;
     be<u32> mField0xC;
@@ -28,15 +24,14 @@ struct LocalFrame02705AA8 {
 PAINTSPLASH_OFFSET(DispatchArg02705AA8, mTable0xC, 0xC);
 PAINTSPLASH_OFFSET(VDispatch02705AA8, mFunc0x94, 0x94);
 PAINTSPLASH_OFFSET(VDispatch02705AA8, mFunc0xBC, 0xBC);
-PAINTSPLASH_OFFSET(BaseArg02705AA8, mField0x8, 0x8);
 
-static u32 dispatchWithLocal_02705AA8(BaseArg02705AA8* base, DispatchArg02705AA8* arg)
+static u32 dispatchWithLocal_02705AA8(Class_02705B6C* base, DispatchArg02705AA8* arg)
 {
     PAINTSPLASH_FUNC(0x02705AA8, u32, base, arg);
     u32 fn = arg->mTable0xC->mFunc0xBC;
     u32 converted = gabi::call_ptr<u32>(fn, arg);
     gabi::Local<LocalFrame02705AA8> frame;
-    gabi::call<void>(0x02705884, arg, base->mField0x8.get(), frame.get());
+    gabi::call<void>(0x02705884, arg, base->field_0x8.get(), frame.get());
     u32 limit = frame->mField0x14;
     if ((s32)limit == 0) {
         return 0;

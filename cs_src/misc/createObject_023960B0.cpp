@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self023960B0 {
     be<u32> mField0x0;
@@ -15,7 +16,7 @@ static Self023960B0* createObject_023960B0(Self023960B0* self, u32 arg1, u32 arg
             return self;
         }
     }
-    u32 global = gabi::load<u32>(0x100B5EC8u), obj = gabi::call<u32>(0x02413E40u, 0x1B0u, 4u, 0x6C697665u);
+    u32 global = g_100B5EC8.get(), obj = gabi::call<u32>(0x02413E40u, 0x1B0u, 4u, 0x6C697665u);
     if (obj != 0u) {
         obj = gabi::call<u32>(0x0235A194u, obj, global, arg3);
     }

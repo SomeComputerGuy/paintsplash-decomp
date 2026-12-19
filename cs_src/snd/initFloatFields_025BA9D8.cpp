@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatObj025BA9D8 {
     be<f32> mValues[5];
@@ -14,7 +15,7 @@ static FloatObj025BA9D8* initFloatFields_025BA9D8(FloatObj025BA9D8* obj)
         if (obj == nullptr)
             return obj;
     }
-    f32 value = gabi::load<f32>(0x10087A70u);
+    f32 value = g_10087A70.get();
     for (u32 index = 0; index < 5; ++index)
         obj->mValues[index] = value;
     return obj;

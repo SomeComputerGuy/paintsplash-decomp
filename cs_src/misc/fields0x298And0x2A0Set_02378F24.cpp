@@ -1,14 +1,5 @@
 #include "paintsplash.h"
-
-struct Owner02378F24 {
-    u8 _pad0x298[0x298];
-    be<u32> mField0x298;
-    be<u32> mField0x29C;
-    be<u32> mField0x2A0;
-};
-
-PAINTSPLASH_OFFSET(Owner02378F24, mField0x298, 0x298);
-PAINTSPLASH_OFFSET(Owner02378F24, mField0x2A0, 0x2A0);
+#include "Class_1003B79C.h"
 
 static bool field0x298Or0x2A0Set_02378F24(be<u32>* field)
 {
@@ -18,10 +9,10 @@ static bool field0x298Or0x2A0Set_02378F24(be<u32>* field)
     return gabi::call<u32>(0x025E1D24, value) != 0;
 }
 
-static bool fields0x298And0x2A0Set_02378F24(Owner02378F24* self)
+static bool fields0x298And0x2A0Set_02378F24(Class_1003B79C* self)
 {
     PAINTSPLASH_FUNC(0x02378F24, bool, self);
-    return field0x298Or0x2A0Set_02378F24(&self->mField0x298) && field0x298Or0x2A0Set_02378F24(&self->mField0x2A0);
+    return field0x298Or0x2A0Set_02378F24(&self->field_0x298) && field0x298Or0x2A0Set_02378F24(&self->field_0x2A0);
 }
 
 VERIFY(0x02378F24, fields0x298And0x2A0Set_02378F24);

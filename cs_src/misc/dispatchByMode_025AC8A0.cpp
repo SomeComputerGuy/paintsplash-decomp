@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_025AC8A0.h"
 
-struct DispatchSelf_025AC8A0 {
-    u8 _pad0x73C[0x73C];
-    be<u32> mode;
-};
-
-PAINTSPLASH_OFFSET(DispatchSelf_025AC8A0, mode, 0x73C);
-
-static void dispatchByMode_025AC8A0(DispatchSelf_025AC8A0* self)
+static void dispatchByMode_025AC8A0(Class_025AC8A0* self)
 {
     PAINTSPLASH_FUNC(0x025AC8A0, void, self);
-    u32 mode = self->mode;
+    u32 mode = self->field_0x73C;
     if (mode == 0) {
         gabi::call<void>(0x025ABF20, self);
     } else if (mode == 1) {

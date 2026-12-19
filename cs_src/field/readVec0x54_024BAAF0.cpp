@@ -1,9 +1,5 @@
 #include "paintsplash.h"
-
-struct Src024BAAF0 {
-    be<u32> mField0x0;
-    be<u32> mField0x4;
-};
+#include "Class_024BAAF0.h"
 
 struct Obj024BAAF0 {
     u8 _pad0x54[0x54];
@@ -31,10 +27,10 @@ static void markGlobalDirty024BAAF0()
     gabi::at<LockedMark024BAAF0>(lockGlobal024BAAF0())->mField0x14 = 1;
 }
 
-static void readVec0x54_024BAAF0(Src024BAAF0* src, be<f32>* outX, be<f32>* outY, be<f32>* outZ)
+static void readVec0x54_024BAAF0(Class_024BAAF0* src, be<f32>* outX, be<f32>* outY, be<f32>* outZ)
 {
     PAINTSPLASH_FUNC(0x024BAAF0, void, src, outX, outY, outZ);
-    if ((src->mField0x0 | src->mField0x4) == 0) return;
+    if ((src->field_0x0 | src->field_0x4) == 0) return;
     if (gabi::call<u32>(0x02414A40, src) == 0) return;
     u32 obj = gabi::call<u32>(0x02134D2C, gabi::call<u32>(0x02414A40, src));
     Obj024BAAF0* found = gabi::at<Obj024BAAF0>(obj);

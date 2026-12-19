@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object02130514 {
     u8 _pad0x0[0x4];
@@ -78,7 +79,7 @@ static Object02130514* constructObject_02130514(Object02130514* self, u32 argume
         if (self == nullptr) return self;
     }
     gabi::call<void>(0x02130DFC, self);
-    gabi::call<void>(0x02130248, gabi::at<u8>(gabi::ea(self) + 8u)); self->mField0x14 = argument; f32 constant = gabi::load<f32>(0x1001751Cu); self->mField0x1C = 0, self->mField0x30 = constant, self->mField0x4 = 0x10017528u, self->mField0x5C = constant, self->mField0x28 = constant, self->mField0x40 = 0, self->mField0x48 = constant, self->mField0x78 = 0, self->mField0x74 = 0, self->mField0xC = 0x10017570u, self->mField0x4C = constant, self->mField0x34 = constant, self->mField0x3C = 0, self->mField0x54 = constant, self->mField0x70 = 0, self->mField0x60 = constant, self->mField0x76 = 0, self->mField0x2C = constant, self->mField0x20 = 0, self->mField0x64 = constant, self->mField0x7C = 0, self->mField0x58 = constant, self->mField0x18 = 0, self->mField0x68 = constant, self->mField0x75 = 0, self->mField0x44 = 0, self->mField0x24 = 0, self->mField0x6C = constant, self->mField0x38 = 0, self->mField0x50 = constant;
+    gabi::call<void>(0x02130248, gabi::at<u8>(gabi::ea(self) + 8u)); self->mField0x14 = argument; f32 constant = g_1001751C.get(); self->mField0x1C = 0, self->mField0x30 = constant, self->mField0x4 = 0x10017528u, self->mField0x5C = constant, self->mField0x28 = constant, self->mField0x40 = 0, self->mField0x48 = constant, self->mField0x78 = 0, self->mField0x74 = 0, self->mField0xC = 0x10017570u, self->mField0x4C = constant, self->mField0x34 = constant, self->mField0x3C = 0, self->mField0x54 = constant, self->mField0x70 = 0, self->mField0x60 = constant, self->mField0x76 = 0, self->mField0x2C = constant, self->mField0x20 = 0, self->mField0x64 = constant, self->mField0x7C = 0, self->mField0x58 = constant, self->mField0x18 = 0, self->mField0x68 = constant, self->mField0x75 = 0, self->mField0x44 = 0, self->mField0x24 = 0, self->mField0x6C = constant, self->mField0x38 = 0, self->mField0x50 = constant;
     gabi::call<void>(0x021304F0, self);
     return self;
 }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec021CA698 {
     be<f32> mX0x0;
@@ -28,7 +29,7 @@ static u32 initObject021CA698(u32 selfAddr)
         selfAddr = gabi::call<u32>(0x02413DAC, 0xCCu);
         if (selfAddr == 0u) return selfAddr;
     }
-    f32 secondValue = initVec021CA698(selfAddr + 0xB4u, gabi::load<f32>(0x10021B4Cu));
+    f32 secondValue = initVec021CA698(selfAddr + 0xB4u, g_10021B4C.get());
     initVec021CA698(selfAddr + 0xC0u, secondValue);
     return selfAddr;
 }

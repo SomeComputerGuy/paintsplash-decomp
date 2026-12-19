@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatSlot024F5D4C {
     be<f32> mValue;
@@ -22,7 +23,7 @@ static void convertAndStoreFloats024F5D4C(FloatSlot024F5D4C* firstOut, FloatSlot
     gabi::Local<FloatPair024F5D4C> localPair;
     localPair->mFirst = firstIn, localPair->mSecond = thirdIn;
     gabi::call<void>(0x0213687C, localPair.get(), gabi::at<FloatSlot024F5D4C>(gabi::ea(localPair.get()) + 4u));
-    firstOut->mValue = localPair->mFirst, secondOut->mValue = secondIn, thirdOut->mValue = localPair->mSecond, gabi::call<GlobalHolder024F5D4C*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu))->mField0x14 = 1u;
+    firstOut->mValue = localPair->mFirst, secondOut->mValue = secondIn, thirdOut->mValue = localPair->mSecond, gabi::call<GlobalHolder024F5D4C*>(0x0211CF98, g_100B5F3C.get())->mField0x14 = 1u;
 }
 
 VERIFY(0x024F5D4C, convertAndStoreFloats024F5D4C);

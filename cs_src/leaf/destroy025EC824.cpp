@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object025EC824 {
     be<u32> mField0x0;
@@ -34,7 +35,7 @@ static void destroy025EC824(Object025EC824* self)
         self->mField0x4 = 0;
     }
     if (self->mField0x0.get() != 0u) {
-        gabi::call<void>(0x0262E920u, gabi::load<u32>(0x100B5F74u), self->mField0x0.get()); self->mField0x0 = 0;
+        gabi::call<void>(0x0262E920u, g_100B5F74.get(), self->mField0x0.get()); self->mField0x0 = 0;
     }
     self->mField0x10 = 0; self->mField0x190C = 0; self->mField0x1910 = 14;
 }

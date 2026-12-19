@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec3Float0228C168 {
     be<f32> mValues[3];
@@ -10,7 +11,7 @@ static u32 loadVectorFromGlobal0228C168(u8* self, u32 second)
     u32 initial = gabi::call<u32>(0x0228C124, second, 5u);
     if ((s32)initial == 0)
         return 0;
-    u32 global = gabi::load<u32>(0x100B5EFCu);
+    u32 global = g_100B5EFC.get();
     u32 source = gabi::load<u32>(global + 0x808Cu);
     if ((s32)source == 0)
         return 0;

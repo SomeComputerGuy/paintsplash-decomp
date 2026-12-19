@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj023AE810 {
     u8 _pad0xE0[0xE0];
@@ -24,7 +25,7 @@ PAINTSPLASH_OFFSET(Obj023AE810, mFloat0x180, 0x180);
 static void configureObject023AE810(Obj023AE810* self, s32 flag)
 {
     PAINTSPLASH_FUNC(0x023AE810, void, self, flag);
-    self->mByte0x17C = 1; f32 constant = gabi::load<f32>(0x1003F1A0u);
+    self->mByte0x17C = 1; f32 constant = g_1003F1A0.get();
     self->mFloat0x180 = constant;
     if (flag != 0) {
         self->mFloat0x168 = self->mFloat0x164; self->mByte0x17C = 0;

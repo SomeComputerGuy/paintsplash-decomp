@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec4Source025238B0 {
     be<u32> mFirst;
@@ -29,7 +30,7 @@ static void combineTransformedVec4_025238B0(Vec4Source025238B0* firstSource, Vec
     pairLocal->mConverted = converted; pairLocal->mSecondSource = gabi::cpu->r[4]; u32 transformResult = gabi::call<u32>(0x02268CD0u, secondResult);
     (void)transformResult;
     gabi::call<void>(0x02268C24u, firstResult, pairLocal.a);
-    u32 holderObject = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    u32 holderObject = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
     gabi::store<u32>(holderObject + 0x14u, 1u);
 }
 

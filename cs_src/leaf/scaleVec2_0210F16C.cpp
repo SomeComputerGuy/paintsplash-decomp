@@ -1,17 +1,12 @@
 #include "paintsplash.h"
+#include "Class_0210F16C.h"
+#include "g_globals.h"
 
-struct Vec2_0210F16C {
-    be<f32> mX;
-    be<f32> mY;
-};
-
-PAINTSPLASH_SIZE(Vec2_0210F16C, 0x8);
-
-static void scaleVec2_0210F16C(Vec2_0210F16C* self, f32 divisor)
+static void scaleVec2_0210F16C(Class_0210F16C* self, f32 divisor)
 {
     PAINTSPLASH_FUNC(0x0210F16C, void, self, divisor);
-    f32 scale = gabi::fdivs_ppc(gabi::load<f32>(0x1001395Cu), divisor);
-    self->mX = gabi::fmuls_ppc(self->mX, scale), self->mY = gabi::fmuls_ppc(self->mY, scale);
+    f32 scale = gabi::fdivs_ppc(g_1001395C.get(), divisor);
+    self->field_0x0 = gabi::fmuls_ppc(self->field_0x0, scale), self->field_0x4 = gabi::fmuls_ppc(self->field_0x4, scale);
 }
 
 VERIFY(0x0210F16C, scaleVec2_0210F16C);

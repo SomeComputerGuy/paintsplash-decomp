@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object0229DAB8 {
     u8 _pad0xC[0xC];
@@ -23,8 +24,8 @@ PAINTSPLASH_OFFSET(Object0229DAB8, mField0x40, 0x40);
 static void initValues0229DAB8(Object0229DAB8* self, s32 flag)
 {
     PAINTSPLASH_FUNC(0x0229DAB8, void, self, flag);
-    f32 first = gabi::load<f32>(0x1002BD20u);
-    self->mField0x0C = 1u, self->mField0x14 = first, self->mField0x10 = 0u, self->mField0x1C = flag == 0 ? gabi::load<f32>(0x100B4B84u) : first, self->mField0x3C = first, self->mField0x40 = first, self->mField0x38 = first;
+    f32 first = g_1002BD20.get();
+    self->mField0x0C = 1u, self->mField0x14 = first, self->mField0x10 = 0u, self->mField0x1C = flag == 0 ? g_100B4B84.get() : first, self->mField0x3C = first, self->mField0x40 = first, self->mField0x38 = first;
 }
 
 VERIFY(0x0229DAB8, initValues0229DAB8);

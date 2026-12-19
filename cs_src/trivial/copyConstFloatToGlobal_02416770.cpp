@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void copyConstFloatToGlobal_02416770()
 {
     PAINTSPLASH_FUNC(0x02416770, void);
-    gabi::store<f32>(0x10130FBCu, gabi::load<f32>(0x1004405Cu));
+    g_10130FBC = g_1004405C.get();
 }
 
 VERIFY(0x02416770, copyConstFloatToGlobal_02416770);

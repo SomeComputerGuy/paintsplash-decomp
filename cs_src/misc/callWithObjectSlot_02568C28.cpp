@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj02568C28 {
     u8 _opaque;
@@ -24,7 +25,7 @@ static void callWithObjectSlot_02568C28(Obj02568C28* argument)
     gabi::FrameLocal<U32Slot02568C28> slot(sizeof(u64));
     slot->mValue = gabi::ea(object);
     gabi::call<void>(0x022EE734, slot.get(), 0u);
-    gabi::at<Flagged02568C28>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)))->mField0x14 = 1;
+    gabi::at<Flagged02568C28>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()))->mField0x14 = 1;
 }
 
 VERIFY(0x02568C28, callWithObjectSlot_02568C28);

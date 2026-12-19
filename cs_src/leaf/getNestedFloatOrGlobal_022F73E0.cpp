@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Nested022F73E0 {
     u8 _pad0x24[0x24];
@@ -17,7 +18,7 @@ static f32 getNestedFloatOrGlobal_022F73E0(Object022F73E0* self)
 {
     PAINTSPLASH_FUNC(0x022F73E0, f32, self);
     Nested022F73E0* nested = self->mPtr0x30.get();
-    if (!nested) return gabi::load<f32>(0x10034F00u);
+    if (!nested) return g_10034F00.get();
     return nested->mFloat0x24;
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_0259E1E8(s32 arg0, s32 arg1)
 {
@@ -12,7 +13,7 @@ static void func_0259E1E8(s32 arg0, s32 arg1)
     u32 var_r31;
 
     var_r31 = (u32)(arg0 + 0x600);
-    temp_f31 = gabi::load<f32>(0x100869B4u);
+    temp_f31 = g_100869B4.get();
     var_r29 = 0x10;
     do {
         var_ctr = 0xA;

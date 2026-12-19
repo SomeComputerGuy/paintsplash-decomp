@@ -1,9 +1,5 @@
 #include "paintsplash.h"
-
-struct Holder026D2270 {
-    u8 _pad0x3C[0x3C];
-    be<u32> mField0x3C;
-};
+#include "Class_026D03F8.h"
 
 struct Output026D2270 {
     be<u32> mField0x0;
@@ -11,15 +7,14 @@ struct Output026D2270 {
     be<u32> mField0x8;
 };
 
-PAINTSPLASH_OFFSET(Holder026D2270, mField0x3C, 0x3C);
 PAINTSPLASH_OFFSET(Output026D2270, mField0x0, 0x0);
 PAINTSPLASH_OFFSET(Output026D2270, mField0x4, 0x4);
 PAINTSPLASH_OFFSET(Output026D2270, mField0x8, 0x8);
 
-static s32 queryLinkedObject_026D2270(Holder026D2270* self, u32 argument, Output026D2270* output)
+static s32 queryLinkedObject_026D2270(Class_026D03F8* self, u32 argument, Output026D2270* output)
 {
     PAINTSPLASH_FUNC(0x026D2270, s32, self, argument, output);
-    u32 object = gabi::call<u32>(0x026D2178, self->mField0x3C.get(), argument);
+    u32 object = gabi::call<u32>(0x026D2178, self->field_0x3C.get(), argument);
     if ((s32)object == 0) {
         return 0;
     }

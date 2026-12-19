@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LinkedTransform02519660 {
     be<u32> mField0x0;
@@ -19,7 +20,7 @@ static void applyLinkedTransform3_02519660(LinkedTransform02519660* self, u32 ar
     LinkedTransform02519660* copy = local.get();
     copy->mField0x0 = self->mField0x0; copy->mField0x4 = self->mField0x4; copy->mField0x8 = self->mField0x8; copy->mField0xC = self->mField0xC;
     u32 transformed = gabi::call<u32>(0x0226DBCCu, copy);
-    u32 manager = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    u32 manager = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
     gabi::store<u32>(manager + 0x14u, 1u);
     gabi::call<void>(0x022642B8u, transformed, argument);
 }

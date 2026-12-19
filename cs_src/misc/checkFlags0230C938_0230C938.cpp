@@ -1,18 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0230C938.h"
 
-struct FlaggedObj0230C938 {
-    u8 _pad0x78[0x78];
-    be<u32> mField0x78;
-    be<u32> mField0x7C;
-};
-
-PAINTSPLASH_OFFSET(FlaggedObj0230C938, mField0x78, 0x78);
-PAINTSPLASH_OFFSET(FlaggedObj0230C938, mField0x7C, 0x7C);
-
-static u32 checkFlags0230C938(FlaggedObj0230C938* self)
+static u32 checkFlags0230C938(Class_0230C938* self)
 {
     PAINTSPLASH_FUNC(0x0230C938, u32, self);
-    if ((self->mField0x78 | self->mField0x7C) == 0)
+    if ((self->field_0x78 | self->field_0x7C) == 0)
         return 0;
     u32 subAddress = gabi::ea(self) + 0x78u;
     s32 first = gabi::call<s32>(0x02414A40, subAddress);

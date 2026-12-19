@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Quad0251945C {
     be<u32> mField0x0;
@@ -25,7 +26,7 @@ static void processQuad_0251945C(Quad0251945C* self)
     *local.get() = *self;
     u32 result = gabi::call<u32>(0x0226DBCC, local.get());
     gabi::call<f32>(0x02264614, result, 0u);
-    u32 lockResult = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 lockResult = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<MutexHolder0251945C>(lockResult)->mField0x14 = 1u;
 }
 

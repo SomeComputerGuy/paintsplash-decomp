@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object0228A1F8 {
     u8 _pad0x10[0x10];
@@ -20,7 +21,7 @@ static void updateFieldsAndCall02286CFC_0228A1F8(u32 unused, Object0228A1F8* sel
 {
     PAINTSPLASH_FUNC(0x0228A1F8, void, unused, self, first, second, third);
     f32 updatedSecond;
-    updatedSecond = gabi::fmadds(self->mField0x3C, gabi::load<f32>(0x1002AE40u), second), self->mField0x30 = third, self->mField0x10 = first, self->mField0x20 = updatedSecond;
+    updatedSecond = gabi::fmadds(self->mField0x3C, g_1002AE40.get(), second), self->mField0x30 = third, self->mField0x10 = first, self->mField0x20 = updatedSecond;
     gabi::call<void>(0x02286CFC, self, first, updatedSecond, third);
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LinkedFunctionHolder0256181C {
     u8 _pad0x34[0x34];
@@ -38,7 +39,7 @@ static u32 notifyLinkedObjects_0256181C(LinkedHolder0256181C* self)
     if (linked != nullptr) {
         gabi::call_ptr<u32>((u32)linked->mField0x2B4->mFunction0x34, linked);
     }
-    u32 instance = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 instance = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<MutexInstance0256181C>(instance)->mField0x14 = 1;
     return instance;
 }

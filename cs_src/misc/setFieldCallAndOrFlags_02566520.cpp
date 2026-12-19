@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Obj02566520 {
     u8 _pad0x28[0x28];
@@ -23,7 +24,7 @@ static u32 setFieldCallAndOrFlags_02566520(u32 self)
     inner = gabi::call<u32>(0x0226DBCC, self);
     u32 result = gabi::call<u32>(0x0225B5D8, inner);
     gabi::at<Obj02566520>(result)->mField0x28 |= 0x100000u;
-    u32 flagObj = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 flagObj = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<FlagObj02566520>(flagObj)->mField0x14 = 1;
     return flagObj;
 }

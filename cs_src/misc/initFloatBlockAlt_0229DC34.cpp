@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatBlock0229DC34 {
     u8 _pad0x8[0x8];
@@ -37,8 +38,8 @@ PAINTSPLASH_OFFSET(ResolvedBlock0229DC34, mWord0x14, 0x14);
 static void initFloatBlockAlt_0229DC34(FloatBlock0229DC34* self)
 {
     PAINTSPLASH_FUNC(0x0229DC34, void, self);
-    self->mByte0x8 = 0, self->mFloat0x14 = gabi::load<f32>(0x1002C548u), self->mFloat0xC = gabi::load<f32>(0x1002BD20u), self->mFloat0x1C = gabi::load<f32>(0x1002C624u), self->mFloat0x20 = gabi::load<f32>(0x1002C638u), self->mByte0x9 = 0, self->mFloat0x18 = gabi::load<f32>(0x1002C620u);
-    gabi::call<void>(0x0229D658, self, gabi::load<f32>(0x1002BD20u));
+    self->mByte0x8 = 0, self->mFloat0x14 = g_1002C548.get(), self->mFloat0xC = g_1002BD20.get(), self->mFloat0x1C = g_1002C624.get(), self->mFloat0x20 = g_1002C638.get(), self->mByte0x9 = 0, self->mFloat0x18 = g_1002C620.get();
+    gabi::call<void>(0x0229D658, self, g_1002BD20.get());
     if ((self->mWord0x40 | self->mWord0x44) == 0) {
         return;
     }

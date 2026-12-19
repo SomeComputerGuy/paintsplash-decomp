@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Ctx02571AA0 {
     u8 _pad0x14[0x14];
@@ -15,13 +16,13 @@ PAINTSPLASH_OFFSET(Object02571AA0, mValues, 0);
 static void updateFromGlobals02571AA0(Object02571AA0* self)
 {
     PAINTSPLASH_FUNC(0x02571AA0, void, self);
-    gabi::call<f32>(0x0243BE8C, (u32)gabi::load<u32>(0x100B5EDCu));
-    gabi::call<f32>(0x0243BE94, (u32)gabi::load<u32>(0x100B5EDCu));
-    Ctx02571AA0* ctx = gabi::call<Ctx02571AA0*>(0x0211CF98, (u32)gabi::load<u32>(0x100B5F3Cu));
+    gabi::call<f32>(0x0243BE8C, (u32)g_100B5EDC.get());
+    gabi::call<f32>(0x0243BE94, (u32)g_100B5EDC.get());
+    Ctx02571AA0* ctx = gabi::call<Ctx02571AA0*>(0x0211CF98, (u32)g_100B5F3C.get());
     ctx->mField0x14 = 1u;
-    f32 second = gabi::call<f32>(0x0243BE8C, (u32)gabi::load<u32>(0x100B5EDCu));
-    f32 third = gabi::call<f32>(0x0243BE94, (u32)gabi::load<u32>(0x100B5EDCu));
-    self->mValues[1] = third, self->mValues[0] = second, self->mValues[2] = gabi::load<f32>(0x1007E08Cu);
+    f32 second = gabi::call<f32>(0x0243BE8C, (u32)g_100B5EDC.get());
+    f32 third = gabi::call<f32>(0x0243BE94, (u32)g_100B5EDC.get());
+    self->mValues[1] = third, self->mValues[0] = second, self->mValues[2] = g_1007E08C.get();
 }
 
 VERIFY(0x02571AA0, updateFromGlobals02571AA0);

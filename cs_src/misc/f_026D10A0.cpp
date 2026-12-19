@@ -1,11 +1,5 @@
 #include "paintsplash.h"
-
-struct Self026D10A0 {
-    u8 _pad0x3C[0x3C];
-    be<u32> mInner;
-};
-
-PAINTSPLASH_OFFSET(Self026D10A0, mInner, 0x3C);
+#include "Class_026D03F8.h"
 
 struct Inner026D10A0 {
     be<u32> mField0x0;
@@ -32,10 +26,10 @@ PAINTSPLASH_OFFSET(Dest026D10A0, mField0xC, 0xC);
 PAINTSPLASH_OFFSET(Dest026D10A0, mField0x10, 0x10);
 PAINTSPLASH_OFFSET(Dest026D10A0, mField0x14, 0x14);
 
-static u32 update026D10A0(Self026D10A0* self, u32 ignored, Dest026D10A0* dest)
+static u32 update026D10A0(Class_026D03F8* self, u32 ignored, Dest026D10A0* dest)
 {
     PAINTSPLASH_FUNC(0x026D10A0, u32, self, ignored, dest);
-    u32 innerAddr = gabi::call<u32>(0x026D046C, (u32)self->mInner, ignored);
+    u32 innerAddr = gabi::call<u32>(0x026D046C, (u32)self->field_0x3C, ignored);
     if ((s32)innerAddr == 0) {
         return 0;
     }

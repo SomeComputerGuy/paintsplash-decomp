@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static f32 scaleConvertedValue_02469C94(u32 value)
 {
@@ -16,16 +17,16 @@ static f32 scaleConvertedValue_02469C94(u32 value)
 static f32 scaledSqrtQuotient_02469C94(f32 value)
 {
     PAINTSPLASH_FUNC(0x02469C94, f32, value);
-    f32 root = gabi::call<f32>(0x0274C924, gabi::fnmsubs(value, value, gabi::load<f32>(0x1004C958u)));
-    if (value < gabi::load<f32>(0x1004C954u)) {
-        if (!(value < gabi::load<f32>(0x1004C960u))) {
+    f32 root = gabi::call<f32>(0x0274C924, gabi::fnmsubs(value, value, g_1004C958.get()));
+    if (value < g_1004C954.get()) {
+        if (!(value < g_1004C960.get())) {
             u32 tableValue = gabi::call<u32>(0x02697808, -gabi::fdivs_ppc(value, root));
             return scaleConvertedValue_02469C94(0u - tableValue);
         }
         u32 tableValue = gabi::call<u32>(0x02697808, -gabi::fdivs_ppc(root, value));
         return scaleConvertedValue_02469C94(tableValue + 0xC0000000u);
     }
-    if (!(value > gabi::load<f32>(0x1004C95Cu))) {
+    if (!(value > g_1004C95C.get())) {
         u32 tableValue = gabi::call<u32>(0x02697808, gabi::fdivs_ppc(value, root));
         return scaleConvertedValue_02469C94(tableValue);
     }

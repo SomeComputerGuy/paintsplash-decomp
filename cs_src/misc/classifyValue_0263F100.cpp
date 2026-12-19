@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Holder0263F100 {
     be<u32> mInner;
@@ -15,14 +16,14 @@ static u32 classifyValue_0263F100(Holder0263F100* self)
 {
     PAINTSPLASH_FUNC(0x0263F100, u32, self);
     f32 value = self->mValue;
-    if (value > gabi::load<f32>(0x10093330)) {
+    if (value > g_10093330.get()) {
         return self->mFlag == 0u ? 0u : 2u;
     }
-    if (value < gabi::load<f32>(0x10093334)) {
+    if (value < g_10093334.get()) {
         return self->mFlag == 0u ? 1u : 3u;
     }
     u32 innerResult = gabi::call<u32>(0x026618EC, (u32)self->mInner);
-    return !(gabi::load<f32>(innerResult) < gabi::load<f32>(0x10093320))
+    return !(gabi::load<f32>(innerResult) < g_10093320.get())
         ? (self->mFlag == 0u ? 1u : 3u) : (self->mFlag == 0u ? 0u : 2u);
 }
 

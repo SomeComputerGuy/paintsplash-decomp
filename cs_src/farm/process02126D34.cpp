@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object02126D34 {
     u8 _pad0x80[0x80];
@@ -20,7 +21,7 @@ PAINTSPLASH_SIZE(Object02126D34, 0x17C);
 static void process02126D34(u32 unused, Object02126D34* arg)
 {
     PAINTSPLASH_FUNC(0x02126D34, void, unused, arg);
-    f32 sourceValue = arg->mField0x178.get(); f32 globalValue = gabi::load<f32>(0x10016C2Cu);
+    f32 sourceValue = arg->mField0x178.get(); f32 globalValue = g_10016C2C.get();
     arg->mField0x80 = sourceValue; arg->mField0x10C = globalValue; arg->mField0x100 = globalValue;
     gabi::call<void>(0x02126038, unused, arg);
     gabi::call<void>(0x02126210, unused, arg);

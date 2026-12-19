@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_026CDD70()
 {
@@ -9,9 +10,9 @@ static void func_026CDD70()
     gabi::call<void>(0xC0004FE8, 0xCC, 0xFF, 0, 1);
     gabi::call<void>(0xC0005048, 1, 1, 1, 0, 0, 7, 2, 2);
     gabi::call<void>(0xC00050C8, 0, 0, 0, 0, 2, 2, 0, 0);
-    temp_f31 = gabi::load<f32>(0x100A72E8u);
+    temp_f31 = g_100A72E8.get();
     gabi::call<void>(0xC00050D8, temp_f31, temp_f31, temp_f31, temp_f31, temp_f31);
-    temp_f30 = gabi::load<f32>(0x100A72ECu);
+    temp_f30 = g_100A72EC.get();
     gabi::call<void>(0xC00050C0, temp_f30, temp_f30);
     gabi::call<void>(0xC00050B8, temp_f30, temp_f30);
     gabi::call<void>(0xC0005080, temp_f30);

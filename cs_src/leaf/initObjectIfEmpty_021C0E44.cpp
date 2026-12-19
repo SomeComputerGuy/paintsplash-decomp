@@ -1,19 +1,10 @@
 #include "paintsplash.h"
+#include "Class_021C0E44.h"
 
-
-struct Object021C0E44 {
-    u8 _pad0x2BB8[0x2BB8];
-    be<u32> mField0x2BB8;
-    be<u32> mField0x2BBC;
-};
-
-PAINTSPLASH_OFFSET(Object021C0E44, mField0x2BB8, 0x2BB8);
-PAINTSPLASH_OFFSET(Object021C0E44, mField0x2BBC, 0x2BBC);
-
-static void initObjectIfEmpty021C0E44(Object021C0E44* self)
+static void initObjectIfEmpty021C0E44(Class_021C0E44* self)
 {
     PAINTSPLASH_FUNC(0x021C0E44, void, self);
-    if ((self->mField0x2BB8 | self->mField0x2BBC) == 0) {
+    if ((self->field_0x2BB8 | self->field_0x2BBC) == 0) {
         return;
     }
     u32 object = gabi::call<u32>(0x02414A40, gabi::ea(self) + 0x2BB8u);

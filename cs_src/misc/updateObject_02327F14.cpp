@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Tmp02327F14 {
     be<u32> mField0x0;
@@ -55,7 +56,7 @@ static void updateObject_02327F14(Self02327F14* self)
     self->mField0x9BC = vec1->mField0x0, self->mField0x9C0 = vec1->mField0x4, self->mField0x9C4 = vec1->mField0x8;
     Vec02327F14* vec2 = gabi::at<Vec02327F14>(gabi::call<u32>(0x02412948u, gabi::ea(vec1)));
     f32 globalValue;
-    self->mField0x9C8 = vec2->mField0x0, self->mField0x9CC = vec2->mField0x4, globalValue = gabi::load<f32>(0x10038010u), self->mFloat0xB50 = globalValue, self->mField0x9D0 = vec2->mField0x8, self->mFloat0x9E4 = globalValue, self->mField0xB5D = 0, self->mField0xB5C = 0;
+    self->mField0x9C8 = vec2->mField0x0, self->mField0x9CC = vec2->mField0x4, globalValue = g_10038010.get(), self->mFloat0xB50 = globalValue, self->mField0x9D0 = vec2->mField0x8, self->mFloat0x9E4 = globalValue, self->mField0xB5D = 0, self->mField0xB5C = 0;
 }
 
 VERIFY(0x02327F14, updateObject_02327F14);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Holder0248AC74 {
     u8 _pad0x14[0x14];
@@ -24,9 +25,9 @@ PAINTSPLASH_OFFSET(Root0248AC74, mField0x94, 0x94);
 static Holder0248AC74* clearRootFlag_0248AC74()
 {
     PAINTSPLASH_FUNC(0x0248AC74, Holder0248AC74*);
-    Root0248AC74* root = gabi::at<Root0248AC74>(gabi::load<u32>(0x100B5F40u));
+    Root0248AC74* root = gabi::at<Root0248AC74>(g_100B5F40.get());
     root->mField0x94->mField0x3C &= ~1u;
-    Holder0248AC74* holder = gabi::at<Holder0248AC74>(gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu)));
+    Holder0248AC74* holder = gabi::at<Holder0248AC74>(gabi::call<u32>(0x0211CF98u, g_100B5F3C.get()));
     holder->mField0x14 = 1u;
     return holder;
 }

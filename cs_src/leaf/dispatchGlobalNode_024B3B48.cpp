@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(GlobalNode024B3B48);
 
@@ -28,12 +29,12 @@ PAINTSPLASH_OFFSET(MutexInstance024B3B48, mField0x14, 0x14);
 static u32 dispatchGlobalNode_024B3B48(void* argument)
 {
     PAINTSPLASH_FUNC(0x024B3B48, u32, argument);
-    GlobalNodeList024B3B48* list = gabi::at<GlobalNodeList024B3B48>(gabi::at<GlobalNodeContext024B3B48>(gabi::load<u32>(0x100B5F40u))->mField0x7C->mList0x24);
+    GlobalNodeList024B3B48* list = gabi::at<GlobalNodeList024B3B48>(gabi::at<GlobalNodeContext024B3B48>(g_100B5F40.get())->mField0x7C->mList0x24);
     GlobalNode024B3B48* node = gabi::call<GlobalNode024B3B48*>(0x02375E90, list, 0x10058AECu);
     if (node != nullptr) {
         gabi::call<u32>(0x02374224, node, argument);
     }
-    u32 instance = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 instance = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<MutexInstance024B3B48>(instance)->mField0x14 = 1;
     return instance;
 }

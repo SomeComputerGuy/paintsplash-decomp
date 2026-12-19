@@ -1,23 +1,14 @@
 #include "paintsplash.h"
+#include "Class_023BE6BC.h"
 
-struct Self023BE6BC {
-    u8 _pad0x0[0x24];
-    be<u32> mField0x24;
-    u8 _pad0x28[0x18];
-    be<u32> mField0x40;
-};
-
-PAINTSPLASH_OFFSET(Self023BE6BC, mField0x24, 0x24);
-PAINTSPLASH_OFFSET(Self023BE6BC, mField0x40, 0x40);
-
-static u32 checkAndCall_023BE6BC(Self023BE6BC* self)
+static u32 checkAndCall_023BE6BC(Class_023BE6BC* self)
 {
     PAINTSPLASH_FUNC(0x023BE6BC, u32, self);
     if (gabi::ea(self) == 0u) {
         return 0;
     }
     u32 selfAddr = gabi::ea(self);
-    u32 offset24 = self->mField0x24, cand = 0;
+    u32 offset24 = self->field_0x24, cand = 0;
     if (offset24 != 0u) {
         cand = selfAddr + 0x24u + offset24;
     }
@@ -31,7 +22,7 @@ static u32 checkAndCall_023BE6BC(Self023BE6BC* self)
     if (gabi::call<u32>(0x023C0334u, target, 0x10040510u) == 0u) {
         return 0;
     }
-    u32 offset40 = self->mField0x40, cand3 = 0;
+    u32 offset40 = self->field_0x40, cand3 = 0;
     if (offset40 != 0u) {
         cand3 = selfAddr + 0x40u + offset40;
     }

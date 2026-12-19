@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(HolderObject022076F0);
 
@@ -12,7 +13,7 @@ PAINTSPLASH_OFFSET(EntryObject022076F0, mName0x4, 0x4);
 static u32 findHolderByName_022076F0(u8* name)
 {
     PAINTSPLASH_FUNC(0x022076F0, u32, name);
-    s32 remaining = (s32)gabi::load<u32>(0x100D7ACCu); u32 tableAddress = gabi::load<u32>(0x100D7AC8u);
+    s32 remaining = (s32)g_100D7ACC.get(); u32 tableAddress = g_100D7AC8.get();
     if (remaining > 0) {
         u32 nameAddress = gabi::ea(name);
         for (;;) {

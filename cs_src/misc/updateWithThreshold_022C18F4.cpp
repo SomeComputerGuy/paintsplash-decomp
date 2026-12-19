@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void updateWithThreshold_022C18F4(u32 unusedArgR3, u32 argument)
 {
@@ -7,7 +8,7 @@ static void updateWithThreshold_022C18F4(u32 unusedArgR3, u32 argument)
     f32 saved = gabi::call<f32>(0x0224FE9C, first);
     gabi::call<void>(0x022C4790, argument);
     u32 second = gabi::call<u32>(0x0226846C, argument);
-    f32 current = gabi::call<f32>(0x0224FE9C, second); f32 threshold = gabi::load<f32>(0x10030CB4u);
+    f32 current = gabi::call<f32>(0x0224FE9C, second); f32 threshold = g_10030CB4.get();
     if (-saved < current * threshold) {
         u32 third = gabi::call<u32>(0x0226846C, argument);
         gabi::call<void>(0x0224FD8C, third);

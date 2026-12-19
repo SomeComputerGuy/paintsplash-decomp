@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Out022889B4 {
     be<u8> mField0x0;
@@ -18,7 +19,7 @@ static void initOutAndCallSwapped_022889B4(u32 unused, u32 second, u32 third, Ou
 {
     PAINTSPLASH_FUNC(0x022889B4, void, unused, second, third, out);
     if (static_cast<u32>(out->mField0x2) != 0u) {
-        f32 value = gabi::load<f32>(0x1002AE38u);
+        f32 value = g_1002AE38.get();
         out->mField0x4 = value, out->mField0xC = value, out->mField0x8 = value;
     }
     u32 result = gabi::call<u32>(0x02287D20, third, second + 4u);

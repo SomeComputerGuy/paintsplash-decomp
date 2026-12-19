@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner023C5084 {
     u8 _pad0xC[0xC];
@@ -44,7 +45,7 @@ static void updateLinkedFields_023C5084(Outer023C5084* self, u32 arg4)
     }
     f32 value24 = self->mField0x24; f32 value28 = self->mField0x28; inner->mField0x14 = value24; inner->mField0x18 = value28; inner = self->mInner0x0.get(); f32 value1C = self->mField0x1C; f32 value20 = self->mField0x20; inner->mField0xC = value1C; inner->mField0x10 = value20;
     gabi::call<void>(0x023C3718, self->mInner0x0.get(), arg4);
-    inner = self->mInner0x0.get(); f32 innerValue14 = inner->mField0x14; f32 globalValue = gabi::load<f32>(0x100409E8u); self->mField0x24 = innerValue14; inner->mField0xC = globalValue; inner->mField0x10 = globalValue; inner = self->mInner0x0.get(); u32 savedOffset = (saved << 2) & 0xFFFFFFFCu; u32 savedEntry = gabi::load<u32>(gabi::ea(inner) + 0x4Cu + savedOffset);
+    inner = self->mInner0x0.get(); f32 innerValue14 = inner->mField0x14; f32 globalValue = g_100409E8.get(); self->mField0x24 = innerValue14; inner->mField0xC = globalValue; inner->mField0x10 = globalValue; inner = self->mInner0x0.get(); u32 savedOffset = (saved << 2) & 0xFFFFFFFCu; u32 savedEntry = gabi::load<u32>(gabi::ea(inner) + 0x4Cu + savedOffset);
     if (savedEntry != 0) {
         inner->mField0x3C = saved; inner->mField0x24 = gabi::load<u32>(gabi::ea(inner) + 0x4Cu + savedOffset);
     }

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct UpdateInner025D9F40 {
     u8 _pad0x9C[0x9C];
@@ -32,8 +33,8 @@ static void updateValue025D9F40(UpdateSelf025D9F40* self, f32 value)
     if (self->mInner0x14->mState0x9C == 5) {
         return;
     }
-    f32 limit = gabi::load<f32>(0x10088750u), fieldValue = gabi::load<f32>(self->mField0x2C.get() + 0x17Cu),
-        divisor = gabi::load<f32>(0x100887CCu);
+    f32 limit = g_10088750.get(), fieldValue = gabi::load<f32>(self->mField0x2C.get() + 0x17Cu),
+        divisor = g_100887CC.get();
     f32 ratio = value / divisor;
     f32 effective = ratio;
     if (fieldValue > limit) {

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct CurrentObj022DA6F8 {
     u8 _pad0x08[8];
@@ -24,10 +25,10 @@ static void releaseCurrent_022DA6F8(CurrentHolder022DA6F8* self, u32 arg)
     CurrentObj022DA6F8* current = self->mCurrent0xA58.get();
     if (current == nullptr || current->mId0x08 != self->mField0xA5C) return;
     if (arg != 0) {
-        gabi::call<void>(0x02230048, gabi::load<u32>(0x100B5F28u), current), self->mCurrent0xA58 = nullptr, self->mField0xA61 = 0;
+        gabi::call<void>(0x02230048, g_100B5F28.get(), current), self->mCurrent0xA58 = nullptr, self->mField0xA61 = 0;
         return;
     }
-    gabi::call<void>(0x02230094, gabi::load<u32>(0x100B5F28u), current), self->mField0xA61 = 0, self->mCurrent0xA58 = nullptr;
+    gabi::call<void>(0x02230094, g_100B5F28.get(), current), self->mField0xA61 = 0, self->mCurrent0xA58 = nullptr;
 }
 
 VERIFY(0x022DA6F8, releaseCurrent_022DA6F8);

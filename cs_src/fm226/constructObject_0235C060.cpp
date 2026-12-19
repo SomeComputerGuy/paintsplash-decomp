@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Object0235C060 {
     be<f32> mField0x0;
@@ -55,7 +56,7 @@ static Object0235C060* constructObject_0235C060(Object0235C060* self, u32 argume
         self = gabi::call<Object0235C060*>(0x02413DACu, 0x5Cu);
         if (self == nullptr) return self;
     }
-    gabi::call<void>(0x0235BE48, self, gabi::at<u8>(argument)); f32 constant = gabi::load<f32>(0x10039A38u); self->mField0x30 = 0, self->mField0x50 = 0x10039AA8u, self->mField0x8 = constant, self->mField0x0 = constant, self->mField0x24 = constant, self->mField0x3C = 0x10039AE8u, self->mField0x14 = constant, self->mField0x10 = constant, self->mField0x34 = 0x10039AC0u, self->mField0x54 = 0x10039AB0u, self->mField0x4 = constant, self->mField0x4C = gabi::load<f32>(0x10039AA4u), self->mField0x20 = constant, self->mField0x48 = gabi::load<f32>(0x10039AA0u), self->mField0x18 = constant, self->mField0x2C = constant, self->mField0x58 = 0x10039AB8u, self->mField0x38 = 0x10039AD4u, self->mField0x1C = constant, self->mField0x28 = constant, self->mField0xC = constant;
+    gabi::call<void>(0x0235BE48, self, gabi::at<u8>(argument)); f32 constant = g_10039A38.get(); self->mField0x30 = 0, self->mField0x50 = 0x10039AA8u, self->mField0x8 = constant, self->mField0x0 = constant, self->mField0x24 = constant, self->mField0x3C = 0x10039AE8u, self->mField0x14 = constant, self->mField0x10 = constant, self->mField0x34 = 0x10039AC0u, self->mField0x54 = 0x10039AB0u, self->mField0x4 = constant, self->mField0x4C = g_10039AA4.get(), self->mField0x20 = constant, self->mField0x48 = g_10039AA0.get(), self->mField0x18 = constant, self->mField0x2C = constant, self->mField0x58 = 0x10039AB8u, self->mField0x38 = 0x10039AD4u, self->mField0x1C = constant, self->mField0x28 = constant, self->mField0xC = constant;
     return self;
 }
 

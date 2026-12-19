@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct GlobalHolder02485FEC {
     u8 _pad0x14[0x14];
@@ -15,7 +16,7 @@ static u32 countLeadingZerosXor40_02485FEC()
     u32 leadingZeros = mixed != 0u ? static_cast<u32>(__builtin_clz(mixed)) : 32u;
     u32 rotated = (leadingZeros << 27) | (leadingZeros >> 5);
     {
-        u32 holder = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+        u32 holder = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
         gabi::at<GlobalHolder02485FEC>(holder)->mField0x14 = 1u;
     }
     return rotated & 0x07FFFFFFu;

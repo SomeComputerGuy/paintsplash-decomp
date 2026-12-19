@@ -1,18 +1,10 @@
 #include "paintsplash.h"
+#include "Class_10049384.h"
 
-struct Object02444970 {
-    u8 _pad0xA0[0xA0];
-    be<u32> mBegin0xA0;
-    be<u32> mEnd0xA4;
-};
-
-PAINTSPLASH_OFFSET(Object02444970, mBegin0xA0, 0xA0);
-PAINTSPLASH_OFFSET(Object02444970, mEnd0xA4, 0xA4);
-
-static u32 countMatchingEntries_02444970(Object02444970* self)
+static u32 countMatchingEntries_02444970(Class_10049384* self)
 {
     PAINTSPLASH_FUNC(0x02444970, u32, self);
-    u32 current = self->mBegin0xA0, end = self->mEnd0xA4;
+    u32 current = self->field_0xA0, end = self->field_0xA4;
     if (current != end) {
         do {
             if (((gabi::call<u32>(0x0233A9A8, gabi::load<u32>(current)) ^ 1u) & 0xFFu) != 0) break;

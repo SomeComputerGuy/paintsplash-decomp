@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 nearest026625A8(u32 base, u32 point)
 {
     PAINTSPLASH_FUNC(0x026625A8, u32, base, point);
-    f32 best = gabi::load<f32>(0x10095124u); u32 bestPtr = 0; u32 remaining = 0x28; u32 offset = 0;
+    f32 best = g_10095124.get(); u32 bestPtr = 0; u32 remaining = 0x28; u32 offset = 0;
     for (;;) {
         u32 elem = base + 4u + offset;
         f32 firstA = gabi::load<f32>(point); f32 secondA = gabi::load<f32>(point + 4u); f32 firstB = gabi::load<f32>(elem + 4u); f32 secondB = gabi::load<f32>(elem + 8u);

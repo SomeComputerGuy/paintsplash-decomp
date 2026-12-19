@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Quad0251ECF8 {
     be<u32> mField0x0;
@@ -35,7 +36,7 @@ static void transformQuad_0251ECF8(Quad0251ECF8* source, u32 arg2, u32 arg3)
         arg2);
     gabi::call<void>(0x0226E8E8, combined.get(), lookedUp, arg3);
     Flagged0251ECF8* flagged = gabi::at<Flagged0251ECF8>(gabi::call<u32>(0x0211CF98,
-        gabi::load<u32>(0x100B5F3Cu)));
+        g_100B5F3C.get()));
     flagged->mField0x14 = 1;
 }
 

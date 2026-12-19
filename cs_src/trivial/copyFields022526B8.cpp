@@ -1,23 +1,10 @@
 #include "paintsplash.h"
+#include "Class_022526B8.h"
 
-struct Object022526B8 {
-    u8 _pad0x08[0x08];
-    be<u32> mField0x08;
-    be<u32> mField0x0c;
-    u8 _pad0x1c[0x0c];
-    be<f32> mField0x1c;
-    be<f32> mField0x20;
-};
-
-PAINTSPLASH_OFFSET(Object022526B8, mField0x08, 0x08);
-PAINTSPLASH_OFFSET(Object022526B8, mField0x0c, 0x0c);
-PAINTSPLASH_OFFSET(Object022526B8, mField0x1c, 0x1c);
-PAINTSPLASH_OFFSET(Object022526B8, mField0x20, 0x20);
-
-static void copyFields022526B8(Object022526B8* self)
+static void copyFields022526B8(Class_022526B8* self)
 {
     PAINTSPLASH_FUNC(0x022526B8, void, self);
-    self->mField0x0c = self->mField0x08; self->mField0x20 = self->mField0x1c;
+    self->field_0xC = self->field_0x8; self->field_0x20 = self->field_0x1C;
 }
 
 VERIFY(0x022526B8, copyFields022526B8);

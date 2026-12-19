@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0225E640.h"
 
-struct Object0225E640 {
-    u8 _pad0x898[0x898];
-    be<u32> mField0x898;
-};
-
-PAINTSPLASH_OFFSET(Object0225E640, mField0x898, 0x898);
-
-static void clearField_0225E640(Object0225E640* self)
+static void clearField_0225E640(Class_0225E640* self)
 {
     PAINTSPLASH_FUNC(0x0225E640, void, self);
-    self->mField0x898 = 0u;
+    self->field_0x898 = 0u;
 }
 
 VERIFY(0x0225E640, clearField_0225E640);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Object022BF190);
 
@@ -39,8 +40,8 @@ static void registerGlobalEntry022BF190(Object022BF190* self)
     Source022BF190* source = gabi::at<Source022BF190>(gabi::ea(self));
     gabi::FrameLocal<Values022BF190> values(8u);
     values->mFirst = source->mField0x08, values->mSecond = source->mField0x10, values->mThird = source->mField0x18, values->mFourth = source->mField0x20;
-    gabi::call<void>(0x02230214u, gabi::load<u32>(0x100B5F28u), values.get(), 4u);
-    Global022BF190* global = gabi::at<Global022BF190>(gabi::load<u32>(0x100B5F28u));
+    gabi::call<void>(0x02230214u, g_100B5F28.get(), values.get(), 4u);
+    Global022BF190* global = gabi::at<Global022BF190>(g_100B5F28.get());
     u32 entry = global->mField0x2EC + (u32)global->mField0x2F0 * 0xE8u;
     gabi::call<void>(0x02232D88u, entry, 0u, 0u);
 }

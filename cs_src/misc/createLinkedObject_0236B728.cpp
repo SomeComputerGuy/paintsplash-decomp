@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u8* createLinkedObject0236B728(u8* self, u32 second, u32 third)
 {
@@ -8,7 +9,7 @@ static u8* createLinkedObject0236B728(u8* self, u32 second, u32 third)
         if (self == nullptr)
             return self;
     }
-    u32 global = gabi::load<u32>(0x100B5EC8u);
+    u32 global = g_100B5EC8.get();
     u32 resolved = gabi::call<u32>(0x02385160, global, second, 1u);
     u32 node = gabi::load<u32>(resolved + 0x2E8u);
     u32 inner = gabi::load<u32>(node + 0x2Cu);

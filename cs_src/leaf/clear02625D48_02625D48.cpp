@@ -1,22 +1,12 @@
 #include "paintsplash.h"
+#include "Class_02625D48.h"
 
-struct Object02625D48 {
-    u8 _pad0x4[0x4];
-    be<u32> mField0x4;
-    be<u32> mField0x8;
-    be<u32> mField0xC;
-};
-
-PAINTSPLASH_OFFSET(Object02625D48, mField0x4, 0x4);
-PAINTSPLASH_OFFSET(Object02625D48, mField0x8, 0x8);
-PAINTSPLASH_OFFSET(Object02625D48, mField0xC, 0xC);
-
-static void clear02625D48_02625D48(Object02625D48* self)
+static void clear02625D48_02625D48(Class_02625D48* self)
 {
     PAINTSPLASH_FUNC(0x02625D48, void, self);
-    u32 field = self->mField0x4.get();
+    u32 field = self->field_0x4.get();
     if (field != 0u) gabi::call<void>(0x0241406Cu, field);
-    (self->mField0x4 = 0u, self->mField0x8 = 0u, self->mField0xC = 0u);
+    (self->field_0x4 = 0u, self->field_0x8 = 0u, self->field_0xC = 0u);
 }
 
 VERIFY(0x02625D48, clear02625D48_02625D48);

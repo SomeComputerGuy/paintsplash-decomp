@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner020F48B4 {
     be<u32> mField0x0;
@@ -28,7 +29,7 @@ static void destroyInner020F48B4(Object020F48B4* self, u32 flags)
     if (gabi::ea(inner) != 0u) {
         gabi::call<void>(0x020F4824, self, (u32)inner->mField0x4);
         gabi::call<void>(0x020F4824, self, (u32)inner->mField0x8);
-        gabi::call_ptr<void>((u32)gabi::load<u32>(0x100B3338u), inner);
+        gabi::call_ptr<void>((u32)g_100B3338.get(), inner);
         self->mCount0x1C -= 1u;
     }
     self->mInner0x0.v = 0u;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Inner022728C8 {
     u8 _pad0xEC[0xEC];
@@ -27,7 +28,7 @@ static void createAndStoreObject_022728C8(Object022728C8* self)
     self->mField0xDC = created;
     if (created == 0u) return;
     gabi::call<void>(0x02286D1C, created, 1u, 0u);
-    gabi::call<void>(0x02286C58, self->mField0xDC.get(), gabi::load<f32>(0x1002ABC0u));
+    gabi::call<void>(0x02286C58, self->mField0xDC.get(), g_1002ABC0.get());
     gabi::call<void>(0x02272894, self);
 }
 

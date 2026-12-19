@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Source024AB000 {
     u8 _pad0x3418[0x3418];
@@ -36,7 +37,7 @@ static void loadObject024AB000(u32 arg1, u32 arg2, u32 arg3)
     gabi::FrameLocal<Local024AB000> local(offsetof(Frame024AB000, mLocal));
     local->mField0x0 = source->mField0x3418, local->mField0x4 = source->mField0x341C, local->mField0x8 = source->mField0x3420, local->mField0xC = source->mField0x3424;
     gabi::call<void>(0x025E5A9C, 0u, local.get(), arg2, arg3);
-    gabi::store<u32>(gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)) + 0x14u, 1u);
+    gabi::store<u32>(gabi::call<u32>(0x0211CF98, g_100B5F3C.get()) + 0x14u, 1u);
 }
 
 VERIFY(0x024AB000, loadObject024AB000);

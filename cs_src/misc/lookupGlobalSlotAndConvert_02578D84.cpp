@@ -1,15 +1,16 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 lookupGlobalSlotAndConvert_02578D84()
 {
     PAINTSPLASH_FUNC(0x02578D84, u32);
-    u32 context = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 context = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(context + 0x14u, 1u);
     s32 remaining = 4;
     u32 result = 0;
     u32 index = 0;
     do {
-        result = gabi::call<u32>(0x02318160, gabi::load<u32>(0x100B5F08u), index);
+        result = gabi::call<u32>(0x02318160, g_100B5F08.get(), index);
         if (result != 0) {
             break;
         }

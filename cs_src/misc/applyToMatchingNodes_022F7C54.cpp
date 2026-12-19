@@ -1,4 +1,6 @@
 #include "paintsplash.h"
+#include "Class_022F7928.h"
+#include "g_globals.h"
 
 struct Node022F7C54;
 struct VTable022F7C54 {
@@ -17,16 +19,11 @@ struct Node022F7C54 {
     gptr<VTable022F7C54> mVTable0x18;
 };
 
-struct List022F7C54 {
-    be<u32> mHeadAddr0x0;
-};
-
 PAINTSPLASH_OFFSET(VTable022F7C54, mFn0x5C, 0x5C);
 PAINTSPLASH_OFFSET(VTable022F7C54, mFn0x64, 0x64);
 PAINTSPLASH_OFFSET(VTable022F7C54, mFn0x74, 0x74);
 PAINTSPLASH_OFFSET(Node022F7C54, mNameAddr0x8, 0x8);
 PAINTSPLASH_OFFSET(Node022F7C54, mVTable0x18, 0x18);
-PAINTSPLASH_OFFSET(List022F7C54, mHeadAddr0x0, 0x0);
 
 static bool matchesString022F(u32 addr, u32 textAddr)
 {
@@ -40,16 +37,16 @@ static bool matchesString022F(u32 addr, u32 textAddr)
     }
 }
 
-static void applyToMatchingNodes_022F7C54(List022F7C54* self, u32 nameAddr, u32 arg, f32 value)
+static void applyToMatchingNodes_022F7C54(Class_022F7928* self, u32 nameAddr, u32 arg, f32 value)
 {
     PAINTSPLASH_FUNC(0x022F7C54, void, self, nameAddr, arg, value);
     if (nameAddr == 0)
         return;
-    u32 headAddr = self->mHeadAddr0x0;
+    u32 headAddr = self->field_0x0;
     Node022F7C54* node = gabi::at<Node022F7C54>(gabi::load<u32>(headAddr));
     if (node == nullptr)
         return;
-    bool useFirst = value > gabi::load<f32>(0x10035028);
+    bool useFirst = value > g_10035028.get();
     while (node != nullptr) {
         u32 nodeName = node->mNameAddr0x8;
         if (nodeName != 0 && matchesString022F(nodeName, nameAddr)) {

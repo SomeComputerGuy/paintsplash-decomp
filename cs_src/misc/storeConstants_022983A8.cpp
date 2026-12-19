@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void storeConstants022983A8()
 {
     PAINTSPLASH_FUNC(0x022983A8, void);
-    f32 first = gabi::load<f32>(0x1002B800u); f32 second = gabi::load<f32>(0x1002BB7Cu); f32 third = gabi::load<f32>(0x1002BB80u);
+    f32 first = g_1002B800.get(); f32 second = g_1002BB7C.get(); f32 third = g_1002BB80.get();
     gabi::store<f32>(0x10126210u, first);
-    f32 fourth = gabi::load<f32>(0x100B49FCu); f32 fifth = gabi::load<f32>(0x1002B7F8u); f32 sixth = gabi::load<f32>(0x1002B68Cu);
+    f32 fourth = g_100B49FC.get(); f32 fifth = g_1002B7F8.get(); f32 sixth = g_1002B68C.get();
     gabi::store<f32>(0x1012620Cu, second); f32 product = gabi::fmuls_ppc(fourth, fifth);
     gabi::store<f32>(0x10126214u, third); gabi::store<f32>(0x10126218u, sixth); gabi::store<f32>(0x1012621Cu, product);
 }

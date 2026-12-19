@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Prefix02326CF8 {
     be<u32> mFirst0x00;
@@ -13,7 +14,7 @@ static u32 matchNamePrefix02326CF8()
     PAINTSPLASH_FUNC(0x02326CF8, u32);
     gabi::Local<Prefix02326CF8> prefix;
     u32 result;
-    prefix->mFirst0x00 = gabi::load<u32>(0x10038040u), prefix->mSecond0x04 = gabi::load<u32>(0x10038044u), result = gabi::call<u32>(0x0228C124, 1u, 6u);
+    prefix->mFirst0x00 = g_10038040.get(), prefix->mSecond0x04 = g_10038044.get(), result = gabi::call<u32>(0x0228C124, 1u, 6u);
     if (result == 0u) return 0u;
     for (;;) {
         u32 text = gabi::call<u32>(0x022854E8, result);

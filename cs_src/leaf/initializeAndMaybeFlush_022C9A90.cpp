@@ -1,18 +1,12 @@
 #include "paintsplash.h"
+#include "Class_022C9A90.h"
 
-struct Obj022C9A90 {
-    u8 _pad0x4[0x4];
-    be<u32> mVTable0x4;
-};
-
-PAINTSPLASH_OFFSET(Obj022C9A90, mVTable0x4, 0x4);
-
-static void initializeAndMaybeFlush_022C9A90(Obj022C9A90* self, u32 flag)
+static void initializeAndMaybeFlush_022C9A90(Class_022C9A90* self, u32 flag)
 {
     PAINTSPLASH_FUNC(0x022C9A90, void, self, flag);
     if (self == nullptr)
         return;
-    self->mVTable0x4 = 0x10031E7Cu; gabi::call<void>(0x022509B8, gabi::at<u8>(gabi::ea(self) + 0xCu)); gabi::call<void>(0x02250A70, gabi::at<u8>(gabi::ea(self) + 0xCu), 2u);
+    self->field_0x4 = 0x10031E7Cu; gabi::call<void>(0x022509B8, gabi::at<u8>(gabi::ea(self) + 0xCu)); gabi::call<void>(0x02250A70, gabi::at<u8>(gabi::ea(self) + 0xCu), 2u);
     if ((flag & 1u) != 0u)
         gabi::call<void>(0x0241406C, self);
 }

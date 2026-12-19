@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 clearFlagWordsIfSet_025376A4()
 {
     PAINTSPLASH_FUNC(0x025376A4, u32);
-    u32 context = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 context = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(context + 0x14u, 1u);
-    if (gabi::load<u32>(0x10154438u) == 0) {
+    if (g_10154438.get() == 0) {
         return 0;
     }
     gabi::store<u32>(0x10154428u, 0u);

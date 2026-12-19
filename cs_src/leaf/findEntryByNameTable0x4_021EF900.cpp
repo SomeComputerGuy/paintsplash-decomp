@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_021EF900.h"
 
-struct Owner021EF900 {
-    u8 _pad0x0[4];
-    be<u32> mEntries0x4;
-};
-
-PAINTSPLASH_OFFSET(Owner021EF900, mEntries0x4, 4);
-
-static u32 findEntryByNameTable0x4_021EF900(Owner021EF900* self, u8* name)
+static u32 findEntryByNameTable0x4_021EF900(Class_021EF900* self, u8* name)
 {
     PAINTSPLASH_FUNC(0x021EF900, u32, self, name);
-    u32 entries = self->mEntries0x4;
+    u32 entries = self->field_0x4;
     u32 nameEa = gabi::ea(name);
     for (u32 entry = gabi::load<u32>(entries); entry != 0; entry = gabi::load<u32>(entries += 4u)) {
         u32 entryNameEa = gabi::load<u32>(entry);

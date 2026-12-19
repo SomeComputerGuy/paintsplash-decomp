@@ -1,10 +1,5 @@
 #include "paintsplash.h"
-
-struct Entry021D707C {
-    be<s16> mIndex0x0;
-    u8 _pad0x2[0x2];
-    be<u32> mField0x4;
-};
+#include "Class_0228C230.h"
 
 struct Holder021D707C {
     u8 _pad0x1C8[0x1C8];
@@ -25,20 +20,18 @@ struct Element021D707C {
     gptr<FuncHolder021D707C> mFuncs0x138;
 };
 
-PAINTSPLASH_OFFSET(Entry021D707C, mIndex0x0, 0x0);
-PAINTSPLASH_OFFSET(Entry021D707C, mField0x4, 0x4);
 PAINTSPLASH_OFFSET(Holder021D707C, mLimit0x1C8, 0x1C8);
 PAINTSPLASH_OFFSET(Holder021D707C, mBase0x1D4, 0x1D4);
 PAINTSPLASH_OFFSET(Holder021D707C, mTable0x1F4, 0x1F4);
 PAINTSPLASH_OFFSET(FuncHolder021D707C, mFunc0x24, 0x24);
 PAINTSPLASH_OFFSET(Element021D707C, mFuncs0x138, 0x138);
 
-static u32 dispatch021D707C(Entry021D707C* entry, Holder021D707C* holder)
+static u32 dispatch021D707C(Class_0228C230* entry, Holder021D707C* holder)
 {
     PAINTSPLASH_FUNC(0x021D707C, u32, entry, holder);
-    s32 index = entry->mIndex0x0;
+    s32 index = entry->field_0x0;
     if (index == -1) {
-        return gabi::call<u32>(0x021E8CF8, holder, (u32)entry->mField0x4);
+        return gabi::call<u32>(0x021E8CF8, holder, (u32)entry->field_0x4);
     }
     if (index < 0) {
         return 0u;

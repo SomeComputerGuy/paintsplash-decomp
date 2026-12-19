@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Resolved02335D58 {
     u8 _pad0x04[0x04];
@@ -18,7 +19,7 @@ static void compareFloat02335D58(u32 unusedArgR3, u32 argR4)
     }
     u32 resolved = gabi::call<u32>(0x023210E8, argR4);
     f32 fieldFloat = gabi::at<Resolved02335D58>(resolved)->mFloat0x04;
-    if (fieldFloat < gabi::load<f32>(0x100384C8u)) {
+    if (fieldFloat < g_100384C8.get()) {
         gabi::call<void>(0x0225793C, argR4);
     } else {
         gabi::call<void>(0x02257908, argR4);

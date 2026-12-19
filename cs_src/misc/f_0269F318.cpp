@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_0269F2C8.h"
 
-struct Self0269F318 {
-    u8 _pad0xC[0xc];
-    be<u8> mCount;
-};
-
-PAINTSPLASH_OFFSET(Self0269F318, mCount, 0xc);
-
-static void apply0269F318(Self0269F318* self, u32 dest, u32 src, f32 param)
+static void apply0269F318(Class_0269F2C8* self, u32 dest, u32 src, f32 param)
 {
     PAINTSPLASH_FUNC(0x0269F318, void, self, dest, src, param);
-    u32 count = self->mCount;
+    u32 count = self->field_0xC;
     if (count == 0) {
         return;
     }

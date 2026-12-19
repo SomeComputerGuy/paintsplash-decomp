@@ -1,16 +1,10 @@
 #include "paintsplash.h"
+#include "Class_023446C8.h"
 
-struct DispatchHead023446C8 {
-    u8 _pad0x4[4];
-    be<u32> mBase023446C8;
-};
-
-PAINTSPLASH_OFFSET(DispatchHead023446C8, mBase023446C8, 4);
-
-static u32 dispatchFast023446C8(DispatchHead023446C8* self)
+static u32 dispatchFast023446C8(Class_023446C8* self)
 {
     PAINTSPLASH_FUNC(0x023446C8, u32, self);
-    u32 selfAddr = gabi::ea(self); u32 base = self->mBase023446C8.get();
+    u32 selfAddr = gabi::ea(self); u32 base = self->field_0x4.get();
     if ((s32)base == 0) {
         return selfAddr;
     }

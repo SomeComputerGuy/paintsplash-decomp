@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct WindowState02295AFC {
     u8 _pad0x40[0x40];
@@ -24,7 +25,7 @@ static void slideWindow02295AFC(WindowState02295AFC* self, f32 input)
         }
         f32 ratio = gabi::fdivs_ppc(self->mCurrent02295AFC.get(), self->mLimit02295AFC.get());
         if (self->mMode02295AFC.get() == 0) {
-            ratio = gabi::fsubs_ppc(gabi::load<f32>(0x1002B6B0u), ratio);
+            ratio = gabi::fsubs_ppc(g_1002B6B0.get(), ratio);
         }
         gabi::tail_ptr<void>(0x0229552Cu, self, ratio);
     }

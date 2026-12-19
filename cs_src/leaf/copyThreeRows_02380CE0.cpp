@@ -1,17 +1,10 @@
 #include "paintsplash.h"
+#include "Class_1003C1D8.h"
 
-struct CopyOwner02380CE0 {
-    u8 _pad0xC[0xC];
-    be<u32> mDestination;
-    u8 _pad0x10[0xC];
-};
-
-PAINTSPLASH_OFFSET(CopyOwner02380CE0, mDestination, 0xC);
-
-static void copyThreeRows_02380CE0(CopyOwner02380CE0* self)
+static void copyThreeRows_02380CE0(Class_1003C1D8* self)
 {
     PAINTSPLASH_FUNC(0x02380CE0, void, self);
-    u32 source = gabi::ea(self) + 0x1Cu; u32 destination = (u32)self->mDestination - 4u;
+    u32 source = gabi::ea(self) + 0x1Cu; u32 destination = (u32)self->field_0xC - 4u;
     for (u32 row = 0; row < 3u; row++) {
         gabi::store<u32>(destination + 4u, gabi::load<u32>(source + 4u));
         gabi::store<u32>(destination + 8u, gabi::load<u32>(source + 8u));

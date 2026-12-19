@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct FloatQuad024A0848 {
     be<f32> mField0x0;
@@ -26,7 +27,7 @@ static void copyFloatQuadAndDispatch_024A0848(u32 self, u32 arg)
     gabi::Local<FloatQuad024A0848> local;
     local->mField0x0 = sourcePtr->mField0x0; local->mField0x4 = sourcePtr->mField0x4; local->mField0x8 = sourcePtr->mField0x8; local->mField0xC = sourcePtr->mField0xC;
     gabi::call<u32>(0x021460FC, saved, local.get());
-    u32 flagTarget = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 flagTarget = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::at<FlagTarget024A0848>(flagTarget)->mField0x14 = 1u;
 }
 

@@ -1,27 +1,15 @@
 #include "paintsplash.h"
+#include "Class_02385764.h"
 
-struct Ring02385764 {
-    u8 _pad[0x08];
-    be<u32> mHeadPtr;
-    be<u32> mSlotA;
-    be<u32> mSlotB;
-    be<u32> mOffset;
-};
-
-PAINTSPLASH_OFFSET(Ring02385764, mHeadPtr, 0x08);
-PAINTSPLASH_OFFSET(Ring02385764, mSlotA, 0x0C);
-PAINTSPLASH_OFFSET(Ring02385764, mSlotB, 0x10);
-PAINTSPLASH_OFFSET(Ring02385764, mOffset, 0x14);
-
-static void pushRing02385764(Ring02385764* self, u8* value)
+static void pushRing02385764(Class_02385764* self, u8* value)
 {
     PAINTSPLASH_FUNC(0x02385764, void, self, value);
-    u32 offset = self->mOffset; u32 valueAddress = gabi::ea(value); gabi::store<u32>(valueAddress + offset, 0u); gabi::store<u32>(valueAddress + offset + 4u, 0u); u32 head = gabi::load<u32>(self->mHeadPtr);
+    u32 offset = self->field_0x14; u32 valueAddress = gabi::ea(value); gabi::store<u32>(valueAddress + offset, 0u); gabi::store<u32>(valueAddress + offset + 4u, 0u); u32 head = gabi::load<u32>(self->field_0x8);
     if (head == 0) {
-        self->mSlotA = valueAddress; self->mSlotB = valueAddress;
+        self->field_0xC = valueAddress; self->field_0x10 = valueAddress;
         return;
     }
-    gabi::store<u32>(self->mSlotB + self->mOffset + 4u, valueAddress); gabi::store<u32>(valueAddress + self->mOffset, gabi::load<u32>(self->mHeadPtr)); self->mSlotB = valueAddress;
+    gabi::store<u32>(self->field_0x10 + self->field_0x14 + 4u, valueAddress); gabi::store<u32>(valueAddress + self->field_0x14, gabi::load<u32>(self->field_0x8)); self->field_0x10 = valueAddress;
 }
 
 VERIFY(0x02385764, pushRing02385764);

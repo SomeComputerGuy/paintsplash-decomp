@@ -1,11 +1,12 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Object023D53BC);
 
 static void markObjectFromGlobal_023D53BC(Object023D53BC* self)
 {
     PAINTSPLASH_FUNC(0x023D53BC, void, self);
-    u32 holder = gabi::load<u32>(0x100B54B0u);
+    u32 holder = g_100B54B0.get();
     if (holder == 0) {
         return;
     }

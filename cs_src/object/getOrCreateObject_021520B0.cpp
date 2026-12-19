@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Sub021520B0);
 
@@ -25,7 +26,7 @@ static Object021520B0* getOrCreateObject_021520B0(Object021520B0* object, u32 ar
     gabi::call<void>(0x021453CC, object, arg2, arg3);
     object->mField0x04 = 0x1001AD0Cu;
     gabi::call<void>(0x02745FEC, &object->mSub0x2EC, 2u, 0xCu, 0x021524DCu);
-    object->mField0x304 = gabi::f32_from_fpr(gabi::fpr_from(gabi::load<f32>(0x1001ACECu)));
+    object->mField0x304 = gabi::f32_from_fpr(gabi::fpr_from(g_1001ACEC.get()));
     return object;
 }
 

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Linked02312880 {
     u8 _pad0x08[0x08];
@@ -45,7 +46,7 @@ static void clearObjectEntries_02312880(Self02312880* self)
             if (linkedField == limit) {
                 u32 linkedAgain = gabi::at<Linked02312880>(pointer)->mField0x08;
                 if ((s32)linkedAgain != 0) {
-                    u32 linkedThird = gabi::at<Linked02312880>(pointer)->mField0x08, globalValue = gabi::load<u32>(0x100B5F28u);
+                    u32 linkedThird = gabi::at<Linked02312880>(pointer)->mField0x08, globalValue = g_100B5F28.get();
                     if (linkedThird == limit) gabi::call<void>(0x02230048, globalValue, pointer);
                 }
             }

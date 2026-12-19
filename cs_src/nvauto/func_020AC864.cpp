@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static s32 func_020AC864(s32 arg0, s32 arg1)
 {

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct LimitHolder02157D5C {
     u8 _pad0x34[0x34];
@@ -19,7 +20,7 @@ static s32 checkLimit02157D5C(LimitSelf02157D5C* self, u32 arg2, u32 arg3, f32 v
     if (gabi::call_ptr<s32>(self->mHolder0x4->mFunc0x34.get(), self, arg2, arg3, value1, value2, value3) == 0) {
         return 0;
     }
-    if (value2 < gabi::load<f32>(0x1001B0CCu)) {
+    if (value2 < g_1001B0CC.get()) {
         return 0;
     }
     s32 result = gabi::call<s32>(0x02157AE4, self, arg2, arg3, value1, value2, value3);

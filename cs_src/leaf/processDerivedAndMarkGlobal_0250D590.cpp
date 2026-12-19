@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct GlobalMark0250D590 {
     u8 _pad0x14[0x14];
@@ -14,7 +15,7 @@ static u32 processDerivedAndMarkGlobal_0250D590(u32 self)
         u32 next = gabi::call<u32>(0x02244E94, self);
         gabi::call<u32>(0x022471B4, next);
     }
-    GlobalMark0250D590* mark = gabi::call<GlobalMark0250D590*>(0x0211CF98, (u32)gabi::load<u32>(0x100B5F3Cu));
+    GlobalMark0250D590* mark = gabi::call<GlobalMark0250D590*>(0x0211CF98, (u32)g_100B5F3C.get());
     mark->mValue0x14 = 1u;
     return gabi::ea(mark);
 }

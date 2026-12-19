@@ -1,9 +1,10 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static u32 releaseGlobalIfSet_02207224()
 {
     PAINTSPLASH_FUNC(0x02207224, u32);
-    u32 value = gabi::load<u32>(0x100B4398u);
+    u32 value = g_100B4398.get();
     if (value == 0) {
         return 0u;
     }

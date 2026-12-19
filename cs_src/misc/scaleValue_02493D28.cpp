@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ScaledObject02493D28 {
     u8 _pad0x164[0x164];
@@ -21,10 +22,10 @@ static u32 scaleValue02493D28(u32 arg1, u32 valueBits)
     u32 chain;
     f32 divisor;
     f32 scaled;
-    divisor = gabi::at<ScaledObject02493D28>(object)->mField0x164.get(), chain = gabi::load<u32>(gabi::load<u32>(gabi::load<u32>(0x100B5F40u) + 0x88u) + 0x38u), scaled = gabi::fdivs_ppc((f32)(s32)valueBits, divisor);
+    divisor = gabi::at<ScaledObject02493D28>(object)->mField0x164.get(), chain = gabi::load<u32>(gabi::load<u32>(g_100B5F40.get() + 0x88u) + 0x38u), scaled = gabi::fdivs_ppc((f32)(s32)valueBits, divisor);
     s32 intValue = gabi::ftoi((f64)scaled);
     u32 result = gabi::call<u32>(0x02122880, chain, (u32)intValue);
-    RegisteredGlobal02493D28* global = gabi::call<RegisteredGlobal02493D28*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    RegisteredGlobal02493D28* global = gabi::call<RegisteredGlobal02493D28*>(0x0211CF98, g_100B5F3C.get());
     global->mField0x14 = 1;
     return result;
 }

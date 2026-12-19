@@ -1,29 +1,17 @@
 #include "paintsplash.h"
+#include "Class_021EB9FC.h"
 
-struct Self021EB9FC {
-    be<f32> mField0x0;
-    be<f32> mField0x4;
-    be<f32> mField0x8;
-    be<f32> mField0xC;
-    be<f32> mField0x10;
-    be<f32> mField0x14;
-    be<u8> mFlag0x18;
-};
-
-PAINTSPLASH_OFFSET(Self021EB9FC, mField0x14, 0x14);
-PAINTSPLASH_OFFSET(Self021EB9FC, mFlag0x18, 0x18);
-
-static void clearFlagIfPairsDiffer_021EB9FC(Self021EB9FC* self)
+static void clearFlagIfPairsDiffer_021EB9FC(Class_021EB9FC* self)
 {
     PAINTSPLASH_FUNC(0x021EB9FC, void, self);
-    if (!(self->mField0x0.get() < self->mField0xC.get())) {
-        self->mFlag0x18 = 0;
+    if (!(self->field_0x0.get() < self->field_0xC.get())) {
+        self->field_0x18 = 0;
     }
-    if (!(self->mField0x4.get() < self->mField0x10.get())) {
-        self->mFlag0x18 = 0;
+    if (!(self->field_0x4.get() < self->field_0x10.get())) {
+        self->field_0x18 = 0;
     }
-    if (!(self->mField0x8.get() < self->mField0x14.get())) {
-        self->mFlag0x18 = 0;
+    if (!(self->field_0x8.get() < self->field_0x14.get())) {
+        self->field_0x18 = 0;
     }
 }
 

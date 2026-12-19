@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void func_0267B000()
 {
@@ -7,8 +8,8 @@ static void func_0267B000()
     s32 var_r31;
 
     var_r31 = 0;
-    if (gabi::load<s32>(0x100B6268u) == 0) {
-        gabi::store<s32>(0x100B6268u, 1);
+    if ((s32)g_100B6268.get() == 0) {
+        g_100B6268 = 1;
         if (gabi::load<s32>(0x100B2D10) != 0) {
             do {
                 temp_ctr = gabi::load<u32>(0x100B2D10 + var_r31 * 4);

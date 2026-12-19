@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Target0231F090 {
     u8 _pad0x0[0x1C];
@@ -40,7 +41,7 @@ static u32 applyValueAndVectors_0231F090(u32 original, u32 valueA, u32 valueB, S
     PAINTSPLASH_FUNC(0x0231F090, u32, original, valueA, valueB, sourceA, sourceB, value);
     Target0231F090* target = gabi::call<Target0231F090*>(0x0231F088, original); if (gabi::call<u32>(0x0231C038, original) == 0) return 0;
     if (!(value < target->mField0x1C.get()) && ((target->mFlags0x28.get() >> 2) & 1u) != 0) return 0;
-    target->mField0x24 = valueA, target->mFlags0x28 = target->mFlags0x28.get() | 4u, target->mField0x20 = value, target->mField0x2C = valueB; if (!(value < gabi::load<f32>(0x1003773Cu))) target->mField0x1C = value;
+    target->mField0x24 = valueA, target->mFlags0x28 = target->mFlags0x28.get() | 4u, target->mField0x20 = value, target->mField0x2C = valueB; if (!(value < g_1003773C.get())) target->mField0x1C = value;
     if (sourceA == nullptr || sourceB == nullptr) {
         target->mField0x31 = 0;
         return 1;

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct NestedFields023676E4 {
     be<f32> mField0x0;
@@ -25,7 +26,7 @@ static void initNestedFields023676E4(Owner023676E4* self, f32 first, f32 second,
 {
     PAINTSPLASH_FUNC(0x023676E4, void, self, first, second, third, fourth);
     NestedFields023676E4* nested = self->mField0x184.get();
-    u32 field0x24 = nested->mField0x24; u32 field0x28 = nested->mField0x28; nested->mField0xC = field0x24; nested->mField0x10 = field0x28; nested->mField0x4 = fourth; nested->mField0x0 = gabi::load<f32>(0x10039D2Cu); nested->mField0x14 = first; nested->mField0x18 = second; u32 field0x20 = nested->mField0x20; nested->mField0x1C = third; nested->mField0x8 = field0x20;
+    u32 field0x24 = nested->mField0x24; u32 field0x28 = nested->mField0x28; nested->mField0xC = field0x24; nested->mField0x10 = field0x28; nested->mField0x4 = fourth; nested->mField0x0 = g_10039D2C.get(); nested->mField0x14 = first; nested->mField0x18 = second; u32 field0x20 = nested->mField0x20; nested->mField0x1C = third; nested->mField0x8 = field0x20;
 
 }
 

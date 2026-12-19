@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct NotifyTarget02537C3C {
     u8 _pad0x14[0x14];
@@ -10,8 +11,8 @@ PAINTSPLASH_OFFSET(NotifyTarget02537C3C, mField0x14, 0x14);
 static u32 getClzShiftedOfGlobal_02537C3C()
 {
     PAINTSPLASH_FUNC(0x02537C3C, u32);
-    u32 notifyResult = gabi::call<u32>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
-    u32 value = (gabi::at<NotifyTarget02537C3C>(notifyResult)->mField0x14 = 1u, gabi::load<u32>(0x10154438u));
+    u32 notifyResult = gabi::call<u32>(0x0211CF98u, g_100B5F3C.get());
+    u32 value = (gabi::at<NotifyTarget02537C3C>(notifyResult)->mField0x14 = 1u, g_10154438.get());
     u32 count = value != 0u ? (u32)__builtin_clz(value) : 32u;
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }

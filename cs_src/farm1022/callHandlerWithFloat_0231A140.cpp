@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self0231A140 {
     u8 _pad0x974[0x974];
@@ -18,7 +19,7 @@ static void callHandlerWithFloat_0231A140(u32 unused, Self0231A140* self)
     PAINTSPLASH_FUNC(0x0231A140, void, unused, self);
     u32 fn = (u32)self->mTable0x974->mFunc0x10C;
     gabi::call_ptr<void>(fn, self, 0x1003730Cu, 0u, 0u);
-    gabi::call<void>(0x02263498, self, gabi::load<f32>(0x10037240));
+    gabi::call<void>(0x02263498, self, g_10037240.get());
     gabi::call<void>(0x023177D8, self);
     gabi::call<void>(0x02317918, self, 1u);
 }

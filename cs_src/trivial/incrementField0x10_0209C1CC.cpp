@@ -1,17 +1,11 @@
 #include "paintsplash.h"
+#include "Class_0209C1CC.h"
 
-struct Holder0209C1CC {
-    u8 _pad0x10[0x10];
-    be<u32> mField0x10;
-};
-
-PAINTSPLASH_OFFSET(Holder0209C1CC, mField0x10, 0x10);
-
-static u32 incrementField0x10_0209C1CC(Holder0209C1CC* self)
+static u32 incrementField0x10_0209C1CC(Class_0209C1CC* self)
 {
     PAINTSPLASH_FUNC(0x0209C1CC, u32, self);
-    self->mField0x10 += 1;
-    return self->mField0x10;
+    self->field_0x10 += 1;
+    return self->field_0x10;
 }
 
 VERIFY(0x0209C1CC, incrementField0x10_0209C1CC);

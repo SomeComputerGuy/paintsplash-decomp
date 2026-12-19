@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self0215F444 {
     u8 _pad0x04[0x04];
@@ -30,7 +31,7 @@ static u32 allocateOrInitSmallObject_0215F444(u32 self, u32 arg)
     }
     gabi::call<u32>(0x021526D0, obj, arg);
     Self0215F444* typed = gabi::at<Self0215F444>(obj);
-    typed->mByte0x288 = 0u, typed->mWord0x1E0 = 0x1001BA24u, typed->mWord0x284 = 0u, typed->mWord0x04 = 0x1001B9BCu; f32 value = gabi::load<f32>(0x1001B98Cu);
+    typed->mByte0x288 = 0u, typed->mWord0x1E0 = 0x1001BA24u, typed->mWord0x284 = 0u, typed->mWord0x04 = 0x1001B9BCu; f32 value = g_1001B98C.get();
     typed->mFloat0x278 = value, typed->mFloat0x27C = value, typed->mWord0x280 = 0u;
     return obj;
 }

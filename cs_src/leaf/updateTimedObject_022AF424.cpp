@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct TimedObj022AF424 {
     u8 _pad0x74[0x74];
@@ -44,7 +45,7 @@ static void updateTimedObject_022AF424(TimedObj022AF424* self)
     u32 kind = self->mKind0x78;
     if (kind == 1u) {
         u32 count = ((void)kind, self->mCount0x98 - 1u);
-        f32 value = (self->mCount0x98 = count, (f32)(s32)count), threshold = gabi::load<f32>(0x1002DFD8u);
+        f32 value = (self->mCount0x98 = count, (f32)(s32)count), threshold = g_1002DFD8.get();
         if (!(value > threshold)) {
             gabi::call<void>(0x022AF3C8, self);
         }

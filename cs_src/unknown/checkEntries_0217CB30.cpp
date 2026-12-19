@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Entry0217CB30 {
     u8 _pad0x0[1];
@@ -36,7 +37,7 @@ static u32 checkEntries0217CB30(Self0217CB30* self)
             return 0;
         }
     }
-    f32 constant = gabi::load<f32>(0x1001D604);
+    f32 constant = g_1001D604.get();
     for (u32 i = 0; i < 5; i++) {
         Entry0217CB30* entry = gabi::at<Entry0217CB30>(entriesBase + i * 0x318u);
         if (entry->mField0x1.get() == 0) {

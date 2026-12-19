@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct WordPair02489C40 {
     be<u32> mWord0x0;
@@ -21,7 +22,7 @@ static u32 searchEntriesForIndex0_02489C40(u32 target)
     u32 resultFlag = 0u;
     gabi::Local<WordPair02489C40> localEntry;
     for (u32 i = 0u; i < 27u; i++) {
-        gabi::call<void>(0x0212EAD0, gabi::load<u32>(0x100B5F40u), localEntry.get(), i);
+        gabi::call<void>(0x0212EAD0, g_100B5F40.get(), localEntry.get(), i);
         if ((localEntry->mWord0x0 | localEntry->mWord0x4) == 0u)
             continue;
         if ((s32)gabi::call<u32>(0x02414A40, localEntry.get()) == 0)
@@ -36,12 +37,12 @@ static u32 searchEntriesForIndex0_02489C40(u32 target)
         u32 foundValue = gabi::call<u32>(0x02131C90, entry->mValue0xC.get(), entry->mValue0x10.get(), entry->mValue0x14.get());
         if (foundValue != target)
             continue;
-        u32 service = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+        u32 service = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
         gabi::store<u32>(service + 0x14u, 1u);
         resultFlag = 1u;
         return resultFlag;
     }
-    u32 service = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 service = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(service + 0x14u, 1u);
     return resultFlag;
 }

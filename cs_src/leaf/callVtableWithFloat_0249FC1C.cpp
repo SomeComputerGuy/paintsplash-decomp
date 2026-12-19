@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 static void callVtableWithFloat_0249FC1C(u32 object, f32 value)
 {
@@ -7,7 +8,7 @@ static void callVtableWithFloat_0249FC1C(u32 object, f32 value)
     u32 resolved = gabi::call<u32>(0x02135090, first);
     u32 function = gabi::load<u32>(gabi::load<u32>(resolved + 4u) + 0xC4u);
     gabi::call_ptr<void>(function, resolved, 0u, value);
-    u32 markedObject = gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu));
+    u32 markedObject = gabi::call<u32>(0x0211CF98, g_100B5F3C.get());
     gabi::store<u32>(markedObject + 0x14u, 1u);
 }
 

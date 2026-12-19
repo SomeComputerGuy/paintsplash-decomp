@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Self025DAC58 {
     u8 _pad0x14[0x14];
@@ -27,7 +28,7 @@ static void lockMutexAndStoreScaledFloat_025DAC58(Self025DAC58* self, u32 arg1, 
     u32 slotIndex = arg1 * 4u;
     gabi::store<f32>(self->mField0x14.get() + slotIndex + 0xE4u, first);
     u32 localField = local->mField0x0.get();
-    if ((s32)localField != 0) gabi::call<void>(0x026FB6F4, localField, (arg1 & 0x20u) != 0u ? 0u : (1u << (arg1 & 31u)), (u32)gabi::ftoi(gabi::fdivs_ppc(second, gabi::load<f32>(0x100887CCu))), first);
+    if ((s32)localField != 0) gabi::call<void>(0x026FB6F4, localField, (arg1 & 0x20u) != 0u ? 0u : (1u << (arg1 & 31u)), (u32)gabi::ftoi(gabi::fdivs_ppc(second, g_100887CC.get())), first);
     gabi::call<u32>(0x026F5868, local.get());
     u32 mutexBase2 = gabi::call<u32>(0x026D5C78);
     gabi::call<void>(0xC00047B0u, mutexBase2 + 0x928u);

@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 PAINTSPLASH_OPAQUE(Self024E2C2C);
 
@@ -29,10 +30,10 @@ static void clearMaskedBitsInResult_024E2C2C(Self024E2C2C* self, u32 arg, u32 ma
     gabi::Local<Local024E2C2C> local;
     u32 firstResult = gabi::call<u32>(0x02414A40, self);
     u32 holder = gabi::call<u32>(0x021348B0, firstResult);
-    gabi::call<void>(0x021AE9C0, holder, local.get(), arg, gabi::call<u32>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu)));
+    gabi::call<void>(0x021AE9C0, holder, local.get(), arg, gabi::call<u32>(0x0211CF98, g_100B5F3C.get()));
     u32 fetched = gabi::call<u32>(0x02414A40, local.get());
     u32 resultPtr = gabi::call<u32>(0x021349C0, fetched);
-    gabi::at<Result024E2C2C>(resultPtr)->mField0x2C20 &= ~maskValue, gabi::call<GlobalHolder024E2C2C*>(0x0211CF98, gabi::load<u32>(0x100B5F3Cu))->mField0x14 = 1u;
+    gabi::at<Result024E2C2C>(resultPtr)->mField0x2C20 &= ~maskValue, gabi::call<GlobalHolder024E2C2C*>(0x0211CF98, g_100B5F3C.get())->mField0x14 = 1u;
 }
 
 VERIFY(0x024E2C2C, clearMaskedBitsInResult_024E2C2C);

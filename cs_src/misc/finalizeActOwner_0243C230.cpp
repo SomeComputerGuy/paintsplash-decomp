@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct ActOwner0243C230 {
     u8 _pad0x8[0x8];
@@ -36,12 +37,12 @@ static void finalizeActOwner_0243C230(ActOwner0243C230* self, u32 arg4)
         u32 fn = gabi::at<HookTable0243C230>(table)->mFunc0x24;
         gabi::call_ptr<void>(fn, hook, 3u);
     }
-    u32 global = gabi::load<u32>(0x100B5F34u);
+    u32 global = g_100B5F34.get();
     u32 started = gabi::call<u32>(0x025DFA0C, global, self->mField0x8.get());
     if ((s32)started == 0) {
         u32 finalized = gabi::call<u32>(0x0243C1F0, self);
         if ((s32)finalized != 0) {
-            u32 globalAgain = gabi::load<u32>(0x100B5F34u);
+            u32 globalAgain = g_100B5F34.get();
             gabi::call<void>(0x025DFB10, globalAgain, self->mField0x8.get());
         }
     }

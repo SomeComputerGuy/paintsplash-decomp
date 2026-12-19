@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 
 struct Vec402584790 {
     be<u32> mWords[4];
@@ -38,7 +39,7 @@ static void applyVec4_02584790(void)
     gabi::FrameLocal<Frame02584790> frame(offsetof(Frame02584790, mCopy0) - sizeof(Vec402584790) / (sizeof(Vec402584790) / sizeof(u64)));
     Vec402584790* temp = &frame->mTemp;
     u32 globalArg;
-    globalArg = gabi::load<u32>(0x100B5F7Cu);
+    globalArg = g_100B5F7C.get();
     gabi::call<void>(0x025E4910u, temp, globalArg, 0u);
     copyVec402584790(&frame->mCopy0, temp);
     gabi::call<void>(0x025E5624u, globalArg, &frame->mCopy0, 6u);
@@ -52,7 +53,7 @@ static void applyVec4_02584790(void)
     gabi::call<void>(0x025E5734u, globalArg, &frame->mCopy4, 0u);
     copyVec402584790(&frame->mCopy5, temp);
     gabi::call<void>(0x025E5854u, globalArg, &frame->mCopy5);
-    Obj02584790* obj = gabi::call<Obj02584790*>(0x0211CF98u, gabi::load<u32>(0x100B5F3Cu));
+    Obj02584790* obj = gabi::call<Obj02584790*>(0x0211CF98u, g_100B5F3C.get());
     obj->mField0x14 = 1;
 }
 
