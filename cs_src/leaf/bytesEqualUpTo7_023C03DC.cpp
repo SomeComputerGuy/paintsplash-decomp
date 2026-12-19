@@ -8,7 +8,7 @@ static u32 bytesEqualUpTo7_023C03DC(u8* first, u8* second)
         firstByte = gabi::load<u8>(firstEa), firstEa += 1u; u32 secondByte = gabi::load<u8>(secondEa); secondEa += 1u; diff = firstByte - secondByte;
         if (diff != 0u || firstByte == 0u) break;
     }
-    u32 leadingZeros = diff != 0u ? (u32)__builtin_clz(diff) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(diff);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
