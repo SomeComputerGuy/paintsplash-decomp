@@ -1,0 +1,14 @@
+src cs_src/nvauto/func_02127278.cpp
+field 02127278 r4+0xFC u8 0x0,0x1,0xFF
+field 02127278 10016B70 f32 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0,3.75
+ret 021B25D0 0x0,0x1,0xFFFFFFFF
+ret 02414A40 0x0,0x1,0xFFFFFFFF
+callee 02127004 r4=inout4 r5=inout4 r6=inout8
+observearg 02126038 r4+0x168 256
+observearg 02126038 r4+0x268 193
+observearg 02126210 r4+0x168 256
+observearg 02126210 r4+0x268 193
+observearg 02126E3C r3+0x168 256
+observearg 02126E3C r3+0x268 193
+observearg 02127004 r7+0x168 256
+observearg 02127004 r7+0x268 193
