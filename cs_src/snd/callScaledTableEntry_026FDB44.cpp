@@ -8,7 +8,7 @@ static u32 callScaledTableEntry_026FDB44(u32 self, u32 second, u32 factorPtr, u3
     u32 fn = gabi::load<u32>(table + 0x24u);
     u32 result = gabi::call_ptr<u32>(fn, inner, second, product);
     u32 xored = result ^ product;
-    u32 count = xored != 0u ? (u32)__builtin_clz(xored) : 32u;
+    u32 count = (u32)gabi::cntlzw(xored);
     return rotl32(count, 27) & 0x07FFFFFFu;
 }
 
