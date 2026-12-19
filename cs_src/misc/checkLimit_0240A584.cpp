@@ -31,7 +31,7 @@ static u32 checkLimit0240A584(Holder0240A584* self)
         return 0u;
     Inner0240A584* inner = self->mField0x310.get();
     u32 either = inner->mWord0x0 | inner->mWord0x4;
-    u32 leadingZeros = either != 0 ? (u32)__builtin_clz(either) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(either);
     u32 rotated = ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
     if (rotated != 0)
         return 0u;
