@@ -1,0 +1,5 @@
+src cs_src/nvauto/func_0229622C.cpp
+arg 0229622C r4 0x0,0x1,0x2,0x3,0x5,0xA,0xB,0x7FFFFFFF,0x80000000,0xFFFFFFFE,0xFFFFFFFF
+arg 0229622C f1 -0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0,1.0,-1.0,0.5,-2.0,1e+30,nan,0.0
+observearg 02295AFC r3+0 80
+observearg 02296150 r3+0 80
