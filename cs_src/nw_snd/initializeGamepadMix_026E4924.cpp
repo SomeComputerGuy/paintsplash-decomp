@@ -12,7 +12,7 @@ static void initializeGamepadMix026E4924(Class_026E6084* self, VoiceParameters02
 {
     PAINTSPLASH_FUNC(0x026E4924, void, self, parameters, outputMode);
     u32 flipped = outputMode ^ 2u;
-    u32 leading = flipped ? (u32)__builtin_clz(flipped) : 32u;
+    u32 leading = (u32)gabi::cntlzw(flipped);
     u32 flag = ((leading << 27) | (leading >> 5)) & 0x07FFFFFFu;
     gabi::call<void>(0x026E4674, self, gabi::ea(self) + 0x78, gabi::ea(self) + 0xB8, gabi::ea(parameters) + 0x68, flag, (u32)parameters->mGamepadSurround.get());
     gabi::call<void>(0xC0004C10, (u32)self->mAxVoice.get(), 1u, 0u, gabi::ea(self) + 0x78);
