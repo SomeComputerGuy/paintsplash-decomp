@@ -2391,6 +2391,13 @@ inline f64 fnmadd(f64 a, f64 c, f64 b) { return ppc_nan3(a, b, c, ppc_fnm(std::f
 inline f64 fnmsub(f64 a, f64 c, f64 b) { return ppc_nan3(a, b, c, ppc_fnm(std::fma(a, c, -b)), ppc_dnan64()); }
 /* float -> s32 conversion (fctiwz: truncating, saturating, NaN -> INT_MIN) */
 inline s32 ftoi(f64 d) { return (s32)(u32)ppc_fctiwz(d); }
+/* integer divide as divw/divwu: the reference's ppc_divw/ppc_divwu, which never trap (a 0 divisor, and divw's
+ * 0x80000000 / -1, give -1 for a negative dividend, else 0; divwu by 0 gives 0) where a host `/` or `%` traps (x86-64) or
+ * gives other values (arm64). modw/modwu: the remainder of the divw/divwu, mullw, subf sequence. */
+inline s32 divw(s32 a, s32 b) { return (s32)ppc_divw((u32)a, (u32)b); }
+inline u32 divwu(u32 a, u32 b) { return ppc_divwu(a, b); }
+inline s32 modw(s32 a, s32 b) { return (s32)((u32)a - ppc_divw((u32)a, (u32)b) * (u32)b); }
+inline u32 modwu(u32 a, u32 b) { return a - ppc_divwu(a, b) * b; }
 /* paired-single and sqrt estimates */
 inline f64 fres(f64 x) { return ppc_fres(x); }
 inline f64 frsqrte(f64 x) { return ppc_frsqrte(x); }
