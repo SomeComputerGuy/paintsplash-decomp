@@ -14,7 +14,7 @@ static u32 findFirstMatchingEntry_024444B8(u32 self)
         start += 4u;
     }
     u32 diff = end ^ start;
-    u32 clz = diff != 0u ? (u32)__builtin_clz(diff) : 32u;
+    u32 clz = (u32)gabi::cntlzw(diff);
     return ((clz << 27) | (clz >> 5)) & 0x07FFFFFFu;
 }
 
