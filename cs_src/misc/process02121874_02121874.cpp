@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include <algorithm>
 #include "g_globals.h"
 
 struct Self02121874 {
