@@ -18,7 +18,7 @@ static s32 popQueueNode_020FCB4C(void)
     gabi::call<u32>(0xC0004680u);
     u32 defaultThread = gabi::call<u32>(0xC0004678u), currentThread = gabi::call<u32>(0xC0004670u);
     u32 xorValue = defaultThread ^ currentThread;
-    u32 clz = xorValue != 0 ? (u32)__builtin_clz(xorValue) : 32u;
+    u32 clz = (u32)gabi::cntlzw(xorValue);
     u32 rotated = ((clz << 27) | (clz >> 5)) & 0x7FFFFFFu;
     u32 head = g_100B3340.get();
     if (rotated == 0) {
