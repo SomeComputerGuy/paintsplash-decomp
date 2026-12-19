@@ -8,7 +8,7 @@ static u32 rotateClzOfXorOfValues_023FFCCC(ValueHolder023FFCCC* first, ValueHold
 {
     PAINTSPLASH_FUNC(0x023FFCCC, u32, first, second);
     u32 value = first->mValue.get() ^ second->mValue.get();
-    u32 count = value ? (u32)__builtin_clz(value) : 32u;
+    u32 count = (u32)gabi::cntlzw(value);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
