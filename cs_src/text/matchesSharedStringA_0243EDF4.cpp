@@ -12,7 +12,7 @@ static u32 matchesSharedStringA_0243EDF4()
         currentByte = gabi::load<u8>(current++), expectedByte = gabi::load<u8>(expected++);
     } while (currentByte == expectedByte && currentByte != 0u);
     u32 diff = (u32)currentByte - (u32)expectedByte;
-    u32 leadingZeros = diff != 0u ? (u32)__builtin_clz(diff) : 32u;
+    u32 leadingZeros = (u32)gabi::cntlzw(diff);
     return ((leadingZeros << 27) | (leadingZeros >> 5)) & 0x07FFFFFFu;
 }
 
