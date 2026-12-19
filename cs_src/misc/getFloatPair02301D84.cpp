@@ -1,15 +1,7 @@
 #include "paintsplash.h"
+#include "Class_02301D84.h"
 #include "g_globals.h"
-
-struct Self02301D84 {
-    u8 _pad0x28[0x28];
-    be<u32> mField0x28;
-    u8 _pad0x80[0x80 - 0x28 - 0x4];
-    be<u32> mField0x80;
-};
-
-PAINTSPLASH_OFFSET(Self02301D84, mField0x28, 0x28);
-PAINTSPLASH_OFFSET(Self02301D84, mField0x80, 0x80);
+#include "g_globals.h"
 
 static u32 floatBits(f32 value)
 {
@@ -21,13 +13,13 @@ static u32 floatBits(f32 value)
     return converted.bits;
 }
 
-static Pair32 getFloatPair02301D84(Self02301D84* self)
+static Pair32 getFloatPair02301D84(Class_02301D84* self)
 {
     PAINTSPLASH_FUNC(0x02301D84, Pair32, self);
-    u32 inner = self->mField0x80;
+    u32 inner = self->field_0x80;
     if (inner != 0) {
         u32 second = gabi::load<u32>(inner);
-        return gabi::call<Pair32>(0x022F79BC, self->mField0x28.get(), second);
+        return gabi::call<Pair32>(0x022F79BC, self->field_0x28.get(), second);
     }
     if (g_100D2288.get() == 0) {
         gabi::store<u32>(0x100D2288u, 1u);

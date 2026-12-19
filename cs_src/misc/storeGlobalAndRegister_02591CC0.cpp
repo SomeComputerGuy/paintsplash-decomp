@@ -1,5 +1,6 @@
 #include "paintsplash.h"
 #include "g_globals.h"
+#include "g_globals.h"
 
 struct Registered02591CC0 {
     u8 _pad0x14[0x14];

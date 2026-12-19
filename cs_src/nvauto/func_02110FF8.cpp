@@ -1,5 +1,6 @@
 #include "paintsplash.h"
 #include "g_globals.h"
+#include "g_globals.h"
 
 static void func_02110FF8(s32 arg0)
 {

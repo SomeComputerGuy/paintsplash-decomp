@@ -1,5 +1,6 @@
 #include "paintsplash.h"
 #include "g_globals.h"
+#include "g_globals.h"
 
 static void initGlobalBytes_0228A684()
 {

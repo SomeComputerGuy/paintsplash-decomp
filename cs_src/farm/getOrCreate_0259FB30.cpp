@@ -1,5 +1,6 @@
 #include "paintsplash.h"
 #include "g_globals.h"
+#include "g_globals.h"
 
 struct Self0259FB30 {
     u8 _pad0x00[0x0C];

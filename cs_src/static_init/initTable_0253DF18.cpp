@@ -1,5 +1,6 @@
 #include "paintsplash.h"
 #include "g_globals.h"
+#include "g_globals.h"
 
 struct Frame0253DF18 {
     u8 _storage[0x808];

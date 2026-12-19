@@ -1,5 +1,6 @@
 #include "paintsplash.h"
 #include "g_globals.h"
+#include "g_globals.h"
 
 struct RefCounted020FCDAC {
     be<u32> mField0x0;

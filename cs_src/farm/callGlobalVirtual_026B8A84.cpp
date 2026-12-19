@@ -1,5 +1,6 @@
 #include "paintsplash.h"
 #include "g_globals.h"
+#include "g_globals.h"
 
 struct GlobalVirtual026B8A84 {
     u8 _opaque;

@@ -1,11 +1,5 @@
 #include "paintsplash.h"
-
-struct FlaggedListSelf021B44EC {
-    u8 _pad0x2BB4[0x2BB4];
-    be<u32> mEntry0x2BB4;
-    u8 _padCount[0x3414 - 0x2BB8];
-    be<u32> mCount0x3414;
-};
+#include "Class_021B44EC.h"
 
 struct FlaggedObject021B44EC {
     u8 _pad0x204[0x204];
@@ -17,11 +11,9 @@ struct FlaggedParam021B44EC {
     be<u32> mSecond;
 };
 
-PAINTSPLASH_OFFSET(FlaggedListSelf021B44EC, mEntry0x2BB4, 0x2BB4);
-PAINTSPLASH_OFFSET(FlaggedListSelf021B44EC, mCount0x3414, 0x3414);
 PAINTSPLASH_OFFSET(FlaggedObject021B44EC, mFlags0x204, 0x204);
 
-static void applyToFlaggedEntries_021B44EC(FlaggedListSelf021B44EC* self, FlaggedParam021B44EC* param, f32 scale)
+static void applyToFlaggedEntries_021B44EC(Class_021B44EC* self, FlaggedParam021B44EC* param, f32 scale)
 {
     PAINTSPLASH_FUNC(0x021B44EC, void, self, param, scale);
     if ((param->mFirst.get() | param->mSecond.get()) != 0 && (s32)gabi::call<u32>(0x02414A40, param) != 0) {
@@ -30,7 +22,7 @@ static void applyToFlaggedEntries_021B44EC(FlaggedListSelf021B44EC* self, Flagge
         return;
     }
     u32 index = 0;
-    if ((s32)index >= (s32)self->mCount0x3414.get())
+    if ((s32)index >= (s32)self->field_0x3414.get())
         return;
     u32 selfAddr = gabi::ea(self);
     do {
@@ -42,7 +34,7 @@ static void applyToFlaggedEntries_021B44EC(FlaggedListSelf021B44EC* self, Flagge
                 gabi::call<void>(0x021BC970, objectAddr, scale);
         }
         ++index;
-    } while ((s32)index < (s32)self->mCount0x3414.get());
+    } while ((s32)index < (s32)self->field_0x3414.get());
 }
 
 VERIFY(0x021B44EC, applyToFlaggedEntries_021B44EC);

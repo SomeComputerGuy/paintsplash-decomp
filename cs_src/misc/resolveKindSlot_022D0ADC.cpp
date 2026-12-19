@@ -1,22 +1,10 @@
 #include "paintsplash.h"
+#include "Class_022D0ADC.h"
 
-struct KindOwner022D0ADC {
-    u8 _pad0x4[0x4];
-    be<u32> mKind0x4;
-    u8 _pad0x150[0x150 - 0x8];
-    be<u8> mByte0x150;
-    u8 _pad0x890[0x890 - 0x151];
-    be<u8> mByte0x890;
-};
-
-PAINTSPLASH_OFFSET(KindOwner022D0ADC, mKind0x4, 0x4);
-PAINTSPLASH_OFFSET(KindOwner022D0ADC, mByte0x150, 0x150);
-PAINTSPLASH_OFFSET(KindOwner022D0ADC, mByte0x890, 0x890);
-
-static u32 resolveKindSlot_022D0ADC(KindOwner022D0ADC* self, u32 arg4)
+static u32 resolveKindSlot_022D0ADC(Class_022D0ADC* self, u32 arg4)
 {
     PAINTSPLASH_FUNC(0x022D0ADC, u32, self, arg4);
-    u32 kind = self->mKind0x4;
+    u32 kind = self->field_0x4;
     if (kind == 1u || kind == 4u || kind == 5u) {
         if ((s32)arg4 != 0) {
             return 0;
@@ -33,17 +21,17 @@ static u32 resolveKindSlot_022D0ADC(KindOwner022D0ADC* self, u32 arg4)
         if ((s32)arg4 != 0) {
             return 0;
         }
-        if (!self->mByte0x890) {
+        if (!self->field_0x890) {
             return 0;
         }
-        return gabi::ea(&self->mByte0x890);
+        return gabi::ea(&self->field_0x890);
     } else {
         return 0;
     }
-    if (self->mByte0x150 == 0) {
+    if (self->field_0x150 == 0) {
         return 0;
     }
-    return gabi::ea(&self->mByte0x150);
+    return gabi::ea(&self->field_0x150);
 }
 
 VERIFY(0x022D0ADC, resolveKindSlot_022D0ADC);

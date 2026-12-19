@@ -1,20 +1,11 @@
 #include "paintsplash.h"
+#include "Class_0273B400.h"
 
-struct Object0273B400 {
-    u8 _pad0x4[0x4];
-    be<u32> mAllocator0x4;
-    u8 _pad0x1C8[0x1C8 - 0x8];
-    be<u32> mOwned0x1C8;
-};
-
-PAINTSPLASH_OFFSET(Object0273B400, mAllocator0x4, 0x4);
-PAINTSPLASH_OFFSET(Object0273B400, mOwned0x1C8, 0x1C8);
-
-static u32 destroyObject_0273B400(Object0273B400* self)
+static u32 destroyObject_0273B400(Class_0273B400* self)
 {
     PAINTSPLASH_FUNC(0x0273B400, u32, self);
-    if (self->mOwned0x1C8.get() != 0) {
-        gabi::call<void>(0xC0004558u, self->mAllocator0x4.get(), self->mOwned0x1C8.get());
+    if (self->field_0x1C8.get() != 0) {
+        gabi::call<void>(0xC0004558u, self->field_0x4.get(), self->field_0x1C8.get());
     }
     u32 result = gabi::call<u32>(0x0273BE50u, reinterpret_cast<u8*>(self) + 0x38);
     if (result == 0) {

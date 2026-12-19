@@ -1,21 +1,12 @@
 #include "paintsplash.h"
+#include "Class_026A5F00.h"
 
-struct EntryBase026A5F00 {
-    u8 _pad0x24[0x24];
-    be<u16> mCount0x24;
-    u8 _pad0x2C[0x2C - 0x26];
-    be<u32> mField0x2C;
-};
-
-PAINTSPLASH_OFFSET(EntryBase026A5F00, mCount0x24, 0x24);
-PAINTSPLASH_OFFSET(EntryBase026A5F00, mField0x2C, 0x2C);
-
-static void visitOffsetEntries_026A5F00(EntryBase026A5F00* self)
+static void visitOffsetEntries_026A5F00(Class_026A5F00* self)
 {
     PAINTSPLASH_FUNC(0x026A5F00, void, self);
-    u32 count = self->mCount0x24; u32 offset = 0;
+    u32 count = self->field_0x24; u32 offset = 0;
     while (count != 0) {
-        u32 base = self->mField0x2C; u32 entry = 0;
+        u32 base = self->field_0x2C; u32 entry = 0;
         if (base != 0) {
             entry = gabi::ea(self) + 0x2Cu + base;
         }

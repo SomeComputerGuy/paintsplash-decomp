@@ -1,21 +1,12 @@
 #include "paintsplash.h"
+#include "Class_02337A7C.h"
 
-struct Fields02337C28 {
-    u8 _pad0x8[0x8];
-    be<u32> mField0x8;
-    u8 _pad0xC[0x24 - 0xC];
-    be<u32> mField0x24;
-};
-
-PAINTSPLASH_OFFSET(Fields02337C28, mField0x8, 0x8);
-PAINTSPLASH_OFFSET(Fields02337C28, mField0x24, 0x24);
-
-static u32 classifyMaskedField0x8_02337C28(Fields02337C28* self)
+static u32 classifyMaskedField0x8_02337C28(Class_02337A7C* self)
 {
     PAINTSPLASH_FUNC(0x02337C28, u32, self);
-    u32 masked = self->mField0x8.get() & 0x1E8u;
+    u32 masked = self->field_0x8.get() & 0x1E8u;
     if (masked == 0 || (masked & (masked - 1u)) != 0) return 0u;
-    return (masked & self->mField0x24.get()) == 0 ? 1u : 2u;
+    return (masked & self->field_0x24.get()) == 0 ? 1u : 2u;
 }
 
 VERIFY(0x02337C28, classifyMaskedField0x8_02337C28);

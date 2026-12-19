@@ -1,22 +1,13 @@
 #include "paintsplash.h"
+#include "Class_026E1838.h"
 
-struct SoftwareVoice026E1528 {
-    u8 _pad0xC[0xC];
-    be<u32> mBuffer;
-    u8 _pad0x10[0x64 - 0x10];
-    be<u32> mPosition;
-};
-
-PAINTSPLASH_OFFSET(SoftwareVoice026E1528, mBuffer, 0xC);
-PAINTSPLASH_OFFSET(SoftwareVoice026E1528, mPosition, 0x64);
-
-static u32 writeSoftwareVoice_026E1528(SoftwareVoice026E1528* self, u32 destination, u32 size)
+static u32 writeSoftwareVoice_026E1528(Class_026E1838* self, u32 destination, u32 size)
 {
     PAINTSPLASH_FUNC(0x026E1528, u32, self, destination, size);
     u32 remaining = size;
     u32 cursor = destination;
     while (remaining != 0) {
-        u32 buffer = self->mBuffer.get(), index = self->mPosition.get();
+        u32 buffer = self->field_0xC.get(), index = self->field_0x64.get();
         u32 base = gabi::load<u32>(buffer), available = gabi::load<u32>(buffer + 4u) - index;
         u32 count = remaining < available ? remaining : available;
         for (u32 i = 0; i < count; ++i) {
@@ -24,10 +15,10 @@ static u32 writeSoftwareVoice_026E1528(SoftwareVoice026E1528* self, u32 destinat
             gabi::store<u16>(cursor + 2u * i, sample);
         }
         cursor += 2u * count;
-        u32 newIndex = self->mPosition.get() + count;
-        self->mPosition = newIndex;
+        u32 newIndex = self->field_0x64.get() + count;
+        self->field_0x64 = newIndex;
         remaining -= count;
-        if (newIndex >= gabi::load<u32>(self->mBuffer.get() + 4u)) {
+        if (newIndex >= gabi::load<u32>(self->field_0xC.get() + 4u)) {
             if (gabi::call<u32>(0x026E12D4, self) == 0) {
                 if (remaining != 0) gabi::call<void>(0xC00045C8, cursor, 0u, (remaining << 1) & 0xFFFFFFFEu);
                 break;

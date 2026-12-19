@@ -1,4 +1,5 @@
 #include "paintsplash.h"
+#include "g_globals.h"
 #include "Class_0259EC10.h"
 #include "g_globals.h"
 

@@ -1,5 +1,6 @@
 #include "paintsplash.h"
 #include "g_globals.h"
+#include "g_globals.h"
 
 static void storeBytesToGlobal_0224431C(u32 first, u32 second, u32 third, u32 fourth)
 {
