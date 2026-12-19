@@ -13,7 +13,7 @@ static u32 maskedClzFromGlobalField0x64XorValue_0212ED1C(u32 unusedArgR3, u32 va
     (void)unusedArgR3;
     GlobalInner0212ED1C* inner = gabi::at<gptr<GlobalInner0212ED1C>>(0x100B5F48u)->get();
     u32 xored = inner->mField0x64 ^ value;
-    u32 count = xored ? static_cast<u32>(__builtin_clz(xored)) : 32u;
+    u32 count = (u32)gabi::cntlzw(xored);
     return ((count << 27) | (count >> 5)) & 0x07FFFFFFu;
 }
 
