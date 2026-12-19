@@ -1,5 +1,4 @@
 #include "paintsplash.h"
-#include "g_globals.h"
 
 struct Object025A8CD0 {
     u8 _pad0xB0[0xB0];
@@ -48,15 +47,15 @@ static Object025A8CD0* createObject025A8CD0(Object025A8CD0* self, u32 arg4)
     self->mField0xB0 =
         arg4;
     self->mField0xC4 =
-        g_10087888.get();
+        gabi::load<f32>(0x10087888u);
     self->mByte0xD0 =
         0;
     self->mField0xCC =
-        g_10087890.get();
+        gabi::load<f32>(0x10087890u);
     self->mByte0xD1 =
         0;
     self->mField0xC8 =
-        g_1008788C.get();
+        gabi::load<f32>(0x1008788Cu);
     self->mByte0xC0 =
         0;
     self->mField0xBC =
