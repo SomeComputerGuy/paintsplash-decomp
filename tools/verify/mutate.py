@@ -891,6 +891,9 @@ def hostmem_fields(out):
             "hostmem_cause": sorted({"net-effect collection" if "collecting its net effect" in x else "run" for x in hm})}
 
 
+ZERO_RERUN_KILLS = ("difference", "abort")
+
+
 def classify(rc, out):
     """a nonzero mutant run: 'difference' (a function row differs), 'abort' (only the mutant side aborted),
     'signal' (host signal or crash), or 'invalid' (no differing row: harness or spec error)"""
@@ -933,7 +936,8 @@ def main():
     ap.add_argument("--no-schema-confirm", action="store_true",
                     help="with --schemata: do not rerun schema survivors as plain per-mutant builds (default: every "
                     "schema survivor is confirmed by its own build, since a schema build can fold an uninitialised read "
-                    "differently)")
+                    "differently). A schema survivor then also gets no zero-init rerun (verify.MUT_INIT_RERUN): it stays "
+                    "survived on the schema build's pattern-init run alone")
     ap.add_argument("--schemata", action="store_true",
                     help="build all schema-able mutants of a source into one executable (tools/verify/mutschema.py) and pick the "
                     "live one at run time (PAINTSPLASH_MUT_ACTIVE) instead of compiling and linking each mutant; the rest are built "
@@ -1621,6 +1625,9 @@ def main():
 
     init_tl = threading.local()  # .flags: the zero-init rerun's MUT_INIT_RERUN in place of MUT_INIT; .held: its receipts
 
+    def in_rerun():
+        return getattr(init_tl, "flags", None) is not None
+
     def receipt(i, src, addr, desc, mt, cls, **kw):
         """per-mutant record (--receipts): enough to re-run the case and to tell a difference from an abort"""
         if not a.receipts:
@@ -1645,7 +1652,7 @@ def main():
         if src in hdr_info:
             rec["header_mutant"] = hdr_info[src]
         rec.update(kw)
-        if getattr(init_tl, "held", None) is not None:  # a zero-init rerun: written by one() only when it kills
+        if getattr(init_tl, "held", None) is not None:  # a zero-init rerun: zero_rerun() writes it on a difference or abort
             init_tl.held.append(rec)
             return
         json.dump(rec, open(os.path.join(a.receipts, "mutant%d.json" % i), "w"), indent=1)
@@ -1943,10 +1950,11 @@ def main():
         __GLOBAL__sub_I_<name>, so the identical-code check needs the same name on both sides). (object or None, source)"""
         return base_build(src)[:2]
 
-    def base_build(src):
-        """(object or None, source, sha256 of the object or None)"""
+    def base_build(src, flags=None):
+        """(object or None, source, sha256 of the object or None); flags: the init flags (default: this thread's)"""
+        flags = flags or mut_init()
         with base_lock:
-            key = (src, tuple(mut_init()))
+            key = (src, tuple(flags))
             if key not in base_o1:
                 text = open(os.path.join(ROOT, src)).read()
                 bdir = os.path.join(run_dir(), "base.tu" if key[1] == tuple(verify.MUT_INIT) else "base-rerun.tu")
@@ -1954,12 +1962,12 @@ def main():
                 bpath = os.path.join(bdir, os.path.basename(src))
                 with open(bpath, "w") as fh:
                     fh.write(compiled_text(src)(text))
-                r = run_clang(mutant_flags(src) + ["-c", bpath, "-o", bpath + ".o"], cwd=ROOT, capture_output=True, text=True)
+                r = run_clang(mutant_flags(src, flags) + ["-c", bpath, "-o", bpath + ".o"], cwd=ROOT, capture_output=True, text=True)
                 base_o1[key] = (bpath + ".o", bpath, mutcode.object_digest(bpath + ".o")) if r.returncode == 0 else (None, bpath, None)
             return base_o1[key]
 
-    def mutant_flags(src):
-        return ["clang++", "-std=c++20", "-O1", "-w"] + verify.FP + mut_init() + inc + ["-I" + os.path.dirname(os.path.join(ROOT, src))]
+    def mutant_flags(src, flags=None):
+        return ["clang++", "-std=c++20", "-O1", "-w"] + verify.FP + (flags or mut_init()) + inc + ["-I" + os.path.dirname(os.path.join(ROOT, src))]
 
     descs = {e[0]: e[3][0] for e in allm}
 
@@ -2043,6 +2051,8 @@ def main():
 
     tce = not a.no_tce
     tce_groups = mutcode.Groups()
+    tce_groups_zero = mutcode.Groups()
+    zero_stats = {"runs": 0, "kills": 0}
     tce_stats = {"identical": 0, "after_run": 0, "dup": 0, "checks": 0}
     tce_lock = threading.Lock()
     rc_stats = {"hit": 0, "live": 0, "dmatch": 0, "dlite": 0, "dlive": 0}
@@ -2059,7 +2069,7 @@ def main():
         if tce:
             base = base_build(src)
             with tce_lock:
-                tce_stats["checks"] += 1
+                tce_stats["checks"] += not in_rerun()
             if base[2] is not None and b[3] == base[2]:
                 return ("same", b[1], b[2], b[3])
         l = link_mutant(i, src, b[2], d)
@@ -2148,13 +2158,13 @@ def main():
             same = False
         rm_mutant(i, src, d)
         with tce_lock:
-            tce_stats["checks"] += 1
+            tce_stats["checks"] += not in_rerun()
         return same
 
     def tce_closed(i, src, addr, desc, mt, **kw):
         """receipt and result of a mutant closed by the identical-code check"""
         with tce_lock:
-            tce_stats["identical"] += 1
+            tce_stats["identical"] += not in_rerun()
         receipt(i, src, addr, desc, mt, mutcode.EQ_CLASS, reason=mutcode.EQ_REASON,
                 object_sha256=None if src in hdr_info else base_build(src)[2], **kw)
         return mutcode.EQ_CLASS, addr, desc
@@ -2216,12 +2226,13 @@ def main():
                 fsc |= wid
                 sc_extra["scope_widened_by_reach"] = ["%08X" % x for x in sorted(wid)]
         with scope_lock:
-            if fsc is None:
-                scope_stats["whole"] += 1
-            else:
-                scope_stats["scoped"] += 1
-                scope_stats["funcs"] += len(fsc)
-            scope_stats["widened"] += bool(sc_extra)
+            if not in_rerun():
+                if fsc is None:
+                    scope_stats["whole"] += 1
+                else:
+                    scope_stats["scoped"] += 1
+                    scope_stats["funcs"] += len(fsc)
+                scope_stats["widened"] += bool(sc_extra)
         sc_extra["scope"] = "whole" if fsc is None else ["%08X" % x for x in sorted(fsc)]
         if fsc is None:
             sc_extra["scope_reason"] = why
@@ -2242,13 +2253,17 @@ def main():
                     fh.write("%08X %s\n" % (fn, "all" if idx is None else ",".join(map(str, sorted(idx)))))
             cmd += ["-runlist", runlist]
         extra = {"schema": os.path.basename(mexe)} if env is not None else {}
-        if force_plain:
+        if in_rerun():
+            extra["zero_init_rerun"] = " ".join(init_tl.flags)
+        elif force_plain:
             extra["schema_survivor_rerun"] = "plain per-mutant build"
         extra.update(sc_extra)
         gkey = None
+        res = None
+        groups = tce_groups_zero if in_rerun() else tce_groups
         if tce and digest is not None:  # same object and same run configuration as another mutant: one run serves both
             gkey = (src, digest, None if fsc is None else tuple(sorted(fsc)), None if rl is None else repr(rl))
-            first, got = tce_groups.claim(gkey, i)
+            first, got = groups.claim(gkey, i)
             if not first:
                 rep_id, (cls, kw) = got
                 kw = dict(kw, tce_same_code_as=rep_id, object_sha256=digest)
@@ -2256,41 +2271,49 @@ def main():
                 rm_mutant(i, src, d)
                 if runlist:
                     rm(runlist)
-                return cls, addr, desc
-        try:
-            res = run_one(i, src, addr, desc, mt, env, mexe, cmd, runlist, extra, gkey, digest)
-        except BaseException:
-            if gkey is not None:
-                tce_groups.failed(gkey)
-            raise
-        finally:
-            if env is None:
-                rm_mutant(i, src, d)
-            if runlist:
-                rm(runlist)
+                res = cls, addr, desc
+        if res is None:
+            try:
+                res = run_one(i, src, addr, desc, mt, env, mexe, cmd, runlist, extra, gkey, digest, groups)
+            except BaseException:
+                if gkey is not None:
+                    groups.failed(gkey)
+                raise
+            finally:
+                if env is None:
+                    rm_mutant(i, src, d)
+                if runlist:
+                    rm(runlist)
         if env is not None and res[0] == "survived" and not a.no_schema_confirm:
             # Since 2026-10-31 (AGL#8 2086/2825): a schema build can fold a read of an uninitialised local differently
             # from the mutant's own build, so a schema survivor is confirmed by a plain per-mutant build and run; that
             # run's receipt replaces the schema run's (kills count, a survivor stays survived)
             return one(i, src, addr, m, recorded, force_plain=True)
-        if env is None and res[0] == "survived" and getattr(init_tl, "flags", None) is None:
-            # (2026-12-19) a survivor runs again with its locals starting at 0 (verify.MUT_INIT_RERUN); a kill there
-            # replaces the survival: a mutant that reads a local it no longer sets is caught whether that read sees
-            # 0 or not, on every host
-            init_tl.flags, init_tl.held = verify.MUT_INIT_RERUN, []
-            try:
-                res2 = one(i, src, addr, m, recorded, force_plain=True)
-                held = init_tl.held
-            finally:
-                init_tl.flags = init_tl.held = None
-            if res2[0] not in ("survived", "survived-unreached", "timeout", "broken", mutcode.EQ_CLASS):
-                for rec in held[-1:]:
-                    rec["zero_init_rerun"] = True
-                    json.dump(rec, open(os.path.join(a.receipts, "mutant%d.json" % i), "w"), indent=1)
-                return res2
+        if env is None and res[0] == "survived" and not in_rerun():
+            return zero_rerun(i, src, addr, m, recorded, res)
         return res
 
-    def run_one(i, src, addr, desc, mt, env, mexe, cmd, runlist, extra, gkey, digest):
+    def zero_rerun(i, src, addr, m, recorded, res):
+        """(2026-12-19) a survivor of a plain build, also one that took an identical object's outcome, runs again with
+        its locals starting at 0 (verify.MUT_INIT_RERUN). Only a difference or an abort there (ZERO_RERUN_KILLS) replaces
+        the survival and its receipt: a mutant that reads a local it no longer sets is caught whether that read sees 0
+        or not, on every host; a host signal (x86-64 traps where arm64 gives a value) or an invalid run is no kill"""
+        init_tl.flags, init_tl.held = verify.MUT_INIT_RERUN, []
+        try:
+            res2 = one(i, src, addr, m, recorded, force_plain=True)
+            held = init_tl.held
+        finally:
+            init_tl.flags = init_tl.held = None
+        with tce_lock:
+            zero_stats["runs"] += 1
+            zero_stats["kills"] += res2[0] in ZERO_RERUN_KILLS
+        if res2[0] not in ZERO_RERUN_KILLS:
+            return res
+        for rec in held[-1:]:
+            json.dump(rec, open(os.path.join(a.receipts, "mutant%d.json" % i), "w"), indent=1)
+        return res2
+
+    def run_one(i, src, addr, desc, mt, env, mexe, cmd, runlist, extra, gkey, digest, groups):
         """run one built mutant and write its receipt (the second half of one())"""
         fr = None
         t_run = _time.time()
@@ -2338,9 +2361,46 @@ def main():
             kw["object_sha256"] = digest
         receipt(i, src, addr, desc, mt, cls, **kw)
         if gkey is not None:
-            tce_groups.done(gkey, (cls, dict(kw)))
+            groups.done(gkey, (cls, dict(kw)))
         return cls, addr, desc
 
+    def init_baselines():
+        """(2026-12-19) every source the campaign mutates, unmutated and built like a mutant once with verify.MUT_INIT and
+        once with verify.MUT_INIT_RERUN, linked and run on the baseline's scope: both must pass as the -O2 baseline does,
+        else exit 3 before any mutant. A source that reads a local before setting it can pass at -O2 by chance and fail
+        when its locals start as a pattern or as 0; its mutants would then count that read as kills"""
+        msrc = sorted({x for e in allm for x in (hdr_info[e[1]]["includers"] if e[1] in hdr_info else [e[1]])})
+        for flags in (verify.MUT_INIT, verify.MUT_INIT_RERUN) if msrc else ():
+            how = "the unmutated source(s) built like a mutant with %s" % " ".join(flags)
+            lo = objs
+            for x in msrc:
+                b = base_build(x, flags)
+                if b[0] is None:
+                    print("mutate.py: %s: %s does not compile" % (how, x), file=sys.stderr)
+                    sys.exit(3)
+                lo = replace_object(lo, x, b[0])
+            iexe = os.path.join(run_dir(), "base-init%d" % (flags == verify.MUT_INIT_RERUN))
+            r = run_clang(["clang++", "-o", iexe] + lo, cwd=ROOT, capture_output=True, text=True)
+            if r.returncode:
+                print("mutate.py: %s: link failed\n%s" % (how, r.stderr[-4000:]), file=sys.stderr)
+                sys.exit(3)
+            cmd = harness_cmd(iexe, bscope, cache=True)
+            r, tried = run_with_retry(cmd, limits.current(), limits.retry, cwd=ROOT, capture_output=True, text=True)
+            rm(iexe)
+            if r is None:
+                print("mutate.py: %s timed out (%s s); no mutant was run" % (how, tried[-1]), file=sys.stderr)
+                sys.exit(3)
+            msg = check_baseline(r.returncode, r.stdout, " ".join(cmd[1:]))
+            if msg:
+                print("mutate.py: %s does not pass as the -O2 baseline does: it reads a local before setting it, so its "
+                      "mutants would count that read as kills. No mutant was run; set the local in the source.\n%s" % (
+                          how, msg.split("\nmutate.py: no mutant")[0]), file=sys.stderr)
+                sys.exit(3)
+        if msrc:
+            print("mutate.py: the unmutated source(s) built like a mutant pass with %s and with %s" % (
+                " ".join(verify.MUT_INIT), " ".join(verify.MUT_INIT_RERUN)), file=sys.stderr)
+
+    init_baselines()
     if a.reach_skip or a.schemata:  # also with --rerun since 2026-10-30: the recorded texts became edits above
         prepare_schemata()
         recs = check_schemata()
@@ -2466,6 +2526,9 @@ def main():
         print("  identical-code check: %d object compare(s), %d mutant(s) closed as equivalent-identical-code (%d after a run "
               "that did not kill them), %d mutant(s) took the outcome of an identical object's run" % (
                   tce_stats["checks"], tce_stats["identical"], tce_stats["after_run"], tce_groups.dups))
+    if zero_stats["runs"]:
+        print("  zero-init rerun (%s): %d survivor(s) run again, %d killed there (a difference or an abort)" % (
+            " ".join(verify.MUT_INIT_RERUN), zero_stats["runs"], zero_stats["kills"]))
     if refc["dir"]:
         print("  reference-side cache: %d generated input(s) took the baseline's recorded original, %d ran it live (%.1f%% hits)%s" % (
             rc_stats["hit"], rc_stats["live"], 100.0 * rc_stats["hit"] / max(1, rc_stats["hit"] + rc_stats["live"]),
