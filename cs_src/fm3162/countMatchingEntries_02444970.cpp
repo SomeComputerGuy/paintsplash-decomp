@@ -12,7 +12,7 @@ static u32 countMatchingEntries_02444970(Class_10049384* self)
         } while (current != end);
     }
     u32 diff = current ^ end;
-    u32 leading = diff != 0 ? (u32)__builtin_clz(diff) : 32u;
+    u32 leading = (u32)gabi::cntlzw(diff);
     return ((leading << 27) | (leading >> 5)) & 0x07FFFFFFu;
 }
 
